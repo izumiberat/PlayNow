@@ -34,8 +34,8 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #f4b
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:1.15rem}
 .brand img{width:32px;height:32px;border-radius:8px}
 .lang{border:1px solid var(--border);border-radius:999px;padding:6px 10px;background:#fff;font-size:.9rem}
-.ages{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:linear-gradient(135deg,#dfe9f7,#eef3fa);border-radius:18px;padding:10px;margin-bottom:14px}
-.age{border:2px solid transparent;background:#fff;border-radius:14px;padding:8px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;font-weight:600;font-size:.9rem;min-height:64px;justify-content:center}
+.ages{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;background:linear-gradient(135deg,#dfe9f7,#eef3fa);border-radius:18px;padding:10px;margin-bottom:14px}
+.age{border:2px solid transparent;background:#fff;border-radius:14px;padding:8px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;font-weight:600;font-size:.8rem;line-height:1.2;text-align:center;min-height:64px;justify-content:center}
 .age .e{font-size:1.5rem;line-height:1.1}
 .age[aria-pressed="true"]{background:var(--primary);color:#fff;box-shadow:0 4px 10px rgba(74,111,165,.35)}
 
@@ -72,6 +72,8 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 .btn-f[aria-pressed="true"]{background:var(--warm)}
 .empty{text-align:center;padding:26px 10px;color:var(--muted)}
 .empty .e{font-size:2.2rem;display:block;margin-bottom:6px}
+.hist-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:22px}
+.linkbtn{background:none;border:0;color:var(--primary);text-decoration:underline;font:inherit;font-size:.9rem;cursor:pointer;padding:6px}
 .note{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:.92rem;margin:10px 0}
 .install{background:#fff;border:1.5px solid var(--accent);border-radius:16px;padding:12px 14px;margin-bottom:14px;display:flex;gap:10px;align-items:flex-start}
 .install p{flex:1;font-size:.93rem}
@@ -135,6 +137,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     <button type="button" class="age" data-age="3-5"><span class="e">🧒</span><span></span></button>
     <button type="button" class="age" data-age="6-8"><span class="e">🎒</span><span></span></button>
     <button type="button" class="age" data-age="9-12"><span class="e">🧑</span><span></span></button>
+    <button type="button" class="age" data-age="13-16"><span class="e">🧑‍🎤</span><span></span></button>
   </div>
 
   <!-- Ideas -->
@@ -178,6 +181,10 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     <div id="fav-plans" class="list" style="margin-bottom:12px"></div>
     <div id="fav-list" class="list"></div>
     <div class="empty" id="fav-empty"><span class="e">💛</span><span data-t="favEmpty"></span></div>
+    <div id="hist" hidden>
+      <div class="hist-head"><h2 data-t="histTitle"></h2><button type="button" class="linkbtn" id="hist-clear" data-t="histClear"></button></div>
+      <div id="hist-list" class="list"></div>
+    </div>
   </section>
 
   <!-- Songs -->
@@ -221,39 +228,39 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 'use strict';
 var N=' ';
 var T={
- fr:{doc:"Play Now · l'appli",agesHint:"Âge des enfants (touchez-en plusieurs pour des frères et sœurs)",sib:{title:"Pour jouer à plusieurs âges",role:"Donnez un rôle au plus grand : il montre l'exemple, explique les règles ou fait l'arbitre.",easier:"Pour le plus petit ({y}) : gardez seulement les premières étapes, ou faites équipe avec lui.",harder:"Pour le plus grand ({o}) : ajoutez un défi (chrono, version plus difficile) ou laissez-le inventer une variante.",small:"Avec un enfant de moins de 3 ans : rangez les petits objets qu'il pourrait mettre à la bouche.",solo:"Prévu pour un seul enfant : jouez à tour de rôle, le plus grand peut commencer pour montrer."},ages:{'0-2':"0–2 ans",'3-5':"3–5 ans",'6-8':"6–8 ans",'9-12':"9–12 ans"},
+ fr:{doc:"Play Now · l'appli",agesHint:"Âge des enfants (touchez-en plusieurs pour des frères et sœurs)",sib:{title:"Pour jouer à plusieurs âges",role:"Donnez un rôle au plus grand : il montre l'exemple, explique les règles ou fait l'arbitre.",easier:"Pour le plus petit ({y}) : gardez seulement les premières étapes, ou faites équipe avec lui.",harder:"Pour le plus grand ({o}) : ajoutez un défi (chrono, version plus difficile) ou laissez-le inventer une variante.",small:"Avec un enfant de moins de 3 ans : rangez les petits objets qu'il pourrait mettre à la bouche.",solo:"Prévu pour un seul enfant : jouez à tour de rôle, le plus grand peut commencer pour montrer."},ages:{'0-2':"0–2 ans",'3-5':"3–5 ans",'6-8':"6–8 ans",'9-12':"9–12 ans",'13-16':"13–16 ans"},
   energy:"Votre énergie aujourd'hui",narrow:"Précisez (facultatif)",nw:{indoor:"🏠 Dedans",outdoor:"🌳 Dehors",short:"⏱️ 10 min max",nomat:"✋ Sans matériel"},pe:{low:"🔋 Pas beaucoup",medium:"🙂 Moyenne",high:"⚡ En forme"},
   surprise:"🎲 Surprise"+N+"!",tabIdeas:"Idées",tabPlans:"Programmes",tabFavs:"Favoris",tabSongs:"Chansons",songsTitle:"Chansons à chanter ensemble",songsNote:"Pas besoin de savoir chanter : les enfants adorent votre voix. Paroles, gestes et, pour les chansons d'ailleurs, la prononciation et la traduction.",slAll:"Toutes",lyrics:"Paroles",romaji:"Prononciation",meaning:"Ce que ça veut dire",gestures:"Les gestes",about:"Le saviez-vous ?",listen:"▶ Écouter sur YouTube",nextSong:"Une autre chanson",prot:"Paroles protégées par le droit d'auteur : on ne peut pas les recopier ici. Écoutez-la avec le lien ci-dessous pour l'apprendre ensemble.",noSong:"Pas encore de chanson dans cette langue pour cet âge.",otherAges:"Les autres chansons sont rangées sous les autres âges.",
   cats:{bonding:"Moment complice",sensory:"Éveil des sens",calm:"Pour se calmer",quick:"Vite fait",energy:"Se dépenser",pretend:"Faire semblant",learning:"Apprendre en jouant",family:"En famille",alone:"Jouer seul",challenge:"Des défis",friends:"Entre copains"},
   plansTitle:"Un petit programme",plans:{morning:["🌅","Ma matinée","4 activités, des plus actives aux plus calmes"],afternoon:["🌞","Mon après-midi","3 activités, après la sieste"],rainy:["🌧️","Jour de pluie","4 activités dedans"],quiet:["🤫","Moment calme","3 activités tranquilles"]},
   total:"Environ {m} minutes en tout",again:"Un autre programme",psave:"☆ Garder",psaved:"★ Gardé",few:"Pas assez d'idées avec ces choix. Essayez sans le niveau d'énergie.",
-  favTitle:"Mes favoris",favNote:"Gardés sur ce téléphone uniquement.",favEmpty:"Touchez ☆ sur une activité pour la retrouver ici.",remove:"Retirer",
+  favTitle:"Mes favoris",favNote:"Gardés sur ce téléphone uniquement.",favEmpty:"Touchez ☆ sur une activité pour la retrouver ici.",histTitle:"Vues récemment",histClear:"Effacer",remove:"Retirer",
   add:"☆ Favori",on:"★ Favori",next:"Une autre idée",close:"Fermer",min:" min",indoor:"Dedans",outdoor:"Dehors",nomat:"Sans matériel",
   materials:"Matériel",none:"Aucun matériel",steps:"Comment faire",tip:"Petit conseil",safety:"Attention",variations:"Pour varier",
   relaxed:"Pas d'idée avec tous ces choix pour cet âge, voici la plus proche.",cycle:"Vous avez vu toutes les idées de ce type pour cet âge. On recommence"+N+"!",loading:"Chargement…",error:"Impossible de charger les activités. Vérifiez votre connexion.",
   site:"Le site complet",idea:"Proposer une idée",
   installAndroid:"Ajoutez Play Now à votre écran d'accueil : elle s'ouvrira comme une appli, même sans connexion.",installBtn:"Ajouter",
   installIOS:"Pour l'avoir comme une appli : touchez Partager ⬆️ puis « Sur l'écran d'accueil ».",offline:"Hors connexion : les idées déjà chargées restent disponibles."},
- en:{doc:"Play Now · the app",agesHint:"Children's ages (tap several for siblings)",sib:{title:"Playing with different ages",role:"Give the older child a role: showing how, explaining the rules or being the referee.",easier:"For the younger one ({y}): keep just the first steps, or team up with them.",harder:"For the older one ({o}): add a challenge (a timer, a harder version) or let them invent a variation.",small:"With a child under 3: put away small objects they could put in their mouth.",solo:"Made for one child: take turns, and let the older one go first to show how."},ages:{'0-2':"0–2 yrs",'3-5':"3–5 yrs",'6-8':"6–8 yrs",'9-12':"9–12 yrs"},
+ en:{doc:"Play Now · the app",agesHint:"Children's ages (tap several for siblings)",sib:{title:"Playing with different ages",role:"Give the older child a role: showing how, explaining the rules or being the referee.",easier:"For the younger one ({y}): keep just the first steps, or team up with them.",harder:"For the older one ({o}): add a challenge (a timer, a harder version) or let them invent a variation.",small:"With a child under 3: put away small objects they could put in their mouth.",solo:"Made for one child: take turns, and let the older one go first to show how."},ages:{'0-2':"0–2 yrs",'3-5':"3–5 yrs",'6-8':"6–8 yrs",'9-12':"9–12 yrs",'13-16':"13–16 yrs"},
   energy:"Your energy today",narrow:"Narrow it down (optional)",nw:{indoor:"🏠 Indoors",outdoor:"🌳 Outdoors",short:"⏱️ 10 min max",nomat:"✋ Nothing needed"},pe:{low:"🔋 Running low",medium:"🙂 So-so",high:"⚡ Full of beans"},
   surprise:"🎲 Surprise me!",tabIdeas:"Ideas",tabPlans:"Plans",tabFavs:"Favourites",tabSongs:"Songs",songsTitle:"Songs to sing together",songsNote:"No need to sing well: children love your voice. Lyrics, actions and, for songs from other countries, pronunciation and translation.",slAll:"All",lyrics:"Lyrics",romaji:"Pronunciation",meaning:"What it means",gestures:"Actions",about:"Did you know?",listen:"▶ Listen on YouTube",nextSong:"Another song",prot:"The lyrics are protected by copyright, so we can't print them here. Use the link below to listen and learn it together.",noSong:"No song in this language for this age yet.",otherAges:"More songs are listed under the other ages.",
   cats:{bonding:"Bonding time",sensory:"Sensory play",calm:"Calm & soothing",quick:"Quick & easy",energy:"Burn energy",pretend:"Pretend play",learning:"Learning",family:"Family fun",alone:"Playing alone",challenge:"Challenges",friends:"With friends"},
   plansTitle:"A little plan",plans:{morning:["🌅","My morning","4 activities, from lively to calm"],afternoon:["🌞","My afternoon","3 activities, after nap time"],rainy:["🌧️","Rainy day","4 indoor activities"],quiet:["🤫","Quiet time","3 calm activities"]},
   total:"About {m} minutes in all",again:"Another plan",psave:"☆ Save",psaved:"★ Saved",few:"Not enough ideas with these choices. Try without the energy level.",
-  favTitle:"My favourites",favNote:"Kept on this phone only.",favEmpty:"Tap ☆ on an activity to find it here.",remove:"Remove",
+  favTitle:"My favourites",favNote:"Kept on this phone only.",favEmpty:"Tap ☆ on an activity to find it here.",histTitle:"Recently viewed",histClear:"Clear",remove:"Remove",
   add:"☆ Favourite",on:"★ Favourite",next:"Another idea",close:"Close",min:" min",indoor:"Indoors",outdoor:"Outdoors",nomat:"Nothing needed",
   materials:"You'll need",none:"Nothing needed",steps:"How to play",tip:"Tip",safety:"Safety",variations:"Variations",
   relaxed:"No idea matches all these choices for this age, so here is the closest one.",cycle:"You've seen every idea of this kind for this age. Starting again!",loading:"Loading…",error:"Couldn't load the activities. Check your connection.",
   site:"Full website",idea:"Share an idea",
   installAndroid:"Add Play Now to your home screen: it opens like an app, even offline.",installBtn:"Add",
   installIOS:"To use it like an app: tap Share ⬆️ then \"Add to Home Screen\".",offline:"Offline: ideas already loaded are still available."},
- ja:{doc:"Play Now · アプリ版",agesHint:"子どもの年齢（きょうだいなら複数えらべます）",sib:{title:"年齢のちがうきょうだいで遊ぶとき",role:"上の子に役割をあげましょう：お手本、ルールの説明、審判など。",easier:"下の子（{y}）には：はじめの手順だけにするか、大人と組んで参加。",harder:"上の子（{o}）には：タイムを計る、難しいバージョンにする、自分でアレンジを考える。",small:"3歳未満の子がいるときは、口に入れられる小さな物を片づけましょう。",solo:"ひとり用の遊びなので、順番に。上の子が先にやってお手本に。"},ages:{'0-2':"0〜2歳",'3-5':"3〜5歳",'6-8':"6〜8歳",'9-12':"9〜12歳"},
+ ja:{doc:"Play Now · アプリ版",agesHint:"子どもの年齢（きょうだいなら複数えらべます）",sib:{title:"年齢のちがうきょうだいで遊ぶとき",role:"上の子に役割をあげましょう：お手本、ルールの説明、審判など。",easier:"下の子（{y}）には：はじめの手順だけにするか、大人と組んで参加。",harder:"上の子（{o}）には：タイムを計る、難しいバージョンにする、自分でアレンジを考える。",small:"3歳未満の子がいるときは、口に入れられる小さな物を片づけましょう。",solo:"ひとり用の遊びなので、順番に。上の子が先にやってお手本に。"},ages:{'0-2':"0〜2歳",'3-5':"3〜5歳",'6-8':"6〜8歳",'9-12':"9〜12歳",'13-16':"13〜16歳"},
   energy:"今日の元気度",narrow:"条件をしぼる（任意）",nw:{indoor:"🏠 室内",outdoor:"🌳 屋外",short:"⏱️ 10分以内",nomat:"✋ 道具なし"},pe:{low:"🔋 ちょっと疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
   surprise:"🎲 おまかせ！",tabIdeas:"アイデア",tabPlans:"プラン",tabFavs:"お気に入り",tabSongs:"うた",songsTitle:"いっしょに歌おう",songsNote:"上手に歌えなくても大丈夫。子どもはあなたの声が大好きです。歌詞と手あそび、外国の歌には意味も紹介しています。",slAll:"すべて",lyrics:"歌詞",romaji:"読み方",meaning:"意味",gestures:"手あそび・動き",about:"豆知識",listen:"▶ YouTubeで聴く",nextSong:"ほかの歌",prot:"歌詞は著作権で保護されているため、ここには掲載していません。下のリンクから聴いて、いっしょに覚えましょう。",noSong:"この年齢・この言語の歌はまだありません。",otherAges:"ほかの歌は別の年齢に入っています。",
   cats:{bonding:"ふれあい遊び",sensory:"感覚あそび",calm:"落ち着く遊び",quick:"すぐできる",energy:"体を動かす",pretend:"ごっこ遊び",learning:"学びの遊び",family:"家族で",alone:"ひとりで遊ぶ",challenge:"チャレンジ",friends:"友だちと"},
   plansTitle:"遊びのプラン",plans:{morning:["🌅","午前のプラン","活発な遊びから静かな遊びへ、4つ"],afternoon:["🌞","午後のプラン","お昼寝のあとに3つ"],rainy:["🌧️","雨の日","室内で4つ"],quiet:["🤫","静かな時間","落ち着いた遊びを3つ"]},
   total:"全部で約{m}分",again:"ほかのプラン",psave:"☆ 保存",psaved:"★ 保存済み",few:"この条件ではプランを作れません。元気度の選択を外してみてください。",
-  favTitle:"お気に入り",favNote:"この端末にだけ保存されます。",favEmpty:"遊びの☆を押すと、ここに保存されます。",remove:"削除",
+  favTitle:"お気に入り",favNote:"この端末にだけ保存されます。",favEmpty:"遊びの☆を押すと、ここに保存されます。",histTitle:"最近見た遊び",histClear:"消去",remove:"削除",
   add:"☆ お気に入り",on:"★ お気に入り",next:"ほかのアイデア",close:"閉じる",min:"分",indoor:"室内",outdoor:"屋外",nomat:"道具なし",
   materials:"用意するもの",none:"なし",steps:"遊び方",tip:"ひとことアドバイス",safety:"注意",variations:"アレンジ",
   relaxed:"すべての条件に合う遊びがないので、近いものを表示しています。",cycle:"この年齢のこのタイプの遊びはすべて見ました。最初からもう一度！",loading:"読み込み中…",error:"読み込めませんでした。接続を確認してください。",
@@ -262,10 +269,10 @@ var T={
   installIOS:"アプリのように使うには：共有ボタン ⬆️ →「ホーム画面に追加」。",offline:"オフライン：読み込み済みのアイデアは使えます。"}
 };
 var FILE_LANG={fr:'fr',en:'en',ja:'jp'};
-var AGES=['0-2','3-5','6-8','9-12'];
+var AGES=['0-2','3-5','6-8','9-12','13-16'];
 var ICON={bonding:'💖',sensory:'🌈',calm:'😌',quick:'🚀',energy:'🔥',pretend:'🎭',learning:'📚',family:'🎪',alone:'🧒',challenge:'🏆',friends:'👫'};
 // Same quick categories as the Play Now mobile app (QuickActions.tsx)
-var AGE_CATS={'0-2':['bonding','sensory','calm','quick'],'3-5':['energy','pretend','learning','family','quick'],'6-8':['energy','alone','learning','family','quick'],'9-12':['challenge','friends','alone','energy','quick']};
+var AGE_CATS={'0-2':['bonding','sensory','calm','quick'],'3-5':['energy','pretend','learning','family','quick'],'6-8':['energy','alone','learning','family','quick'],'9-12':['challenge','friends','alone','energy','quick'],'13-16':['family','challenge','friends','learning','quick']};
 function has(a,v){return (a||[]).indexOf(v)>=0;}
 var TEST={
   bonding:function(f){return (f.supervision==='active'||f.supervision==='constant')&&(has(f.skills,'social')||has(f.skills,'emotional'));},
@@ -377,8 +384,9 @@ function idea(k){
 }
 function listNode(tag,items){var u=el(tag);items.forEach(function(i){u.appendChild(el('li',null,String(i).replace(/^\s*\d+[\.\)]\s*/,'')));});return u;}
 function sec(b,t,n){b.appendChild(el('h3',null,t));b.appendChild(n);}
+function addHist(a){var h=getList('play.hist'),k=fkey(a),i=h.indexOf(k);if(i>=0)h.splice(i,1);h.unshift(k);store('play.hist',JSON.stringify(h.slice(0,20)));}
 function open(a){
-  current=a;var l=L(),x=a.x,b=$('s-body');b.innerHTML='';
+  current=a;addHist(a);var l=L(),x=a.x,b=$('s-body');b.innerHTML='';
   if(relaxed&&mode){b.appendChild(el('p','cycle',l.relaxed));relaxed=false;}
   if(cycle&&mode){b.appendChild(el('p','cycle',l.cycle));cycle=false;}
   var h=el('h2',null,x.title);h.id='s-title';b.appendChild(h);
@@ -399,7 +407,7 @@ function open(a){
   $('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
   $('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();
 }
-function closeSheet(){$('sheet').hidden=true;document.body.style.overflow='';}
+function closeSheet(){$('sheet').hidden=true;document.body.style.overflow='';if(S.tab==='favs')renderFavs();}
 function fkey(a){return a.age+':'+a.f.id;}
 function syncFav(){var on=current&&getList('play.favs').indexOf(fkey(current))>=0,b=$('s-fav');b.setAttribute('aria-pressed',!!on);b.textContent=on?L().on:L().add;}
 function toggleFav(){var f=getList('play.favs'),k=fkey(current),i=f.indexOf(k);if(i>=0)f.splice(i,1);else f.unshift(k);store('play.favs',JSON.stringify(f));syncFav();renderFavs();}
@@ -435,8 +443,8 @@ function syncPlan(){var b=$('plan-save'),on=plan&&getList('play.plans').indexOf(
 function togglePlan(){var l=getList('play.plans'),k=pkey(plan),i=l.indexOf(k);if(i>=0)l.splice(i,1);else l.unshift(k);store('play.plans',JSON.stringify(l.slice(0,20)));syncPlan();renderFavs();}
 
 function renderFavs(){
-  var f=getList('play.favs'),pl=getList('play.plans'),ages={};
-  f.forEach(function(k){ages[k.split(':')[0]]=1;});pl.forEach(function(k){String(k.split('|')[1]).split('+').forEach(function(a){ages[a]=1;});});
+  var f=getList('play.favs'),pl=getList('play.plans'),hs=getList('play.hist'),ages={};
+  f.concat(hs).forEach(function(k){ages[k.split(':')[0]]=1;});pl.forEach(function(k){String(k.split('|')[1]).split('+').forEach(function(a){ages[a]=1;});});
   Promise.all(Object.keys(ages).filter(function(a){return AGES.indexOf(a)>=0;}).map(getAge)).then(function(){
     var l=L(),fp=$('fav-plans'),fl=$('fav-list');fp.innerHTML='';fl.innerHTML='';
     pl.forEach(function(k){var p=k.split('|'),src=[].concat.apply([],String(p[1]).split('+').map(function(a){return byAge[a]||[];})),items=p[2].split(',').map(function(id){return src.filter(function(a){return String(a.f.id)===id;})[0];}).filter(Boolean);
@@ -445,6 +453,9 @@ function renderFavs(){
       fp.appendChild(c);});
     f.forEach(function(k){var p=k.split(':'),a=(byAge[p[0]]||[]).filter(function(x){return String(x.f.id)===p[1];})[0];if(a)fl.appendChild(card(a));});
     $('fav-empty').hidden=!!(fp.children.length||fl.children.length);
+    var hl=$('hist-list');hl.innerHTML='';
+    hs.forEach(function(k){var p=k.split(':'),a=(byAge[p[0]]||[]).filter(function(x){return String(x.f.id)===p[1];})[0];if(a)hl.appendChild(card(a));});
+    $('hist').hidden=!hl.children.length;
   }).catch(function(){});
 }
 
@@ -521,6 +532,7 @@ document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click'
 $('surprise').addEventListener('click',function(){idea('surprise');});
 $('s-next').addEventListener('click',function(){if(mode==='song')nextSong();else if(mode)idea(mode);});
 $('s-close').addEventListener('click',closeSheet);
+$('hist-clear').addEventListener('click',function(){store('play.hist','[]');renderFavs();});
 $('s-fav').addEventListener('click',function(){if(current)toggleFav();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('sheet').hidden)closeSheet();});
 $('plan-again').addEventListener('click',function(){if(plan)showPlan(makePlan(plan.type));});

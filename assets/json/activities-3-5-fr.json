@@ -14,7 +14,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["papier", "crayons"],
+      "materials": [
+        "papier",
+        "crayons"
+      ],
       "prep": "rapide",
       "parentEnergy": "élevée",
       "kidEnergy": "faible",
@@ -22,17 +25,30 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["normal", "jour de pluie"],
-      "skills": ["creative", "social"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "normal",
+        "jour de pluie"
+      ],
+      "skills": [
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise du matériel de dessin adapté aux enfants",
       "parentTips": "Privilégie l'amusement plutôt que la perfection",
-      "variations": ["Utilise seulement des formes", "Ajoute une histoire"],
+      "variations": [
+        "Utilise seulement des formes",
+        "Ajoute une histoire"
+      ],
       "source": "original",
-      "tags": ["art"],
+      "tags": [
+        "art"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -51,7 +67,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["coussins", "couvertures"],
+      "materials": [
+        "coussins",
+        "couvertures"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -59,17 +78,28 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Éloigne-toi des meubles aux angles durs",
       "parentTips": "Utilise des repères visuels pour délimiter le parcours",
-      "variations": ["Ajoute des peluches", "Parcours à thème"],
+      "variations": [
+        "Ajoute des peluches",
+        "Parcours à thème"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -88,7 +118,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["scotch de masquage"],
+      "materials": [
+        "scotch de masquage"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -96,17 +128,27 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur", "cognitif"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Utilise uniquement du scotch peu adhésif",
       "parentTips": "Fais des formes assez grandes pour sauter en sécurité",
-      "variations": ["Jeux de reconnaissance des couleurs", "Formes de lettres"],
+      "variations": [
+        "Jeux de reconnaissance des couleurs",
+        "Formes de lettres"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -125,7 +167,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["lecteur de musique"],
+      "materials": [
+        "lecteur de musique"
+      ],
       "prep": "none",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -133,17 +177,27 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur", "social"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que le sol n'est pas glissant",
       "parentTips": "Laisse l'enfant choisir la musique",
-      "variations": ["Danse au ralenti", "Poses qui expriment des émotions"],
+      "variations": [
+        "Danse au ralenti",
+        "Poses qui expriment des émotions"
+      ],
       "source": "traditional",
-      "tags": ["music"],
+      "tags": [
+        "music"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -155,14 +209,16 @@
       "instructions": [
         "1. Roule les chaussettes pour en faire des balles",
         "2. Place des paniers à différentes distances",
-        "3 ",
         "4. Lancez à tour de rôle",
         "5. Comptez les points avec des traits"
       ],
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["chaussettes", "panier à linge"],
+      "materials": [
+        "chaussettes",
+        "panier à linge"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -170,17 +226,29 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["normal", "jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "normal",
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Enlève les objets fragiles de la zone de jeu",
       "parentTips": "Commence avec des cibles faciles pour le valoriser",
-      "variations": ["Utilise des contenants de différentes tailles", "Défi les yeux bandés"],
+      "variations": [
+        "Utilise des contenants de différentes tailles",
+        "Défi les yeux bandés"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -194,13 +262,14 @@
         "2. Place la lampe derrière vous",
         "3. Crée des formes d'animaux basiques",
         "4. Faites des ombres à tour de rôle",
-        "5 ",
         "5. Inventez de petites histoires ensemble"
       ],
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["lampe"],
+      "materials": [
+        "lampe"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -208,17 +277,28 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["bedtime"],
-      "skills": ["creative"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "bedtime"
+      ],
+      "skills": [
+        "creative"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise uniquement des lampes LED (sans chaleur)",
       "parentTips": "Commence par des formes simples comme un oiseau ou un chien",
-      "variations": ["Utilise des accessoires", "Crée des marionnettes"],
+      "variations": [
+        "Utilise des accessoires",
+        "Crée des marionnettes"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -237,7 +317,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["chaussettes propres"],
+      "materials": [
+        "chaussettes propres"
+      ],
       "prep": "none",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -245,17 +327,28 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["normal"],
-      "skills": ["cognitif"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Évite les chaussettes avec de petits accessoires",
       "parentTips": "Fais une course contre la montre pour le motiver",
-      "variations": ["Trie par taille", "Reconnais les motifs"],
+      "variations": [
+        "Trie par taille",
+        "Reconnais les motifs"
+      ],
       "source": "montessori",
-      "tags": ["cleanup-game"],
+      "tags": [
+        "cleanup-game"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -282,17 +375,28 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que le sol n'est pas glissant",
       "parentTips": "Incorpore des faits sur les animaux pour apprendre",
-      "variations": ["Explore les habitats", "Combine avec les cris des animaux"],
+      "variations": [
+        "Explore les habitats",
+        "Combine avec les cris des animaux"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -311,7 +415,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["coussins"],
+      "materials": [
+        "coussins"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -319,17 +425,26 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Joue uniquement sur un sol moelleux ou moquette",
       "parentTips": "Ajoute des peluches comme 'passagers' à transporter",
-      "variations": ["Augmente la distance", "Transporte des objets"],
+      "variations": [
+        "Augmente la distance",
+        "Transporte des objets"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -342,14 +457,15 @@
         "1. Prépare une liste ou des échantillons de couleurs",
         "2. Définis les limites de la zone de recherche",
         "3. 'Trouve quelque chose de rouge !'",
-        "4 ",
         "4. Collectionne les objets dans un panier",
         "5. Observe et commente vos trouvailles ensemble"
       ],
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["panier"],
+      "materials": [
+        "panier"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -357,17 +473,26 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["cognitif"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitif"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Range les objets dangereux avant de commencer",
       "parentTips": "Utilise des mots descriptifs pour les couleurs",
-      "variations": ["Chasse aux textures", "Chasse aux formes"],
+      "variations": [
+        "Chasse aux textures",
+        "Chasse aux formes"
+      ],
       "source": "reggio-emilia",
-      "tags": ["nature"],
+      "tags": [
+        "nature"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -386,7 +511,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["panier à linge"],
+      "materials": [
+        "panier à linge"
+      ],
       "prep": "none",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -394,17 +521,28 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["creative"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "creative"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que le panier n'a pas d'arêtes vives",
       "parentTips": "Suis les idées de l'enfant pour l'histoire",
-      "variations": ["Ajoute un volant en assiette en carton", "Aventures à thème"],
+      "variations": [
+        "Ajoute un volant en assiette en carton",
+        "Aventures à thème"
+      ],
       "source": "waldorf",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -423,7 +561,11 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["plateau", "tissu", "petits objets"],
+      "materials": [
+        "plateau",
+        "tissu",
+        "petits objets"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -431,17 +573,28 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["jour de pluie"],
-      "skills": ["cognitif"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise des objets de plus de 4 cm",
       "parentTips": "Commence avec des objets bien distincts",
-      "variations": ["Objets par catégories", "Défi : un objet a disparu !"],
+      "variations": [
+        "Objets par catégories",
+        "Défi : un objet a disparu !"
+      ],
       "source": "montessori",
-      "tags": ["cognitive"],
+      "tags": [
+        "cognitive"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -460,7 +613,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["couvertures", "coussins"],
+      "materials": [
+        "couvertures",
+        "coussins"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -468,17 +624,29 @@
       "supervision": "minimal",
       "messLevel": "moyen",
       "noiseLevel": "calme",
-      "situations": ["jour de pluie", "jour de maladie"],
-      "skills": ["creative"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jour de pluie",
+        "jour de maladie"
+      ],
+      "skills": [
+        "creative"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Assure une structure stable et une bonne aération",
       "parentTips": "Utilise des couvertures légères pour plus de sécurité",
-      "variations": ["Coin lecture", "Histoire à la lampe torche"],
+      "variations": [
+        "Coin lecture",
+        "Histoire à la lampe torche"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -505,17 +673,29 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["cognitif", "moteur"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitif",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite les commandes qui pourraient faire tomber",
       "parentTips": "Commence avec des mouvements simples du corps",
-      "variations": ["Commandes à thème", "Actions au ralenti"],
+      "variations": [
+        "Commandes à thème",
+        "Actions au ralenti"
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -527,7 +707,6 @@
       "instructions": [
         "1. Choisis une lettre cible",
         "2. 'Trouve un objet qui commence par le B !'",
-        "3 ",
         "3. Cherche dans la zone définie",
         "4. Montre ou collectionne les objets trouvés",
         "5. Discutez du son de la lettre"
@@ -535,7 +714,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["cartes alphabet (optionnel)"],
+      "materials": [
+        "cartes alphabet (optionnel)"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -543,17 +724,26 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["academic"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "academic"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Définis des limites claires pour la recherche",
       "parentTips": "Concentre-toi sur le son de la lettre plutôt que son nom",
-      "variations": ["Lettres majuscules/minuscules", "Dessine la lettre"],
+      "variations": [
+        "Lettres majuscules/minuscules",
+        "Dessine la lettre"
+      ],
       "source": "montessori",
-      "tags": ["academic"],
+      "tags": [
+        "academic"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -572,7 +762,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["petits objets du quotidien"],
+      "materials": [
+        "petits objets du quotidien"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -580,17 +772,28 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["jour de pluie"],
-      "skills": ["cognitif"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise des objets de plus de 4 cm",
       "parentTips": "Commence avec des objets très distinctifs",
-      "variations": ["Augmente le nombre d'objets progressivement", "Sets à thème"],
+      "variations": [
+        "Augmente le nombre d'objets progressivement",
+        "Sets à thème"
+      ],
       "source": "montessori",
-      "tags": ["cognitive"],
+      "tags": [
+        "cognitive"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -617,17 +820,30 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["normal", "jour de pluie"],
-      "skills": ["émotionnel", "social"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "normal",
+        "jour de pluie"
+      ],
+      "skills": [
+        "émotionnel",
+        "social"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure un cadre bienveillant pendant les expressions",
       "parentTips": "Montre l'exemple avec un vocabulaire émotionnel positif",
-      "variations": ["Utilise des cartes d'émotions", "Combine des émotions (excité + nerveux)"],
+      "variations": [
+        "Utilise des cartes d'émotions",
+        "Combine des émotions (excité + nerveux)"
+      ],
       "source": "reggio-emilia",
-      "tags": ["social"],
+      "tags": [
+        "social"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -639,7 +855,6 @@
       "instructions": [
         "1. Roule les chaussettes en boules",
         "2. Place des paniers à différentes distances",
-        "3 ",
         "3. Attribue des valeurs de points aux paniers",
         "4. Lancez les chaussettes à tour de rôle",
         "5. Compte les points après 5 lancers chacun"
@@ -647,7 +862,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["chaussettes", "paniers"],
+      "materials": [
+        "chaussettes",
+        "paniers"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -655,17 +873,28 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Enlève les objets fragiles de la zone de lancer",
       "parentTips": "Adapte les distances en fonction de son niveau",
-      "variations": ["Cibles mouvantes", "Contenants de différentes tailles"],
+      "variations": [
+        "Cibles mouvantes",
+        "Contenants de différentes tailles"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -692,17 +921,29 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite les mouvements qui pourraient faire mal aux articulations",
       "parentTips": "Encourage des variations de mouvements créatives",
-      "variations": ["Thèmes d'habitats", "Animaux au ralenti"],
+      "variations": [
+        "Thèmes d'habitats",
+        "Animaux au ralenti"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -721,7 +962,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["coussins"],
+      "materials": [
+        "coussins"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -729,17 +972,26 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Joue uniquement sur un sol moelleux ou moquette",
       "parentTips": "Ajoute des peluches comme poids à équilibrer",
-      "variations": ["Augmente la distance", "Combinaisons d'obstacles"],
+      "variations": [
+        "Augmente la distance",
+        "Combinaisons d'obstacles"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -753,7 +1005,6 @@
         "2. Le meneur invente un mouvement rigolo",
         "3. Les suiveurs l'imitent exactement",
         "4. Change de meneur souvent",
-        "5 ",
         "5. Combine les mouvements pour faire des séquences"
       ],
       "ageGroup": "3-5",
@@ -767,17 +1018,29 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur", "creative"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur",
+        "creative"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Garde un espace dégagé pour bouger",
       "parentTips": "Encourage une participation non compétitive",
-      "variations": ["Poses en statue", "Mouvements basés sur des émotions"],
+      "variations": [
+        "Poses en statue",
+        "Mouvements basés sur des émotions"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -796,7 +1059,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["peluches"],
+      "materials": [
+        "peluches"
+      ],
       "prep": "none",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -804,17 +1069,29 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["académique", "social"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "académique",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Vérifie les jouets pour les petites pièces amovibles",
       "parentTips": "Suis les envies de l'enfant pour le programme",
-      "variations": ["Cours de matières spéciales", "Cérémonie de remise de diplômes"],
+      "variations": [
+        "Cours de matières spéciales",
+        "Cérémonie de remise de diplômes"
+      ],
       "source": "waldorf",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -827,14 +1104,15 @@
         "1. Assombris la pièce",
         "2. Fais briller la lumière sur les murs/plafond",
         "3. Cours et 'attrape' les points de lumière",
-        "4 ",
         "4. Jouez à tour de rôle à diriger la lumière",
         "5. Créez ensemble des patterns lumineux"
       ],
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["lampes torches"],
+      "materials": [
+        "lampes torches"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -842,17 +1120,28 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["bedtime"],
-      "skills": ["moteur"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "bedtime"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que les chemins sont dégagés dans la pénombre",
       "parentTips": "Utilise plusieurs lumières pour un jeu coopératif",
-      "variations": ["Histoire lumineuse", "Filtres de couleur"],
+      "variations": [
+        "Histoire lumineuse",
+        "Filtres de couleur"
+      ],
       "source": "original",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -871,7 +1160,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "any",
-      "materials": ["scotch de masquage", "sac de graines"],
+      "materials": [
+        "scotch de masquage",
+        "sac de graines"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -879,17 +1171,26 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise uniquement du scotch peu adhésif",
       "parentTips": "Commence avec des lignes larges pour les débutants",
-      "variations": ["Compétitions d'équilibre", "Combinaisons d'obstacles"],
+      "variations": [
+        "Compétitions d'équilibre",
+        "Combinaisons d'obstacles"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -908,7 +1209,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["papier bulle", "scotch"],
+      "materials": [
+        "papier bulle",
+        "scotch"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "élevée",
@@ -916,17 +1220,28 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["sensoriel"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "sensoriel"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Surveille pour éviter tout contact avec la bouche",
       "parentTips": "Utilise du papier bulle à grosses bulles pour plus d'effet",
-      "variations": ["Empreintes artistiques", "Comparaisons de textures"],
+      "variations": [
+        "Empreintes artistiques",
+        "Comparaisons de textures"
+      ],
       "source": "sensory",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -945,7 +1260,12 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["serviettes", "papier bulle", "papier aluminium", "chutes de tissu"],
+      "materials": [
+        "serviettes",
+        "papier bulle",
+        "papier aluminium",
+        "chutes de tissu"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -953,17 +1273,28 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["jour de pluie"],
-      "skills": ["sensoriel"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "sensoriel"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Vérifie l'absence de bords coupants sur les matériaux",
       "parentTips": "Introduis du vocabulaire des textures (bosselé, lisse)",
-      "variations": ["Devine les textures les yeux bandés", "Exploration des textures avec les mains"],
+      "variations": [
+        "Devine les textures les yeux bandés",
+        "Exploration des textures avec les mains"
+      ],
       "source": "reggio-emilia",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -976,14 +1307,17 @@
         "1. Colle des bâtons à des assiettes en carton pour faire des raquettes",
         "2. Gonfle un ballon de baudruche",
         "3. Frais-toi au ballon pour l'envoyer",
-        "4 ",
         "4. Compte les échanges successifs",
         "5. Essaie de battre votre record ensemble"
       ],
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["ballons de baudruche", "assiettes en carton", "bâtons en bois"],
+      "materials": [
+        "ballons de baudruche",
+        "assiettes en carton",
+        "bâtons en bois"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -991,17 +1325,26 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Évite que le ballon n'éclate près du visage",
+      "safetyNotes": "Les ballons de baudruche présentent un risque d'étouffement avant 8 ans : c'est l'adulte qui les gonfle, et on ramasse tout de suite les morceaux d'un ballon éclaté.",
       "parentTips": "Utilise des ballons peu gonflés pour plus de contrôle",
-      "variations": ["Défi avec filet", "Plusieurs ballons"],
+      "variations": [
+        "Défi avec filet",
+        "Plusieurs ballons"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1013,7 +1356,6 @@
       "instructions": [
         "1. Ramasse des objets plats et texturés",
         "2. Place-les sous une feuille de papier",
-        "3 ",
         "3. Fixe la feuille avec du scotch",
         "4. Frotte avec le côté d'une craie épluchée",
         "5. Superpose plusieurs frottis"
@@ -1021,7 +1363,11 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "any",
-      "materials": ["papier", "craies épluchées", "objets naturels"],
+      "materials": [
+        "papier",
+        "craies épluchées",
+        "objets naturels"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -1029,17 +1375,29 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["jour de pluie"],
-      "skills": ["creative"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "creative"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite les plantes toxiques pour les frottis",
       "parentTips": "Utilise du papier léger pour de meilleurs résultats",
-      "variations": ["Jeu de devinette des textures", "Collages de frottis"],
+      "variations": [
+        "Jeu de devinette des textures",
+        "Collages de frottis"
+      ],
       "source": "reggio-emilia",
-      "tags": ["art", "nature"],
+      "tags": [
+        "art",
+        "nature"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1066,17 +1424,30 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["normal", "tired"],
-      "skills": ["social", "moteur"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "social",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Respecte les limites de l'espace personnel",
       "parentTips": "Commence par des expressions faciales",
-      "variations": ["Imitation d'émotions", "Séquences au ralenti"],
+      "variations": [
+        "Imitation d'émotions",
+        "Séquences au ralenti"
+      ],
       "source": "reggio-emilia",
-      "tags": ["social"],
+      "tags": [
+        "social"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1089,14 +1460,16 @@
         "1. Discute des liens entre émotions et météo",
         "2. 'Quel temps fait-il dans ton cœur ?'",
         "3. Dessine le temps correspondant",
-        "4 ",
         "4. Mime les mouvements de la météo",
         "5. Discute de l'évolution de ta météo intérieure"
       ],
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["papier", "crayons"],
+      "materials": [
+        "papier",
+        "crayons"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -1104,57 +1477,81 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["bedtime"],
-      "skills": ["émotionnel"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "bedtime"
+      ],
+      "skills": [
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Valide toutes les expressions émotionnelles",
       "parentTips": "Montre l'exemple en partageant ta propre météo intérieure",
-      "variations": ["Bulletin météo de la journée", "Carte des émotions de la famille"],
+      "variations": [
+        "Bulletin météo de la journée",
+        "Carte des émotions de la famille"
+      ],
       "source": "waldorf",
-      "tags": ["emotional"],
+      "tags": [
+        "emotional"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-    "id": "3030",
-    "title": "Statues Musicales en Histoire",
-    "description": "Jeu de stop avec des poses de personnages",
-    "instructions": [
-      "1. Mets de la musique entraînante",
-      "2. Danse librement",
-      "3. Arrête la musique et nomme un personnage",
-      "4. Figes-toi dans la pose du personnage",
-      "5. Reprends de danser quand la musique recommence"
-    ],
-    "ageGroup": "3-5",
-    "duration": 10,
-    "location": "à l'intérieur",
-    "materials": ["lecteur de musique"],
-    "prep": "none",
-    "parentEnergy": "moyenne",
-    "kidEnergy": "élevée",
-    "kidCount": "2-4",
-    "supervision": "minimal",
-    "messLevel": "aucun",
-    "noiseLevel": "bruyant",
-    "situations": ["jour de pluie"],
-    "skills": ["creative", "moteur"],
-    "specialNeeds": [],
-    "cost": "gratuit",
-    "repeatability": "many",
-    "seasonality": "any",
-    "safetyNotes": "Assure un espace suffisant pour se figer",
-    "parentTips": "Utilise des personnages de livres d'histoires familiers",
-    "variations": ["Statues d'émotions", "Poses d'animaux"],
-    "source": "traditional",
-    "tags": ["music", "pretend-play"],
-    "difficulty": 2,
-    "popularity": 0.0,
-    "lastUpdated": "2025-08-11T00:00:00Z"
+      "id": "3030",
+      "title": "Statues Musicales en Histoire",
+      "description": "Jeu de stop avec des poses de personnages",
+      "instructions": [
+        "1. Mets de la musique entraînante",
+        "2. Danse librement",
+        "3. Arrête la musique et nomme un personnage",
+        "4. Figes-toi dans la pose du personnage",
+        "5. Reprends de danser quand la musique recommence"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "à l'intérieur",
+      "materials": [
+        "lecteur de musique"
+      ],
+      "prep": "none",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "élevée",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "aucun",
+      "noiseLevel": "bruyant",
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "creative",
+        "moteur"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Assure un espace suffisant pour se figer",
+      "parentTips": "Utilise des personnages de livres d'histoires familiers",
+      "variations": [
+        "Statues d'émotions",
+        "Poses d'animaux"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music",
+        "pretend-play"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
       "id": "3031",
@@ -1170,7 +1567,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["taies d'oreiller"],
+      "materials": [
+        "taies d'oreiller"
+      ],
       "prep": "none",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -1178,17 +1577,29 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que le sol n'est pas glissant",
       "parentTips": "Utilise des distances plus courtes pour les jeunes enfants",
-      "variations": ["Parcours d'obstacles", "Compétitions de course en sac"],
+      "variations": [
+        "Parcours d'obstacles",
+        "Compétitions de course en sac"
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1207,7 +1618,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["papier bulle", "véhicules-jouets"],
+      "materials": [
+        "papier bulle",
+        "véhicules-jouets"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -1215,17 +1629,29 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["sensoriel"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "sensoriel"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Surveille pour éviter que le papier bulle ne soit mis à la bouche",
       "parentTips": "Combine avec des constructions en blocs pour faire des villes",
-      "variations": ["Comparaisons de textures", "Jeu de loto sonore"],
+      "variations": [
+        "Comparaisons de textures",
+        "Jeu de loto sonore"
+      ],
       "source": "sensory",
-      "tags": ["sensory", "pretend-play"],
+      "tags": [
+        "sensory",
+        "pretend-play"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1237,7 +1663,6 @@
       "instructions": [
         "1. Décore les chaussettes avec des feutres/du fil",
         "2. Crée une scène simple (bord de table)",
-        "3 ",
         "3. Invente une petite histoire",
         "4. Joue le spectacle pour le public",
         "5. Encourage un dialogue improvisé"
@@ -1245,7 +1670,11 @@
       "ageGroup": "3-5",
       "duration": 30,
       "location": "à l'intérieur",
-      "materials": ["chaussettes", "feutres", "fil"],
+      "materials": [
+        "chaussettes",
+        "feutres",
+        "fil"
+      ],
       "prep": "rapide",
       "parentEnergy": "élevée",
       "kidEnergy": "moyenne",
@@ -1253,17 +1682,28 @@
       "supervision": "nécessaire",
       "messLevel": "moyen",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["creative", "social"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "creative",
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Surveille l'utilisation des ciseaux",
       "parentTips": "Commence avec des traits du visage simples",
-      "variations": ["Spectacle de marionnettes en famille", "Pratique de l'expression des émotions"],
+      "variations": [
+        "Spectacle de marionnettes en famille",
+        "Pratique de l'expression des émotions"
+      ],
       "source": "waldorf",
-      "tags": ["crafts", "storytelling"],
+      "tags": [
+        "crafts",
+        "storytelling"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1282,7 +1722,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["assiettes en carton"],
+      "materials": [
+        "assiettes en carton"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -1290,17 +1732,26 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Fixe les assiettes sur les sols glissants",
       "parentTips": "Utilise des assiettes colorées pour des jeux de catégorisation",
-      "variations": ["Icebergs musicaux", "Version relais par équipe"],
+      "variations": [
+        "Icebergs musicaux",
+        "Version relais par équipe"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1319,7 +1770,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["aimants"],
+      "materials": [
+        "aimants"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -1327,17 +1780,26 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["cognitif"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitif"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Tiens à l'écart des appareils électroniques",
+      "safetyNotes": "Utilise uniquement une grosse baguette aimantée, jamais de petits aimants : avaler des aimants est une urgence médicale. Tiens-la à l'écart des appareils électroniques.",
       "parentTips": "Commence avec des objets métalliques évidents",
-      "variations": ["Jeu de pêche magnétique", "Tests d'intensité de champ"],
+      "variations": [
+        "Jeu de pêche magnétique",
+        "Tests d'intensité de champ"
+      ],
       "source": "montessori",
-      "tags": ["science"],
+      "tags": [
+        "science"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1350,14 +1812,17 @@
         "1. Collectionne des boîtes de différentes tailles",
         "2. Arrange-les en bâtiments/véhicules",
         "3. Décore avec des crayons",
-        "4 ",
         "4. Crée des routes entre les structures",
         "5. Joue avec des figurines dans la ville"
       ],
       "ageGroup": "3-5",
       "duration": 30,
       "location": "à l'intérieur",
-      "materials": ["boîtes en carton", "crayons", "scotch"],
+      "materials": [
+        "boîtes en carton",
+        "crayons",
+        "scotch"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -1365,17 +1830,27 @@
       "supervision": "minimal",
       "messLevel": "moyen",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["creative"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "creative"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Enlève les agrafes et résidus de scotch",
       "parentTips": "Garde les boîtes de livraison pour construire",
-      "variations": ["Ville à thème (espace, ferme)", "Construction sur plusieurs jours"],
+      "variations": [
+        "Ville à thème (espace, ferme)",
+        "Construction sur plusieurs jours"
+      ],
       "source": "reggio-emilia",
-      "tags": ["building", "pretend-play"],
+      "tags": [
+        "building",
+        "pretend-play"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1387,7 +1862,6 @@
       "instructions": [
         "1. Tends de la ficelle entre des chaises comme filet",
         "2. Gonfle un ballon de baudruche",
-        "3 ",
         "3. Fais des échanges par-dessus le filet",
         "4. Compte les passes consécutives",
         "5. Essaie de nouvelles techniques de frappe"
@@ -1395,7 +1869,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["ballons de baudruche", "ficelle"],
+      "materials": [
+        "ballons de baudruche",
+        "ficelle"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -1403,17 +1880,27 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur", "social"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Évite que le ballon n'éclate près du visage",
+      "safetyNotes": "Les ballons de baudruche présentent un risque d'étouffement avant 8 ans : c'est l'adulte qui les gonfle, et on ramasse tout de suite les morceaux d'un ballon éclaté.",
       "parentTips": "Baisse le filet pour les jeunes enfants",
-      "variations": ["Plusieurs ballons", "Défis à une main"],
+      "variations": [
+        "Plusieurs ballons",
+        "Défis à une main"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1432,7 +1919,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["tapis de yoga"],
+      "materials": [
+        "tapis de yoga"
+      ],
       "prep": "none",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -1440,17 +1929,28 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite les étirements excessifs",
       "parentTips": "Ajoute des cris d'animaux pour captiver",
-      "variations": ["Histoire d'aventure jungle", "Postures à deux"],
+      "variations": [
+        "Histoire d'aventure jungle",
+        "Postures à deux"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1469,7 +1969,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["source lumineuse"],
+      "materials": [
+        "source lumineuse"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -1477,17 +1979,27 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
-      "situations": ["bedtime"],
-      "skills": ["creative"],
+      "situations": [
+        "bedtime"
+      ],
+      "skills": [
+        "creative"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise uniquement des lampes LED (sans chaleur)",
       "parentTips": "Expérimente avec la distance par rapport à la lumière",
-      "variations": ["Charades d'ombres", "Jeu de devinette des silhouettes"],
+      "variations": [
+        "Charades d'ombres",
+        "Jeu de devinette des silhouettes"
+      ],
       "source": "original",
-      "tags": ["movement", "pretend-play"],
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1506,7 +2018,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["panier"],
+      "materials": [
+        "panier"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -1514,17 +2028,26 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["cognitif"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitif"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Définis des limites pour la zone de recherche",
       "parentTips": "Enregistre les sons pour les identifier plus tard",
-      "variations": ["Jeu d'association de sons", "Comparaison de volume"],
+      "variations": [
+        "Jeu d'association de sons",
+        "Comparaison de volume"
+      ],
       "source": "reggio-emilia",
-      "tags": ["science"],
+      "tags": [
+        "science"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1551,17 +2074,28 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Surveille sur les sols durs",
       "parentTips": "Utilise des genouillères pour les débutants",
-      "variations": ["Glisse vers une cible", "Danses glissées"],
+      "variations": [
+        "Glisse vers une cible",
+        "Danses glissées"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1580,7 +2114,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["cuillères", "petits objets"],
+      "materials": [
+        "cuillères",
+        "petits objets"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -1588,17 +2125,26 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise des objets de plus de 4 cm",
       "parentTips": "Commence avec des objets légers",
-      "variations": ["Parcours d'obstacles", "Méthodes de portage différentes"],
+      "variations": [
+        "Parcours d'obstacles",
+        "Méthodes de portage différentes"
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1609,7 +2155,6 @@
       "description": "Développement de la motricité fine avec des pinces",
       "instructions": [
         "1. Prépare des bols avec de petits objets",
-        "2 ",
         "2. Montre comment utiliser les pinces",
         "3. Transfère les objets entre les bols",
         "4. Course contre la montre",
@@ -1618,7 +2163,11 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["pinces", "petits objets", "bols"],
+      "materials": [
+        "pinces",
+        "petits objets",
+        "bols"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -1626,17 +2175,28 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise des objets de plus de 4 cm",
       "parentTips": "Commence avec des objets faciles à attraper",
-      "variations": ["Tri par couleur", "Création de motifs"],
+      "variations": [
+        "Tri par couleur",
+        "Création de motifs"
+      ],
       "source": "montessori",
-      "tags": ["cognitive"],
+      "tags": [
+        "cognitive"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1655,7 +2215,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["voitures-jouets", "peluches"],
+      "materials": [
+        "voitures-jouets",
+        "peluches"
+      ],
       "prep": "none",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -1663,17 +2226,28 @@
       "supervision": "minimal",
       "messLevel": "moyen",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["creative"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "creative"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Enlève les risques de trébuchement du chemin",
       "parentTips": "Utilise du scotch de masquage pour les parcours de parade",
-      "variations": ["Parades à thème", "Tribune pour les spectateurs"],
+      "variations": [
+        "Parades à thème",
+        "Tribune pour les spectateurs"
+      ],
       "source": "waldorf",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1692,7 +2266,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["blocs"],
+      "materials": [
+        "blocs"
+      ],
       "prep": "none",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -1700,17 +2276,27 @@
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur", "cognitif"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
       "specialNeeds": [],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise des blocs de plus de 4 cm",
       "parentTips": "Mets l'accent sur la coopération dans les tours suivants",
-      "variations": ["Structures à thème", "Test de stabilité 'tremblement de terre'"],
+      "variations": [
+        "Structures à thème",
+        "Test de stabilité 'tremblement de terre'"
+      ],
       "source": "original",
-      "tags": ["building"],
+      "tags": [
+        "building"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1729,7 +2315,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["taies d'oreiller"],
+      "materials": [
+        "taies d'oreiller"
+      ],
       "prep": "none",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -1737,128 +2325,28 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite les sols durs ou carrelés",
       "parentTips": "Utilise des taies d'oreiller à fond lisse",
-      "variations": ["Parcours d'obstacles", "Courses relais"],
+      "variations": [
+        "Parcours d'obstacles",
+        "Courses relais"
+      ],
       "source": "original",
-      "tags": ["movement"],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3047",
-      "title": "L'École des Peluches",
-      "description": "Scénario de jeu de rôle d'enseignement",
-      "instructions": [
-        "1. Installe les jouets comme des élèves",
-        "2. Prépare une leçon simple",
-        "3. Enseigne l'alphabet/les chiffres aux jouets",
-        "4. Pose des questions aux élèves-jouets",
-        "5. Donne des récompenses imaginaires"
+      "tags": [
+        "movement"
       ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": ["peluches"],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "faible",
-      "noiseLevel": "modéré",
-      "situations": ["jour de pluie"],
-      "skills": ["académique", "social"],
-      "specialNeeds": ["quiet-child-friendly"],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Vérifie les jouets pour les petites pièces amovibles",
-      "parentTips": "Fournis de vrais accessoires (petit tableau)",
-      "variations": ["Cours de musique", "Leçons d'art pour les jouets"],
-      "source": "waldorf",
-      "tags": ["pretend-play"],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3048",
-      "title": "Bulletin Météo des Émotions",
-      "description": "Exprimer ses sentiments par des métaphores météorologiques",
-      "instructions": [
-        "1. Discute des liens entre émotions et météo",
-        "2. 'Quel temps fait-il dans ton cœur ?'",
-        "3. Dessine le temps correspondant",
-        "4. Mime les mouvements de la météo",
-        "5. Discute de l'évolution de ta météo intérieure"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": ["papier", "crayons"],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "faible",
-      "noiseLevel": "calme",
-      "situations": ["bedtime"],
-      "skills": ["émotionnel"],
-      "specialNeeds": ["quiet-child-friendly"],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Valide toutes les expressions émotionnelles",
-      "parentTips": "Montre l'exemple en partageant ta propre météo intérieure",
-      "variations": ["Météo familiale", "Discussions sur les transitions météo"],
-      "source": "waldorf",
-      "tags": ["emotional"],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3049",
-      "title": "Jacques a dit... Aventure !",
-      "description": "Jeu classique de suivi des instructions",
-      "instructions": [
-        "1. Désigne Jacques (alterne le rôle)",
-        "2. 'Jacques a dit : touche ton nez'",
-        "3. 'Jacques a dit : saute trois fois'",
-        "4. Inclut des commandes sans 'Jacques a dit'",
-        "5. Le dernier joueur à suivre a gagné"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": ["jour de pluie"],
-      "skills": ["cognitif", "moteur"],
-      "specialNeeds": ["adhd-friendly"],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Évite les commandes qui pourraient faire tomber",
-      "parentTips": "Commence par l'identification simple des parties du corps",
-      "variations": ["Versions à thème", "Actions au ralenti"],
-      "source": "traditional",
-      "tags": ["movement"],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1884,17 +2372,32 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["normal", "beach", "park"],
-      "skills": ["creative", "cognitif"],
-      "specialNeeds": ["quiet-child-friendly", "sensory-friendly"],
+      "situations": [
+        "normal",
+        "beach",
+        "park"
+      ],
+      "skills": [
+        "creative",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "Assure un endroit ombragé les jours ensoleillés",
       "parentTips": "Laisse l'enfant guider l'imagination",
-      "variations": ["Version intérieure : utilise les textures du plafond"],
+      "variations": [
+        "Version intérieure : utilise les textures du plafond"
+      ],
       "source": "original",
-      "tags": ["storytelling", "nature"],
+      "tags": [
+        "storytelling",
+        "nature"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -1920,17 +2423,31 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["bedtime", "jour de maladie"],
-      "skills": ["émotionnel", "cognitif"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "bedtime",
+        "jour de maladie"
+      ],
+      "skills": [
+        "émotionnel",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise une pression légère",
       "parentTips": "Commence par des formes simples comme des cercles",
-      "variations": ["Ajoute de la texture avec de légères grattouilles"],
+      "variations": [
+        "Ajoute de la texture avec de légères grattouilles"
+      ],
       "source": "waldorf",
-      "tags": ["sensory", "quiet-time"],
+      "tags": [
+        "sensory",
+        "quiet-time"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -1943,7 +2460,6 @@
         "1. Explique qu'il faut se figer quand la musique s'arrête",
         "2. Joue une musique de fond (optionnel)",
         "3. Dis 'Stop !' au hasard toutes les 20-30 secondes",
-        "4 ",
         "4. Fais des poses de plus en plus folles à chaque fois"
       ],
       "ageGroup": "3-5",
@@ -1957,17 +2473,29 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["salle d'attente", "jour de pluie"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "salle d'attente",
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Libère de l'espace pour bouger",
       "parentTips": "Utilise le minuteur du téléphone si pas de musique",
-      "variations": ["Poses à thème (animaux, super-héros)"],
+      "variations": [
+        "Poses à thème (animaux, super-héros)"
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -1993,17 +2521,29 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["bedtime", "jour de maladie"],
-      "skills": ["émotionnel"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "bedtime",
+        "jour de maladie"
+      ],
+      "skills": [
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Arrête en cas de vertige",
       "parentTips": "Montre l'exemple avec une respiration exagérée",
-      "variations": ["Souffle de bougie (faire semblant)"],
+      "variations": [
+        "Souffle de bougie (faire semblant)"
+      ],
       "source": "montessori",
-      "tags": ["emotional", "quiet-time"],
+      "tags": [
+        "emotional",
+        "quiet-time"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2029,17 +2569,28 @@
       "supervision": "minimal",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["bedtime", "jour de pluie"],
-      "skills": ["creative"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "bedtime",
+        "jour de pluie"
+      ],
+      "skills": [
+        "creative"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite les lumières vives dans les yeux",
       "parentTips": "Commence par une simple forme de lapin",
-      "variations": ["Utilise une lampe torche pour un effet dramatique"],
+      "variations": [
+        "Utilise une lampe torche pour un effet dramatique"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2065,17 +2616,29 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["trajet-voiture", "salle d'attente"],
-      "skills": ["cognitif"],
-      "specialNeeds": ["adapté-autisme"],
+      "situations": [
+        "trajet-voiture",
+        "salle d'attente"
+      ],
+      "skills": [
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté-autisme"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Évite près des véhicules en mouvement",
       "parentTips": "Accepte toutes les réponses raisonnables",
-      "variations": ["Version avec les formes", "Version avec les textures"],
+      "variations": [
+        "Version avec les formes",
+        "Version avec les textures"
+      ],
       "source": "traditionnel",
-      "tags": ["cognitif"],
+      "tags": [
+        "cognitif"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2101,17 +2664,30 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["salle d'attente", "normal"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["adapté-TDAH"],
+      "situations": [
+        "salle d'attente",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté-TDAH"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Éloigne les objets pointus",
       "parentTips": "Commence par des expressions faciales",
-      "variations": ["Ajoute des bruitages", "Version au ralenti"],
+      "variations": [
+        "Ajoute des bruitages",
+        "Version au ralenti"
+      ],
       "source": "reggio-emilia",
-      "tags": ["mouvement"],
+      "tags": [
+        "mouvement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2137,17 +2713,29 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["normal", "jour de pluie"],
-      "skills": ["moteur"],
-      "specialNeeds": ["adapté-sensoriel"],
+      "situations": [
+        "normal",
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Installe-toi sur une surface moelleuse",
       "parentTips": "Montre-lui l'exemple avec enthousiasme",
-      "variations": ["Ajoute les cris des animaux", "Postures à deux"],
+      "variations": [
+        "Ajoute les cris des animaux",
+        "Postures à deux"
+      ],
       "source": "original",
-      "tags": ["mouvement"],
+      "tags": [
+        "mouvement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2173,17 +2761,29 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["trajet-voiture", "supermarché"],
-      "skills": ["cognitif"],
-      "specialNeeds": ["adapté-sensoriel"],
+      "situations": [
+        "trajet-voiture",
+        "supermarché"
+      ],
+      "skills": [
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Reste conscient de ton environnement",
       "parentTips": "Montre-lui comment chuchoter",
-      "variations": ["Compte des sons spécifiques", "Version intérieure"],
+      "variations": [
+        "Compte des sons spécifiques",
+        "Version intérieure"
+      ],
       "source": "waldorf",
-      "tags": ["temps-calme"],
+      "tags": [
+        "temps-calme"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2209,17 +2809,30 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["trajet-voiture", "salle d'attente"],
-      "skills": ["émotionnel", "social"],
-      "specialNeeds": ["adapté-autisme"],
+      "situations": [
+        "trajet-voiture",
+        "salle d'attente"
+      ],
+      "skills": [
+        "émotionnel",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté-autisme"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Évite les émotions trop intenses",
       "parentTips": "Commence par des émotions simples (joie/tristesse)",
-      "variations": ["Ajoute des postures corporelles", "Émotions farfelues"],
+      "variations": [
+        "Ajoute des postures corporelles",
+        "Émotions farfelues"
+      ],
       "source": "original",
-      "tags": ["émotionnel"],
+      "tags": [
+        "émotionnel"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2245,17 +2858,29 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["supermarché", "salle d'attente"],
-      "skills": ["cognitif"],
-      "specialNeeds": ["adapté-TDAH"],
+      "situations": [
+        "supermarché",
+        "salle d'attente"
+      ],
+      "skills": [
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté-TDAH"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Définis les limites de l'espace de jeu",
       "parentTips": "Adapte la difficulté (nombres 1-5 pour les plus jeunes)",
-      "variations": ["Chasse aux textures", "Chasse aux formes"],
+      "variations": [
+        "Chasse aux textures",
+        "Chasse aux formes"
+      ],
       "source": "montessori",
-      "tags": ["cognitif"],
+      "tags": [
+        "cognitif"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2281,17 +2906,28 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["heure-du-coucher", "trajet-voiture"],
-      "skills": ["créativité"],
-      "specialNeeds": ["adapté-enfant-calme"],
+      "situations": [
+        "heure-du-coucher",
+        "trajet-voiture"
+      ],
+      "skills": [
+        "créativité"
+      ],
+      "specialNeeds": [
+        "adapté-enfant-calme"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
-      "safetyNotes": "Aucun",
+      "safetyNotes": "",
       "parentTips": "Accepte toutes les idées sans les corriger",
-      "variations": ["Histoires à thème (espace, monde sous-marin)"],
+      "variations": [
+        "Histoires à thème (espace, monde sous-marin)"
+      ],
       "source": "waldorf",
-      "tags": ["histoire"],
+      "tags": [
+        "histoire"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2317,17 +2953,29 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["restaurant", "supermarché"],
-      "skills": ["social"],
-      "specialNeeds": ["adapté-sensoriel"],
+      "situations": [
+        "restaurant",
+        "supermarché"
+      ],
+      "skills": [
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Évite les zones sensibles",
       "parentTips": "Incorpore ses mouvements préférés",
-      "variations": ["Ajoute des tapes de pied", "Crée une poignée de main familiale secrète"],
+      "variations": [
+        "Ajoute des tapes de pied",
+        "Crée une poignée de main familiale secrète"
+      ],
       "source": "original",
-      "tags": ["social"],
+      "tags": [
+        "social"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2353,17 +3001,29 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["salle d'attente", "voyage"],
-      "skills": ["créativité"],
-      "specialNeeds": ["adapté-TDAH"],
+      "situations": [
+        "salle d'attente",
+        "voyage"
+      ],
+      "skills": [
+        "créativité"
+      ],
+      "specialNeeds": [
+        "adapté-TDAH"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Évite de claquer fort près des oreilles",
       "parentTips": "Inclut des sons rigolos (petits bruits sous les bras)",
-      "variations": ["Jouer des chansons connues", "Jeu de contrôle du volume"],
+      "variations": [
+        "Jouer des chansons connues",
+        "Jeu de contrôle du volume"
+      ],
       "source": "reggio-emilia",
-      "tags": ["musique"],
+      "tags": [
+        "musique"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2389,17 +3049,29 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["heure-du-coucher", "jour de maladie"],
-      "skills": ["créativité"],
-      "specialNeeds": ["adapté-enfant-calme"],
+      "situations": [
+        "heure-du-coucher",
+        "jour de maladie"
+      ],
+      "skills": [
+        "créativité"
+      ],
+      "specialNeeds": [
+        "adapté-enfant-calme"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Assure-toi d'avoir de la place pour les gestes",
       "parentTips": "Utilise un langage descriptif et apaisant",
-      "variations": ["Version fusée spatiale", "Version grotte sous-marine"],
+      "variations": [
+        "Version fusée spatiale",
+        "Version grotte sous-marine"
+      ],
       "source": "waldorf",
-      "tags": ["jeu-d'imagination"],
+      "tags": [
+        "jeu-d'imagination"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2417,7 +3089,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["rouleau de papier bulle", "ruban de masquage"],
+      "materials": [
+        "rouleau de papier bulle",
+        "ruban de masquage"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -2425,17 +3100,31 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu entre amis"],
-      "skills": ["moteur", "cognitif"],
-      "specialNeeds": ["adapté-sensoriel"],
+      "situations": [
+        "anniversaire",
+        "jeu entre amis"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel"
+      ],
       "cost": "faible",
       "repeatability": "quelques",
       "seasonality": "any",
       "safetyNotes": "Fixe le papier bulle pour éviter de glisser. Surveille pour éviter que le plastique ne soit porté à la bouche.",
       "parentTips": "Utilise du papier bulle à grosses bulles pour faciliter la réussite. Prévoyez-en en extra pour l'inévitable frénésie d'éclatement !",
-      "variations": ["Défi les yeux bandés", "Version relais par équipe"],
+      "variations": [
+        "Défi les yeux bandés",
+        "Version relais par équipe"
+      ],
       "source": "traditionnel",
-      "tags": ["mouvement", "sensoriel"],
+      "tags": [
+        "mouvement",
+        "sensoriel"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2453,7 +3142,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "any",
-      "materials": ["couverture", "assiettes/verres en plastique", "snacks pré-coupés", "peluches"],
+      "materials": [
+        "couverture",
+        "assiettes/verres en plastique",
+        "snacks pré-coupés",
+        "peluches"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -2461,17 +3155,32 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu entre amis", "normal"],
-      "skills": ["social", "émotionnel", "créativité"],
-      "specialNeeds": ["adapté-enfant-calme"],
+      "situations": [
+        "anniversaire",
+        "jeu entre amis",
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "émotionnel",
+        "créativité"
+      ],
+      "specialNeeds": [
+        "adapté-enfant-calme"
+      ],
       "cost": "faible",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Vérifie les allergies alimentaires. Coupe les aliments pour éviter les risques d'étouffement.",
       "parentTips": "Prépare l'aire de pique-nique avant l'arrivée des invités. Aie des lingettes à portée de main.",
-      "variations": ["Pique-niques à thème (théière, super-héros)", "Version en extérieur"],
+      "variations": [
+        "Pique-niques à thème (théière, super-héros)",
+        "Version en extérieur"
+      ],
       "source": "traditionnel",
-      "tags": ["jeu-d'imagination"],
+      "tags": [
+        "jeu-d'imagination"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2489,7 +3198,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["Jeu de l'Âne", "Velcro ou pâte adhésive"],
+      "materials": [
+        "Jeu de l'Âne",
+        "Velcro ou pâte adhésive"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -2497,17 +3209,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["adapté-sensoriel"],
+      "situations": [
+        "anniversaire"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel"
+      ],
       "cost": "faible",
       "repeatability": "quelques",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que le chemin vers le poster est dégagé. Évite les rotations qui donnent le tournis.",
       "parentTips": "Passe le bandeau si les enfants sont mal à l'aise. Utilise des versions en lien avec le thème de la fête.",
-      "variations": ["Pique la corne de la licorne", "Pique la queue du dragon"],
+      "variations": [
+        "Pique la corne de la licorne",
+        "Pique la queue du dragon"
+      ],
       "source": "traditionnel",
-      "tags": ["mouvement"],
+      "tags": [
+        "mouvement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2525,7 +3249,13 @@
       "ageGroup": "3-5",
       "duration": 30,
       "location": "à l'intérieur",
-      "materials": ["fonds de pizza", "sauce tomate", "fromage râpé", "garnitures", "plaques de cuisson"],
+      "materials": [
+        "fonds de pizza",
+        "sauce tomate",
+        "fromage râpé",
+        "garnitures",
+        "plaques de cuisson"
+      ],
       "prep": "longue",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -2533,17 +3263,28 @@
       "supervision": "nécessaire",
       "messLevel": "moyen",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu entre amis"],
-      "skills": ["moteur", "cognitif"],
+      "situations": [
+        "anniversaire",
+        "jeu entre amis"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
       "specialNeeds": [],
       "cost": "moyen",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Surveille près du four. Vérifie les allergies alimentaires.",
       "parentTips": "Prépare les postes à l'avance. Prévoyez des options sans allergènes.",
-      "variations": ["Alternative : décoration de cookies", "Version sucrée : pizza aux fruits"],
+      "variations": [
+        "Alternative : décoration de cookies",
+        "Version sucrée : pizza aux fruits"
+      ],
       "source": "original",
-      "tags": ["cuisine"],
+      "tags": [
+        "cuisine"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2561,7 +3302,11 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "any",
-      "materials": ["petits jouets/autocollants", "indices en images", "coffre au trésor"],
+      "materials": [
+        "petits jouets/autocollants",
+        "indices en images",
+        "coffre au trésor"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -2569,17 +3314,28 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu entre amis"],
-      "skills": ["cognitif", "social"],
+      "situations": [
+        "anniversaire",
+        "jeu entre amis"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que les cachettes sont sûres et accessibles.",
       "parentTips": "Utilise des trésors identiques pour éviter les conflits. Garde la chasse contenue dans une petite zone.",
-      "variations": ["Chasse par couleurs", "Chasse au trésor nature"],
+      "variations": [
+        "Chasse par couleurs",
+        "Chasse au trésor nature"
+      ],
       "source": "traditionnel",
-      "tags": ["jeu-d'imagination"],
+      "tags": [
+        "jeu-d'imagination"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2597,7 +3353,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "à l'intérieur",
-      "materials": ["bac en plastique", "matériau de remplissage", "pelles/verres", "petits jouets"],
+      "materials": [
+        "bac en plastique",
+        "matériau de remplissage",
+        "pelles/verres",
+        "petits jouets"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -2605,17 +3366,31 @@
       "supervision": "minimale",
       "messLevel": "moyen",
       "noiseLevel": "calme",
-      "situations": ["jeu entre amis", "jour de pluie"],
-      "skills": ["sensoriel", "moteur"],
-      "specialNeeds": ["adapté-sensoriel", "adapté-autisme"],
+      "situations": [
+        "jeu entre amis",
+        "jour de pluie"
+      ],
+      "skills": [
+        "sensoriel",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel",
+        "adapté-autisme"
+      ],
       "cost": "faible",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Surveille pour éviter que les petits éléments ne soient portés à la bouche.",
       "parentTips": "Utilise des matériaux plus gros pour les enfants qui portent encore tout à la bouche.",
-      "variations": ["Bacs à thème (chantier, océan)", "Bacs saisonniers"],
+      "variations": [
+        "Bacs à thème (chantier, océan)",
+        "Bacs saisonniers"
+      ],
       "source": "montessori",
-      "tags": ["sensoriel"],
+      "tags": [
+        "sensoriel"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2633,7 +3408,12 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "any",
-      "materials": ["coussins", "couvertures", "cerceaux", "tunnels"],
+      "materials": [
+        "coussins",
+        "couvertures",
+        "cerceaux",
+        "tunnels"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -2641,17 +3421,30 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "bruyant",
-      "situations": ["jeu entre amis", "anniversaire"],
-      "skills": ["moteur", "cognitif"],
-      "specialNeeds": ["adapté-TDAH"],
+      "situations": [
+        "jeu entre amis",
+        "anniversaire"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté-TDAH"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Assure des zones d'atterrissage moelleuses. Retire les angles vifs du parcours.",
       "parentTips": "Utilise des marqueurs visuels pour le chemin. Reste simple avec 3-4 stations.",
-      "variations": ["Parcours à thème (aventure pirate, jungle)", "Défi contre la montre"],
+      "variations": [
+        "Parcours à thème (aventure pirate, jungle)",
+        "Défi contre la montre"
+      ],
       "source": "original",
-      "tags": ["mouvement"],
+      "tags": [
+        "mouvement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2669,7 +3462,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "à l'intérieur",
-      "materials": ["pâte à modeler", "rouleaux à pâtisserie", "emporte-pièces", "outils en plastique"],
+      "materials": [
+        "pâte à modeler",
+        "rouleaux à pâtisserie",
+        "emporte-pièces",
+        "outils en plastique"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -2677,17 +3475,31 @@
       "supervision": "minimale",
       "messLevel": "moyen",
       "noiseLevel": "calme",
-      "situations": ["jeu entre amis", "jour de pluie"],
-      "skills": ["créativité", "moteur"],
-      "specialNeeds": ["adapté-sensoriel"],
+      "situations": [
+        "jeu entre amis",
+        "jour de pluie"
+      ],
+      "skills": [
+        "créativité",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel"
+      ],
       "cost": "faible",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Utilise de la pâte à modeler non toxique, maison, pour les enfants qui pourraient la porter à la bouche.",
       "parentTips": "Ajoute des parfums (vanille, menthe) ou des textures (sable, paillettes) pour varier les sensations.",
-      "variations": ["Gâteaux d'anniversaire en pâte à modeler", "Pâte à modeler à empreintes nature"],
+      "variations": [
+        "Gâteaux d'anniversaire en pâte à modeler",
+        "Pâte à modeler à empreintes nature"
+      ],
       "source": "reggio-emilia",
-      "tags": ["artisanat", "sensoriel"],
+      "tags": [
+        "artisanat",
+        "sensoriel"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2705,7 +3517,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "en extérieur",
-      "materials": ["machine à bulles", "solution à bulles"],
+      "materials": [
+        "machine à bulles",
+        "solution à bulles"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "élevée",
@@ -2713,17 +3528,28 @@
       "supervision": "minimale",
       "messLevel": "faible",
       "noiseLevel": "bruyant",
-      "situations": ["jeu entre amis", "anniversaire"],
-      "skills": ["moteur", "social"],
+      "situations": [
+        "jeu entre amis",
+        "anniversaire"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "souvent",
       "seasonality": "printemps|été|automne",
       "safetyNotes": "Assure une surface anti-dérapante car la solution peut rendre les surfaces glissantes.",
       "parentTips": "Place la machine sur une surface surélevée pour une meilleure dispersion des bulles.",
-      "variations": ["Concours d'attraper les bulles", "Baguettes à bulles géantes"],
+      "variations": [
+        "Concours d'attraper les bulles",
+        "Baguettes à bulles géantes"
+      ],
       "source": "traditionnel",
-      "tags": ["mouvement"],
+      "tags": [
+        "mouvement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2741,7 +3567,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "en extérieur",
-      "materials": ["blocs de glace avec jouets", "contenants en plastique", "eau tiède", "outils"],
+      "materials": [
+        "blocs de glace avec jouets",
+        "contenants en plastique",
+        "eau tiède",
+        "outils"
+      ],
       "prep": "longue",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -2749,17 +3580,30 @@
       "supervision": "nécessaire",
       "messLevel": "élevé",
       "noiseLevel": "modéré",
-      "situations": ["jeu entre amis"],
-      "skills": ["science", "cognitif"],
-      "specialNeeds": ["adapté-sensoriel"],
+      "situations": [
+        "jeu entre amis"
+      ],
+      "skills": [
+        "science",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel"
+      ],
       "cost": "faible",
       "repeatability": "quelques",
       "seasonality": "printemps,été",
       "safetyNotes": "Surveille le jeu avec l'eau. Fournis des tabliers pour se protéger de l'humidité.",
       "parentTips": "Congèle par couches pour un temps de fonte plus long. Utilise une grande bassine pour contenir l'eau.",
-      "variations": ["Mélange de couleurs avec de la glace colorée", "Sauvetage d'animaux polaires"],
+      "variations": [
+        "Mélange de couleurs avec de la glace colorée",
+        "Sauvetage d'animaux polaires"
+      ],
       "source": "reggio-emilia",
-      "tags": ["sensoriel", "science"],
+      "tags": [
+        "sensoriel",
+        "science"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2777,7 +3621,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "à l'intérieur",
-      "materials": ["vêtements déguisement", "accessoires", "lecteur de musique", "appareil photo"],
+      "materials": [
+        "vêtements déguisement",
+        "accessoires",
+        "lecteur de musique",
+        "appareil photo"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -2785,17 +3634,28 @@
       "supervision": "nécessaire",
       "messLevel": "moyen",
       "noiseLevel": "bruyant",
-      "situations": ["anniversaire", "jeu entre amis"],
-      "skills": ["créativité", "social"],
+      "situations": [
+        "anniversaire",
+        "jeu entre amis"
+      ],
+      "skills": [
+        "créativité",
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "faible",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Évite les costumes longs qui pourraient faire trébucher.",
       "parentTips": "Trie les costumes à l'avance pour un choix rapide. Aie un miroir pour que les enfants s'admirent.",
-      "variations": ["Déguisements à thème (super-héros, fée)", "Implique la famille"],
+      "variations": [
+        "Déguisements à thème (super-héros, fée)",
+        "Implique la famille"
+      ],
       "source": "waldorf",
-      "tags": ["jeu-d'imagination"],
+      "tags": [
+        "jeu-d'imagination"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2813,7 +3673,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["lecteur de musique", "playlist"],
+      "materials": [
+        "lecteur de musique",
+        "playlist"
+      ],
       "prep": "aucun",
       "parentEnergy": "faible",
       "kidEnergy": "élevée",
@@ -2821,17 +3684,31 @@
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
-      "situations": ["anniversaire", "jeu entre amis"],
-      "skills": ["moteur", "cognitif"],
-      "specialNeeds": ["adapté-TDAH"],
+      "situations": [
+        "anniversaire",
+        "jeu entre amis"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté-TDAH"
+      ],
       "cost": "gratuit",
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Assure un espace dégagé pour danser sans collisions.",
       "parentTips": "Varie le tempo de la musique pour différents vitesses de mouvement. Pas d'élimination - tout le monde joue jusqu'au bout.",
-      "variations": ["Mouvements à thème (danse des animaux, des émotions)", "Danse au ralenti"],
+      "variations": [
+        "Mouvements à thème (danse des animaux, des émotions)",
+        "Danse au ralenti"
+      ],
       "source": "traditionnel",
-      "tags": ["musique", "mouvement"],
+      "tags": [
+        "musique",
+        "mouvement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2849,7 +3726,13 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["couronnes en papier", "autocollants", "crayons", "colle", "gemmes"],
+      "materials": [
+        "couronnes en papier",
+        "autocollants",
+        "crayons",
+        "colle",
+        "gemmes"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -2857,17 +3740,29 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["anniversaire"],
-      "skills": ["créativité", "moteur"],
-      "specialNeeds": ["adapté-enfant-calme"],
+      "situations": [
+        "anniversaire"
+      ],
+      "skills": [
+        "créativité",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adapté-enfant-calme"
+      ],
       "cost": "faible",
       "repeatability": "une fois",
       "seasonality": "any",
       "safetyNotes": "Utilise des matériaux adaptés aux enfants. Surveille l'utilisation de la colle.",
       "parentTips": "Écris les noms sur les couronnes à l'avance. Aie du matériel en extra pour les réparations rapides.",
-      "variations": ["Couronnes à thème (princesse, super-héros)", "Alternative : couronne nature"],
+      "variations": [
+        "Couronnes à thème (princesse, super-héros)",
+        "Alternative : couronne nature"
+      ],
       "source": "original",
-      "tags": ["artisanat"],
+      "tags": [
+        "artisanat"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2885,7 +3780,12 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "en extérieur",
-      "materials": ["petits pots", "terreau", "graines", "eau"],
+      "materials": [
+        "petits pots",
+        "terreau",
+        "graines",
+        "eau"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -2893,57 +3793,34 @@
       "supervision": "nécessaire",
       "messLevel": "moyen",
       "noiseLevel": "calme",
-      "situations": ["jeu entre amis", "anniversaire"],
-      "skills": ["moteur", "cognitif"],
-      "specialNeeds": ["adapté-sensoriel"],
+      "situations": [
+        "jeu entre amis",
+        "anniversaire"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté-sensoriel"
+      ],
       "cost": "faible",
       "repeatability": "une fois",
       "seasonality": "printemps,été",
       "safetyNotes": "Utilise du terreau adapté aux enfants. Surveille pour éviter que la terre ne soit portée à la bouche.",
       "parentTips": "Choisis des graines à croissance rapide comme des haricots ou des soucis. Utilise des pots biodégradables.",
-      "variations": ["Pots décorés", "Jardins à thème (jardin pizza)"],
-      "source": "montessori",
-      "tags": ["jardinage", "nature"],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "play3007",
-      "title": "Volley-Ballon",
-      "description": "Jeu coopératif pour garder un ballon en l'air",
-      "instructions": [
-        "1. Gonfle plusieurs ballons",
-        "2. Tend un ruban ou une ficelle comme \"filet\"",
-        "3. Montre comment taper dans le ballon pour le garder en l'air",
-        "4. Compte les coups collectifs plutôt que de faire des points"
+      "variations": [
+        "Pots décorés",
+        "Jardins à thème (jardin pizza)"
       ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": ["ballons", "ruban"],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": ["jeu entre amis", "anniversaire"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": [],
-      "cost": "faible",
-      "repeatability": "souvent",
-      "seasonality": "any",
-      "safetyNotes": "Surveille le jeu avec les ballons pour éviter que les morceaux éclatés ne soient portés à la bouche.",
-      "parentTips": "Aie des ballons de rechange prêts. Garde le filet bas pour assurer la réussite.",
-      "variations": ["Plusieurs ballons", "Ballons à thème"],
-      "source": "original",
-      "tags": ["mouvement"],
-      "difficulty": 1,
+      "source": "montessori",
+      "tags": [
+        "jardinage",
+        "nature"
+      ],
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     }
   ]
 }
-

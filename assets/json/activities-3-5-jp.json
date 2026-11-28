@@ -14,7 +14,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["紙", "クレヨン"],
+      "materials": [
+        "紙",
+        "クレヨン"
+      ],
       "prep": "簡単",
       "parentEnergy": "高い",
       "kidEnergy": "低い",
@@ -22,17 +25,30 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
-      "situations": ["普段", "雨の日"],
-      "skills": ["創造性", "社会性"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "普段",
+        "雨の日"
+      ],
+      "skills": [
+        "創造性",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "子供用の安全なお絵かき道具を使いましょう",
       "parentTips": "完璧さより楽しむことを重視しましょう",
-      "variations": ["形だけで描く", "お話を作りながら進める"],
+      "variations": [
+        "形だけで描く",
+        "お話を作りながら進める"
+      ],
       "source": "original",
-      "tags": ["アート"],
+      "tags": [
+        "アート"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -51,7 +67,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["クッション", "毛布"],
+      "materials": [
+        "クッション",
+        "毛布"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "高い",
@@ -59,17 +78,28 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "家具の角など硬いものから離れた場所で行いましょう",
       "parentTips": "コースの境界が分かるように目印をつけると良いですよ",
-      "variations": ["ぬいぐるみの相棒を加える", "テーマを決めて挑戦する"],
+      "variations": [
+        "ぬいぐるみの相棒を加える",
+        "テーマを決めて挑戦する"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -88,7 +118,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["養生テープ"],
+      "materials": [
+        "養生テープ"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -96,17 +128,27 @@
       "supervision": "要見守り",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動", "認知"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "数回",
       "seasonality": "いつでも",
       "safetyNotes": "粘着力の弱いテープを使いましょう",
       "parentTips": "安全にジャンプできるよう、十分な大きさの形を作りましょう",
-      "variations": ["色当てゲーム", "文字の形"],
+      "variations": [
+        "色当てゲーム",
+        "文字の形"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -125,7 +167,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["音楽プレイヤー"],
+      "materials": [
+        "音楽プレイヤー"
+      ],
       "prep": "なし",
       "parentEnergy": "中程度",
       "kidEnergy": "高い",
@@ -133,17 +177,27 @@
       "supervision": "要見守り",
       "messLevel": "なし",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["運動", "社会性"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "滑りにくい床で行いましょう",
       "parentTips": "お子様に音楽を選んでもらうと楽しめますよ",
-      "variations": ["スローモーションでダンス", "ポーズで感情を表現"],
+      "variations": [
+        "スローモーションでダンス",
+        "ポーズで感情を表現"
+      ],
       "source": "traditional",
-      "tags": ["音楽"],
+      "tags": [
+        "音楽"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -162,7 +216,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["靴下", "洗濯かご"],
+      "materials": [
+        "靴下",
+        "洗濯かご"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -170,17 +227,29 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
-      "situations": ["普段", "雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "普段",
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "壊れやすい物は片付けておきましょう",
       "parentTips": "最初は近くの的から始めて自信をつけさせてあげましょう",
-      "variations": ["大きさの違うかご", "目隠しチャレンジ"],
+      "variations": [
+        "大きさの違うかご",
+        "目隠しチャレンジ"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -199,7 +268,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["ランプ"],
+      "materials": [
+        "ランプ"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -207,17 +278,28 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["寝かしつけ"],
-      "skills": ["創造性"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "寝かしつけ"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "熱くならないLEDラインのみを使いましょう",
       "parentTips": "鳥や犬など簡単な形から始めましょう",
-      "variations": ["小道具を使って影を作る", "影人形を作る"],
+      "variations": [
+        "小道具を使って影を作る",
+        "影人形を作る"
+      ],
       "source": "traditional",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -236,7 +318,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["洗濯済み靴下"],
+      "materials": [
+        "洗濯済み靴下"
+      ],
       "prep": "なし",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -244,17 +328,28 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
-      "situations": ["普段"],
-      "skills": ["認知"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "普段"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "数回",
       "seasonality": "いつでも",
       "safetyNotes": "小さな飾りがついた靴下は避けましょう",
       "parentTips": "タイマーで競争するとやる気が出ますよ",
-      "variations": ["大きさで分ける", "模様の認識"],
+      "variations": [
+        "大きさで分ける",
+        "模様の認識"
+      ],
       "source": "montessori",
-      "tags": ["お片付けゲーム"],
+      "tags": [
+        "お片付けゲーム"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -281,17 +376,28 @@
       "supervision": "要見守り",
       "messLevel": "なし",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "滑りにくい床で行いましょう",
       "parentTips": "動物の豆知識を加えると学びになりますよ",
-      "variations": ["生息地ごとの探検", "鳴き声も組み合わせる"],
+      "variations": [
+        "生息地ごとの探検",
+        "鳴き声も組み合わせる"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -310,7 +416,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["枕"],
+      "materials": [
+        "枕"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -318,17 +426,26 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "カーペットの上など安全な場所で行いましょう",
       "parentTips": "ぬいぐるみを「お客さん」として乗せてみましょう",
-      "variations": ["距離を伸ばす", "物を運びながら渡る"],
+      "variations": [
+        "距離を伸ばす",
+        "物を運びながら渡る"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -347,7 +464,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["かご"],
+      "materials": [
+        "かご"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -355,17 +474,26 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["認知"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "認知"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "数回",
       "seasonality": "いつでも",
       "safetyNotes": "始める前に危ない物は片付けておきましょう",
       "parentTips": "色を表す言葉（「まっかなりんご」など）を使うと良いですよ",
-      "variations": ["手触り探し", "形探し"],
+      "variations": [
+        "手触り探し",
+        "形探し"
+      ],
       "source": "reggio-emilia",
-      "tags": ["自然"],
+      "tags": [
+        "自然"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -384,7 +512,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["洗濯かご"],
+      "materials": [
+        "洗濯かご"
+      ],
       "prep": "なし",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -392,17 +522,28 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["創造性"],
-      "specialNeeds": ["自閉症のお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "自閉症のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "洗濯かごに尖った部分がないか確認しましょう",
       "parentTips": "お子様がリードするお話に合わせてあげましょう",
-      "variations": ["紙皿でハンドルを作る", "テーマを決めた冒険"],
+      "variations": [
+        "紙皿でハンドルを作る",
+        "テーマを決めた冒険"
+      ],
       "source": "waldorf",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -421,7 +562,11 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["トレイ", "布", "小さな物"],
+      "materials": [
+        "トレイ",
+        "布",
+        "小さな物"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "低い",
@@ -429,17 +574,28 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["雨の日"],
-      "skills": ["認知"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "直径3.8cm（1.5インチ）以上の大きさの物を使いましょう",
       "parentTips": "最初は特徴的な物から始めましょう",
-      "variations": ["テーマを決めて集める", "物を増やしたり減らしたりする"],
+      "variations": [
+        "テーマを決めて集める",
+        "物を増やしたり減らしたりする"
+      ],
       "source": "montessori",
-      "tags": ["認知"],
+      "tags": [
+        "認知"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -458,7 +614,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["毛布", "クッション"],
+      "materials": [
+        "毛布",
+        "クッション"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "低い",
@@ -466,17 +625,29 @@
       "supervision": "最小限",
       "messLevel": "中程度",
       "noiseLevel": "静か",
-      "situations": ["雨の日", "病児の日"],
-      "skills": ["創造性"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "雨の日",
+        "病児の日"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "数回",
       "seasonality": "いつでも",
       "safetyNotes": "基地が安定していて、換気もできるようにしましょう",
       "parentTips": "安全のため軽い毛布を使いましょう",
-      "variations": ["読書コーナー", "懐中電灯でお話会"],
+      "variations": [
+        "読書コーナー",
+        "懐中電灯でお話会"
+      ],
       "source": "traditional",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -503,17 +674,29 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["認知", "運動"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "認知",
+        "運動"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "転倒の原因になるような命令は避けましょう",
       "parentTips": "最初は簡単な体の動きから始めましょう",
-      "variations": ["テーマを決めた命令", "スローモーションの動き"],
+      "variations": [
+        "テーマを決めた命令",
+        "スローモーションの動き"
+      ],
       "source": "traditional",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -532,7 +715,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["アルファベットカード（あれば）"],
+      "materials": [
+        "アルファベットカード（あれば）"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -540,17 +725,26 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["学力"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "学力"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "探すエリアの境界をはっきり決めましょう",
       "parentTips": "文字の名前より音に重点を置きましょう",
-      "variations": ["大文字と小文字", "文字をなぞる"],
+      "variations": [
+        "大文字と小文字",
+        "文字をなぞる"
+      ],
       "source": "montessori",
-      "tags": ["学力"],
+      "tags": [
+        "学力"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -569,7 +763,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["家にある小さな物"],
+      "materials": [
+        "家にある小さな物"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "低い",
@@ -577,17 +773,28 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["雨の日"],
-      "skills": ["認知"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "直径3.8cm以上の大きさの物を使いましょう",
       "parentTips": "最初は特徴がはっきりした物から始めましょう",
-      "variations": ["少しずつ物を増やす", "テーマを決めたセット"],
+      "variations": [
+        "少しずつ物を増やす",
+        "テーマを決めたセット"
+      ],
       "source": "montessori",
-      "tags": ["認知"],
+      "tags": [
+        "認知"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -614,17 +821,30 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["普段", "雨の日"],
-      "skills": ["感情", "社会性"],
-      "specialNeeds": ["自閉症のお子様向け"],
+      "situations": [
+        "普段",
+        "雨の日"
+      ],
+      "skills": [
+        "感情",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "自閉症のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "感情表現中の心理的安全性を確保しましょう",
       "parentTips": "ポジティブな感情表現の言葉をモデルとして示しましょう",
-      "variations": ["感情カードを使う", "感情を組み合わせる（ワクワク＋ドキドキ）"],
+      "variations": [
+        "感情カードを使う",
+        "感情を組み合わせる（ワクワク＋ドキドキ）"
+      ],
       "source": "reggio-emilia",
-      "tags": ["社会性"],
+      "tags": [
+        "社会性"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -643,7 +863,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["靴下", "かご"],
+      "materials": [
+        "靴下",
+        "かご"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -651,17 +874,28 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "投げるエリアから壊れやすい物を片付けましょう",
       "parentTips": "お子様のスキルに合わせて距離を調整しましょう",
-      "variations": ["動く的", "大きさの違う容器"],
+      "variations": [
+        "動く的",
+        "大きさの違う容器"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -688,17 +922,29 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["運動", "社会性"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "関節に負担のかかる動きは避けましょう",
       "parentTips": "創造的な動きのバリエーションを励ましましょう",
-      "variations": ["生息地のテーマ", "スローモーションの動物"],
+      "variations": [
+        "生息地のテーマ",
+        "スローモーションの動物"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -717,7 +963,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["枕", "クッション"],
+      "materials": [
+        "枕",
+        "クッション"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -725,17 +974,26 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "カーペットの上など安全な場所で行いましょう",
       "parentTips": "ぬいぐるみをバランスのおもりとして乗せてみましょう",
-      "variations": ["距離を伸ばす", "障害物の組み合わせ"],
+      "variations": [
+        "距離を伸ばす",
+        "障害物の組み合わせ"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -762,17 +1020,29 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["運動", "創造性"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "創造性"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "動くスペースを確保しましょう",
       "parentTips": "競争ではなく参加を励ましましょう",
-      "variations": ["ポーズで静止", "感情に基づいた動き"],
+      "variations": [
+        "ポーズで静止",
+        "感情に基づいた動き"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -791,7 +1061,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["ぬいぐるみ"],
+      "materials": [
+        "ぬいぐるみ"
+      ],
       "prep": "なし",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -799,17 +1071,29 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["学力", "社会性"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "学力",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "小さな取り外し可能な部品がないか確認しましょう",
       "parentTips": "カリキュラムはお子様のリードに合わせましょう",
-      "variations": ["特別授業", "おもちゃの卒業式"],
+      "variations": [
+        "特別授業",
+        "おもちゃの卒業式"
+      ],
       "source": "waldorf",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -828,7 +1112,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["懐中電灯"],
+      "materials": [
+        "懐中電灯"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -836,17 +1122,28 @@
       "supervision": "要見守り",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["寝かしつけ"],
-      "skills": ["運動"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "寝かしつけ"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "薄暗い中でも通り道を確保しましょう",
       "parentTips": "協力して遊べるよう複数の光を使いましょう",
-      "variations": ["光でお話作り", "カラーゲルフィルター"],
+      "variations": [
+        "光でお話作り",
+        "カラーゲルフィルター"
+      ],
       "source": "original",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -865,7 +1162,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "どこでも",
-      "materials": ["マスキングテープ", "お手玉"],
+      "materials": [
+        "マスキングテープ",
+        "お手玉"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -873,17 +1173,26 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "粘着力の弱いテープだけを使いましょう",
       "parentTips": "初心者には広い線から始めましょう",
-      "variations": ["バランス競争", "障害物の組み合わせ"],
+      "variations": [
+        "バランス競争",
+        "障害物の組み合わせ"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -902,7 +1211,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["バブルラップ", "テープ"],
+      "materials": [
+        "バブルラップ",
+        "テープ"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "高い",
@@ -910,17 +1222,28 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["感覚"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "感覚"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "数回",
       "seasonality": "いつでも",
       "safetyNotes": "口に入れないよう見守りましょう",
       "parentTips": "効果を高めるために大きめの泡のバブルラップを使いましょう",
-      "variations": ["足形アート", "手触りの比較"],
+      "variations": [
+        "足形アート",
+        "手触りの比較"
+      ],
       "source": "sensory",
-      "tags": ["感覚遊び"],
+      "tags": [
+        "感覚遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -939,7 +1262,12 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["タオル", "バブルラップ", "アルミホイル", "布切れ"],
+      "materials": [
+        "タオル",
+        "バブルラップ",
+        "アルミホイル",
+        "布切れ"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "低い",
@@ -947,17 +1275,28 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
-      "situations": ["雨の日"],
-      "skills": ["感覚"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "感覚"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "数回",
       "seasonality": "いつでも",
       "safetyNotes": "素材の尖った部分がないか確認しましょう",
       "parentTips": "感触を表す言葉（でこぼこ、つるつる）を紹介しましょう",
-      "variations": ["目隠しして当てる", "手の感触探検"],
+      "variations": [
+        "目隠しして当てる",
+        "手の感触探検"
+      ],
       "source": "reggio-emilia",
-      "tags": ["感覚遊び"],
+      "tags": [
+        "感覚遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -976,7 +1315,11 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["風船", "紙皿", "クラフトスティック"],
+      "materials": [
+        "風船",
+        "紙皿",
+        "クラフトスティック"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -984,17 +1327,26 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
-      "safetyNotes": "風船が顔の近くで割れないようにしましょう",
+      "safetyNotes": "8歳未満は風船による窒息の危険があります。風船は大人がふくらませ、割れた破片はすぐに拾いましょう。",
       "parentTips": "コントロールしやすいよう少し空気を抜いた風船を使いましょう",
-      "variations": ["ネットチャレンジ", "複数の風船"],
+      "variations": [
+        "ネットチャレンジ",
+        "複数の風船"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1013,7 +1365,11 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "どこでも",
-      "materials": ["紙", "剥いたクレヨン", "自然の物"],
+      "materials": [
+        "紙",
+        "剥いたクレヨン",
+        "自然の物"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -1021,17 +1377,29 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
-      "situations": ["雨の日"],
-      "skills": ["創造性"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "有毒な植物はこすり出しに使わないようにしましょう",
       "parentTips": "最も良い結果を得るために薄い紙を使いましょう",
-      "variations": ["質感当てゲーム", "こすり出しコラージュ"],
+      "variations": [
+        "質感当てゲーム",
+        "こすり出しコラージュ"
+      ],
       "source": "reggio-emilia",
-      "tags": ["アート", "自然"],
+      "tags": [
+        "アート",
+        "自然"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1058,17 +1426,30 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["普段", "疲れた時"],
-      "skills": ["社会性", "運動"],
-      "specialNeeds": ["自閉症のお子様向け"],
+      "situations": [
+        "普段",
+        "疲れた時"
+      ],
+      "skills": [
+        "社会性",
+        "運動"
+      ],
+      "specialNeeds": [
+        "自閉症のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "パーソナルスペースの境界を保ちましょう",
       "parentTips": "最初は顔の表情から始めましょう",
-      "variations": ["感情の鏡映し", "スローモーションのシーケンス"],
+      "variations": [
+        "感情の鏡映し",
+        "スローモーションのシーケンス"
+      ],
       "source": "reggio-emilia",
-      "tags": ["社会性"],
+      "tags": [
+        "社会性"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1087,7 +1468,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["紙", "クレヨン"],
+      "materials": [
+        "紙",
+        "クレヨン"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "低い",
@@ -1095,17 +1479,28 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
-      "situations": ["寝かしつけ"],
-      "skills": ["感情"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "寝かしつけ"
+      ],
+      "skills": [
+        "感情"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "すべての感情表現を肯定しましょう",
       "parentTips": "自分自身の感情の天気を共有するお手本を見せましょう",
-      "variations": ["今日の天気予報", "家族の気持ちマップ"],
+      "variations": [
+        "今日の天気予報",
+        "家族の気持ちマップ"
+      ],
       "source": "waldorf",
-      "tags": ["感情"],
+      "tags": [
+        "感情"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1124,7 +1519,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["音楽プレイヤー"],
+      "materials": [
+        "音楽プレイヤー"
+      ],
       "prep": "なし",
       "parentEnergy": "中程度",
       "kidEnergy": "高い",
@@ -1132,17 +1529,28 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["創造性", "運動"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "創造性",
+        "運動"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "静止するための十分なスペースを確保しましょう",
       "parentTips": "よく知っている絵本のキャラクターを使いましょう",
-      "variations": ["感情の彫像", "動物のポーズ"],
+      "variations": [
+        "感情の彫像",
+        "動物のポーズ"
+      ],
       "source": "traditional",
-      "tags": ["音楽", "ごっこ遊び"],
+      "tags": [
+        "音楽",
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1161,7 +1569,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["まくらカバー"],
+      "materials": [
+        "まくらカバー"
+      ],
       "prep": "なし",
       "parentEnergy": "中程度",
       "kidEnergy": "高い",
@@ -1169,17 +1579,29 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["運動", "社会性"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "滑りにくい床で行いましょう",
       "parentTips": "幼いお子様には短い距離で行いましょう",
-      "variations": ["障害物コース", "袋飛び競争"],
+      "variations": [
+        "障害物コース",
+        "袋飛び競争"
+      ],
       "source": "traditional",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1198,7 +1620,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["バブルラップ", "おもちゃの車"],
+      "materials": [
+        "バブルラップ",
+        "おもちゃの車"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -1206,17 +1631,29 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["感覚"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "感覚"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "数回",
       "seasonality": "いつでも",
       "safetyNotes": "バブルラップを口に入れないよう見守りましょう",
       "parentTips": "ブロックで建物を作って街を完成させましょう",
-      "variations": ["手触りの比較", "音当てゲーム"],
+      "variations": [
+        "手触りの比較",
+        "音当てゲーム"
+      ],
       "source": "sensory",
-      "tags": ["感覚遊び", "ごっこ遊び"],
+      "tags": [
+        "感覚遊び",
+        "ごっこ遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1235,7 +1672,11 @@
       "ageGroup": "3-5",
       "duration": 30,
       "location": "室内",
-      "materials": ["靴下", "マーカー", "毛糸"],
+      "materials": [
+        "靴下",
+        "マーカー",
+        "毛糸"
+      ],
       "prep": "簡単",
       "parentEnergy": "高い",
       "kidEnergy": "中程度",
@@ -1243,17 +1684,28 @@
       "supervision": "要見守り",
       "messLevel": "中程度",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["創造性", "社会性"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "創造性",
+        "社会性"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "はさみを使う時は見守りましょう",
       "parentTips": "最初は簡単な顔の特徴から始めましょう",
-      "variations": ["家族で人形劇", "感情表現の練習"],
+      "variations": [
+        "家族で人形劇",
+        "感情表現の練習"
+      ],
       "source": "waldorf",
-      "tags": ["工作", "お話作り"],
+      "tags": [
+        "工作",
+        "お話作り"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1272,7 +1724,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["紙皿"],
+      "materials": [
+        "紙皿"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -1280,17 +1734,26 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "滑りやすい床では皿を固定しましょう",
       "parentTips": "色分けした皿で分類ゲームをしましょう",
-      "variations": ["音楽氷山", "チームリレーバージョン"],
+      "variations": [
+        "音楽氷山",
+        "チームリレーバージョン"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1309,7 +1772,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["磁石"],
+      "materials": [
+        "磁石"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -1317,17 +1782,26 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["認知"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "認知"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "数回",
       "seasonality": "いつでも",
-      "safetyNotes": "電子機器から離して使いましょう",
+      "safetyNotes": "大きな磁石の棒だけを使い、小さな磁石は使わないでください。磁石の誤飲は緊急事態です。電子機器からも離しましょう。",
       "parentTips": "最初は明らかに金属の物から始めましょう",
-      "variations": ["磁石釣りゲーム", "磁力の強さ比べ"],
+      "variations": [
+        "磁石釣りゲーム",
+        "磁力の強さ比べ"
+      ],
       "source": "montessori",
-      "tags": ["科学遊び"],
+      "tags": [
+        "科学遊び"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1346,7 +1820,11 @@
       "ageGroup": "3-5",
       "duration": 30,
       "location": "室内",
-      "materials": ["段ボール箱", "クレヨン", "テープ"],
+      "materials": [
+        "段ボール箱",
+        "クレヨン",
+        "テープ"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -1354,17 +1832,27 @@
       "supervision": "最小限",
       "messLevel": "中程度",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["創造性"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "創造性"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "数回",
       "seasonality": "いつでも",
       "safetyNotes": "ステープラーやテープの跡は取り除きましょう",
       "parentTips": "宅配便の箱を取っておいて作りましょう",
-      "variations": ["テーマを決めた街（宇宙、農場）", "数日かけての制作"],
+      "variations": [
+        "テーマを決めた街（宇宙、農場）",
+        "数日かけての制作"
+      ],
       "source": "reggio-emilia",
-      "tags": ["制作", "ごっこ遊び"],
+      "tags": [
+        "制作",
+        "ごっこ遊び"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1383,7 +1871,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["風船", "毛糸"],
+      "materials": [
+        "風船",
+        "毛糸"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -1391,17 +1882,27 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["運動", "社会性"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
-      "safetyNotes": "風船が顔の近くで割れないようにしましょう",
+      "safetyNotes": "8歳未満は風船による窒息の危険があります。風船は大人がふくらませ、割れた破片はすぐに拾いましょう。",
       "parentTips": "幼いお子様にはネットを低くしましょう",
-      "variations": ["複数の風船", "片手チャレンジ"],
+      "variations": [
+        "複数の風船",
+        "片手チャレンジ"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1420,7 +1921,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["ヨガマット"],
+      "materials": [
+        "ヨガマット"
+      ],
       "prep": "なし",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -1428,17 +1931,28 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "無理に伸ばしすぎないようにしましょう",
       "parentTips": "動物の鳴き声を加えると楽しめます",
-      "variations": ["ジャングルアドベンチャーのお話", "ペアポーズ"],
+      "variations": [
+        "ジャングルアドベンチャーのお話",
+        "ペアポーズ"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1457,7 +1971,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["光源"],
+      "materials": [
+        "光源"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "高い",
@@ -1465,17 +1981,27 @@
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "大きい",
-      "situations": ["寝かしつけ"],
-      "skills": ["創造性"],
+      "situations": [
+        "寝かしつけ"
+      ],
+      "skills": [
+        "創造性"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "熱くならないLEDラインのみを使いましょう",
       "parentTips": "光からの距離を変えて実験しましょう",
-      "variations": ["影でジェスチャーゲーム", "シルエット当てゲーム"],
+      "variations": [
+        "影でジェスチャーゲーム",
+        "シルエット当てゲーム"
+      ],
       "source": "original",
-      "tags": ["運動遊び", "ごっこ遊び"],
+      "tags": [
+        "運動遊び",
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1494,7 +2020,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["かご"],
+      "materials": [
+        "かご"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -1502,17 +2030,26 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["認知"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "認知"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "探すエリアの範囲を決めましょう",
       "parentTips": "後で確認できるように音を録音しましょう",
-      "variations": ["音合わせゲーム", "音量比べ"],
+      "variations": [
+        "音合わせゲーム",
+        "音量比べ"
+      ],
       "source": "reggio-emilia",
-      "tags": ["科学遊び"],
+      "tags": [
+        "科学遊び"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1539,17 +2076,28 @@
       "supervision": "要見守り",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "硬い床の上では見守りましょう",
       "parentTips": "初心者はひざパッドを使いましょう",
-      "variations": ["的滑り", "ダンスのように滑る"],
+      "variations": [
+        "的滑り",
+        "ダンスのように滑る"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1568,7 +2116,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["スプーン", "小さな物"],
+      "materials": [
+        "スプーン",
+        "小さな物"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -1576,17 +2127,26 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "直径3.8cm以上の大きさの物を使いましょう",
       "parentTips": "最初は軽い物から始めましょう",
-      "variations": ["障害物コース", "違う運び方"],
+      "variations": [
+        "障害物コース",
+        "違う運び方"
+      ],
       "source": "original",
-      "tags": ["運動遊び"],
+      "tags": [
+        "運動遊び"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1605,7 +2165,11 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["トング", "小さな物", "ボウル"],
+      "materials": [
+        "トング",
+        "小さな物",
+        "ボウル"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -1613,17 +2177,28 @@
       "supervision": "最小限",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["感覚過敏なお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚過敏なお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "直径3.8cm以上の大きさの物を使いましょう",
       "parentTips": "最初は掴みやすい物から始めましょう",
-      "variations": ["色で分類", "模様作り"],
+      "variations": [
+        "色で分類",
+        "模様作り"
+      ],
       "source": "montessori",
-      "tags": ["認知"],
+      "tags": [
+        "認知"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1642,7 +2217,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["おもちゃの車", "ぬいぐるみ"],
+      "materials": [
+        "おもちゃの車",
+        "ぬいぐるみ"
+      ],
       "prep": "なし",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -1650,17 +2228,28 @@
       "supervision": "最小限",
       "messLevel": "中程度",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["創造性"],
-      "specialNeeds": ["静かなお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "静かなお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "通り道のつまずきやすい物は片付けましょう",
       "parentTips": "養生テープでパレードコースを作りましょう",
-      "variations": ["テーマを決めたパレード", "観客席の設置"],
+      "variations": [
+        "テーマを決めたパレード",
+        "観客席の設置"
+      ],
       "source": "waldorf",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1679,7 +2268,9 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["積み木"],
+      "materials": [
+        "積み木"
+      ],
       "prep": "なし",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -1687,17 +2278,27 @@
       "supervision": "少なめ",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["運動", "認知"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
       "specialNeeds": [],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "積み木は直径3.8cm以上の大きめのものを使用しましょう",
       "parentTips": "何度か遊んだ後は、協力して作ることを促してみましょう",
-      "variations": ["お城などテーマを決めて作る", "地震テスト（揺らして倒れないか確かめる）"],
+      "variations": [
+        "お城などテーマを決めて作る",
+        "地震テスト（揺らして倒れないか確かめる）"
+      ],
       "source": "original",
-      "tags": ["積み木"],
+      "tags": [
+        "積み木"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1716,7 +2317,9 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["枕カバー"],
+      "materials": [
+        "枕カバー"
+      ],
       "prep": "なし",
       "parentEnergy": "中程度",
       "kidEnergy": "高い",
@@ -1724,128 +2327,28 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "フローリングやタイルの上では行わないでください",
       "parentTips": "すべりの良い素材の枕カバーがおすすめです",
-      "variations": ["コースに障害物を置く", "リレー形式で遊ぶ"],
+      "variations": [
+        "コースに障害物を置く",
+        "リレー形式で遊ぶ"
+      ],
       "source": "original",
-      "tags": ["体を動ばす"],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3047",
-      "title": "ぬいぐるみ学校ごっこ",
-      "description": "先生役になっておもちゃに教えるごっこ遊び",
-      "instructions": [
-        "1. ぬいぐるみを生徒に見立てて並べます",
-        "2. 簡単な「お勉強」の内容を考えます",
-        "3. ぬいぐるみにABCや数字を教えてあげます",
-        "4. ぬいぐるみの生徒に質問をしてみます",
-        "5. できたらご褒美をあげるまねをします"
+      "tags": [
+        "体を動ばす"
       ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "室内",
-      "materials": ["ぬいぐるみ"],
-      "prep": "なし",
-      "parentEnergy": "低い",
-      "kidEnergy": "低い",
-      "kidCount": "1",
-      "supervision": "少なめ",
-      "messLevel": "少なめ",
-      "noiseLevel": "普通",
-      "situations": ["雨の日"],
-      "skills": ["学習", "社会性"],
-      "specialNeeds": ["おとなしいお子様向け"],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "小さくて外れる部品がついていないか確認してください",
-      "parentTips": "小さな黒板など、本物の教具を用意してあげるとより楽しめます",
-      "variations": ["音楽の授業", "お絵かき教室"],
-      "source": "waldorf",
-      "tags": ["ごっこ遊び"],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3048",
-      "title": "きもちのお天気予報",
-      "description": "天気に例えて気持ちを表現してみよう",
-      "instructions": [
-        "1. 気持ちと天気の関係について話し合います",
-        "2. 「今の気持ちはどんなお天気？」と尋ねます",
-        "3. そのお天気の絵を描きます",
-        "4. その天気の動き（雨が降る、など）をまねします",
-        "5. 気持ちの天気が変わることについて話し合います"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "室内",
-      "materials": ["紙", "クレヨン"],
-      "prep": "簡単",
-      "parentEnergy": "中程度",
-      "kidEnergy": "低い",
-      "kidCount": "1",
-      "supervision": "少なめ",
-      "messLevel": "少なめ",
-      "noiseLevel": "静か",
-      "situations": ["寝る前"],
-      "skills": ["情緒"],
-      "specialNeeds": ["おとなしいお子様向け"],
-      "cost": "安価",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "お子様のどんな気持ちも否定せずに受け止めてあげましょう",
-      "parentTips": "ママやパパも自分の「感情の天気」を共有してみましょう",
-      "variations": ["家族の天気予報", "天気の変化について話す"],
-      "source": "waldorf",
-      "tags": ["情緒"],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3049",
-      "title": "シムンセズ（命令ゲーム）",
-      "description": "クラシックな指示に従うゲーム",
-      "instructions": [
-        "1. 最初の「シムン」役を決めます（順番に回しましょう）",
-        "2. 「シムンさんが言いました、鼻を触りましょう」",
-        "3. 「シムンさんが言いました、3回ジャンプしましょう」",
-        "4. 「シムンさんが言いました」がない命令も時々出します",
-        "5. 最後までちゃんとできた子の勝ちです"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "室内",
-      "materials": [],
-      "prep": "なし",
-      "parentEnergy": "中程度",
-      "kidEnergy": "中程度",
-      "kidCount": "2-4",
-      "supervision": "少なめ",
-      "messLevel": "なし",
-      "noiseLevel": "大きい",
-      "situations": ["雨の日"],
-      "skills": ["認知", "運動"],
-      "specialNeeds": ["ADHDのお子様向け"],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "転びそうな危ない命令は避けましょう",
-      "parentTips": "まずは体の部位を当てる簡単なものから始めましょう",
-      "variations": ["テーマを決める（動物など）", "スローモーションで動く"],
-      "source": "traditional",
-      "tags": ["体を動ばす"],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
@@ -1871,17 +2374,32 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["普段", "海", "公園"],
-      "skills": ["創造性", "認知"],
-      "specialNeeds": ["おとなしいお子様向け", "感覚過敏のお子様向け"],
+      "situations": [
+        "普段",
+        "海",
+        "公園"
+      ],
+      "skills": [
+        "創造性",
+        "認知"
+      ],
+      "specialNeeds": [
+        "おとなしいお子様向け",
+        "感覚過敏のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "春,夏,秋",
       "safetyNotes": "晴れた日は日陰で行いましょう",
       "parentTips": "お子様の想像力を主導させてあげてください",
-      "variations": ["室内版：天井の模様などで遊ぶ"],
+      "variations": [
+        "室内版：天井の模様などで遊ぶ"
+      ],
       "source": "original",
-      "tags": ["お話", "自然"],
+      "tags": [
+        "お話",
+        "自然"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -1907,17 +2425,31 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["寝る前", "病児の日"],
-      "skills": ["情緒", "認知"],
-      "specialNeeds": ["感覚過敏のお子様向け", "自閉症のお子様向け"],
+      "situations": [
+        "寝る前",
+        "病児の日"
+      ],
+      "skills": [
+        "情緒",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け",
+        "自閉症のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "優しい力加減で行いましょう",
-        "parentTips": "まずは「まる」など簡単な形から始めましょう",
-      "variations": ["羽毛などで軽くくすぐるなど、感触の変化をつける"],
+      "parentTips": "まずは「まる」など簡単な形から始めましょう",
+      "variations": [
+        "羽毛などで軽くくすぐるなど、感触の変化をつける"
+      ],
       "source": "waldorf",
-      "tags": ["感覚遊び", "静かな時間"],
+      "tags": [
+        "感覚遊び",
+        "静かな時間"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -1943,17 +2475,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["待合室", "雨の日"],
-      "skills": ["運動", "社会性"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "待合室",
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "動き回れるスペースを確保しましょう",
       "parentTips": "音楽がなければスマホのタイマーでも代用できます",
-      "variations": ["ポーズのテーマを決める（動物、ヒーローなど）"],
+      "variations": [
+        "ポーズのテーマを決める（動物、ヒーローなど）"
+      ],
       "source": "traditional",
-      "tags": ["体を動ばす"],
+      "tags": [
+        "体を動ばす"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -1979,17 +2523,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["寝る前", "病児の日"],
-      "skills": ["情緒"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "寝る前",
+        "病児の日"
+      ],
+      "skills": [
+        "情緒"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "めまいがするようならやめましょう",
       "parentTips": "大げさにやって見本を見せてあげましょう",
-      "variations": ["ろうそくの火を吹き消すまね"],
+      "variations": [
+        "ろうそくの火を吹き消すまね"
+      ],
       "source": "montessori",
-      "tags": ["情緒", "静かな時間"],
+      "tags": [
+        "情緒",
+        "静かな時間"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2015,17 +2571,28 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["寝る前", "雨の日"],
-      "skills": ["創造性"],
-      "specialNeeds": ["おとなしいお子様向け"],
+      "situations": [
+        "寝る前",
+        "雨の日"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "おとなしいお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "明るい光を直接目に当てないようにしましょう",
       "parentTips": "まずは簡単なウサギの形から始めましょう",
-      "variations": ["懐中電灯を使ってドラマチックに"],
+      "variations": [
+        "懐中電灯を使ってドラマチックに"
+      ],
       "source": "traditional",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2051,17 +2618,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["車での移動中", "待合室"],
-      "skills": ["認知"],
-      "specialNeeds": ["自閉症のお子様向け"],
+      "situations": [
+        "車での移動中",
+        "待合室"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "自閉症のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "車の移動中は、動いている車外のものは避けましょう",
       "parentTips": "お子様の答えをすべて受け入れてあげましょう",
-      "variations": ["形で探す", "手触りで探す"],
+      "variations": [
+        "形で探す",
+        "手触りで探す"
+      ],
       "source": "traditional",
-      "tags": ["認知"],
+      "tags": [
+        "認知"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2087,17 +2666,30 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["待合室", "普段"],
-      "skills": ["運動", "社会性"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "待合室",
+        "普段"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "周りに危ないものがないか確認しましょう",
       "parentTips": "まずは顔の表情のまねから始めましょう",
-      "variations": ["効果音をつける", "スローモーションでやってみる"],
+      "variations": [
+        "効果音をつける",
+        "スローモーションでやってみる"
+      ],
       "source": "reggio-emilia",
-      "tags": ["体を動ばす"],
+      "tags": [
+        "体を動ばす"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2123,17 +2715,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["普段", "雨の日"],
-      "skills": ["運動"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "普段",
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "柔らかい床の上で行いましょう",
       "parentTips": "楽しそうにやって見せてあげましょう",
-      "variations": ["動物の鳴き声もつける", "二人でするポーズに挑戦"],
+      "variations": [
+        "動物の鳴き声もつける",
+        "二人でするポーズに挑戦"
+      ],
       "source": "original",
-      "tags": ["体を動ばす"],
+      "tags": [
+        "体を動ばす"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2159,17 +2763,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["車での移動中", "スーパー"],
-      "skills": ["認知"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "車での移動中",
+        "スーパー"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "周囲の状況には常に気を配りましょう",
       "parentTips": "ママやパパも小声でお手本を見せてあげましょう",
-      "variations": ["特定の音を数える", "室内でやってみる"],
+      "variations": [
+        "特定の音を数える",
+        "室内でやってみる"
+      ],
       "source": "waldorf",
-      "tags": ["静かな時間"],
+      "tags": [
+        "静かな時間"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2195,17 +2811,30 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["車での移動中", "待合室"],
-      "skills": ["情緒", "社会性"],
-      "specialNeeds": ["自閉症のお子様向け"],
+      "situations": [
+        "車での移動中",
+        "待合室"
+      ],
+      "skills": [
+        "情緒",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "自閉症のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "お子様が混乱するような強い感情表現は避けましょう",
       "parentTips": "まずは「嬉しい」「悲しい」など基本的な感情から始めましょう",
-      "variations": ["体のポーズも加える", "面白い感情を考えてみる"],
+      "variations": [
+        "体のポーズも加える",
+        "面白い感情を考えてみる"
+      ],
       "source": "original",
-      "tags": ["情緒"],
+      "tags": [
+        "情緒"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2231,17 +2860,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["スーパー", "待合室"],
-      "skills": ["認知"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "スーパー",
+        "待合室"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "最初に探していい範囲を決めましょう",
       "parentTips": "年齢に合わせて難易度を調節しましょう（小さい子は1～5まで）",
-      "variations": ["手触りで探す", "形で探す"],
+      "variations": [
+        "手触りで探す",
+        "形で探す"
+      ],
       "source": "montessori",
-      "tags": ["認知"],
+      "tags": [
+        "認知"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2267,17 +2908,28 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["寝る前", "車での移動中"],
-      "skills": ["創造性"],
-      "specialNeeds": ["おとなしいお子様向け"],
+      "situations": [
+        "寝る前",
+        "車での移動中"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "おとなしいお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
-      "safetyNotes": "なし",
+      "safetyNotes": "",
       "parentTips": "お子様のアイデアは否定せず、すべて受け入れましょう",
-      "variations": ["テーマを決める（宇宙、海の中など）"],
+      "variations": [
+        "テーマを決める（宇宙、海の中など）"
+      ],
       "source": "waldorf",
-      "tags": ["お話"],
+      "tags": [
+        "お話"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2303,17 +2955,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["レストラン", "スーパー"],
-      "skills": ["社会性"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "レストラン",
+        "スーパー"
+      ],
+      "skills": [
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "お子様が嫌がる部位には触らないようにしましょう",
       "parentTips": "お子様の好きな動きを取り入れてあげましょう",
-      "variations": ["足の動きも加える", "家族だけの秘密のハンドシェイクを作る"],
+      "variations": [
+        "足の動きも加える",
+        "家族だけの秘密のハンドシェイクを作る"
+      ],
       "source": "original",
-      "tags": ["社会性"],
+      "tags": [
+        "社会性"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2339,17 +3003,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["待合室", "旅行"],
-      "skills": ["創造性"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "待合室",
+        "旅行"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "耳の近くで大きな音を立てるのは避けましょう",
       "parentTips": "わきの下の音など、面白い音も取り入れてみましょう",
-      "variations": ["おなじみの歌を演奏", "音の大きさを変えるゲーム"],
+      "variations": [
+        "おなじみの歌を演奏",
+        "音の大きさを変えるゲーム"
+      ],
       "source": "reggio-emilia",
-      "tags": ["音楽"],
+      "tags": [
+        "音楽"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2375,17 +3051,29 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "静か",
-      "situations": ["寝る前", "病児の日"],
-      "skills": ["創造性"],
-      "specialNeeds": ["おとなしいお子様向け"],
+      "situations": [
+        "寝る前",
+        "病児の日"
+      ],
+      "skills": [
+        "創造性"
+      ],
+      "specialNeeds": [
+        "おとなしいお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "ジェスチャーをするための十分なスペースを確保しましょう",
       "parentTips": "落ち着くような優しい言葉で説明してあげましょう",
-      "variations": ["宇宙ロケット版", "海底洞窟版"],
+      "variations": [
+        "宇宙ロケット版",
+        "海底洞窟版"
+      ],
       "source": "waldorf",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
@@ -2403,7 +3091,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["プチプチシート", "養生テープ"],
+      "materials": [
+        "プチプチシート",
+        "養生テープ"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -2411,17 +3102,31 @@
       "supervision": "要見守り",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["誕生日会", "お友達と遊ぶ日"],
-      "skills": ["運動", "認知"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "誕生日会",
+        "お友達と遊ぶ日"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "少なめ",
       "seasonality": "いつでも",
       "safetyNotes": "プチプチシートは滑らないように固定し、プラスチックを口に入れないよう注意しましょう",
       "parentTips": "大きめのプチプチだと成功しやすいです。最後に思いきり踏む用に多めに準備を",
-      "variations": ["目かくしチャレンジ", "チームリレー形式"],
+      "variations": [
+        "目かくしチャレンジ",
+        "チームリレー形式"
+      ],
       "source": "traditional",
-      "tags": ["体を動ばす", "感覚遊び"],
+      "tags": [
+        "体を動ばす",
+        "感覚遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2439,7 +3144,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "どこでも",
-      "materials": ["レジャーシート", "プラスチックの皿やコップ", "カットしたおやつ", "ぬいぐるみ"],
+      "materials": [
+        "レジャーシート",
+        "プラスチックの皿やコップ",
+        "カットしたおやつ",
+        "ぬいぐるみ"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "低い",
@@ -2447,17 +3157,32 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
-      "situations": ["誕生日会", "お友達と遊ぶ日", "普段"],
-      "skills": ["社会性", "情緒", "創造性"],
-      "specialNeeds": ["おとなしいお子様向け"],
+      "situations": [
+        "誕生日会",
+        "お友達と遊ぶ日",
+        "普段"
+      ],
+      "skills": [
+        "社会性",
+        "情緒",
+        "創造性"
+      ],
+      "specialNeeds": [
+        "おとなしいお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "食物アレルギーを確認し、窒息防止のため食べ物は小さく切りましょう",
       "parentTips": "お客様が来る前にピクニックエリアを準備し、ウェットティッシュを用意しておきましょう",
-      "variations": ["テーマを決める（お茶会、スーパーヒーロー）", "屋外バージョン"],
+      "variations": [
+        "テーマを決める（お茶会、スーパーヒーロー）",
+        "屋外バージョン"
+      ],
       "source": "traditional",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2475,7 +3200,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["ロバのしっぽ付けゲームセット", "面ファスナーや粘着タック"],
+      "materials": [
+        "ロバのしっぽ付けゲームセット",
+        "面ファスナーや粘着タック"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -2483,17 +3211,29 @@
       "supervision": "要見守り",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["誕生日会"],
-      "skills": ["運動", "社会性"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "誕生日会"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "少なめ",
       "seasonality": "いつでも",
       "safetyNotes": "ポスターまでの道を確保し、目まいがするような回転は避けましょう",
       "parentTips": "子供が嫌がる場合は目かくしを省略し、パーティーのテーマに合ったバージョンを使いましょう",
-      "variations": ["ユニコーンの角付け", "ドラゴンのしっぽ付け"],
+      "variations": [
+        "ユニコーンの角付け",
+        "ドラゴンのしっぽ付け"
+      ],
       "source": "traditional",
-      "tags": ["体を動ばす"],
+      "tags": [
+        "体を動ばす"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2511,7 +3251,13 @@
       "ageGroup": "3-5",
       "duration": 30,
       "location": "室内",
-      "materials": ["既成のクラスト", "ピザソース", "シュレッドチーズ", "トッピング", "天板"],
+      "materials": [
+        "既成のクラスト",
+        "ピザソース",
+        "シュレッドチーズ",
+        "トッピング",
+        "天板"
+      ],
       "prep": "要準備",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -2519,17 +3265,28 @@
       "supervision": "要見守り",
       "messLevel": "中程度",
       "noiseLevel": "普通",
-      "situations": ["誕生日会", "お友達と遊ぶ日"],
-      "skills": ["運動", "認知"],
+      "situations": [
+        "誕生日会",
+        "お友達と遊ぶ日"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
       "specialNeeds": [],
       "cost": "中程度",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "オーブンの近くは監督し、食物アレルギーを確認しましょう",
       "parentTips": "お客様が来る前にステーションを準備し、アレルギー対応オプションも含めましょう",
-      "variations": ["クッキー飾りつけ", "フルーツピザの甘いバージョン"],
+      "variations": [
+        "クッキー飾りつけ",
+        "フルーツピザの甘いバージョン"
+      ],
       "source": "original",
-      "tags": ["料理"],
+      "tags": [
+        "料理"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2547,7 +3304,11 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "どこでも",
-      "materials": ["小さなおもちゃやシール", "絵のヒント", "宝箱"],
+      "materials": [
+        "小さなおもちゃやシール",
+        "絵のヒント",
+        "宝箱"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -2555,17 +3316,28 @@
       "supervision": "要見守り",
       "messLevel": "なし",
       "noiseLevel": "普通",
-      "situations": ["誕生日会", "お友達と遊ぶ日"],
-      "skills": ["認知", "社会性"],
+      "situations": [
+        "誕生日会",
+        "お友達と遊ぶ日"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "隠し場所が安全でアクセスできることを確認しましょう",
       "parentTips": "争いを防ぐため同じ宝物を使い、探す範囲は狭く保ちましょう",
-      "variations": ["色分け宝探し", "自然の宝探し"],
+      "variations": [
+        "色分け宝探し",
+        "自然の宝探し"
+      ],
       "source": "traditional",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2583,7 +3355,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "室内",
-      "materials": ["プラスチックビン", "材料", "スコップやカップ", "小さなおもちゃ"],
+      "materials": [
+        "プラスチックビン",
+        "材料",
+        "スコップやカップ",
+        "小さなおもちゃ"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
@@ -2591,17 +3368,31 @@
       "supervision": "少なめ",
       "messLevel": "中程度",
       "noiseLevel": "静か",
-      "situations": ["お友達と遊ぶ日", "雨の日"],
-      "skills": ["感覚", "運動"],
-      "specialNeeds": ["感覚過敏のお子様向け", "自閉症のお子様向け"],
+      "situations": [
+        "お友達と遊ぶ日",
+        "雨の日"
+      ],
+      "skills": [
+        "感覚",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け",
+        "自閉症のお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "小さな材料を口に入れないよう監督しましょう",
       "parentTips": "まだ物を口に入れる子供には大きめの材料を使いましょう",
-      "variations": ["テーマ別ビン（工事現場、海）", "季節のビン"],
+      "variations": [
+        "テーマ別ビン（工事現場、海）",
+        "季節のビン"
+      ],
       "source": "montessori",
-      "tags": ["感覚遊び"],
+      "tags": [
+        "感覚遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2619,7 +3410,12 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "どこでも",
-      "materials": ["クッション", "毛布", "フラフープ", "トンネル"],
+      "materials": [
+        "クッション",
+        "毛布",
+        "フラフープ",
+        "トンネル"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "高い",
@@ -2627,17 +3423,30 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "大きい",
-      "situations": ["お友達と遊ぶ日", "誕生日会"],
-      "skills": ["運動", "認知"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "お友達と遊ぶ日",
+        "誕生日会"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "柔らかい着地エリアを確保し、コースから鋭い角を取り除きましょう",
       "parentTips": "コースの道筋に視覚的マーカーを使い、3～4つのステーションで簡潔に保ちましょう",
-      "variations": ["テーマコース（海賊アドベンチャー、ジャングル）", "時間挑戦"],
+      "variations": [
+        "テーマコース（海賊アドベンチャー、ジャングル）",
+        "時間挑戦"
+      ],
       "source": "original",
-      "tags": ["体を動ばす"],
+      "tags": [
+        "体を動ばす"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2655,7 +3464,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "室内",
-      "materials": ["プレイドウ", "麺棒", "型抜き", "プラスチック工具"],
+      "materials": [
+        "プレイドウ",
+        "麺棒",
+        "型抜き",
+        "プラスチック工具"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "中程度",
@@ -2663,17 +3477,31 @@
       "supervision": "少なめ",
       "messLevel": "中程度",
       "noiseLevel": "静か",
-      "situations": ["お友達と遊ぶ日", "雨の日"],
-      "skills": ["創造性", "運動"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "お友達と遊ぶ日",
+        "雨の日"
+      ],
+      "skills": [
+        "創造性",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "口に入れる可能性がある子供には無毒の手作りプレイドウを使いましょう",
       "parentTips": "感覚の多様性のために香り（バニラ、ペパーミント）や質感（砂、キラキラ）を追加しましょう",
-      "variations": ["プレイドウの誕生日ケーキ", "自然の印象づけ"],
+      "variations": [
+        "プレイドウの誕生日ケーキ",
+        "自然の印象づけ"
+      ],
       "source": "reggio-emilia",
-      "tags": ["工作", "感覚遊び"],
+      "tags": [
+        "工作",
+        "感覚遊び"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2691,7 +3519,10 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "屋外",
-      "materials": ["バブルマシン", "シャボン液"],
+      "materials": [
+        "バブルマシン",
+        "シャボン液"
+      ],
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "高い",
@@ -2699,17 +3530,28 @@
       "supervision": "少なめ",
       "messLevel": "少なめ",
       "noiseLevel": "大きい",
-      "situations": ["お友達と遊ぶ日", "誕生日会"],
-      "skills": ["運動", "社会性"],
+      "situations": [
+        "お友達と遊ぶ日",
+        "誕生日会"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "春|夏|秋",
       "safetyNotes": "シャボン液で表面が滑りやすくなる可能性があるため、滑り止めの表面を確保しましょう",
       "parentTips": "バブルマシンを高い場所に置くとシャボン玉が広がりやすくなります",
-      "variations": ["シャボン玉キャッチ競争", "巨大シャボン玉ワンド"],
+      "variations": [
+        "シャボン玉キャッチ競争",
+        "巨大シャボン玉ワンド"
+      ],
       "source": "traditional",
-      "tags": ["体を動ばす"],
+      "tags": [
+        "体を動ばす"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2727,7 +3569,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "屋外",
-      "materials": ["おもちゃ入り氷ブロック", "プラスチック容器", "温水", "工具"],
+      "materials": [
+        "おもちゃ入り氷ブロック",
+        "プラスチック容器",
+        "温水",
+        "工具"
+      ],
       "prep": "要準備",
       "parentEnergy": "中程度",
       "kidEnergy": "中程度",
@@ -2735,17 +3582,30 @@
       "supervision": "要見守り",
       "messLevel": "多め",
       "noiseLevel": "普通",
-      "situations": ["お友達と遊ぶ日"],
-      "skills": ["科学", "認知"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "お友達と遊ぶ日"
+      ],
+      "skills": [
+        "科学",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "少なめ",
       "seasonality": "春,夏",
       "safetyNotes": "水遊びを監督し、濡れ用にスモックを提供しましょう",
       "parentTips": "溶ける時間を長くするために層で凍らせ、水を閉じ込めるために大きなタブを使いましょう",
-      "variations": ["色氷を使った色混合", "北極動物救出"],
+      "variations": [
+        "色氷を使った色混合",
+        "北極動物救出"
+      ],
       "source": "reggio-emilia",
-      "tags": ["感覚遊び", "科学"],
+      "tags": [
+        "感覚遊び",
+        "科学"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2763,7 +3623,12 @@
       "ageGroup": "3-5",
       "duration": 20,
       "location": "室内",
-      "materials": ["仮装衣装", "小道具", "音楽プレーヤー", "カメラ"],
+      "materials": [
+        "仮装衣装",
+        "小道具",
+        "音楽プレーヤー",
+        "カメラ"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "高い",
@@ -2771,17 +3636,28 @@
       "supervision": "要見守り",
       "messLevel": "中程度",
       "noiseLevel": "大きい",
-      "situations": ["誕生日会", "お友達と遊ぶ日"],
-      "skills": ["創造性", "社会性"],
+      "situations": [
+        "誕生日会",
+        "お友達と遊ぶ日"
+      ],
+      "skills": [
+        "創造性",
+        "社会性"
+      ],
       "specialNeeds": [],
       "cost": "安価",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "転倒の原因となる長い衣装は避けましょう",
       "parentTips": "すぐに選べるように衣装を事前に分類し、子供が自分を鑑賞できる鏡を用意しましょう",
-      "variations": ["テーマ衣装（スーパーヒーロー、妖精）", "家族参加"],
+      "variations": [
+        "テーマ衣装（スーパーヒーロー、妖精）",
+        "家族参加"
+      ],
       "source": "waldorf",
-      "tags": ["ごっこ遊び"],
+      "tags": [
+        "ごっこ遊び"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2799,7 +3675,10 @@
       "ageGroup": "3-5",
       "duration": 10,
       "location": "室内",
-      "materials": ["音楽プレーヤー", "プレイリスト"],
+      "materials": [
+        "音楽プレーヤー",
+        "プレイリスト"
+      ],
       "prep": "なし",
       "parentEnergy": "低い",
       "kidEnergy": "高い",
@@ -2807,17 +3686,31 @@
       "supervision": "少なめ",
       "messLevel": "なし",
       "noiseLevel": "大きい",
-      "situations": ["誕生日会", "お友達と遊ぶ日"],
-      "skills": ["運動", "認知"],
-      "specialNeeds": ["ADHDのお子様向け"],
+      "situations": [
+        "誕生日会",
+        "お友達と遊ぶ日"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [
+        "ADHDのお子様向け"
+      ],
       "cost": "無料",
       "repeatability": "何度でも",
       "seasonality": "いつでも",
       "safetyNotes": "衝突がないようにダンス用の明確なスペースを確保しましょう",
       "parentTips": "さまざまな音楽のテンポで動きの速度を変え、脱落者は出さず全員参加にしましょう",
-      "variations": ["テーマ動き（動物のダンス、感情）", "スローモーションダンス"],
+      "variations": [
+        "テーマ動き（動物のダンス、感情）",
+        "スローモーションダンス"
+      ],
       "source": "traditional",
-      "tags": ["音楽", "体を動ばす"],
+      "tags": [
+        "音楽",
+        "体を動ばす"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2835,7 +3728,13 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "室内",
-      "materials": ["紙の王冠", "シール", "クレヨン", "のり", "宝石"],
+      "materials": [
+        "紙の王冠",
+        "シール",
+        "クレヨン",
+        "のり",
+        "宝石"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "低い",
@@ -2843,17 +3742,29 @@
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
-      "situations": ["誕生日会"],
-      "skills": ["創造性", "運動"],
-      "specialNeeds": ["おとなしいお子様向け"],
+      "situations": [
+        "誕生日会"
+      ],
+      "skills": [
+        "創造性",
+        "運動"
+      ],
+      "specialNeeds": [
+        "おとなしいお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "一度だけ",
       "seasonality": "いつでも",
       "safetyNotes": "子供向け安全材料を使用し、のりの使用を監督しましょう",
       "parentTips": "王冠に事前に名前を書き、急な修正用に余分な材料を用意しましょう",
-      "variations": ["テーマ王冠（お姫様、スーパーヒーロー）", "自然の王冠代替案"],
+      "variations": [
+        "テーマ王冠（お姫様、スーパーヒーロー）",
+        "自然の王冠代替案"
+      ],
       "source": "original",
-      "tags": ["工作"],
+      "tags": [
+        "工作"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -2871,7 +3782,12 @@
       "ageGroup": "3-5",
       "duration": 15,
       "location": "屋外",
-      "materials": ["小さな鉢", "培養土", "種", "水"],
+      "materials": [
+        "小さな鉢",
+        "培養土",
+        "種",
+        "水"
+      ],
       "prep": "簡単",
       "parentEnergy": "中程度",
       "kidEnergy": "低い",
@@ -2879,54 +3795,32 @@
       "supervision": "要見守り",
       "messLevel": "中程度",
       "noiseLevel": "静か",
-      "situations": ["お友達と遊ぶ日", "誕生日会"],
-      "skills": ["運動", "認知"],
-      "specialNeeds": ["感覚過敏のお子様向け"],
+      "situations": [
+        "お友達と遊ぶ日",
+        "誕生日会"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚過敏のお子様向け"
+      ],
       "cost": "安価",
       "repeatability": "一度だけ",
       "seasonality": "春,夏",
       "safetyNotes": "子供向け安全な土を使用し、土を口に入れないよう監督しましょう",
       "parentTips": "豆やマリーゴールドなどの成長の早い種を選び、生分解性の鉢を使いましょう",
-      "variations": ["デコレーションした鉢", "テーマガーデン（ピザガーデン）"],
-      "source": "montessori",
-      "tags": ["ガーデニング", "自然"],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "play3007",
-      "title": "風船バレーボール",
-      "description": "風船を空中に保つ協力ゲーム",
-      "instructions": [
-        "1. 風船を数個膨らませます",
-        "2. リボンや毛糸を「ネット」として張ります",
-        "3. 風船をタップして空中に保つデモンストレーションをします",
-        "4. 得点ではなく共同のヒット数を数えましょう"
+      "variations": [
+        "デコレーションした鉢",
+        "テーマガーデン（ピザガーデン）"
       ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "室内",
-      "materials": ["風船", "リボン"],
-      "prep": "簡単",
-      "parentEnergy": "低い",
-      "kidEnergy": "高い",
-      "kidCount": "2-4",
-      "supervision": "少なめ",
-      "messLevel": "なし",
-      "noiseLevel": "大きい",
-      "situations": ["お友達と遊ぶ日", "誕生日会"],
-      "skills": ["運動", "社会性"],
-      "specialNeeds": [],
-      "cost": "安価",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "割れた風船の破片を口に入れないよう風船遊びを監督しましょう",
-      "parentTips": "余分な風船を準備し、成功のためにネットを低く保ちましょう",
-      "variations": ["複数の風船", "テーマ風船"],
-      "source": "original",
-      "tags": ["体を動ばす"],
-      "difficulty": 1,
+      "source": "montessori",
+      "tags": [
+        "ガーデニング",
+        "自然"
+      ],
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     }
