@@ -1,0 +1,1070 @@
+{
+  "activities": [
+    {
+      "id": "t13001",
+      "title": "Teen Cooks Dinner",
+      "description": "Your teen plans, shops for and cooks a full family meal. You are the kitchen assistant, not the boss.",
+      "instructions": [
+        "1. Together, choose a simple recipe (pasta bake, curry, omelette and salad)",
+        "2. Your teen writes the shopping list and checks what is already at home",
+        "3. They cook while you help only when asked",
+        "4. Everyone eats together and gives one compliment",
+        "5. They choose next week's menu"
+      ],
+      "ageGroup": "13-16",
+      "duration": 90,
+      "location": "indoor",
+      "materials": [
+        "ingredients for the recipe",
+        "basic kitchen tools"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family",
+        "meal"
+      ],
+      "skills": [
+        "motor",
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "medium",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Go over knife and hot-oven safety first. Stay in the house while the stove is on.",
+      "parentTips": "Resist the urge to correct every step. Ask \"what would you do differently next time?\" at the end.",
+      "variations": [
+        "A \"world cuisine\" night with a recipe from another country",
+        "Cook from what's left in the fridge"
+      ],
+      "source": "original",
+      "tags": [
+        "baking"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13002",
+      "title": "Family Debate Night",
+      "description": "Pick a fun topic, take sides (even ones you disagree with) and debate with simple rules.",
+      "instructions": [
+        "1. Choose a light topic: \"Is a hot dog a sandwich?\", \"Should homework be banned?\"",
+        "2. Draw sides at random, not by opinion",
+        "3. Each side gets 2 minutes to argue, then 1 minute to reply",
+        "4. Nobody interrupts; the listener has to repeat the other side's best point",
+        "5. Vote, then swap sides and go again"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family",
+        "meal",
+        "car-ride"
+      ],
+      "skills": [
+        "social",
+        "cognitive",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Defending a view you don't hold builds empathy. Keep it playful and let your teen win sometimes.",
+      "variations": [
+        "Let your teen pick the topics",
+        "Use a timer and a \"judge\" who gives points"
+      ],
+      "source": "original",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13003",
+      "title": "Card Game Tournament",
+      "description": "Learn a \"grown-up\" card game together (Rummy, Spit, President) and run a mini tournament over the week.",
+      "instructions": [
+        "1. Choose one game nobody in the family knows well yet",
+        "2. Read the rules together and play an open-cards practice round",
+        "3. Play 3 rounds per evening and note scores on the fridge",
+        "4. The winner of the week chooses the next game"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "a deck of cards",
+        "paper for scores"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "travel",
+        "family",
+        "normal"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Teens love beating parents fair and square. Let them explain the rules to younger siblings.",
+      "variations": [
+        "Learn a game from a grandparent",
+        "Play the fast game Spit for a burst of energy"
+      ],
+      "source": "original",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13004",
+      "title": "Teen Plans the Day Trip",
+      "description": "Give your teen a budget and a date: they plan the whole family outing, from route to picnic.",
+      "instructions": [
+        "1. Set the rules: budget, date, max travel time",
+        "2. Your teen researches places and checks opening hours and prices",
+        "3. They present a plan with times, transport and food",
+        "4. On the day, they are the guide and keep the timetable"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "paper or a notes app",
+        "a map or timetable"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Accept the plan even if it isn't what you'd choose. Feeling trusted matters more than the perfect outing.",
+      "variations": [
+        "A \"zero euro\" day out",
+        "Each family member plans one day of the holidays"
+      ],
+      "source": "original",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13005",
+      "title": "Home Escape Room",
+      "description": "Your teen designs an escape game at home with puzzles and locked boxes, and the family has 30 minutes to solve it.",
+      "instructions": [
+        "1. Your teen chooses a story (lost treasure, secret agent mission)",
+        "2. They create 4 or 5 puzzles: a code, a riddle, a hidden object, a cipher",
+        "3. Each puzzle gives the clue for the next one; the last opens the \"exit\"",
+        "4. Set a 30-minute timer and let the family play while they act as game master"
+      ],
+      "ageGroup": "13-16",
+      "duration": 90,
+      "location": "indoor",
+      "materials": [
+        "paper",
+        "envelopes",
+        "a box or small padlock (optional)",
+        "a timer"
+      ],
+      "prep": "extended",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "birthday-party",
+        "playdate",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "once",
+      "seasonality": "any",
+      "safetyNotes": "Don't lock anyone in a real room.",
+      "parentTips": "Your job is to play and struggle a little. Seeing parents stuck on their puzzle is the best reward.",
+      "variations": [
+        "Make one for a birthday party with friends",
+        "Play in two teams on two copies of the puzzles"
+      ],
+      "source": "original",
+      "tags": [
+        "pretend-play"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13006",
+      "title": "Sketch Walk",
+      "description": "Walk to a café, a park or a street corner and both draw the same view in 15 minutes.",
+      "instructions": [
+        "1. Take a small notebook and a pen each",
+        "2. Walk until something catches your eye: a building, a tree, people on a bench",
+        "3. Set a 15-minute timer and both draw the same scene",
+        "4. Compare sketches without judging, then pick the next spot"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "outdoor",
+      "materials": [
+        "small notebooks",
+        "pens or pencils"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "walking",
+        "travel",
+        "normal"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "",
+      "parentTips": "Draw too, even badly. It shows that the goal is to look closely, not to be talented.",
+      "variations": [
+        "Only 5 minutes per sketch, 4 sketches in a row",
+        "Add a short caption about what you heard there"
+      ],
+      "source": "original",
+      "tags": [
+        "art"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13007",
+      "title": "Bike Check and Repair",
+      "description": "Learn together to check a bike, pump tyres, adjust brakes and fix a flat.",
+      "instructions": [
+        "1. Turn the bike upside down on a mat or the grass",
+        "2. Check tyres, brakes, chain and lights one by one",
+        "3. Pump the tyres to the pressure written on the side",
+        "4. Practise removing a wheel and patching an old inner tube",
+        "5. Finish with a short test ride together"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "outdoor",
+      "materials": [
+        "a bike",
+        "a pump",
+        "a puncture repair kit",
+        "tyre levers",
+        "a rag"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "sunny"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Wear a helmet for the test ride. Check the brakes before riding.",
+      "parentTips": "Watch a short repair video together first if neither of you knows how. Learning side by side is part of the fun.",
+      "variations": [
+        "Clean and oil the chain",
+        "Plan a family ride with the bikes you checked"
+      ],
+      "source": "original",
+      "tags": [
+        "building"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13008",
+      "title": "Bake Bread from Scratch",
+      "description": "Make a real loaf of bread with just flour, water, salt and yeast. Most of the time is waiting.",
+      "instructions": [
+        "1. Mix 500 g flour, 1 tsp salt, 1 sachet dried yeast and 320 ml warm water",
+        "2. Knead for 10 minutes (take turns, it's a workout)",
+        "3. Cover and let it rise 1 hour until doubled",
+        "4. Shape a loaf, let it rise 30 minutes, slash the top",
+        "5. Bake 30–35 minutes at 220 °C, then let it cool before cutting"
+      ],
+      "ageGroup": "13-16",
+      "duration": 180,
+      "location": "indoor",
+      "materials": [
+        "flour",
+        "salt",
+        "dried yeast",
+        "water",
+        "an oven"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "An adult helps with the hot oven and trays.",
+      "parentTips": "Talk while you knead. The waiting time is perfect for a card game or a chat.",
+      "variations": [
+        "Add seeds, olives or cheese",
+        "Make small rolls for the next day's lunch"
+      ],
+      "source": "original",
+      "tags": [
+        "baking"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13009",
+      "title": "Late Night Stargazing",
+      "description": "Stay up a bit later than usual and lie outside to watch the sky: planets, satellites, shooting stars.",
+      "instructions": [
+        "1. Check the weather and pick a clear, moonless night if possible",
+        "2. Bring blankets, warm drinks and lie down away from lights",
+        "3. Spot a planet (the brightest \"star\" that doesn't twinkle)",
+        "4. Look for satellites moving steadily across the sky",
+        "5. Talk about big questions while you watch"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "outdoor",
+      "materials": [
+        "blankets",
+        "warm drinks",
+        "binoculars (optional)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "travel",
+        "family"
+      ],
+      "skills": [
+        "science",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Choose a safe spot and stay together.",
+      "parentTips": "The dark and the stars often make teens talk more than face-to-face conversations. Just listen.",
+      "variations": [
+        "Plan it on a meteor shower night (Perseids in August, Geminids in December)",
+        "Use binoculars to look at the Moon's craters"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13010",
+      "title": "Teen-Made Family Quiz",
+      "description": "Your teen writes a quiz about the family, music, films or their own interests, and hosts it like a TV show.",
+      "instructions": [
+        "1. Your teen writes 20 questions in 4 themes",
+        "2. Include at least one theme where they know far more than the adults",
+        "3. Form teams and play, with them as host and scorekeeper",
+        "4. The losing team does the dishes"
+      ],
+      "ageGroup": "13-16",
+      "duration": 40,
+      "location": "indoor",
+      "materials": [
+        "paper and pens"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "birthday-party",
+        "family",
+        "playdate",
+        "travel"
+      ],
+      "skills": [
+        "cognitive",
+        "social",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Their chosen themes tell you a lot about their world. Ask follow-up questions afterwards with real curiosity.",
+      "variations": [
+        "A picture round with drawings or family photos",
+        "Each family member writes one round"
+      ],
+      "source": "original",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13011",
+      "title": "Learn a New Alphabet Together",
+      "description": "Learn 5 characters a day of a new writing system (Japanese hiragana, Greek, Cyrillic) and quiz each other.",
+      "instructions": [
+        "1. Choose an alphabet together",
+        "2. Copy 5 characters on cards, with the sound on the back",
+        "3. Invent a silly picture to remember each one",
+        "4. Quiz each other at dinner; the winner chooses tomorrow's 5",
+        "5. After a week, write your names in the new alphabet"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "cards or paper",
+        "a pen"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "travel",
+        "car-ride",
+        "waiting-room"
+      ],
+      "skills": [
+        "academic",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Learning something new at the same pace puts you on equal footing. Teens often learn faster, so let them win.",
+      "variations": [
+        "Write secret notes to each other in the new alphabet",
+        "Learn to say hello and thank you in that language"
+      ],
+      "source": "original",
+      "tags": [
+        "academic",
+        "language"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13012",
+      "title": "Neighbourhood Clean-up Walk",
+      "description": "Take gloves and bags and clean up a street, a park or a beach together, then count what you found.",
+      "instructions": [
+        "1. Choose a nearby place that needs it",
+        "2. Put on gloves and bring two bags: rubbish and recycling",
+        "3. Set a 30-minute timer and collect",
+        "4. Sort, count and note the strangest find",
+        "5. Take a before-and-after photo if you like"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "outdoor",
+      "materials": [
+        "gardening or disposable gloves",
+        "2 bags",
+        "a litter picker (optional)"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "walking",
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Don't touch needles, broken glass or anything sharp: point it out to an adult. Wash hands afterwards.",
+      "parentTips": "Teens care about the planet. A concrete action together turns worry into something positive.",
+      "variations": [
+        "Join a local clean-up day",
+        "Make a chart of what you find each month"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13013",
+      "title": "Write a Song Together",
+      "description": "Pick a tune you both know and write new, funny lyrics about family life. Then perform it.",
+      "instructions": [
+        "1. Choose a well-known tune (a pop song or a classic)",
+        "2. Pick a topic: the dog, Monday mornings, lost socks",
+        "3. Write one verse each and a chorus together",
+        "4. Rehearse, then perform it for the family (or record it just for you)"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "paper and pen",
+        "a phone to play the original tune (optional)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "family",
+        "car-ride"
+      ],
+      "skills": [
+        "creative",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Laugh at yourself first. If your teen plays an instrument, let them lead the music.",
+      "variations": [
+        "Write a birthday song for a family member",
+        "Turn a school lesson into a song to remember it"
+      ],
+      "source": "original",
+      "tags": [
+        "music"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13014",
+      "title": "Teen Teaches the Parent",
+      "description": "Your teen picks something they are good at (a game, a dance, a drawing style, a skateboard trick) and teaches it to you.",
+      "instructions": [
+        "1. Ask: \"What could you teach me in 30 minutes?\"",
+        "2. They plan the steps and show you",
+        "3. You practise seriously, ask questions and make mistakes",
+        "4. At the end, show what you learned and thank your \"teacher\""
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "depends on the skill"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family",
+        "rainy-day"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Being the beginner is the gift here. It tells your teen their world matters to you.",
+      "variations": [
+        "Swap next week: you teach them a skill from your youth",
+        "Teach a grandparent together"
+      ],
+      "source": "original",
+      "tags": [
+        "social",
+        "bonding"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13015",
+      "title": "Blind Portrait Challenge",
+      "description": "Draw each other's face without looking at the paper. The results are always hilarious.",
+      "instructions": [
+        "1. Sit facing each other with paper and pen",
+        "2. Set a 1-minute timer",
+        "3. Draw the other person's face while looking only at them, never at the paper",
+        "4. Reveal the drawings together and give them a title"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "paper",
+        "pens"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Nobody can be good at this, which makes it a perfect, pressure-free laugh, even with a reluctant teen.",
+      "variations": [
+        "Draw with your non-writing hand",
+        "Keep all the portraits in a family \"gallery\""
+      ],
+      "source": "original",
+      "tags": [
+        "art"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13016",
+      "title": "Map and Compass Orienteering",
+      "description": "Find your way with a paper map and a compass only, in a park or forest.",
+      "instructions": [
+        "1. Print or draw a map of a park and mark 5 checkpoints",
+        "2. Learn to orient the map with the compass so north matches north",
+        "3. Your teen leads the way to each checkpoint",
+        "4. Note the time and try to beat it next time"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "outdoor",
+      "materials": [
+        "a paper map",
+        "a compass",
+        "water and snacks"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "park",
+        "walking",
+        "travel"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Choose a place you know, agree on a meeting point and keep a phone for emergencies.",
+      "parentTips": "Let them make wrong turns and correct themselves. Finding the way back is the real learning.",
+      "variations": [
+        "Join a local orienteering club course (many are free)",
+        "Hide small objects at the checkpoints for a younger sibling"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "movement"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13017",
+      "title": "Grocery Budget Challenge",
+      "description": "Give your teen a fixed budget to buy the food for one family dinner. Can they make it tasty and stay under?",
+      "instructions": [
+        "1. Agree on the budget and how many people to feed",
+        "2. They plan a menu and estimate prices",
+        "3. At the shop, they compare prices and keep a running total",
+        "4. Cook the meal together and check the receipt: how much is left?"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "any",
+      "materials": [
+        "a shopping bag",
+        "paper or a notes app for the total"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "grocery-store",
+        "normal",
+        "meal"
+      ],
+      "skills": [
+        "academic",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "medium",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Let them see real prices. It's one of the most useful life skills, and they often get surprisingly clever.",
+      "variations": [
+        "Same budget, but everything must be seasonal",
+        "Plan a week of breakfasts instead"
+      ],
+      "source": "original",
+      "tags": [
+        "academic"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13018",
+      "title": "Learn to Juggle",
+      "description": "Learn to juggle three balls, step by step, and see who reaches 10 catches first.",
+      "instructions": [
+        "1. Make 3 juggling balls: rice in a balloon or a sock knotted shut",
+        "2. Start with one ball, throwing from hand to hand at eye height",
+        "3. Then two balls: throw the second when the first reaches the top",
+        "4. Then three balls, standing in front of a bed so drops don't roll away",
+        "5. Count catches each day and note your record"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "3 small balls or homemade bean bags"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Learning at the same time is the point. You will both be bad at first, and that's fun.",
+      "variations": [
+        "Juggle in pairs, passing balls to each other",
+        "Try with scarves for a slower start"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13019",
+      "title": "Interview a Grandparent",
+      "description": "Your teen prepares questions and interviews a grandparent or older relative about their life at the same age.",
+      "instructions": [
+        "1. Together, list 10 questions: first job, school, music, what things cost",
+        "2. Call or visit; your teen asks, takes notes or records (with permission)",
+        "3. Ask for one object or photo with a story behind it",
+        "4. Your teen writes a short portrait or makes a small booklet to give back"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "a notebook",
+        "a phone to record (optional, with permission)"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "family",
+        "travel",
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "This creates a precious family memory. Let them lead; you can just add \"tell them about the time when...\".",
+      "variations": [
+        "Compare the answers with your own at the same age",
+        "Make a family timeline on a long sheet of paper"
+      ],
+      "source": "original",
+      "tags": [
+        "storytelling",
+        "bonding"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13020",
+      "title": "No-Sew T-shirt Bag",
+      "description": "Turn an old T-shirt into a reusable shopping bag with just scissors. No sewing needed.",
+      "instructions": [
+        "1. Cut off the sleeves and widen the neck hole: these become the handles",
+        "2. Turn the T-shirt inside out",
+        "3. Cut strips 8 cm long and 2 cm wide along the bottom edge",
+        "4. Tie each front strip to the back strip opposite with a double knot",
+        "5. Turn it right side out and take it shopping"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "an old T-shirt",
+        "sharp scissors",
+        "a ruler"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "normal"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Ask them to choose a T-shirt with a memory attached. It turns into a little story every time you use the bag.",
+      "variations": [
+        "Decorate it with fabric pens",
+        "Make several and give them as presents"
+      ],
+      "source": "original",
+      "tags": [
+        "crafts"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    }
+  ]
+}

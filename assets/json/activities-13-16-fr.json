@@ -1,0 +1,1070 @@
+{
+  "activities": [
+    {
+      "id": "t13001",
+      "title": "Ado aux fourneaux",
+      "description": "Ton ado prévoit, fait les courses et cuisine un vrai repas pour la famille. Tu es son commis, pas le chef.",
+      "instructions": [
+        "1. Choisissez ensemble une recette simple (gratin de pâtes, curry, omelette et salade)",
+        "2. Il écrit la liste de courses et vérifie ce qu'il y a déjà à la maison",
+        "3. Il cuisine, tu aides seulement s'il te le demande",
+        "4. Tout le monde mange ensemble et lui fait un compliment",
+        "5. Il choisit le menu de la semaine suivante"
+      ],
+      "ageGroup": "13-16",
+      "duration": 90,
+      "location": "à l'intérieur",
+      "materials": [
+        "les ingrédients de la recette",
+        "ustensiles de base"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "moyen",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "en famille",
+        "repas"
+      ],
+      "skills": [
+        "moteur",
+        "académique",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "moyen",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Revoyez d'abord les règles avec les couteaux et le four. Reste à la maison tant que le feu est allumé.",
+      "parentTips": "Retiens-toi de corriger chaque geste. À la fin, demande-lui « qu'est-ce que tu ferais autrement la prochaine fois ? ».",
+      "variations": [
+        "Une soirée « cuisine du monde » avec une recette d'un autre pays",
+        "Cuisiner avec ce qui reste dans le frigo"
+      ],
+      "source": "original",
+      "tags": [
+        "cuisine"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13002",
+      "title": "Soirée débat en famille",
+      "description": "Choisissez un sujet rigolo, tirez votre camp au sort (même si tu n'es pas d'accord) et débattez avec des règles simples.",
+      "instructions": [
+        "1. Choisissez un sujet léger : « Un hot-dog, c'est un sandwich ? », « Faut-il supprimer les devoirs ? »",
+        "2. Tirez les camps au sort, pas selon vos avis",
+        "3. Chaque camp a 2 minutes pour argumenter, puis 1 minute pour répondre",
+        "4. Personne ne coupe la parole ; celui qui écoute doit répéter le meilleur argument de l'autre",
+        "5. Votez, puis changez de camp et recommencez"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "à l'intérieur",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "en famille",
+        "repas",
+        "trajet en voiture"
+      ],
+      "skills": [
+        "social",
+        "cognitif",
+        "émotionnel"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Défendre un avis qui n'est pas le sien apprend à se mettre à la place de l'autre. Garde un ton joueur et laisse-le gagner parfois.",
+      "variations": [
+        "Laisser l'ado choisir les sujets",
+        "Un chrono et un « juge » qui donne des points"
+      ],
+      "source": "original",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13003",
+      "title": "Tournoi de cartes",
+      "description": "Apprenez ensemble un jeu de cartes « de grands » (Rami, Président, Speed) et organisez un mini-tournoi sur la semaine.",
+      "instructions": [
+        "1. Choisissez un jeu que personne ne connaît encore bien",
+        "2. Lisez les règles ensemble et faites une partie d'essai cartes visibles",
+        "3. Jouez 3 manches par soir et notez les scores sur le frigo",
+        "4. Le gagnant de la semaine choisit le prochain jeu"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "à l'intérieur",
+      "materials": [
+        "un jeu de cartes",
+        "du papier pour les scores"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "2-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "voyage",
+        "en famille",
+        "normal"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Les ados adorent battre leurs parents à la loyale. Laisse-le expliquer les règles aux plus jeunes.",
+      "variations": [
+        "Apprendre un jeu d'un grand-parent",
+        "Jouer au Speed pour se défouler"
+      ],
+      "source": "original",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13004",
+      "title": "L'ado organise la sortie",
+      "description": "Donne à ton ado un budget et une date : il organise toute la sortie familiale, du trajet au pique-nique.",
+      "instructions": [
+        "1. Fixez les règles : budget, date, temps de trajet maximum",
+        "2. Il cherche des lieux et vérifie horaires et prix",
+        "3. Il présente un programme avec horaires, transport et repas",
+        "4. Le jour J, c'est lui le guide et le gardien du planning"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "à l'intérieur",
+      "materials": [
+        "papier ou une appli de notes",
+        "un plan ou des horaires"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "en famille",
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitif",
+        "académique",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Accepte son programme même si ce n'est pas ton choix. Se sentir en confiance compte plus qu'une sortie parfaite.",
+      "variations": [
+        "Une sortie « zéro euro »",
+        "Chacun organise une journée des vacances"
+      ],
+      "source": "original",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13005",
+      "title": "Escape game à la maison",
+      "description": "Ton ado crée un escape game à la maison avec énigmes et boîtes fermées. La famille a 30 minutes pour s'en sortir.",
+      "instructions": [
+        "1. Il choisit une histoire (trésor perdu, mission d'agent secret)",
+        "2. Il crée 4 ou 5 énigmes : un code, une devinette, un objet caché, un message chiffré",
+        "3. Chaque énigme donne l'indice de la suivante ; la dernière ouvre la « sortie »",
+        "4. Lance un chrono de 30 minutes : la famille joue et lui fait le maître du jeu"
+      ],
+      "ageGroup": "13-16",
+      "duration": 90,
+      "location": "à l'intérieur",
+      "materials": [
+        "papier",
+        "enveloppes",
+        "une boîte ou un petit cadenas (facultatif)",
+        "un chrono"
+      ],
+      "prep": "longue",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "anniversaire",
+        "playdate",
+        "jour de pluie",
+        "en famille"
+      ],
+      "skills": [
+        "créatif",
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "une fois",
+      "seasonality": "toute",
+      "safetyNotes": "N'enferme personne dans une vraie pièce.",
+      "parentTips": "Ton rôle : jouer et galérer un peu. Voir ses parents bloqués sur son énigme est sa meilleure récompense.",
+      "variations": [
+        "En faire un pour un anniversaire entre copains",
+        "Jouer en deux équipes avec deux jeux d'énigmes"
+      ],
+      "source": "original",
+      "tags": [
+        "jeu d'imitation"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13006",
+      "title": "Balade croquis",
+      "description": "Partez vers un café, un parc ou un coin de rue et dessinez tous les deux la même vue en 15 minutes.",
+      "instructions": [
+        "1. Prenez chacun un petit carnet et un stylo",
+        "2. Marchez jusqu'à ce que quelque chose attire l'œil : un bâtiment, un arbre, des gens sur un banc",
+        "3. Lancez un chrono de 15 minutes et dessinez la même scène",
+        "4. Comparez sans juger, puis choisissez le prochain endroit"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "en extérieur",
+      "materials": [
+        "petits carnets",
+        "stylos ou crayons"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "en marchant",
+        "voyage",
+        "normal"
+      ],
+      "skills": [
+        "créatif",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes",
+        "adapté aux enfants autistes"
+      ],
+      "cost": "faible",
+      "repeatability": "nombreuses",
+      "seasonality": "printemps,été,automne",
+      "safetyNotes": "",
+      "parentTips": "Dessine aussi, même mal. Ça montre que le but est de bien regarder, pas d'avoir du talent.",
+      "variations": [
+        "5 minutes par croquis, 4 croquis d'affilée",
+        "Ajouter une petite légende sur ce que vous avez entendu"
+      ],
+      "source": "original",
+      "tags": [
+        "art"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13007",
+      "title": "Révision du vélo",
+      "description": "Apprenez ensemble à vérifier un vélo, gonfler les pneus, régler les freins et réparer une crevaison.",
+      "instructions": [
+        "1. Retourne le vélo sur un tapis ou dans l'herbe",
+        "2. Vérifie pneus, freins, chaîne et éclairage un par un",
+        "3. Gonfle les pneus à la pression écrite sur le flanc",
+        "4. Entraîne-toi à démonter une roue et à réparer une vieille chambre à air",
+        "5. Terminez par un petit tour d'essai ensemble"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "en extérieur",
+      "materials": [
+        "un vélo",
+        "une pompe",
+        "un kit de réparation",
+        "des démonte-pneus",
+        "un chiffon"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "moyen",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "ensoleillé"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "printemps,été,automne",
+      "safetyNotes": "Casque pour le tour d'essai. Vérifie les freins avant de rouler.",
+      "parentTips": "Si aucun de vous ne sait faire, regardez d'abord une courte vidéo ensemble. Apprendre côte à côte fait partie du plaisir.",
+      "variations": [
+        "Nettoyer et huiler la chaîne",
+        "Prévoir une balade à vélo en famille"
+      ],
+      "source": "original",
+      "tags": [
+        "construction"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13008",
+      "title": "Faire son pain",
+      "description": "Fais un vrai pain avec juste de la farine, de l'eau, du sel et de la levure. Le plus long, c'est d'attendre.",
+      "instructions": [
+        "1. Mélange 500 g de farine, 1 c. à café de sel, 1 sachet de levure sèche et 32 cl d'eau tiède",
+        "2. Pétris 10 minutes (à tour de rôle, ça muscle)",
+        "3. Couvre et laisse lever 1 heure, jusqu'à ce que la pâte double",
+        "4. Façonne le pain, laisse lever 30 minutes et fais une entaille dessus",
+        "5. Cuis 30 à 35 minutes à 220 °C, puis laisse refroidir avant de couper"
+      ],
+      "ageGroup": "13-16",
+      "duration": 180,
+      "location": "à l'intérieur",
+      "materials": [
+        "farine",
+        "sel",
+        "levure sèche",
+        "eau",
+        "un four"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "moyen",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "normal",
+        "en famille"
+      ],
+      "skills": [
+        "moteur",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "faible",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Un adulte aide pour le four chaud et les plaques.",
+      "parentTips": "Discutez en pétrissant. Le temps de levée est parfait pour une partie de cartes ou une conversation.",
+      "variations": [
+        "Ajouter des graines, des olives ou du fromage",
+        "Faire des petits pains pour le déjeuner du lendemain"
+      ],
+      "source": "original",
+      "tags": [
+        "cuisine"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13009",
+      "title": "Nuit à regarder les étoiles",
+      "description": "Veillez un peu plus tard que d'habitude et allongez-vous dehors pour observer le ciel : planètes, satellites, étoiles filantes.",
+      "instructions": [
+        "1. Regarde la météo et choisis si possible une nuit claire, sans lune",
+        "2. Prenez des couvertures, une boisson chaude et allongez-vous loin des lumières",
+        "3. Repérez une planète (l'« étoile » la plus brillante qui ne scintille pas)",
+        "4. Cherchez les satellites qui traversent le ciel à vitesse régulière",
+        "5. Parlez des grandes questions en regardant le ciel"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "en extérieur",
+      "materials": [
+        "couvertures",
+        "boissons chaudes",
+        "jumelles (facultatif)"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "au coucher",
+        "voyage",
+        "en famille"
+      ],
+      "skills": [
+        "science",
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Choisissez un endroit sûr et restez ensemble.",
+      "parentTips": "Le noir et les étoiles font souvent parler les ados plus qu'une discussion en face à face. Écoute, simplement.",
+      "variations": [
+        "Le prévoir un soir d'étoiles filantes (Perséides en août, Géminides en décembre)",
+        "Regarder les cratères de la Lune aux jumelles"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13010",
+      "title": "Quiz maison préparé par l'ado",
+      "description": "Ton ado écrit un quiz sur la famille, la musique, les films ou ses passions, et l'anime comme une émission de télé.",
+      "instructions": [
+        "1. Il écrit 20 questions réparties en 4 thèmes",
+        "2. Au moins un thème où il en sait bien plus que les adultes",
+        "3. Formez des équipes et jouez, lui est animateur et compte les points",
+        "4. L'équipe perdante fait la vaisselle"
+      ],
+      "ageGroup": "13-16",
+      "duration": 40,
+      "location": "à l'intérieur",
+      "materials": [
+        "papier et stylos"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "2-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "anniversaire",
+        "en famille",
+        "playdate",
+        "voyage"
+      ],
+      "skills": [
+        "cognitif",
+        "social",
+        "créatif"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Les thèmes qu'il choisit en disent long sur son monde. Pose-lui des questions ensuite, avec une vraie curiosité.",
+      "variations": [
+        "Une manche en images avec des dessins ou des photos de famille",
+        "Chaque membre de la famille prépare une manche"
+      ],
+      "source": "original",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13011",
+      "title": "Apprendre un nouvel alphabet ensemble",
+      "description": "Apprenez 5 caractères par jour d'une nouvelle écriture (hiragana japonais, grec, cyrillique) et interrogez-vous.",
+      "instructions": [
+        "1. Choisissez un alphabet ensemble",
+        "2. Recopiez 5 caractères sur des cartes, avec le son au dos",
+        "3. Inventez une image rigolote pour retenir chacun",
+        "4. Interrogez-vous au dîner ; le gagnant choisit les 5 du lendemain",
+        "5. Au bout d'une semaine, écrivez vos prénoms dans le nouvel alphabet"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "à l'intérieur",
+      "materials": [
+        "cartes ou papier",
+        "un stylo"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "normal",
+        "voyage",
+        "trajet en voiture",
+        "salle d'attente"
+      ],
+      "skills": [
+        "académique",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Apprendre une chose nouvelle au même rythme vous met à égalité. Les ados vont souvent plus vite : laisse-le gagner.",
+      "variations": [
+        "S'écrire des mots secrets dans le nouvel alphabet",
+        "Apprendre à dire bonjour et merci dans cette langue"
+      ],
+      "source": "original",
+      "tags": [
+        "académique",
+        "langues"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13012",
+      "title": "Balade ramassage dans le quartier",
+      "description": "Prenez des gants et des sacs et nettoyez ensemble une rue, un parc ou une plage, puis comptez vos trouvailles.",
+      "instructions": [
+        "1. Choisissez un endroit proche qui en a besoin",
+        "2. Mettez des gants et prenez deux sacs : déchets et recyclage",
+        "3. Lancez un chrono de 30 minutes et ramassez",
+        "4. Triez, comptez et notez la trouvaille la plus bizarre",
+        "5. Prenez une photo avant/après si vous voulez"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "en extérieur",
+      "materials": [
+        "gants de jardin ou jetables",
+        "2 sacs",
+        "une pince à déchets (facultatif)"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "moyen",
+      "noiseLevel": "modéré",
+      "situations": [
+        "en marchant",
+        "normal",
+        "au parc"
+      ],
+      "skills": [
+        "social",
+        "émotionnel",
+        "moteur"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "printemps,été,automne",
+      "safetyNotes": "Ne touche pas aux seringues, au verre cassé ni aux objets coupants : signale-les à un adulte. Lavez-vous les mains après.",
+      "parentTips": "Les ados tiennent à la planète. Agir concrètement ensemble transforme l'inquiétude en quelque chose de positif.",
+      "variations": [
+        "Participer à une journée de nettoyage locale",
+        "Faire un tableau de vos trouvailles chaque mois"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13013",
+      "title": "Écrire une chanson ensemble",
+      "description": "Choisissez un air que vous connaissez tous les deux et écrivez de nouvelles paroles drôles sur la vie de famille. Puis chantez-la.",
+      "instructions": [
+        "1. Choisissez un air connu (un tube ou un classique)",
+        "2. Choisissez un sujet : le chien, les lundis matin, les chaussettes perdues",
+        "3. Écrivez un couplet chacun et le refrain ensemble",
+        "4. Répétez, puis chantez-la pour la famille (ou enregistrez-la juste pour vous)"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "à l'intérieur",
+      "materials": [
+        "papier et stylo",
+        "un téléphone pour l'air original (facultatif)"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "en famille",
+        "trajet en voiture"
+      ],
+      "skills": [
+        "créatif",
+        "émotionnel"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Commence par rire de toi-même. S'il joue d'un instrument, laisse-le mener la musique.",
+      "variations": [
+        "Une chanson d'anniversaire pour un proche",
+        "Mettre une leçon en chanson pour la retenir"
+      ],
+      "source": "original",
+      "tags": [
+        "musique"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13014",
+      "title": "L'ado devient le prof",
+      "description": "Ton ado choisit quelque chose qu'il sait bien faire (un jeu, une danse, un style de dessin, une figure en skate) et te l'apprend.",
+      "instructions": [
+        "1. Demande : « Qu'est-ce que tu pourrais m'apprendre en 30 minutes ? »",
+        "2. Il prépare les étapes et te montre",
+        "3. Tu t'entraînes sérieusement, tu poses des questions et tu te trompes",
+        "4. À la fin, montre ce que tu as appris et remercie ton « prof »"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "à l'intérieur",
+      "materials": [
+        "selon ce qu'il enseigne"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "en famille",
+        "jour de pluie"
+      ],
+      "skills": [
+        "social",
+        "émotionnel",
+        "cognitif"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Être le débutant, c'est ça le cadeau. Ça lui montre que son monde compte pour toi.",
+      "variations": [
+        "La semaine suivante, on inverse : tu lui apprends un truc de ta jeunesse",
+        "Apprendre ensemble quelque chose à un grand-parent"
+      ],
+      "source": "original",
+      "tags": [
+        "social",
+        "complicité"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13015",
+      "title": "Portraits à l'aveugle",
+      "description": "Dessinez le visage de l'autre sans regarder la feuille. Le résultat est toujours hilarant.",
+      "instructions": [
+        "1. Asseyez-vous face à face avec papier et stylo",
+        "2. Lancez un chrono d'1 minute",
+        "3. Dessine le visage de l'autre en le regardant lui, jamais la feuille",
+        "4. Découvrez les dessins ensemble et donnez-leur un titre"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "à l'intérieur",
+      "materials": [
+        "papier",
+        "stylos"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "2-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "salle d'attente",
+        "restaurant",
+        "en famille"
+      ],
+      "skills": [
+        "créatif",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Personne ne peut être doué pour ça : c'est un fou rire sans pression, même avec un ado réticent.",
+      "variations": [
+        "Dessiner avec l'autre main",
+        "Garder tous les portraits dans une « galerie » familiale"
+      ],
+      "source": "original",
+      "tags": [
+        "art"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13016",
+      "title": "Course d'orientation carte et boussole",
+      "description": "Trouvez votre chemin avec seulement une carte papier et une boussole, dans un parc ou en forêt.",
+      "instructions": [
+        "1. Imprime ou dessine le plan d'un parc et marque 5 balises",
+        "2. Apprends à orienter la carte avec la boussole pour que le nord corresponde au nord",
+        "3. Ton ado mène la marche jusqu'à chaque balise",
+        "4. Note le temps et essayez de le battre la prochaine fois"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "en extérieur",
+      "materials": [
+        "une carte papier",
+        "une boussole",
+        "de l'eau et un goûter"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "élevée",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "au parc",
+        "en marchant",
+        "voyage"
+      ],
+      "skills": [
+        "cognitif",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "printemps,été,automne",
+      "safetyNotes": "Choisissez un lieu connu, convenez d'un point de rendez-vous et gardez un téléphone pour les urgences.",
+      "parentTips": "Laisse-le se tromper de chemin et se corriger. Retrouver sa route, c'est là qu'on apprend vraiment.",
+      "variations": [
+        "Faire un parcours d'un club d'orientation local (souvent gratuit)",
+        "Cacher de petits objets aux balises pour un plus jeune"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "mouvement"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13017",
+      "title": "Défi budget courses",
+      "description": "Donne à ton ado un budget fixe pour acheter de quoi faire un dîner familial. Saura-t-il faire bon sans dépasser ?",
+      "instructions": [
+        "1. Mettez-vous d'accord sur le budget et le nombre de personnes",
+        "2. Il prévoit un menu et estime les prix",
+        "3. Au magasin, il compare les prix et tient le total à jour",
+        "4. Cuisinez ensemble et vérifiez le ticket : combien reste-t-il ?"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "partout",
+      "materials": [
+        "un sac de courses",
+        "papier ou appli de notes pour le total"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "courses",
+        "normal",
+        "repas"
+      ],
+      "skills": [
+        "académique",
+        "cognitif"
+      ],
+      "specialNeeds": [],
+      "cost": "moyen",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Laisse-le voir les vrais prix. C'est une des compétences les plus utiles dans la vie, et il se montre souvent étonnamment malin.",
+      "variations": [
+        "Même budget, mais tout doit être de saison",
+        "Prévoir les petits-déjeuners de la semaine"
+      ],
+      "source": "original",
+      "tags": [
+        "académique"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13018",
+      "title": "Apprendre à jongler",
+      "description": "Apprenez à jongler avec trois balles, étape par étape, et voyez qui atteint 10 rattrapages en premier.",
+      "instructions": [
+        "1. Fabrique 3 balles : du riz dans un ballon de baudruche ou une chaussette nouée",
+        "2. Commence avec une balle, d'une main à l'autre, à hauteur des yeux",
+        "3. Puis deux balles : lance la deuxième quand la première est en haut",
+        "4. Puis trois balles, debout devant un lit pour que les balles ne roulent pas loin",
+        "5. Compte tes rattrapages chaque jour et note ton record"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "partout",
+      "materials": [
+        "3 petites balles ou balles maison"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "élevée",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "au parc",
+        "jour de pluie"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Apprendre en même temps, c'est tout l'intérêt. Vous serez nuls tous les deux au début, et c'est drôle.",
+      "variations": [
+        "Jongler à deux en se passant les balles",
+        "Commencer avec des foulards, plus lents"
+      ],
+      "source": "original",
+      "tags": [
+        "mouvement"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13019",
+      "title": "Interviewer un grand-parent",
+      "description": "Ton ado prépare des questions et interviewe un grand-parent ou un proche âgé sur sa vie au même âge.",
+      "instructions": [
+        "1. Listez ensemble 10 questions : premier travail, l'école, la musique, le prix des choses",
+        "2. Appelez ou rendez visite ; il pose les questions, prend des notes ou enregistre (avec accord)",
+        "3. Demandez un objet ou une photo qui a une histoire",
+        "4. Il écrit un petit portrait ou fait un livret à offrir"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "à l'intérieur",
+      "materials": [
+        "un carnet",
+        "un téléphone pour enregistrer (facultatif, avec accord)"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "en famille",
+        "voyage",
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Cela crée un souvenir familial précieux. Laisse-le mener ; tu peux juste glisser « raconte-lui la fois où... ».",
+      "variations": [
+        "Comparer les réponses avec les tiennes au même âge",
+        "Faire une frise familiale sur une grande bande de papier"
+      ],
+      "source": "original",
+      "tags": [
+        "histoire",
+        "complicité"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13020",
+      "title": "Sac en T-shirt sans couture",
+      "description": "Transforme un vieux T-shirt en sac de courses réutilisable avec juste des ciseaux. Pas besoin de coudre.",
+      "instructions": [
+        "1. Coupe les manches et agrandis l'encolure : ce seront les anses",
+        "2. Retourne le T-shirt sur l'envers",
+        "3. Coupe des franges de 8 cm de long et 2 cm de large le long du bas",
+        "4. Noue chaque frange de devant avec celle de derrière par un double nœud",
+        "5. Remets-le à l'endroit et emporte-le pour les courses"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "à l'intérieur",
+      "materials": [
+        "un vieux T-shirt",
+        "des ciseaux bien coupants",
+        "une règle"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "faible",
+      "noiseLevel": "calme",
+      "situations": [
+        "jour de pluie",
+        "playdate",
+        "normal"
+      ],
+      "skills": [
+        "créatif",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Propose-lui de choisir un T-shirt qui a une histoire. Chaque fois que vous utiliserez le sac, il vous la rappellera.",
+      "variations": [
+        "Le décorer avec des feutres pour tissu",
+        "En faire plusieurs pour les offrir"
+      ],
+      "source": "original",
+      "tags": [
+        "art créatif"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    }
+  ]
+}

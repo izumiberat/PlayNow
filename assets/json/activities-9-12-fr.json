@@ -1258,19 +1258,19 @@
     {
       "id": "9024",
       "title": "Impro avec Dés à Histoire",
-      "description": "Lance des dés virtuels et crée des histoires instantanées ! Incorpore des combinaisons bizarres.",
+      "description": "Lance des dés à images (ou tire des cartes dessinées) et invente des histoires sur le moment ! Plus c'est bizarre, mieux c'est.",
       "instructions": [
-        "1. Lance les dés à histoire (physiques ou en appli)",
-        "2. Commence par 'Il était une fois...'",
-        "3. Incorpore toutes les images des dés dans l'ordre",
+        "1. Lance les dés à histoire (ou tire 5 cartes dessinées)",
+        "2. Commence par « Il était une fois… »",
+        "3. Utilise toutes les images dans l'ordre",
         "4. Fixe une limite de 2 minutes par conteur",
-        "5. Vote pour le récit le plus créatif"
+        "5. Votez pour l'histoire la plus créative"
       ],
       "ageGroup": "9-12",
       "duration": 30,
       "location": "any",
       "materials": [
-        "dés à histoire (physiques ou application)"
+        "dés à histoire, ou cartes en papier avec des dessins"
       ],
       "prep": "aucune",
       "parentEnergy": "faible",
@@ -2020,55 +2020,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos9009",
-      "title": "Jeu des Points sur Papier",
-      "description": "Jeu de connexion stratégique",
-      "instructions": [
-        "1. Dessine une grille de 10x10 points",
-        "2. Reliez les points à tour de rôle",
-        "3. Complète les carrés pour y inscrire tes initiales",
-        "4. Celui avec le plus de carrés gagne"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [
-        "papier",
-        "stylo"
-      ],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2",
-      "supervision": "indépendante",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "trajet en voiture",
-        "salle d'attente"
-      ],
-      "skills": [
-        "cognitif"
-      ],
-      "specialNeeds": [],
-      "cost": "gratuit",
-      "repeatability": "nombreuses",
-      "seasonality": "toute",
-      "safetyNotes": "",
-      "parentTips": "Commence avec des grilles plus petites pour les débutants",
-      "variations": [
-        "Grilles hexagonales",
-        "Version à trois joueurs"
-      ],
-      "source": "traditionnel",
-      "tags": [
-        "temps calme"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9010",
       "title": "Chasse au Trésor de la Gratitude",
       "description": "Activité de reconnaissance en pleine conscience",
@@ -2215,56 +2166,6 @@
         "temps calme"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
-      "id": "sos9013",
-      "title": "Olympiades d'Avions en Papier",
-      "description": "Défi de physique avec système de score",
-      "instructions": [
-        "1. Plie 2 modèles d'avion distincts",
-        "2. Crée des 'cibles' avec du scotch au sol",
-        "3. Marque des points pour la précision/la distance",
-        "4. Trois manches avec des défis différents"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [
-        "papier",
-        "scotch"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "modérée",
-      "kidCount": "1-4",
-      "supervision": "minimale",
-      "messLevel": "faible",
-      "noiseLevel": "modéré",
-      "situations": [
-        "jour de pluie",
-        "playdate"
-      ],
-      "skills": [
-        "cognitif",
-        "moteur"
-      ],
-      "specialNeeds": [],
-      "cost": "gratuit",
-      "repeatability": "nombreuses",
-      "seasonality": "toute",
-      "safetyNotes": "Dégage les objets fragiles",
-      "parentTips": "Utilise du papier recyclé",
-      "variations": [
-        "Parcours d'obstacles",
-        "Décorations thématiques"
-      ],
-      "source": "original",
-      "tags": [
-        "construction"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
@@ -2801,13 +2702,13 @@
     },
     {
       "id": "bday9009",
-      "title": "Murder Mystery Léger",
-      "description": "Un jeu d'enquête simplifié, dirigé par un parent, qui engage les enfants dans la résolution créative de problèmes et le jeu de rôle.",
+      "title": "Enquête mystère",
+      "description": "Un jeu d'enquête simple mené par un parent : qui a mangé le gâteau d'anniversaire ? Les enfants s'interrogent et résolvent l'affaire.",
       "instructions": [
-        "1. Le parent lit à haute voix la mise en situation : quelqu'un à cette fête a été 'assassiné' (ex : le livreur de pizza).",
-        "2. Donne à chaque enfant une carte personnage simple avec un secret/un alibi.",
-        "3. Les joueurs discutent et se posent des questions mutuelles basées sur leurs indices.",
-        "4. Après 10 minutes, tout le monde devine le coupable. Révèle la solution !"
+        "1. Le parent lit l'histoire à voix haute : le gâteau d'anniversaire a disparu !",
+        "2. Donne à chaque enfant une carte personnage avec un secret et un alibi",
+        "3. Les joueurs circulent et s'interrogent à partir de leurs indices",
+        "4. Après 10 minutes, chacun désigne le coupable. Révèle la solution !"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -2835,11 +2736,11 @@
       "cost": "gratuit",
       "repeatability": "une fois",
       "seasonality": "toute",
-      "safetyNotes": "Garde le thème léger et idiot, pas effrayant. Assure-toi que personne ne se sent accusé dans la vraie vie.",
+      "safetyNotes": "Garde un ton léger et rigolo. Personne ne doit se sentir accusé pour de vrai.",
       "parentTips": "Trouve un script gratuit et simple en ligne adapté aux enfants. Préparer les cartes est le principal travail, mais ensuite tu ne fais que faciliter.",
       "variations": [
-        "Theme-le autour d'un univers de livre ou de film préféré.",
-        "Incorpore des accessoires simples comme des chapeaux ou des lunettes rigolotes."
+        "Choisis un univers tiré d'un livre ou d'un film préféré",
+        "Ajoute des accessoires : chapeaux rigolos, loupe"
       ],
       "source": "traditionnel",
       "tags": [
@@ -3413,6 +3314,448 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "n9101",
+      "title": "Apprendre un tour de magie",
+      "description": "Apprends un tour de cartes tout simple, entraîne-toi, puis présente-le à la famille comme un vrai magicien.",
+      "instructions": [
+        "1. Mélange le jeu et regarde en secret la carte du dessous (c'est ta « carte repère »)",
+        "2. Demande à quelqu'un de choisir une carte, de la retenir et de la poser sur le dessus du paquet",
+        "3. Coupe le paquet une fois : ta carte repère se retrouve juste au-dessus de sa carte",
+        "4. Étale les cartes face visible et trouve la carte juste après ta carte repère",
+        "5. Entraîne-toi 5 fois seul, puis fais ton spectacle avec une petite histoire"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "à l'intérieur",
+      "materials": [
+        "un jeu de cartes"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "jour de pluie",
+        "voyage",
+        "salle d'attente"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Laisse-le garder le secret, même pour toi. Le plaisir est dans le spectacle : propose-lui un nom de magicien et une révérence à la fin.",
+      "variations": [
+        "Ajouter un nouveau tour chaque semaine",
+        "Faire le spectacle pour les grands-parents en appel vidéo"
+      ],
+      "source": "original",
+      "tags": [
+        "cognitif"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9102",
+      "title": "Défi du pont en papier",
+      "description": "Construis un pont uniquement en papier et vois combien de pièces il peut porter. Un vrai défi d'ingénieur.",
+      "instructions": [
+        "1. Pose deux piles de livres à 20 cm l'une de l'autre",
+        "2. Donne à chaque constructeur 5 feuilles et un peu de scotch",
+        "3. Plie, roule ou fais des accordéons pour franchir l'espace",
+        "4. Ajoute des pièces une par une au milieu jusqu'à ce que le pont cède",
+        "5. Compare les modèles et recommence avec ce que tu as appris"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "à l'intérieur",
+      "materials": [
+        "feuilles de papier",
+        "scotch",
+        "livres",
+        "pièces ou petits poids"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "playdate"
+      ],
+      "skills": [
+        "science",
+        "cognitif",
+        "créatif"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Garde les pièces hors de portée des enfants de moins de 3 ans.",
+      "parentTips": "Ne donne pas la solution : demande « à ton avis, pourquoi ça a plié ici ? ». Les formes en accordéon gagnent souvent.",
+      "variations": [
+        "Écarter les livres de 30 cm",
+        "Une seule feuille et pas de scotch"
+      ],
+      "source": "original",
+      "tags": [
+        "construction",
+        "science"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9103",
+      "title": "Messages secrets à l'encre de citron",
+      "description": "Écris des messages invisibles au jus de citron, puis fais-les apparaître avec un peu de chaleur.",
+      "instructions": [
+        "1. Presse un demi-citron dans un petit bol",
+        "2. Écris un message secret avec un coton-tige trempé dans le jus",
+        "3. Laisse bien sécher : le message disparaît",
+        "4. Un adulte approche la feuille d'une ampoule chaude ou la repasse à feu doux",
+        "5. Regarde les lettres brunes apparaître et échangez vos messages"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "à l'intérieur",
+      "materials": [
+        "un citron",
+        "des cotons-tiges",
+        "du papier blanc",
+        "une lampe ou un fer à repasser (pour l'adulte)"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "nécessaire",
+      "messLevel": "faible",
+      "noiseLevel": "calme",
+      "situations": [
+        "jour de pluie",
+        "playdate"
+      ],
+      "skills": [
+        "science",
+        "créatif"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "faible",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Seul l'adulte s'occupe de chauffer. Jamais de flamme.",
+      "parentTips": "Transforme ça en mission d'espion : cache les messages dans la maison, chacun menant au suivant.",
+      "variations": [
+        "Essayer avec du lait ou du jus de pomme et comparer",
+        "Écrire un message codé en décalant les lettres"
+      ],
+      "source": "original",
+      "tags": [
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9104",
+      "title": "Inventer son propre jeu de société",
+      "description": "Crée un jeu de société de A à Z : thème, plateau, règles et pions. Ensuite, toute la famille y joue.",
+      "instructions": [
+        "1. Choisis un thème (l'espace, la jungle, ta ville...)",
+        "2. Dessine un chemin de cases sur un grand carton",
+        "3. Ajoute des cases spéciales : recule de 3, échange ta place, pioche une carte défi",
+        "4. Écris les règles sur une petite carte et fabrique des pions avec des bouchons ou du papier",
+        "5. Fais une partie test et change les règles qui semblent injustes"
+      ],
+      "ageGroup": "9-12",
+      "duration": 60,
+      "location": "à l'intérieur",
+      "materials": [
+        "un grand carton ou une boîte de céréales",
+        "des feutres",
+        "un dé",
+        "des bouchons ou du papier pour les pions"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "faible",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "playdate",
+        "jour de maladie"
+      ],
+      "skills": [
+        "créatif",
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants autistes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "quelques",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Joue sérieusement et donne un avis honnête et gentil. Se demander « est-ce que cette règle est juste ? » fait beaucoup réfléchir.",
+      "variations": [
+        "Créer des cartes défi avec des questions sur la famille",
+        "En faire un jeu coopératif où tout le monde gagne ensemble"
+      ],
+      "source": "original",
+      "tags": [
+        "art créatif",
+        "art"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9105",
+      "title": "Chef crêpes",
+      "description": "L'enfant prépare des crêpes pour la famille, de la pesée jusqu'au retournement, avec un adulte comme assistant.",
+      "instructions": [
+        "1. Pèse 250 g de farine, 2 œufs, 50 cl de lait et une pincée de sel",
+        "2. Fouette jusqu'à ce que ce soit lisse et laisse reposer 10 minutes",
+        "3. Avec un adulte à côté, fais chauffer une poêle légèrement huilée à feu moyen",
+        "4. Verse une petite louche, attends les bulles, puis retourne avec une spatule",
+        "5. Sers la famille avec la garniture de son choix"
+      ],
+      "ageGroup": "9-12",
+      "duration": 40,
+      "location": "à l'intérieur",
+      "materials": [
+        "farine",
+        "œufs",
+        "lait",
+        "une poêle et une spatule",
+        "garnitures"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "nécessaire",
+      "messLevel": "moyen",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "repas"
+      ],
+      "skills": [
+        "moteur",
+        "académique"
+      ],
+      "specialNeeds": [],
+      "cost": "faible",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Reste à côté de la plaque. Tourne le manche de la poêle vers l'intérieur.",
+      "parentTips": "Laisse-le être le chef et sois son assistant. Quelques crêpes ratées font partie de l'apprentissage.",
+      "variations": [
+        "Écrire la fiche recette avec ses propres mots",
+        "Essayer une version salée jambon-fromage"
+      ],
+      "source": "original",
+      "tags": [
+        "cuisine"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9106",
+      "title": "L'école des nœuds",
+      "description": "Apprends quatre nœuds utiles avec une corde, puis chronomètre-toi pour les faire.",
+      "instructions": [
+        "1. Coupe 1 m de corde ou prends un vieux lacet",
+        "2. Apprends le nœud plat (droite sur gauche, gauche sur droite)",
+        "3. Puis le nœud de chaise, le nœud en huit et le nœud de cabestan, un par un",
+        "4. Refais chaque nœud 5 fois jusqu'à ce que ce soit facile",
+        "5. Course : qui fait les quatre le plus vite ?"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "à l'intérieur",
+      "materials": [
+        "une corde ou une ficelle épaisse de 1 m"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "jour de pluie",
+        "voyage",
+        "trajet en voiture"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH",
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Jamais de corde autour du cou.",
+      "parentTips": "Raconte-lui où sert chaque nœud : voile, camping, escalade. Les usages réels aident à retenir.",
+      "variations": [
+        "Les faire les yeux fermés",
+        "S'en servir pour accrocher un petit hamac pour une peluche"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9107",
+      "title": "Chasse aux constellations",
+      "description": "Par une nuit claire, cherchez ensemble la Grande Ourse, l'étoile Polaire et quelques constellations.",
+      "instructions": [
+        "1. Choisis une nuit dégagée et sors loin des lumières vives",
+        "2. Attends 10 minutes que tes yeux s'habituent au noir",
+        "3. Repère la Grande Ourse (une grande casserole)",
+        "4. Suis les deux étoiles du bout de la casserole jusqu'à l'étoile Polaire",
+        "5. Dessine ce que tu as vu et invente ta propre constellation"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "en extérieur",
+      "materials": [
+        "des vêtements chauds",
+        "papier et crayon",
+        "une lampe à lumière rouge (facultatif)"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "nécessaire",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "au coucher",
+        "voyage"
+      ],
+      "skills": [
+        "science",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Restez ensemble et choisissez un endroit sûr, loin des routes.",
+      "parentTips": "Une carte du ciel gratuite sur ton téléphone peut aider à vérifier : baisse la luminosité et range-le ensuite.",
+      "variations": [
+        "Observer la forme de la Lune chaque soir pendant une semaine",
+        "S'allonger sur une couverture pour compter les étoiles filantes en août"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9108",
+      "title": "Dessiner une vraie carte au trésor",
+      "description": "L'enfant cache un « trésor » et dessine une carte précise de la maison ou du jardin pour que les autres le trouvent.",
+      "instructions": [
+        "1. Cache un petit trésor (un goûter, un mot, un jouet)",
+        "2. Dessine la pièce ou le jardin vu du dessus, avec les gros meubles",
+        "3. Ajoute une rose des vents et une échelle (1 pas = 1 case)",
+        "4. Marque le trésor d'une croix et écris 3 indices en devinettes",
+        "5. Donne la carte à la famille et regarde-les chercher"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "partout",
+      "materials": [
+        "du papier",
+        "des crayons",
+        "un petit trésor"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "playdate",
+        "anniversaire",
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitif",
+        "créatif"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Pour comprendre la vue du dessus, regardez d'abord ensemble une vraie carte. Ensuite, laisse-le mener le jeu.",
+      "variations": [
+        "Vieillir la carte avec du thé et des bords froissés",
+        "Inverser les rôles : le parent cache, l'enfant cherche"
+      ],
+      "source": "original",
+      "tags": [
+        "jeu d'imitation",
+        "art"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
     }
   ]
 }

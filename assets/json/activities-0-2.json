@@ -531,7 +531,7 @@
       "parentEnergy": "low",
       "kidEnergy": "high",
       "kidCount": "1",
-      "supervision": "minimal",
+      "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "loud",
       "situations": [
@@ -1272,7 +1272,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Maintain safe distance from strangers",
+      "safetyNotes": "Use sun protection and keep the stroller harness fastened.",
       "parentTips": "Bring textured items for tactile input",
       "variations": [
         "Add 'I spy' elements",
@@ -1653,7 +1653,7 @@
       "noiseLevel": "loud",
       "situations": [
         "normal",
-        "diaper change"
+        "diaper-change"
       ],
       "skills": [
         "social",
@@ -1711,7 +1711,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
-      "safetyNotes": "Maintain social distancing",
+      "safetyNotes": "Keep baby close and watch out for dogs, bikes and scooters.",
       "parentTips": "Bring textured toys for tactile input",
       "variations": [
         "Focus on specific colors",
@@ -1746,7 +1746,7 @@
       "parentEnergy": "low",
       "kidEnergy": "medium",
       "kidCount": "1",
-      "supervision": "minimal",
+      "supervision": "active",
       "messLevel": "medium",
       "noiseLevel": "moderate",
       "situations": [
@@ -2504,17 +2504,31 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["bedtime", "sick-day", "restaurant"],
-      "skills": ["emotional", "social"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "bedtime",
+        "sick-day",
+        "restaurant"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure nails are trimmed",
       "parentTips": "Follow baby's cues for pressure preference",
-      "variations": ["Try forehead or palm strokes"],
+      "variations": [
+        "Try forehead or palm strokes"
+      ],
       "source": "original",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:00:00Z"
@@ -2540,17 +2554,30 @@
       "supervision": "constant",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["bedtime", "sick-day", "waiting-room"],
-      "skills": ["emotional"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "bedtime",
+        "sick-day",
+        "waiting-room"
+      ],
+      "skills": [
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure baby's nose is clear",
       "parentTips": "Works best when baby is already calm",
-      "variations": ["Add gentle rocking"],
+      "variations": [
+        "Add gentle rocking"
+      ],
       "source": "original",
-      "tags": ["bonding", "quiet-time"],
+      "tags": [
+        "bonding",
+        "quiet-time"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:05:00Z"
@@ -2576,17 +2603,30 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["car-ride", "waiting-room", "grocery-store"],
-      "skills": ["social", "cognitive"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "car-ride",
+        "waiting-room",
+        "grocery-store"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Stop if baby looks away",
       "parentTips": "Works best with babies 6+ months",
-      "variations": ["Add tongue clicks"],
+      "variations": [
+        "Add tongue clicks"
+      ],
       "source": "original",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:10:00Z"
@@ -2604,7 +2644,9 @@
       "ageGroup": "0-2",
       "duration": 5,
       "location": "indoor",
-      "materials": ["baby sock"],
+      "materials": [
+        "baby sock"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2612,17 +2654,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["diaper-change", "bedtime"],
-      "skills": ["cognitive", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "diaper-change",
+        "bedtime"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Avoid covering face",
       "parentTips": "Use textured socks for extra interest",
-      "variations": ["Use bib instead of sock"],
+      "variations": [
+        "Use bib instead of sock"
+      ],
       "source": "traditional",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:15:00Z"
@@ -2648,17 +2702,30 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["waiting-room", "car-ride", "bedtime"],
-      "skills": ["sensory", "motor"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "waiting-room",
+        "car-ride",
+        "bedtime"
+      ],
+      "skills": [
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Remove rings first",
       "parentTips": "Describe sensations ('soft', 'warm')",
-      "variations": ["Trace feet instead"],
+      "variations": [
+        "Trace feet instead"
+      ],
       "source": "original",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:20:00Z"
@@ -2676,7 +2743,11 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["plastic bottles", "rice", "tape"],
+      "materials": [
+        "plastic bottles",
+        "rice",
+        "tape"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2684,17 +2755,29 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "moderate",
-      "situations": ["rainy-day", "waiting-room"],
-      "skills": ["sensory", "motor"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "rainy-day",
+        "waiting-room"
+      ],
+      "skills": [
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Supervise mouthing",
       "parentTips": "Make multiple with different fillers",
-      "variations": ["Add food coloring to rice"],
+      "variations": [
+        "Add food coloring to rice"
+      ],
       "source": "reggio-emilia",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:25:00Z"
@@ -2720,17 +2803,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["diaper-change", "bedtime"],
-      "skills": ["cognitive", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "diaper-change",
+        "bedtime"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid tickling if baby resists",
       "parentTips": "Use whisper-voice for calm mood",
-      "variations": ["Invent personalized rhymes"],
+      "variations": [
+        "Invent personalized rhymes"
+      ],
       "source": "traditional",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:30:00Z"
@@ -2748,7 +2843,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["lightweight scarf/silk"],
+      "materials": [
+        "lightweight scarf/silk"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2756,17 +2853,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["tummy-time", "bedtime"],
-      "skills": ["visual", "motor"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "tummy-time",
+        "bedtime"
+      ],
+      "skills": [
+        "visual",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Never cover face completely",
       "parentTips": "Use high-contrast patterns for young babies",
-      "variations": ["Add gentle fan for movement"],
+      "variations": [
+        "Add gentle fan for movement"
+      ],
       "source": "waldorf",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:35:00Z"
@@ -2792,17 +2901,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["car-ride", "waiting-room"],
-      "skills": ["social", "language"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "car-ride",
+        "waiting-room"
+      ],
+      "skills": [
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Stop if baby turns away",
       "parentTips": "Begin with vowel sounds for young infants",
-      "variations": ["Add hand motions to sounds"],
+      "variations": [
+        "Add hand motions to sounds"
+      ],
       "source": "original",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:40:00Z"
@@ -2828,17 +2949,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["fussy-time", "playdate"],
-      "skills": ["motor", "social"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "fussy-time",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Support neck for young infants",
       "parentTips": "Use calming motions when winding down",
-      "variations": ["Side-to-side rocking instead"],
+      "variations": [
+        "Side-to-side rocking instead"
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:45:00Z"
@@ -2856,7 +2989,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["lamp"],
+      "materials": [
+        "lamp"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2864,17 +2999,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["bedtime", "rainy-day"],
-      "skills": ["cognitive", "visual"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "bedtime",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "visual"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure lamp is cool and secure",
       "parentTips": "Best for babies who can sit independently",
-      "variations": ["Use flashlight instead"],
+      "variations": [
+        "Use flashlight instead"
+      ],
       "source": "original",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:50:00Z"
@@ -2892,7 +3039,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["fabric scraps (towel, silk, carpet)"],
+      "materials": [
+        "fabric scraps (towel, silk, carpet)"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2900,17 +3049,29 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["tummy-time", "playdate"],
-      "skills": ["sensory", "motor"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "tummy-time",
+        "playdate"
+      ],
+      "skills": [
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure fabrics are clean",
       "parentTips": "Great for pre-walkers",
-      "variations": ["Use household items like bubble wrap"],
+      "variations": [
+        "Use household items like bubble wrap"
+      ],
       "source": "reggio-emilia",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:55:00Z"
@@ -2928,7 +3089,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["sock"],
+      "materials": [
+        "sock"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2936,17 +3099,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["diaper-change", "sick-day"],
-      "skills": ["social", "emotional"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "diaper-change",
+        "sick-day"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid sudden movements",
       "parentTips": "Use exaggerated facial expressions",
-      "variations": ["Add whispered narration"],
+      "variations": [
+        "Add whispered narration"
+      ],
       "source": "original",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T10:00:00Z"
@@ -2964,7 +3139,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["hats (beanie, sunhat, soft cap)"],
+      "materials": [
+        "hats (beanie, sunhat, soft cap)"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2972,17 +3149,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["fussy-time", "playdate"],
-      "skills": ["social", "cognitive"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "fussy-time",
+        "playdate"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid strings or loose parts",
       "parentTips": "Use hats with different textures",
-      "variations": ["Try mittens or scarves"],
+      "variations": [
+        "Try mittens or scarves"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T10:05:00Z"
@@ -3000,7 +3189,11 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["2 small bottles", "water", "thin cloths"],
+      "materials": [
+        "2 small bottles",
+        "water",
+        "thin cloths"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3008,17 +3201,29 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["sick-day", "bedtime"],
-      "skills": ["sensory", "cognitive"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "sick-day",
+        "bedtime"
+      ],
+      "skills": [
+        "sensory",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Test temperatures on inner wrist first",
       "parentTips": "Use mild temperature differences",
-      "variations": ["Try different textured wraps"],
+      "variations": [
+        "Try different textured wraps"
+      ],
       "source": "montessori",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T10:10:00Z"
@@ -3036,7 +3241,10 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "outdoor",
-      "materials": ["bubble machine", "bubble solution"],
+      "materials": [
+        "bubble machine",
+        "bubble solution"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3044,17 +3252,31 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "cognitive"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "low",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure bubble solution is non-toxic and supervise near slippery surfaces",
       "parentTips": "Place machine elevated to prevent toddlers from tipping it over",
-      "variations": ["DIY bubble wands", "Add food coloring to solution"],
+      "variations": [
+        "DIY bubble wands",
+        "Add food coloring to solution"
+      ],
       "source": "traditional",
-      "tags": ["sensory", "movement"],
+      "tags": [
+        "sensory",
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3072,7 +3294,11 @@
       "ageGroup": "0-2",
       "duration": 20,
       "location": "indoor",
-      "materials": ["inflatable pool", "plastic ball pit balls", "soft toys"],
+      "materials": [
+        "inflatable pool",
+        "plastic ball pit balls",
+        "soft toys"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3080,17 +3306,32 @@
       "supervision": "active",
       "messLevel": "medium",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "sensory"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "medium",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure constant supervision to prevent balls from covering faces",
       "parentTips": "Use larger balls for younger babies to reduce choking risk",
-      "variations": ["Add textured balls", "Hide toys for discovery"],
+      "variations": [
+        "Add textured balls",
+        "Hide toys for discovery"
+      ],
       "source": "traditional",
-      "tags": ["sensory", "motor"],
+      "tags": [
+        "sensory",
+        "motor"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3108,7 +3349,11 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["large sheet", "soft toys", "puppets"],
+      "materials": [
+        "large sheet",
+        "soft toys",
+        "puppets"
+      ],
       "prep": "quick",
       "parentEnergy": "medium",
       "kidEnergy": "low",
@@ -3116,17 +3361,32 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["social", "emotional"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure clear space without tripping hazards",
       "parentTips": "Use high-contrast toys for younger babies' visual development",
-      "variations": ["Different hiding spots", "Incorporating favorite characters"],
+      "variations": [
+        "Different hiding spots",
+        "Incorporating favorite characters"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play", "social"],
+      "tags": [
+        "pretend-play",
+        "social"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3144,25 +3404,43 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "indoor",
-      "materials": ["colored baskets", "colored blocks/balls"],
+      "materials": [
+        "colored baskets",
+        "colored blocks/balls"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
       "kidCount": "2-4",
-      "supervision": "minimal",
+      "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["cognitive", "motor"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "low",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure all items are too large to choke on",
       "parentTips": "Start with just 2-3 colors for younger toddlers",
-      "variations": ["Sorting by texture", "Adding sound elements"],
+      "variations": [
+        "Sorting by texture",
+        "Adding sound elements"
+      ],
       "source": "montessori",
-      "tags": ["cognitive", "motor"],
+      "tags": [
+        "cognitive",
+        "motor"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3180,25 +3458,44 @@
       "ageGroup": "0-2",
       "duration": 20,
       "location": "indoor",
-      "materials": ["themed backdrop", "baby-safe props", "phone/tablet"],
+      "materials": [
+        "themed backdrop",
+        "baby-safe props",
+        "phone/tablet"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
       "kidCount": "2-4",
-      "supervision": "minimal",
+      "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["social", "creative"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "social",
+        "creative"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "low",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Avoid props with small parts or sharp edges",
       "parentTips": "Include texture props for sensory exploration",
-      "variations": ["Themed backgrounds", "Digital filters"],
+      "variations": [
+        "Themed backgrounds",
+        "Digital filters"
+      ],
       "source": "original",
-      "tags": ["creative", "social"],
+      "tags": [
+        "creative",
+        "social"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3216,7 +3513,10 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["board books", "cushions"],
+      "materials": [
+        "board books",
+        "cushions"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3224,17 +3524,32 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["cognitive", "social"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure books are sturdy without detachable parts",
       "parentTips": "Choose books with textures or sound buttons for engagement",
-      "variations": ["Themed stories", "Multilingual reading"],
+      "variations": [
+        "Themed stories",
+        "Multilingual reading"
+      ],
       "source": "traditional",
-      "tags": ["storytelling", "quiet-time"],
+      "tags": [
+        "storytelling",
+        "quiet-time"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3252,7 +3567,12 @@
       "ageGroup": "0-2",
       "duration": 20,
       "location": "outdoor",
-      "materials": ["water table", "cups", "strainers", "bath toys"],
+      "materials": [
+        "water table",
+        "cups",
+        "strainers",
+        "bath toys"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3260,17 +3580,31 @@
       "supervision": "constant",
       "messLevel": "high",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["sensory", "motor"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "low",
       "repeatability": "many",
       "seasonality": "summer",
       "safetyNotes": "Never leave children unattended with water",
       "parentTips": "Have towels ready and use warm water if possible",
-      "variations": ["Add food coloring", "Ice cube addition"],
+      "variations": [
+        "Add food coloring",
+        "Ice cube addition"
+      ],
       "source": "reggio-emilia",
-      "tags": ["water-play", "sensory"],
+      "tags": [
+        "water-play",
+        "sensory"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3288,7 +3622,10 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["music player", "children's music"],
+      "materials": [
+        "music player",
+        "children's music"
+      ],
       "prep": "none",
       "parentEnergy": "medium",
       "kidEnergy": "high",
@@ -3296,17 +3633,31 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "social"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Clear space of tripping hazards",
       "parentTips": "Use visual cues like scarves for younger toddlers",
-      "variations": ["Varying music speeds", "Animal movement themes"],
+      "variations": [
+        "Varying music speeds",
+        "Animal movement themes"
+      ],
       "source": "traditional",
-      "tags": ["music", "movement"],
+      "tags": [
+        "music",
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3324,7 +3675,10 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "indoor",
-      "materials": ["toddler-safe Play-Doh", "simple tools"],
+      "materials": [
+        "toddler-safe Play-Doh",
+        "simple tools"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3332,35 +3686,51 @@
       "supervision": "active",
       "messLevel": "medium",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["sensory", "creative"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "sensory",
+        "creative"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "low",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Use only toddler-safe, non-toxic materials",
       "parentTips": "Place on washable surface and have wipes ready",
-      "variations": ["Add natural elements", "Scented dough"],
+      "variations": [
+        "Add natural elements",
+        "Scented dough"
+      ],
       "source": "traditional",
-      "tags": ["sensory", "crafts"],
+      "tags": [
+        "sensory",
+        "crafts"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
       "id": "bday10",
-      "title": "Balloon Keep-Up",
-      "description": "Gentle balloon batting game",
+      "title": "Beach Ball Keep-Up",
+      "description": "Gentle batting game with a big, light beach ball",
       "instructions": [
-        "1. Inflate several balloons",
-        "2. Show how to gently bat balloons",
-        "3. Encourage keeping balloons airborne",
-        "4. Celebrate efforts enthusiastically"
+        "1. Inflate a large beach ball (adult only)",
+        "2. Show how to gently bat the ball",
+        "3. Encourage keeping it in the air",
+        "4. Celebrate every effort"
       ],
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["balloons"],
+      "materials": [
+        "large beach ball"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3368,17 +3738,31 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "low",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Supervise closely with balloons to prevent choking hazard",
-      "parentTips": "Use larger balloons to reduce popping risk",
-      "variations": ["Different balloon sizes", "Color matching game"],
+      "safetyNotes": "No balloons before 3: they are a choking hazard. A big beach ball is safer and moves slowly.",
+      "parentTips": "Let a little air out so the ball is softer and easier to catch",
+      "variations": [
+        "Use a light scarf that floats down slowly",
+        "Colour game: name the colours on the ball"
+      ],
       "source": "traditional",
-      "tags": ["movement", "motor"],
+      "tags": [
+        "movement",
+        "motor"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3396,7 +3780,11 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "indoor",
-      "materials": ["cushions", "pillows", "pop-up tunnel"],
+      "materials": [
+        "cushions",
+        "pillows",
+        "pop-up tunnel"
+      ],
       "prep": "quick",
       "parentEnergy": "medium",
       "kidEnergy": "high",
@@ -3404,17 +3792,31 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "cognitive"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure soft landing surfaces and supervise climbing",
       "parentTips": "Keep obstacles low to the ground for safety",
-      "variations": ["Add sensory elements", "Time challenges for older toddlers"],
+      "variations": [
+        "Add sensory elements",
+        "Time challenges for older toddlers"
+      ],
       "source": "traditional",
-      "tags": ["movement", "motor"],
+      "tags": [
+        "movement",
+        "motor"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3432,7 +3834,11 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "indoor",
-      "materials": ["paper", "child-safe ink pads", "memory box"],
+      "materials": [
+        "paper",
+        "child-safe ink pads",
+        "memory box"
+      ],
       "prep": "quick",
       "parentEnergy": "medium",
       "kidEnergy": "low",
@@ -3440,35 +3846,50 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party"],
-      "skills": ["creative", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "birthday-party"
+      ],
+      "skills": [
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "low",
       "repeatability": "once",
       "seasonality": "any",
       "safetyNotes": "Use only non-toxic, washable inks",
       "parentTips": "Have wipes ready for quick cleanup",
-      "variations": ["Add photos", "Parent messages"],
+      "variations": [
+        "Add photos",
+        "Parent messages"
+      ],
       "source": "original",
-      "tags": ["crafts", "social"],
+      "tags": [
+        "crafts",
+        "social"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
       "id": "bday13",
-      "title": "Gentle Balloon Volleyball",
-      "description": "Soft balloon tapping between partners",
+      "title": "Gentle Beach Ball Volleyball",
+      "description": "Soft beach ball tapping between parent and child",
       "instructions": [
-        "1. Inflate a large balloon",
-        "2. Have parent-child pairs sit facing",
-        "3. Demonstrate gentle tapping back and forth",
-        "4. Encourage cooperative play"
+        "1. Inflate a large beach ball (adult only)",
+        "2. Sit facing each other, close together",
+        "3. Show how to tap it gently back and forth",
+        "4. Count the passes together"
       ],
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["large balloon"],
+      "materials": [
+        "large beach ball"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3476,17 +3897,31 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "low",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Use larger balloons to reduce choking risk",
+      "safetyNotes": "No balloons before 3: they are a choking hazard. Use a big beach ball instead.",
       "parentTips": "Keep distances short for success",
-      "variations": ["Use scarves for slower movement", "Add counting elements"],
+      "variations": [
+        "Use scarves for slower movement",
+        "Roll the ball instead of tapping it"
+      ],
       "source": "traditional",
-      "tags": ["movement", "social"],
+      "tags": [
+        "movement",
+        "social"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3504,25 +3939,43 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["empty tissue box", "colorful fabric scraps"],
+      "materials": [
+        "empty tissue box",
+        "colorful fabric scraps"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
       "kidCount": "2-4",
-      "supervision": "minimal",
+      "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "sensory"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure fabrics are too large to swallow",
       "parentTips": "Use different textures for sensory exploration",
-      "variations": ["Add jingle bells", "Vary extraction difficulty"],
+      "variations": [
+        "Add jingle bells",
+        "Vary extraction difficulty"
+      ],
       "source": "montessori",
-      "tags": ["sensory", "motor"],
+      "tags": [
+        "sensory",
+        "motor"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3540,7 +3993,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "indoor",
-      "materials": ["unbreakable mirror"],
+      "materials": [
+        "unbreakable mirror"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3548,17 +4003,32 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["emotional", "social"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "low",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure mirror is securely positioned and unbreakable",
       "parentTips": "Use high-contrast props near mirror for visual interest",
-      "variations": ["Adding masks", "Incorporating sound effects"],
+      "variations": [
+        "Adding masks",
+        "Incorporating sound effects"
+      ],
       "source": "montessori",
-      "tags": ["social", "emotional"],
+      "tags": [
+        "social",
+        "emotional"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"

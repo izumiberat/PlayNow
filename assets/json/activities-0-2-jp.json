@@ -1,3567 +1,4037 @@
 {
   "activities": [
     {
-        "id": "1",
-        "title": "毛布でいないいないばあ",
-        "description": "赤ちゃんが大喜びする、隠れたり現れたりする定番の遊び",
-        "instructions": [
-            "1. 毛布をママと赤ちゃんの間にかざします",
-            "2. 2～3秒そのまま待ちます",
-            "3. 素早く顔を出して「いないいないばあ！」と言います",
-            "4. 間を変えながら何度も繰り返します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [
-            "毛布"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "雨の日",
-            "待合室"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "感覚に優しい",
-            "自症スペクトラムに配慮"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "遊んだ後は、必ずすぐに毛布を赤ちゃんから離しましょう",
-        "parentTips": "視覚的に興味を引くため、コントラストの強い布を使うのもおすすめです",
-        "variations": [
-            "毛布の代わりに手で顔を隠す",
-            "赤ちゃん自身に毛布を引っ張らせてみる"
-        ],
-        "source": "traditional",
-        "tags": [
-            "ごっこ遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "2",
-        "title": "カップ積み",
-        "description": "カラフルなカップで塔を作ったり、崩したりして遊びます",
-        "instructions": [
-            "1. カップの積み方をやって見せます",
-            "2. 赤ちゃんにカップを手渡します",
-            "3. 積めたら一緒に喜びます",
-            "4. 崩した時も「わー！」と楽しみます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": [
-            "積み重ねカップ"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "雨の日",
-            "病児の日"
-        ],
-        "skills": [
-            "運動",
-            "認知"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "誤飲しないよう、十分に大きいサイズのカップを使用してください",
-        "parentTips": "最初は3～4個のカップから始めると良いでしょう",
-        "variations": [
-            "大きめのおもちゃをカップで隠す",
-            "色別に分けて遊ぶ"
-        ],
-        "source": "traditional",
-        "tags": [
-            "組み立て遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "3",
-        "title": "毛布そり",
-        "description": "毛布の上に乗せてゆっくり引っ張り、動く楽しさを感じさせます",
-        "instructions": [
-            "1. 赤ちゃんを毛布の上に座らせます",
-            "2. 毛布の端をしっかり持ります",
-            "3. 滑らかな床の上をゆっくり引っ張ります",
-            "4. 「ブーン」などと言いながら動かします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [
-            "毛布"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "雨の日"
-        ],
-        "skills": [
-            "運動"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "few",
-        "seasonality": "any",
-        "safetyNotes": "障害物のない滑らかな床でだけ行いましょう",
-        "parentTips": "赤ちゃんの高さに合わせて、ひざまずいて行うと安心です",
-        "variations": [
-            "ぬいぐるみを同乗させて遊ぶ",
-            "引っ張るスピードを変えてみる"
-        ],
-        "source": "traditional",
-        "tags": [
-            "運動遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "4",
-        "title": "シャボン玉追いかけ",
-        "description": "浮かぶシャボン玉を追いかけ、つぶして遊びます。視覚的な追従の練習に",
-        "instructions": [
-            "1. ワンドを液につけます",
-            "2. 穏やかに息を吹きかけ、シャボン玉を飛ばします",
-            "3. シャボン玉を指さして見せます",
-            "4. 赤ちゃんが触ったりつぶしたりするよう促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "屋外",
-        "materials": [
-            "シャボン玉液",
-            "シャボン玉ワンド"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "高い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "beach"
-        ],
-        "skills": [
-            "運動",
-            "認知"
-        ],
-        "specialNeeds": [],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "必ずノントキシック（無毒）のシャボン玉液を使用してください",
-        "parentTips": "シャボン玉が赤ちゃんの手の届く高さに留まるよう、下向きに吹くと良いでしょう",
-        "variations": [
-            "自動のシャボン玉マシンを使う",
-            "大きなシャボン玉に挑戦する"
-        ],
-        "source": "traditional",
-        "tags": [
-            "感覚遊び",
-            "運動遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "5",
-        "title": "ボール転がし",
-        "description": "ボールを転がし合うシンプルなやり取り遊び",
-        "instructions": [
-            "1. 赤ちゃんと向かい合い、1mほど離れて座ります",
-            "2. ボールをゆっくり赤ちゃんに向かって転がします",
-            "3. 赤ちゃんが押し返すよう促します",
-            "4. 返ってきたら拍手して喜びます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "屋外",
-        "materials": [
-            "柔らかいボール"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "park"
-        ],
-        "skills": [
-            "運動",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "誤飲防止のため、直径4.5cm（1.75インチ）以上のボールを使用してください",
-        "parentTips": "最初はごく短い距離から始めましょう",
-        "variations": [
-            "転がす的を作って遊ぶ",
-            "触感が異なるボールを使う"
-        ],
-        "source": "traditional",
-        "tags": [
-            "運動遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "6",
-        "title": "お散歩で自然観察",
-        "description": "外の環境を五感で感じる探索遊び",
-        "instructions": [
-            "1. 抱っこやベビーカーで散歩します",
-            "2. 興味深い自然のものを見つけて指さします",
-            "3. 触感や色、音を言葉で説明します",
-            "4. 安全な植物にそっと触らせてあげます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 30,
-        "location": "屋外",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "park"
-        ],
-        "skills": [
-            "認知",
-            "情緒"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "春・夏・秋",
-        "safetyNotes": "有毒な植物やベリーには近づかないようにしましょう",
-        "parentTips": "集めたお宝（葉っぱや石など）を入れる袋を持っていくのがおすすめ",
-        "variations": [
-            "特定の感覚に焦点を当てる（音探しなど）"
-        ],
-        "source": "waldorf",
-        "tags": [
-            "自然",
-            "感覚遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "7",
-        "title": "ダンスパーティー",
-        "description": "音楽に合わせてママと一緒に体を動かす楽しさ",
-        "instructions": [
-            "1. 赤ちゃんの頭と体をしっかり支えて抱っこします",
-            "2. 明るいリズムの音楽を流します",
-            "3. ゆらゆら揺れたり、軽く跳ねたり、優しく回ります",
-            "4. 曲の変化に合わせて動きを変えてみます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "音楽プレイヤー"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "雨の日"
-        ],
-        "skills": [
-            "運動",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "ADHDに配慮"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんの首をしっかり支え、激しい回転は避けましょう",
-        "parentTips": "赤ちゃんの刺激されすぎのサイン（そらす、ぐずる）を見逃さないように",
-        "variations": [
-            "いろいろな音楽のジャンルで試す",
-            "スカーフなどを持たせて遊ぶ"
-        ],
-        "source": "traditional",
-        "tags": [
-            "音楽",
-            "運動遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "8",
-        "title": "鏡遊び",
-        "description": "鏡に映る自分を見つめる自己発見の遊び",
-        "instructions": [
-            "1. 赤ちゃんと一緒に鏡の前に座ります",
-            "2. 大きくわかりやすい表情を作って見せます",
-            "3. 映っている顔のパーツを指さして教えます",
-            "4. 鏡を使って「いないいないばあ」をします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "ベビー用安全ミラー"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "社会性",
-            "情緒"
-        ],
-        "specialNeeds": [
-            "自閉症スペクトラムに配慮"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "必ずアクリル製など割れない安全なミラーを使用してください",
-        "parentTips": "最初は2分程度の短い時間から始めましょう",
-        "variations": [
-            "帽子や小物を使って遊ぶ",
-            "いろいろな感情の顔を作ってみる"
-        ],
-        "source": "reggio-emilia",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "9",
-        "title": "ぬいぐるみパレード",
-        "description": "ぬいぐるみを使った簡単なごっこ遊び",
-        "instructions": [
-            "1. ぬいぐるみを3～4体並べます",
-            "2. それぞれのぬいぐるみに声色を変えて動きをつけます",
-            "3. テーブルなどの上を行進させます",
-            "4. 赤ちゃんがそれぞれのぬいぐるみと触れ合えるようにします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "ぬいぐるみ"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "病児の日"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "おとなしいお子さん向け"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "取り外し可能な部品のない、刺繍の目をしたおもちゃを使用しましょう",
-        "parentTips": "感情がわかりやすい、シンプルなストーリーにすると良いでしょう",
-        "variations": [
-            "簡単な物語を作る",
-            "段ボールで簡単な背景を作る"
-        ],
-        "source": "waldorf",
-        "tags": [
-            "ごっこ遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "10",
-        "title": "あたま、かた、ひざ、ポン",
-        "description": "体の部位を触れながら歌う触れ合い遊び",
-        "instructions": [
-            "1. 赤ちゃんと向かい合って座ります",
-            "2. 「あたま、かた、ひざ、ポン」の歌を歌います",
-            "3. 歌詞に合わせて、優しく該当する体の部位に触れます",
-            "4. 慣れてきたら、少しずつテンポを速めてみます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "デリケートな部位は避け、優しくタッチしましょう",
-        "parentTips": "ママが歌う途中で少し間を置き、赤ちゃんが自分の体を指さすのを待ってみましょう",
-        "variations": [
-            "オリジナルの体の歌を作る",
-            "耳たぶや肘など、あまり歌われない部位に焦点を当てる"
-        ],
-        "source": "traditional",
-        "tags": [
-            "音楽"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "11",
-        "title": "キッチン太鼓遊び",
-        "description": "家にあるもので音を楽しむ感覚遊び",
-        "instructions": [
-            "1. 床に鍋やフライパンを並べます",
-            "2. スプーンでトントンと叩く様子を見せます",
-            "3. 赤ちゃんが自由に音を探求できるようにします",
-            "4. 赤ちゃんが作るリズムを真似してみます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": [
-            "鍋",
-            "フライパン",
-            "木べら"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "高い",
-        "kidCount": "1",
-        "supervision": "最小限",
-        "messLevel": "少なめ",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "雨の日"
-        ],
-        "skills": [
-            "創造性",
-            "運動"
-        ],
-        "specialNeeds": [
-            "ADHDに配慮"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "縁が鋭い調理器具は使用しないでください",
-        "parentTips": "音を和らげるために、ラグやマットの上で行うと良いでしょう",
-        "variations": [
-            "水を張った容器で音の変化を楽しむ",
-            "素材（金属、木など）を変えてみる"
-        ],
-        "source": "reggio-emilia",
-        "tags": [
-            "音楽",
-            "感覚遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "12",
-        "title": "雲の観察",
-        "description": "外でゆったりと空を眺めながら想像力を膨らませる遊び",
-        "instructions": [
-            "1. 一緒に毛布の上に寝転がります",
-            "2. 雲の形を指さして「あれは何に見える？」と声をかけます",
-            "3. 見つけた形についてお話を作ります",
-            "4. 雲の動きについて話してみます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "屋外",
-        "materials": [
-            "毛布"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "beach"
-        ],
-        "skills": [
-            "認知",
-            "創造性"
-        ],
-        "specialNeeds": [
-            "おとなしいお子さん向け"
-        ],
-        "cost": "無料",
-        "repeatability": "few",
-        "seasonality": "春・夏",
-        "safetyNotes": "直射日光を避け、日よけ対策をしましょう",
-        "parentTips": "ママが指示するより、赤ちゃんの見ている方向に合わせて会話をしてみましょう",
-        "variations": [
-            "自然の中にある色々な形を探す",
-            "夜に月や星を観察する"
-        ],
-        "source": "waldorf",
-        "tags": [
-            "自然"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "13",
-        "title": "飛行機ごっこ",
-        "description": "優しく空中に浮かぶ感覚を楽しむ遊び",
-        "instructions": [
-            "1. ママは仰向けに寝て、膝を立てます",
-            "2. 赤ちゃんをうつ伏せにし、すねの上に乗せます",
-            "3. 赤ちゃんの体幹をしっかりと支えます",
-            "4. ゆっくりと優しく揺らしたり持ち上げたりします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal"
-        ],
-        "skills": [
-            "運動",
-            "情緒"
-        ],
-        "specialNeeds": [],
-        "cost": "無料",
-        "repeatability": "few",
-        "seasonality": "any",
-        "safetyNotes": "授乳直後は避け、首を必ずしっかり支えてください",
-        "parentTips": "飛行機のエンジン音などを真似して、より楽しめるようにしましょう",
-        "variations": [
-            "柔らかいマットや布団の上に「着陸」させて遊ぶ"
-        ],
-        "source": "traditional",
-        "tags": [
-            "運動遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "14",
-        "title": "くすぐり遊び",
-        "description": "優しいタッチと期待感で楽しむ触れ合い遊び",
-        "instructions": [
-            "1. 指でくるくると円を描くように動かします",
-            "2. くすぐる前に「おてて～」など部位の名前を言います",
-            "3. 優しく、短くタッチします",
-            "4. 少し間を置いて、期待感を楽しみます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "社会性",
-            "情緒"
-        ],
-        "specialNeeds": [],
-        "cost": "無料",
-        "repeatability": "few",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんが嫌がる素振りを見せたら、すぐにやめましょう",
-        "parentTips": "赤ちゃんの反応を見ながら、好きな部位で遊んであげましょう",
-        "variations": [
-            "羽根などを使って、より優しいタッチでくすぐる"
-        ],
-        "source": "traditional",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "15",
-        "title": "動物のまねっこ",
-        "description": "声や動きを真似っこするごっこ遊び",
-        "instructions": [
-            "1. よく知っている動物を3～4種類選びます",
-            "2. 大げさな動物の鳴き声をやって見せます",
-            "3. 鳴き声に合わせた動きも一緒に見せます",
-            "4. 赤ちゃんのまねっこを促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "car-ride"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "耳元で大きな声を出さないように注意しましょう",
-        "parentTips": "絵本でよく見る動物から始めるのがおすすめです",
-        "variations": [
-            "動物の指人形を使う",
-            "オリジナルの変な動物を考えてみる"
-        ],
-        "source": "traditional",
-        "tags": [
-            "ごっこ遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "16",
-        "title": "チュッチュ遊び",
-        "description": "優しい愛情を伝える触れ合いの儀式",
-        "instructions": [
-            "1. 「ほっぺにチュー」など部位の名前を言ってからキスします",
-            "2. 「ちゅっ」「むちゅ」など色々な音を楽しみます",
-            "3. 部位を変える時に少し間を置きます",
-            "4. 最後はぎゅっと抱きしめて終わります"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "情緒",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんの嫌がるそぶりがあったらすぐにやめましょう",
-        "parentTips": "赤ちゃんの反応を見ながら、喜ぶタッチをしてあげましょう",
-        "variations": [
-            "お腹に「ブーブー」と唇を当てる遊びを加える"
-        ],
-        "source": "traditional",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "17",
-        "title": "ひざの上でぴょんぴょん",
-        "description": "童謡に合わせてリズミカルに揺れる遊び",
-        "instructions": [
-            "1. 赤ちゃんをひざの上に前向きに座らせます",
-            "2. 歌に合わせてリズミカルに優しく揺らします",
-            "3. 時々少しだけ体を傾ける動きを加えます",
-            "4. 最後に「落ちた！」と言って少し驚かせます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "待合室"
-        ],
-        "skills": [
-            "運動",
-            "認知"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんの背中と首をしっかり支えましょう",
-        "parentTips": "赤ちゃんの機嫌に合わせて、揺れの強さを調節しましょう",
-        "variations": [
-            "「落ちた」のところでくすぐりを加える"
-        ],
-        "source": "traditional",
-        "tags": [
-            "音楽",
-            "運動遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "18",
-        "title": "お庭探検",
-        "description": "自然のものを五感で感じる探索遊び",
-        "instructions": [
-            "1. 赤ちゃんを抱っこしながらお庭を散歩します",
-            "2. 安全な植物にそっと触れるよう手を導きます",
-            "3. 感触や香りを言葉で説明します",
-            "4. 植物や虫の名前を簡単に教えてあげます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "屋外",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal"
-        ],
-        "skills": [
-            "感覚",
-            "認知"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "春・夏・秋",
-        "safetyNotes": "有毒な植物は避け、遊んだ後は手を洗いましょう",
-        "parentTips": "色のコントラストがはっきりした花に注目すると喜びます",
-        "variations": [
-            "触って楽しい植物を植えた感覚遊び用のお庭を作る",
-            "落ちている花びらを集める"
-        ],
-        "source": "waldorf",
-        "tags": [
-            "自然",
-            "感覚遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "19",
-        "title": "パタケーキ（手遊び歌）",
-        "description": "手を叩きながら楽しむやり取り遊び",
-        "instructions": [
-            "1. 赤ちゃんの手を優しく持ちます",
-            "2. リズムに合わせて手を叩きます",
-            "3. ひざを軽く上下に動かします",
-            "4. 最後はぎゅっと抱きしめます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal"
-        ],
-        "skills": [
-            "社会性",
-            "運動"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "手の動かし方は優しく行いましょう",
-        "parentTips": "初めての時はゆっくりとした動きから始めましょう",
-        "variations": [
-            "オリジナルの歌詞を作ってみる"
-        ],
-        "source": "traditional",
-        "tags": [
-            "音楽",
-            "社会性"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "20",
-        "title": "こぶたの親子（足の指遊び）",
-        "description": "足の指を動かしながら楽しむ期待感のある遊び",
-        "instructions": [
-            "1. 赤ちゃんの足を優しく持ちます",
-            "2. 歌に合わせて一つずつ指を動かします",
-            "3. 「こぶたが泣いた」のところで軽くくすぐります",
-            "4. 反対の足でも繰り返します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんが足を引っ込めたらやめましょう",
-        "parentTips": "間を置くことで期待感を盛り上げましょう",
-        "variations": [
-            "オリジナルの指遊びのお話を作る"
-        ],
-        "source": "traditional",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "21",
-        "title": "ベビーヨガ",
-        "description": "優しいストレッチで体の感覚を育みます",
-        "instructions": [
-            "1. 赤ちゃんを柔らかい場所に寝かせます",
-            "2. 優しく腕を円を描くように動かします",
-            "3. ゆっくりと膝をお腹の方に曲げます",
-            "4. 「のびのびするよ」など声をかけながら動かします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "運動",
-            "情緒"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "無理に動かすことは絶対にやめましょう",
-        "parentTips": "赤ちゃんの自然な可動域を尊重して行いましょう",
-        "variations": [
-            "優しいマッサージを加える",
-            "呼吸の音を真似てみる"
-        ],
-        "source": "original",
-        "tags": [
-            "運動遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "22",
-        "title": "ちゅっちゅっの飛びキッス",
-        "description": "社会的なジェスチャーを育む遊び",
-        "instructions": [
-            "1. ママが飛びキッスのやり方を見せます",
-            "2. 優しく赤ちゃんの手を導きます",
-            "3. できたことを一緒に喜びます",
-            "4. 赤ちゃんからのキッスに応えてあげます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "社会性",
-            "情緒"
-        ],
-        "specialNeeds": [
-            "自閉症スペクトラムに配慮"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "",
-        "parentTips": "大げさな表情でやって見せると伝わりやすいです",
-        "variations": [
-            "家族の写真に向かって飛びキッス",
-            "鏡の前で練習する"
-        ],
-        "source": "traditional",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "23",
-        "title": "わらべうたの時間",
-        "description": "歌と動きで楽しむお話し遊び",
-        "instructions": [
-            "1. 簡単なわらべうたを2～3曲選びます",
-            "2. 大げさな表情で歌います",
-            "3. 手の動きをつけます",
-            "4. ところどころで間を置き、赤ちゃんの反応を待ちます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "お昼寝前の刺激が強すぎないように気をつけましょう",
-        "parentTips": "お気に入りの歌は繰り返し歌うと喜びます",
-        "variations": [
-            "赤ちゃんの名前を入れたオリジナルの歌詞を作る",
-            "落ち着いた時間にはささやき声で歌う"
-        ],
-        "source": "traditional",
-        "tags": [
-            "音楽",
-            "お話"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "24",
-        "title": "高い高い遊び",
-        "description": "上下の動きを楽しむ遊び",
-        "instructions": [
-            "1. 赤ちゃんのわきの下をしっかり支えます",
-            "2. ゆっくりと頭上まで持ち上げます",
-            "3. 優しく下ろします",
-            "4. スピードや効果音を変えて楽しみます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal"
-        ],
-        "skills": [
-            "運動",
-            "情緒"
-        ],
-        "specialNeeds": [],
-        "cost": "無料",
-        "repeatability": "few",
-        "seasonality": "any",
-        "safetyNotes": "天井にぶつからないように注意しましょう",
-        "parentTips": "持ち上げる時に目を合わせるとより楽しめます",
-        "variations": [
-            "回転を加える",
-            "ひざの上で弾む動きと組み合わせる"
-        ],
-        "source": "traditional",
-        "tags": [
-            "運動遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "25",
-        "title": "ベビーサイン",
-        "description": "早い時期からのコミュニケーション発達を促します",
-        "instructions": [
-            "1. 3つの基本サイン（ミルク、もっと、終わり）から始めます",
-            "2. 活動中に一貫してサインを見せます",
-            "3. 言葉に出しながらサインをします",
-            "4. 赤ちゃんのまねっこを褒めて応えます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "時間をかけて",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "食事",
-            "normal"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "自閉症スペクトラムに配慮"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "",
-        "parentTips": "反応があるまで数週間かかることもあるので、気長に続けましょう",
-        "variations": [
-            "感情のサイン（嬉しい、痛い）を加える",
-            "絵カードと組み合わせる"
-        ],
-        "source": "original",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 3,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "26",
-        "title": "ベビーカーでお散歩サファリ",
-        "description": "外の世界を観察し、語りかけながら楽しむお散歩",
-        "instructions": [
-            "1. 赤ちゃんをベビーカーにしっかり固定します",
-            "2. 周りの景色を劇的に語りかけます",
-            "3. 興味深いものを見つけて指さします",
-            "4. 動物や乗り物の音を真似します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 30,
-        "location": "屋外",
-        "materials": [
-            "ベビーカー"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "grocery-store"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "知らない人とは適切な距離を保ちましょう",
-        "parentTips": "触感の異なるおもちゃを持っていくとさらに楽しめます",
-        "variations": [
-            "「きっとみつかるかな」ゲームの要素を取り入れる",
-            "特定の色に注目して探す"
-        ],
-        "source": "original",
-        "tags": [
-            "自然"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "27",
-        "title": "色探検",
-        "description": "色の違いを見分ける視覚的な遊び",
-        "instructions": [
-            "1. 赤ちゃんを抱っこして部屋の中を移動します",
-            "2. 特定の色の物を指さします",
-            "3. 色の名前を何度も繰り返します",
-            "4. 見つけた物に触らせてあげます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "雨の日"
-        ],
-        "skills": [
-            "認知"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "小さな物は避けましょう",
-        "parentTips": "最初は赤/黒などコントラストのはっきりした色から始めると良いでしょう",
-        "variations": [
-            "色を使った宝探しゲーム",
-            "カラースカーフを使う"
-        ],
-        "source": "montessori",
-        "tags": [
-            "認知"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "28",
-        "title": "うつぶせ遊び",
-        "description": "うつぶせの姿勢で筋力の発達を促す遊び",
-        "instructions": [
-            "1. 赤ちゃんをマットの上にうつぶせに寝かせます",
-            "2. 少し手が届かない所にコントラストの高いおもちゃを置きます",
-            "3. 手を伸ばすよう促します",
-            "4. がんばりを褒めてあげます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [
-            "うつぶせ用マット",
-            "コントラストの高いおもちゃ"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "運動"
-        ],
-        "specialNeeds": [],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "うつぶせの時は必ず見守りましょう",
-        "parentTips": "胸の下に丸めたタオルを置くとやりやすいです",
-        "variations": [
-            "割れないミラーを置く",
-            "光るおもちゃを使う"
-        ],
-        "source": "original",
-        "tags": [
-            "運動"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "29",
-        "title": "絵本タイム",
-        "description": "早い時期から本に親しむ読み聞かせ",
-        "instructions": [
-            "1. 赤ちゃんをひざに乗せ、絵本を見せます",
-            "2. 絵を指さしながら名前を言います",
-            "3. キャラクターごとに声色を変えます",
-            "4. 赤ちゃんに厚紙のページをめくらせてあげます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "ボードブック"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "bedtime"
-        ],
-        "skills": [
-            "認知",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "おとなしいお子さん向け"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "ページのめくり心地などを事前に確認しましょう",
-        "parentTips": "赤ちゃんの興味に合わせて、すべてのページを読まなくても大丈夫です",
-        "variations": [
-            "触って楽しい要素（ふわふわのアヒルなど）を加える",
-            "家族の写真でオリジナル絵本を作る"
-        ],
-        "source": "traditional",
-        "tags": [
-            "お話"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "30",
-        "title": "変顔遊び",
-        "description": "顔の表情をまねっこする遊び",
-        "instructions": [
-            "1. 大げさに嬉しそうな顔をします",
-            "2. 赤ちゃんの反応を待ちます",
-            "3. 驚いた顔や変な顔も試します",
-            "4. 赤ちゃんの表情を真似します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "待合室"
-        ],
-        "skills": [
-            "社会性",
-            "情緒"
-        ],
-        "specialNeeds": [],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "",
-        "parentTips": "鏡を使うと、赤ちゃんも自分の表情が見られて楽しめます",
-        "variations": [
-            "効果音を加える",
-            "動物の顔の真似をする"
-        ],
-        "source": "traditional",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "31",
-        "title": "ベビーダンスパーティー",
-        "description": "音楽に合わせて体を動かす探求遊び",
-        "instructions": [
-            "1. 赤ちゃんをしっかり抱っこします",
-            "2. 様々なジャンルの音楽を流します",
-            "3. 曲が変わるごとに動きを変えます",
-            "4. 赤ちゃんの楽しんでいる様子を見ながら行います"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "音楽プレイヤー"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "雨の日"
-        ],
-        "skills": [
-            "運動",
-            "創造性"
-        ],
-        "specialNeeds": [
-            "ADHDに配慮"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "音量は適度な大きさに保ちましょう",
-        "parentTips": "赤ちゃんが好きなリズムを見つけてみましょう",
-        "variations": [
-            "スカーフを使い視覚的に楽しむ",
-            "いろいろな国の音楽を試す"
-        ],
-        "source": "traditional",
-        "tags": [
-            "音楽",
-            "運動遊び"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "32",
-        "title": "いないいない、ばあっ！",
-        "description": "物の永続性の理解を促す遊び",
-        "instructions": [
-            "1. 通気性の良い布で赤ちゃんを優しく覆います",
-            "2. 「赤ちゃん、どこかな？」と声をかけます",
-            "3. 2～3秒待ちます",
-            "4. 布を取り「ばあっ！ここにいたね」と言います"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [
-            "通気性の良い布"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal"
-        ],
-        "skills": [
-            "認知"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "布を放置したままにしないでください",
-        "parentTips": "最初は透ける素材の布から始めると良いでしょう",
-        "variations": [
-            "お気に入りのおもちゃを部分的に隠す",
-            "赤ちゃん自身に布を取らせてみる"
-        ],
-        "source": "traditional",
-        "tags": [
-            "認知"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "33",
-        "title": "ベビー体操",
-        "description": "関節の可動域を広げる優しい運動",
-        "instructions": [
-            "1. 赤ちゃんを仰向けに寝かせます",
-            "2. 優しく足を自転車をこぐように動かします",
-            "3. 腕を胸の前で交差させます",
-            "4. 「曲げて～、のばして～」など声をかけながら動かします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "運動"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんが嫌がったらすぐにやめましょう",
-        "parentTips": "おむつ替えの後の習慣にするのがおすすめです",
-        "variations": [
-            "わらべうたを歌いながら行う",
-            "優しいマッサージを組み合わせる"
-        ],
-        "source": "original",
-        "tags": [
-            "運動遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "34",
-        "title": "お腹でドラムロール",
-        "description": "期待感を楽しむ触覚遊び",
-        "instructions": [
-            "1. 指先で赤ちゃんのお腹を軽くトントン叩きます",
-            "2. だんだんスピードを上げていきます",
-            "3. 期待感を盛り上げます",
-            "4. 最後に優しく「ブーブー」と唇を当てます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "diaper change"
-        ],
-        "skills": [
-            "社会性",
-            "情緒"
-        ],
-        "specialNeeds": [],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "授乳直後は避けましょう",
-        "parentTips": "赤ちゃんの反応を見ながら強さを調節しましょう",
-        "variations": [
-            "体のいろいろな部位でやってみる",
-            "効果音を加える"
-        ],
-        "source": "traditional",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "35",
-        "title": "公園ベンチでひと観察",
-        "description": "社会性を育む観察遊び",
-        "instructions": [
-            "1. 公園のベンチに赤ちゃんと座ります",
-            "2. 人々の活動を語りかけます",
-            "3. 服や行動について説明します",
-            "4. 挨拶してくれた人に手を振り返します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "屋外",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal"
-        ],
-        "skills": [
-            "社会性",
-            "認知"
-        ],
-        "specialNeeds": [
-            "おとなしいお子さん向け"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "春・夏・秋",
-        "safetyNotes": "社会的距離を保ちましょう",
-        "parentTips": "触感の違うおもちゃを持っていくとさらに楽しめます",
-        "variations": [
-            "特定の色に注目する",
-            "犬や鳥を数える"
-        ],
-        "source": "original",
-        "tags": [
-            "社会性"
-        ],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "36",
-        "title": "容器で遊ぼう",
-        "description": "ものの空間的な関係性を探求する遊び",
-        "instructions": [
-            "1. 様々な種類の容器を用意します",
-            "2. ものを入れたり出したりする様子を見せます",
-            "3. 安全なものを中に入れて遊びます",
-            "4. 赤ちゃんが自分で探求できるようにします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": [
-            "プラスチック容器",
-            "大きめのおもちゃ"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "最小限",
-        "messLevel": "中程度",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "雨の日"
-        ],
-        "skills": [
-            "認知",
-            "運動"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "トイレットペーパーの芯を通る大きさのものは使用しないでください",
-        "parentTips": "新鮮さを保つために、時々容器の種類を変えましょう",
-        "variations": [
-            "くしゃくしゃの紙など感覚遊びの素材を加える",
-            "容器を重ねて遊ぶ"
-        ],
-        "source": "montessori",
-        "tags": [
-            "感覚遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "37",
-        "title": "感触あるさんぽ",
-        "description": "様々な触感を楽しむ感覚遊び",
-        "instructions": [
-            "1. 安全な様々な素材で道を作ります",
-            "2. 赤ちゃんの手を支えながら歩きます",
-            "3. 一緒にはだしで歩きます",
-            "4. 「でこぼこだね」「ふわふわだね」と感触を言葉にします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "カーペット",
-            "タイル",
-            "フォームマット"
-        ],
-        "prep": "時間をかけて",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "感覚"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "道に危険なものがないか確認しましょう",
-        "parentTips": "ささくれやざらざらしたエッジがないか確認しましょう",
-        "variations": [
-            "温度の違いを加える",
-            "屋外の素材も含める"
-        ],
-        "source": "reggio-emilia",
-        "tags": [
-            "感覚遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "38",
-        "title": "懐中電灯で影遊び",
-        "description": "薄暗い中での視覚的な追従遊び",
-        "instructions": [
-            "1. 部屋を少し暗くします",
-            "2. 懐中電灯の光を壁に当てます",
-            "3. 光をゆっくり動かします",
-            "4. 赤ちゃんが光を目で追うよう促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "懐中電灯"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "bedtime",
-            "雨の日"
-        ],
-        "skills": [
-            "認知"
-        ],
-        "specialNeeds": [
-            "おとなしいお子さん向け"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "絶対に直接目に光を当てないでください",
-        "parentTips": "ギラつきを抑えるため、暖色系の光を使いましょう",
-        "variations": [
-            "色付きのセロファンを加える",
-            "簡単な影の形を作る"
-        ],
-        "source": "original",
-        "tags": [
-            "感覚遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "39",
-        "title": "洗濯かごでドライブ",
-        "description": "室内での動きを楽しむ冒険遊び",
-        "instructions": [
-            "1. 赤ちゃんを頑丈なかごの中に座らせます",
-            "2. 滑らかな床の上をゆっくり押します",
-            "3. 乗り物の音を真似します",
-            "4. 優しく止まったり動いたりします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "洗濯かご"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "運動"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "滑らかな床でのみ行い、転倒に注意しましょう",
-        "parentTips": "快適さのために柔らかい毛布を敷きましょう",
-        "variations": [
-            "椅子で「トンネル」を作る",
-            "ぬいぐるみの同乗者を加える"
-        ],
-        "source": "original",
-        "tags": [
-            "運動遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "40",
-        "title": "枕の山登り",
-        "description": "柔らかい場所での大きな動きの発達を促す遊び",
-        "instructions": [
-            "1. 床にクッションや枕を並べます",
-            "2. 障害物の上をハイハイするよう促します",
-            "3. すぐ近くで見守ります",
-            "4. 「頂上についたね！」と達成を祝います"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": [
-            "ソファークッション",
-            "枕"
-        ],
-        "prep": "時間をかけて",
-        "parentEnergy": "中程度",
-        "kidEnergy": "高い",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "中程度",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "運動"
-        ],
-        "specialNeeds": [],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "高さは30cm以下に抑えましょう",
-        "parentTips": "クッションの下に滑り止めマットを敷きましょう",
-        "variations": [
-            "触感の違う布を加える",
-            "毛布で「洞穴」を作る"
-        ],
-        "source": "original",
-        "tags": [
-            "運動"
-        ],
-        "difficulty": 3,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "41",
-        "title": "毛布のトンネルくぐり",
-        "description": "自分の体の動きや位置を感じる探求遊び",
-        "instructions": [
-            "1. 家具の間に毛布をかけます",
-            "2. 低いハイハイ用トンネルを作ります",
-            "3. 赤ちゃんが通り抜けるよう促します",
-            "4. 両端で「やったね！」と声をかけます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": [
-            "毛布"
-        ],
-        "prep": "時間をかけて",
-        "parentEnergy": "中程度",
-        "kidEnergy": "高い",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "運動"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "トンネルは短く、出口がはっきり見えるようにしましょう",
-        "parentTips": "初心者は透ける素材の布から始めると良いでしょう",
-        "variations": [
-            "中に鈴を付ける",
-            "終点にお気に入りのおもちゃを置く"
-        ],
-        "source": "original",
-        "tags": [
-            "運動"
-        ],
-        "difficulty": 3,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "42",
-        "title": "光を追いかけて",
-        "description": "視覚的な追従能力を育む遊び",
-        "instructions": [
-            "1. 部屋を少し暗くします",
-            "2. 懐中電灯の光を床に当てます",
-            "3. 光の筋をゆっくり動かします",
-            "4. 赤ちゃんが光に向かってハイハイするよう促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "懐中電灯"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "bedtime",
-            "雨の日"
-        ],
-        "skills": [
-            "認知",
-            "運動"
-        ],
-        "specialNeeds": [
-            "おとなしいお子さん向け"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "絶対に直接目に光を当てないでください",
-        "parentTips": "刺激を抑えたい時は赤い光を使いましょう",
-        "variations": [
-            "色付きフィルターを加える",
-            "鏡に反射させる"
-        ],
-        "source": "original",
-        "tags": [
-            "感覚遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "43",
-        "title": "靴下ボール投げ",
-        "description": "柔らかいものでする協応動作の練習",
-        "instructions": [
-            "1. 靴下をきつく丸めてボールを作ります",
-            "2. かごに投げ入れる様子を見せます",
-            "3. ボールを赤ちゃんに手渡します",
-            "4. すべての挑戦を褒めてあげます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "靴下"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "運動"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "小さな飾りのついていない靴下を使用しましょう",
-        "parentTips": "最初はごく短い距離から始めましょう",
-        "variations": [
-            "大きさの違う容器を使う",
-            "音の出的を加える"
-        ],
-        "source": "original",
-        "tags": [
-            "運動"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "44",
-        "title": "影絵遊び",
-        "description": "光を使った想像力豊かな遊び",
-        "instructions": [
-            "1. 懐中電灯の光を壁に当てます",
-            "2. 簡単な動物の形を作ります",
-            "3. 短いお話をします",
-            "4. 赤ちゃんが影に触れられるようにします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "懐中電灯"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "bedtime",
-            "雨の日"
-        ],
-        "skills": [
-            "創造性",
-            "認知"
-        ],
-        "specialNeeds": [
-            "おとなしいお子さん向け"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "絶対に直接目に光を当てないでください",
-        "parentTips": "お話はとても短くしましょう",
-        "variations": [
-            "赤ちゃんの手で影を作る",
-            "簡単な小道具を加える"
-        ],
-        "source": "original",
-        "tags": [
-            "ごっこ遊び"
-        ],
-        "difficulty": 3,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "45",
-        "title": "鏡の前でダンス",
-        "description": "動きを通した自己認識の遊び",
-        "instructions": [
-            "1. 赤ちゃんを抱っこし、鏡の方に向けます",
-            "2. 音楽に合わせてダンスします",
-            "3. 映っている姿を指さします",
-            "4. 一緒に同じ動きをします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "ベビー用安全ミラー"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "運動",
-            "情緒"
-        ],
-        "specialNeeds": [
-            "自閉症スペクトラムに配慮"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "ミラーがしっかり固定されていることを確認しましょう",
-        "parentTips": "追いかけやすいよう、動きはゆっくりにしましょう",
-        "variations": [
-            "視覚効果のためにスカーフを加える",
-            "いろいろなダンススタイルを試す"
-        ],
-        "source": "reggio-emilia",
-        "tags": [
-            "運動遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "46",
-        "title": "段ボール車",
-        "description": "想像力を働かせる乗り物ごっこ遊び",
-        "instructions": [
-            "1. 大きな段ボールをクレヨンで飾ります",
-            "2. 安全な出入り口を切り取ります",
-            "3. 赤ちゃんを中に座らせます",
-            "4. エンジン音を真似しながら優しく押します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": [
-            "大きな段ボール箱",
-            "クレヨン"
-        ],
-        "prep": "時間をかけて",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "雨の日"
-        ],
-        "skills": [
-            "創造性",
-            "運動"
-        ],
-        "specialNeeds": [],
-        "cost": "安価",
-        "repeatability": "few",
-        "seasonality": "any",
-        "safetyNotes": "取れて飲み込める可能性のある小さな飾りは避けましょう",
-        "parentTips": "快適さのために中に柔らかい毛布を敷きましょう",
-        "variations": [
-            "紙皿で「ハンドル」を作る",
-            "紙皿で車輪を付ける"
-        ],
-        "source": "original",
-        "tags": [
-            "ごっこ遊び"
-        ],
-        "difficulty": 3,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "47",
-        "title": "室内「雪合戦」",
-        "description": "柔らかいものを使った触覚遊び",
-        "instructions": [
-            "1. 紙を大きなボール状に丸めます",
-            "2. 赤ちゃんと向かい合って座ります",
-            "3. 優しくボールを投げ合います",
-            "4. 柔らかい衝突音を立てます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "白い紙"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "中程度",
-        "noiseLevel": "大きい",
-        "situations": [
-            "normal",
-            "雨の日"
-        ],
-        "skills": [
-            "運動",
-            "感覚"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "顔は避け、柔らかい紙のみ使用しましょう",
-        "parentTips": "最初はスローモーションの投げ方から始めましょう",
-        "variations": [
-            "違う質感の紙を使う",
-            "色紙を加える"
-        ],
-        "source": "original",
-        "tags": [
-            "感覚遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "48",
-        "title": "パラシュート遊び",
-        "description": "みんなでする感覚遊び",
-        "instructions": [
-            "1. 大人でシーツの端を持ちます",
-            "2. 中央の床に赤ちゃんを寝かせます",
-            "3. 布を優しく上下に動かします",
-            "4. 布で「波」を作ります"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "シーツ"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "2-4",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": [
-            "家族"
-        ],
-        "skills": [
-            "感覚",
-            "社会性"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "布が顔にかからないようにしましょう",
-        "parentTips": "視覚的な追従のために透ける布を使いましょう",
-        "variations": [
-            "シーツの上に軽いボールを置く",
-            "優しい音楽を加える"
-        ],
-        "source": "traditional",
-        "tags": [
-            "感覚遊び"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "49",
-        "title": "センサリーバランスビーム",
-        "description": "バランス感覚を養う遊び",
-        "instructions": [
-            "1. テープでまっすぐな線を作ります",
-            "2. 赤ちゃんの手を支えます",
-            "3. 線に沿ってゆっくり歩きます",
-            "4. 終わったら一緒に喜びます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "マスキングテープ"
-        ],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "normal",
-            "playtime"
-        ],
-        "skills": [
-            "運動"
-        ],
-        "specialNeeds": [
-            "感覚に優しい"
-        ],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "剥がしやすい養生テープを使用しましょう",
-        "parentTips": "初心者は広い道から始めましょう",
-        "variations": [
-            "曲がった道を作る",
-            "感触の変化を加える"
-        ],
-        "source": "original",
-        "tags": [
-            "運動"
-        ],
-        "difficulty": 3,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "50",
-        "title": "家族の写真でおしゃべり",
-        "description": "身近な人の写真を見ながら触れ合う時間",
-        "instructions": [
-            "1. 簡単なフォトアルバムを作ります",
-            "2. よく知っている人の顔を指さします",
-            "3. 簡単なお話をします",
-            "4. 「おばあちゃんだね」と続柄を言います"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": [
-            "家族のフォトアルバム"
-        ],
-        "prep": "時間をかけて",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": [
-            "bedtime",
-            "cuddle"
-        ],
-        "skills": [
-            "認知",
-            "情緒"
-        ],
-        "specialNeeds": [
-            "おとなしいお子さん向け"
-        ],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "小さな部品のないボードブック形式のものを使用しましょう",
-        "parentTips": "ペットやお気に入りのおもちゃの写真も入れましょう",
-        "variations": [
-            "家族の声で名前を言ったものを録音する",
-            "触って楽しい要素を加える"
-        ],
-        "source": "original",
-        "tags": [
-            "お話"
-        ],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-        "id": "sos1",
-        "title": "ほほをなでなで",
-        "description": "くつろぎ時間の優しいタッチでの触れ合い",
-        "instructions": [
-            "1. 赤ちゃんをひざに乗せ、リラックスして座ります",
-            "2. 指先で優しくほほをなでます",
-            "3. 「やわらかいね」「かわいいね」とささやくように言います",
-            "4. 赤ちゃんの表情を真似します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["bedtime", "病児の日", "restaurant"],
-        "skills": ["情緒", "社会性"],
-        "specialNeeds": ["感覚に優しい", "自閉症スペクトラムに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "爪は短く切っておきましょう",
-        "parentTips": "赤ちゃんの反応を見ながら強さを調節しましょう",
-        "variations": ["おでこや手のひらもなでてみましょう"],
-        "source": "original",
-        "tags": ["スキンシップ"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:00:00Z"
-    },
-    {
-        "id": "sos2",
-        "title": "呼吸を合わせて",
-        "description": "呼吸を合わせて行う落ち着く触れ合い",
-        "instructions": [
-            "1. 赤ちゃんを胸に抱き寄せます",
-            "2. 深くゆっくり呼吸します",
-            "3. 息を吐くたびに優しく背中を押します",
-            "4. 息を吐きながら柔らかくハミングします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要常時見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["bedtime", "病児の日", "待合室"],
-        "skills": ["情緒"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんの鼻が通っていることを確認しましょう",
-        "parentTips": "赤ちゃんが落ち着いている時に行うと効果的です",
-        "variations": ["優しく揺らしながら行う"],
-        "source": "original",
-        "tags": ["スキンシップ", "静かな時間"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:05:00Z"
-    },
-    {
-        "id": "sos3",
-        "title": "まばたきゲーム",
-        "description": "静かなアイコンタクトでの触れ合い",
-        "instructions": [
-            "1. 赤ちゃんをこちらの方を向かせます",
-            "2. 目を合わせてゆっくりまばたきします",
-            "3. 赤ちゃんがまばたきを返すのを待ちます",
-            "4. 真似してくれたら笑顔で応えます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "どこでも",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["car-ride", "待合室", "grocery-store"],
-        "skills": ["社会性", "認知"],
-        "specialNeeds": ["おとなしいお子さん向け"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんが目をそらしたらやめましょう",
-        "parentTips": "生後6ヶ月以降の赤ちゃんに特におすすめです",
-        "variations": ["舌クリックの音を加える"],
-        "source": "original",
-        "tags": ["スキンシップ"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:10:00Z"
-    },
-    {
-        "id": "sos4",
-        "title": "靴下いないいないばあ",
-        "description": "身近なものを使った優しいサプライズ遊び",
-        "instructions": [
-            "1. 赤ちゃんの靴下を脱がせます",
-            "2. 靴下を背後に隠します",
-            "3. 「いないいないばあ」と言いながらゆっくり見せます",
-            "4. 靴下で優しくお腹をこすります"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": ["ベビー用靴下"],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": ["diaper-change", "bedtime"],
-        "skills": ["認知", "社会性"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "無料",
-        "repeatability": "few",
-        "seasonality": "any",
-        "safetyNotes": "顔を覆わないように注意しましょう",
-        "parentTips": "触感が楽しい靴下を使うとさらに興味を示します",
-        "variations": ["靴下の代わりにスタイを使う"],
-        "source": "traditional",
-        "tags": ["スキンシップ"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:15:00Z"
-    },
-    {
-        "id": "sos5",
-        "title": "手のひらなぞなぞ",
-        "description": "手の感覚を探る遊び",
-        "instructions": [
-            "1. 赤ちゃんの手のひらを開きます",
-            "2. 指でゆっくり円を描くようになぞります",
-            "3. 指を一本ずつ優しく握ります",
-            "4. 反対の手も繰り返します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "どこでも",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["待合室", "car-ride", "bedtime"],
-        "skills": ["感覚", "運動"],
-        "specialNeeds": ["自閉症スペクトラムに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "指輪は外しておきましょう",
-        "parentTips": "「やわらかい」「あったかい」など感触を言葉にしましょう",
-        "variations": ["手の代わりに足をなぞる"],
-        "source": "original",
-        "tags": ["感覚遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:20:00Z"
-    },
-    {
-        "id": "sos6",
-        "title": "静かな音の出るおもちゃ",
-        "description": "食品保存庫の材料で作る感覚ボトル",
-        "instructions": [
-            "1. 小さなボトルに1/4カップの米を入れます",
-            "2. テープでしっかり密封します",
-            "3. 赤ちゃんの耳元でゆっくり振ります",
-            "4. 赤ちゃんがボトルを持てるようにします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["プラスチックボトル", "米", "テープ"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "普通",
-        "situations": ["雨の日", "待合室"],
-        "skills": ["感覚", "運動"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "口に入れないよう見守りましょう",
-        "parentTips": "中身の違うものを複数作ると良いでしょう",
-        "variations": ["米に食紅で色を付ける"],
-        "source": "reggio-emilia",
-        "tags": ["感覚遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:25:00Z"
-    },
-    {
-        "id": "sos7",
-        "title": "足遊びのわらべうた",
-        "description": "わらべうたに合わせた優しい足遊び",
-        "instructions": [
-            "1. 赤ちゃんが寝ている間に足を持ちます",
-            "2. リズムに合わせて優しく足を動かします",
-            "3. 「こぶたの親子」を歌います",
-            "4. 歌の合間に足の裏をマッサージします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": ["diaper-change", "bedtime"],
-        "skills": ["認知", "社会性"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんが嫌がるようならくすぐるのは避けましょう",
-        "parentTips": "落ち着いたムードにはささやき声で歌いましょう",
-        "variations": ["オリジナルの歌を作る"],
-        "source": "traditional",
-        "tags": ["スキンシップ"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:30:00Z"
-    },
-    {
-        "id": "sos8",
-        "title": "スカーフひらひら",
-        "description": "軽い布を使った視覚的な追従遊び",
-        "instructions": [
-            "1. 軽いスカーフを赤ちゃんの上で持ちます",
-            "2. ひらひらと落とします",
-            "3. 視界を横切るようにゆっくり引きます",
-            "4. 布をつかませます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["軽いスカーフやシルク"],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["tummy-time", "bedtime"],
-        "skills": ["視覚", "運動"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "絶対に顔を完全に覆わないようにしましょう",
-        "parentTips": "月齢の低い赤ちゃんにはコントラストのはっきりした模様がおすすめ",
-        "variations": ["扇風機の風で動きを付ける"],
-        "source": "waldorf",
-        "tags": ["感覚遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:35:00Z"
-    },
-    {
-        "id": "sos9",
-        "title": "ささやきエコー",
-        "description": "声のまねっこ遊び",
-        "instructions": [
-            "1. 赤ちゃんを顔の近くに抱きます",
-            "2. 「ば」「だ」などの優しい音を出します",
-            "3. 赤ちゃんが返すのを待ちます",
-            "4. 赤ちゃんの音をそのまま真似します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "どこでも",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": ["car-ride", "待合室"],
-        "skills": ["社会性", "言語"],
-        "specialNeeds": ["おとなしいお子さん向け"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "赤ちゃんがそらしたらやめましょう",
-        "parentTips": "月齢の低い赤ちゃんには母音から始めましょう",
-        "variations": ["音に手の動きを加える"],
-        "source": "original",
-        "tags": ["スキンシップ"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:40:00Z"
-    },
-    {
-        "id": "sos10",
-        "title": "ひざの上でぴょんぴょん",
-        "description": "簡単なリズムに合わせた優しい動き",
-        "instructions": [
-            "1. 赤ちゃんをひざの上に前向きに座らせます",
-            "2. わきの下をしっかり支えます",
-            "3. 簡単な歌に合わせて優しく弾ませます",
-            "4. スピードや強さを変えます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 5,
-        "location": "室内",
-        "materials": [],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": ["fussy-time", "playdate"],
-        "skills": ["運動", "社会性"],
-        "specialNeeds": ["ADHDに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "月齢の低い赤ちゃんは首をしっかり支えましょう",
-        "parentTips": "終わりは落ち着く動きにしましょう",
-        "variations": ["前後左右にゆらゆら揺れる"],
-        "source": "traditional",
-        "tags": ["運動遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:45:00Z"
-    },
-    {
-        "id": "sos11",
-        "title": "手の影遊び",
-        "description": "壁に映る影の探求",
-        "instructions": [
-            "1. ランプを背後にして壁の近くに座ります",
-            "2. 壁に簡単な手の形を作ります",
-            "3. 赤ちゃんが影に触れられるようにします",
-            "4. 指をゆっくり動かします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["ランプ"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["bedtime", "雨の日"],
-        "skills": ["認知", "視覚"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "ランプが熱くなく、安定していることを確認しましょう",
-        "parentTips": "一人で座れる赤ちゃんにおすすめです",
-        "variations": ["ランプの代わりに懐中電灯を使う"],
-        "source": "original",
-        "tags": ["感覚遊び"],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:50:00Z"
-    },
-    {
-        "id": "sos12",
-        "title": "感触ウォーク",
-        "description": "足の裏の感覚探求",
-        "instructions": [
-            "1. 赤ちゃんを立たせて支えます",
-            "2. 足の下に様々な布を置きます",
-            "3. それぞれの感触の上で優しく歩かせます",
-            "4. 「でこぼこ」「ふわふわ」と感触を言葉にします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["布切れ（タオル、シルク、カーペットなど）"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "静か",
-        "situations": ["tummy-time", "playdate"],
-        "skills": ["感覚", "運動"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "布は清潔なものを使用しましょう",
-        "parentTips": "歩き始め前の赤ちゃんに最適です",
-        "variations": ["バブルラップなどの家庭用品を使う"],
-        "source": "reggio-emilia",
-        "tags": ["感覚遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T09:55:00Z"
-    },
-    {
-        "id": "sos13",
-        "title": "静かなパペット",
-        "description": "柔らかいパペットとのやり取り",
-        "instructions": [
-            "1. 靴下を手にはめてパペットにします",
-            "2. パペットが体の部位に「キス」するようにします",
-            "3. 声を出さずにゆっくり動かします",
-            "4. 赤ちゃんがパペットに触れられるようにします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["靴下"],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["diaper-change", "病児の日"],
-        "skills": ["社会性", "情緒"],
-        "specialNeeds": ["自閉症スペクトラムに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "急な動きは避けましょう",
-        "parentTips": "大げさな表情を使いましょう",
-        "variations": ["ささやき声で語りかける"],
-        "source": "original",
-        "tags": ["ごっこ遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T10:00:00Z"
-    },
-    {
-        "id": "sos14",
-        "title": "帽子のパレード",
-        "description": "家庭の帽子を使った簡単なごっこ遊び",
-        "instructions": [
-            "1. 安全な家庭の帽子を集めます",
-            "2. 優しく自分の頭に帽子をかぶせます",
-            "3. 赤ちゃんに帽子を取らせます",
-            "4. 少しだけ赤ちゃんの頭にもかぶせます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["帽子（ニット帽、サンハット、柔らかいキャップなど）"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": ["fussy-time", "playdate"],
-        "skills": ["社会性", "認知"],
-        "specialNeeds": ["ADHDに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "ひもや取れやすい部品のないものを選びましょう",
-        "parentTips": "感触の違う帽子を使いましょう",
-        "variations": ["ミトンやマフラーも試す"],
-        "source": "traditional",
-        "tags": ["ごっこ遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T10:05:00Z"
-    },
-    {
-        "id": "sos15",
-        "title": "温度感じてみよう",
-        "description": "温かさと冷たさの感覚探求",
-        "instructions": [
-            "1. 温かいボトルと冷たいボトルを準備します",
-            "2. それぞれ薄い布で包みます",
-            "3. それぞれのボトルで優しく肌に触れます",
-            "4. 「温かいね」「冷たいね」と温度を言葉にします"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["小さなボトル2本", "水", "薄い布"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "1",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "静か",
-        "situations": ["病児の日", "bedtime"],
-        "skills": ["感覚", "認知"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "まず自分の手首内侧で温度を確認しましょう",
-        "parentTips": "温度差は穏やかなものにしましょう",
-        "variations": ["包む布の素材を変えてみる"],
-        "source": "montessori",
-        "tags": ["感覚遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-03-15T10:10:00Z"
-    },
-    {
-        "id": "bday1",
-        "title": "シャボン玉ボナンザ",
-        "description": "赤ちゃんと幼児が大喜びする夢中になるシャボン玉遊び",
-        "instructions": [
-            "1. 広い場所にシャボン玉マシンを設置します",
-            "2. マシンを作動させてシャボン玉を出します",
-            "3. 一人で座れない赤ちゃんは抱っこして見せます",
-            "4. 動ける子には追いかけたり割ったりするよう促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "屋外",
-        "materials": ["シャボン玉マシン", "シャボン玉液"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "普通",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["運動", "認知"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "シャボン玉液が無毒であることを確認し、滑りやすい場所では見守りを強化しましょう",
-        "parentTips": "マシンは倒されないよう高い所に置きましょう",
-        "variations": ["手作りシャボン玉ワンド", "液に食紅を加える"],
-        "source": "traditional",
-        "tags": ["感覚遊び", "運動遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday2",
-        "title": "センサリーボールプール",
-        "description": "触感を探求するプラスチックボールの柔らかい遊び場",
-        "instructions": [
-            "1. ビニールプールにプラスチックボールを入れます",
-            "2. 赤ちゃんがボールの中に座れるよう助けます",
-            "3. 幼児に優しくボールを投げたりすくったりする様子を見せます",
-            "4. 探求遊びのために柔らかいおもちゃを加えます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 20,
-        "location": "室内",
-        "materials": ["ビニールプール", "ボールプール用ボール", "柔らかいおもちゃ"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "中程度",
-        "noiseLevel": "普通",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["運動", "感覚"],
-        "specialNeeds": ["感覚に優しい", "自閉症スペクトラムに配慮"],
-        "cost": "中程度",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "顔がボールで覆われないよう常に見守りましょう",
-        "parentTips": "月齢の低い赤ちゃんには誤飲防止のため大きめのボールを使いましょう",
-        "variations": ["感触の違うボールを加える", "おもちゃを隠して探す遊び"],
-        "source": "traditional",
-        "tags": ["感覚遊び", "運動"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday3",
-        "title": "いないいないばあパレード",
-        "description": "ママやパパ、柔らかいおもちゃを使ったインタラクティブなかくれんぼ遊び",
-        "instructions": [
-            "1. 大人が大きなシートの周りに円を作ります",
-            "2. ママやパパが人形や柔らかいおもちゃを持ってシートの後から現れます",
-            "3. 現れる時に子供の名前を呼びます",
-            "4. 大きい子には順番に現れるよう促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["大きなシート", "柔らかいおもちゃ", "人形"],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "低い",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["社会性", "情緒"],
-        "specialNeeds": ["感覚に優しい", "自閉症スペクトラムに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "つまずきのない安全な空間を確保しましょう",
-        "parentTips": "月齢の低い赤ちゃんの視覚発達のためにコントラストの高いおもちゃを使いましょう",
-        "variations": ["いろいろな隠れる場所", "お気に入りのキャラクターを取り入れる"],
-        "source": "traditional",
-        "tags": ["ごっこ遊び", "社会性"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday4",
-        "title": "簡単な色分け遊び",
-        "description": "大きめのアイテムを使った基本的な色合わせ",
-        "instructions": [
-            "1. 色の違うかごを並べます",
-            "2. 色のついたブロックやボールを用意します",
-            "3. 同じ色のかごに入れる様子を見せます",
-            "4. できたことを褒め、間違いは指摘しません"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": ["色付きかご", "色付きブロック/ボール"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "2-4",
-        "supervision": "最小限",
-        "messLevel": "少なめ",
-        "noiseLevel": "静か",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["認知", "運動"],
-        "specialNeeds": ["感覚に優しい", "自閉症スペクトラムに配慮"],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "すべてのアイテムが誤飲できない大きさであることを確認しましょう",
-        "parentTips": "小さい子には最初は2～3色から始めましょう",
-        "variations": ["手触りで分ける", "音の要素を加える"],
-        "source": "montessori",
-        "tags": ["認知", "運動"],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday5",
-        "title": "手作りフォトブース",
-        "description": "ベビー安心の小道具を使った簡単な写真スポット",
-        "instructions": [
-            "1. 壁にテーマに沿った背景を設置します",
-            "2. ベビー安心の小道具をかごに入れます",
-            "3. スマホやタブレットで写真を撮ります",
-            "4. ママやパパ、小道具と一緒に写真を撮ります"
-        ],
-        "ageGroup": "0-2",
-        "duration": 20,
-        "location": "室内",
-        "materials": ["テーマ背景", "ベビー安心小道具", "スマホ/タブレット"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "2-4",
-        "supervision": "最小限",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["社会性", "創造性"],
-        "specialNeeds": ["感覚に優しい", "自閉症スペクトラムに配慮"],
-        "cost": "安価",
-        "repeatability": "few",
-        "seasonality": "any",
-        "safetyNotes": "小さな部品や尖った部分のある小道具は避けましょう",
-        "parentTips": "感覚探求のため触感のある小道具も入れましょう",
-        "variations": ["テーマに沿った背景", "デジタルフィルター"],
-        "source": "original",
-        "tags": ["創造性", "社会性"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday6",
-        "title": "お話サークル",
-        "description": "インタラクティブなボードブックを使ったグループ読み聞かせ",
-        "instructions": [
-            "1. ママのひざの上に赤ちゃんを乗せて円を作ります",
-            "2. コントラストの高いボードブックを読みます",
-            "3.  animatedな声や音を使います",
-            "4. 本を触って探求するよう促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["ボードブック", "クッション"],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["認知", "社会性"],
-        "specialNeeds": ["感覚に優しい", "自閉症スペクトラムに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "本が頑丈で取り外し可能な部品がないことを確認しましょう",
-        "parentTips": "触感や音のボタンがある本を選ぶとより楽しめます",
-        "variations": ["テーマに沿ったお話", "多言語での読み聞かせ"],
-        "source": "traditional",
-        "tags": ["お話", "静かな時間"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday7",
-        "title": "ウォーターテーブル遊び",
-        "description": "安全な道具を使った水の感覚探求",
-        "instructions": [
-            "1. ウォーターテーブルに数センチの水を入れます",
-            "2. コップ、ストレーナー、お風呂のおもちゃを加えます",
-            "3. 注いだりすくったりする様子を見せます",
-            "4. 子供たちが探求する間、しっかり見守ります"
-        ],
-        "ageGroup": "0-2",
-        "duration": 20,
-        "location": "屋外",
-        "materials": ["ウォーターテーブル", "コップ", "ストレーナー", "お風呂のおもちゃ"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "2-4",
-        "supervision": "要常時見守り",
-        "messLevel": "多め",
-        "noiseLevel": "普通",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["感覚", "運動"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "夏",
-        "safetyNotes": "水のあるところに子供だけにしないでください",
-        "parentTips": "タオルを準備し、可能なら温かい水を使いましょう",
-        "variations": ["食紅を加える", "氷を加える"],
-        "source": "reggio-emilia",
-        "tags": ["水遊び", "感覚遊び"],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday8",
-        "title": "幼児向けダンスフリーズ",
-        "description": "簡単なストップでする音楽に合わせた動きの遊び",
-        "instructions": [
-            "1. 明るい子供向けの音楽を流します",
-            "2. 自由にダンスするよう促します",
-            "3. 時々音楽を止めます",
-            "4. 音楽が止まったらピタッと止まる様子を見せます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["音楽プレイヤー", "子供向け音楽"],
-        "prep": "なし",
-        "parentEnergy": "中程度",
-        "kidEnergy": "高い",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "大きい",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["運動", "社会性"],
-        "specialNeeds": ["ADHDに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "つまずくものがないようスペースを確保しましょう",
-        "parentTips": "小さい子にはスカーフなどの視覚的合図を使いましょう",
-        "variations": ["音楽の速さを変える", "動物の動きのテーマ"],
-        "source": "traditional",
-        "tags": ["音楽", "運動遊び"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday9",
-        "title": "プレイドウ探求",
-        "description": "簡単な道具を使った感触遊び",
-        "instructions": [
-            "1. 幼児向け安全なプレイドウを用意します",
-            "2. 簡単な道具や型を提供します",
-            "3. 押したりつついたりする様子を見せます",
-            "4. 口に入れないよう見守ります"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": ["幼児向け安全プレイドウ", "簡単な道具"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "中程度",
-        "noiseLevel": "静か",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["感覚", "創造性"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "幼児向け安全で無毒の材料のみ使用しましょう",
-        "parentTips": "洗える場所で行い、ウェットティッシュを準備しましょう",
-        "variations": ["自然の素材を加える", "香り付きの dough"],
-        "source": "traditional",
-        "tags": ["感覚遊び", "工作"],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday10",
-        "title": "風船キープアップ",
-        "description": "優しい風船打ち遊び",
-        "instructions": [
-            "1. 風船を数個膨らませます",
-            "2. 優しく風船を打つ様子を見せます",
-            "3. 風船を空中に浮かせ続けるよう促します",
-            "4. がんばりを熱心に褒めます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["風船"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "普通",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["運動", "社会性"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "安価",
-        "repeatability": "few",
-        "seasonality": "any",
-        "safetyNotes": "誤飲の危険があるため風船はしっかり見守りましょう",
-        "parentTips": "破裂のリスクを減らすため大きめの風船を使いましょう",
-        "variations": ["大きさの違う風船", "色合わせゲーム"],
-        "source": "traditional",
-        "tags": ["運動遊び", "運動"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday11",
-        "title": "ミニ障害物コース",
-        "description": "簡単なハイハイやよじ登りの挑戦",
-        "instructions": [
-            "1. 床にクッションや枕を並べます",
-            "2. ポップアップトンネルや段ボール箱を追加します",
-            "3. ハイハイでくぐる様子を見せます",
-            "4. 子どもたちがコースを進むよう促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": ["クッション", "枕", "ポップアップトンネル"],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "高い",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "普通",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["運動", "認知"],
-        "specialNeeds": ["ADHDに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "柔らかい着地場所を確保し、よじ登りは見守りましょう",
-        "parentTips": "安全性のために障害物は低く保ちましょう",
-        "variations": ["感覚的な要素を加える", "大きい子にはタイムチャレンジ"],
-        "source": "traditional",
-        "tags": ["運動遊び", "運動"],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday12",
-        "title": "思い出のタイムカプセル",
-        "description": "誕生日の記念に作る簡単な記念品",
-        "instructions": [
-            "1. 紙と子ども用安全スタンプ台を準備します",
-            "2. 手形や足形を取るのを手伝います",
-            "3. 日付と子どもの名前を書き加えます",
-            "4. 保護者のための思い出箱に集めます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 15,
-        "location": "室内",
-        "materials": ["紙", "子ども用安全スタンプ台", "思い出箱"],
-        "prep": "簡単",
-        "parentEnergy": "中程度",
-        "kidEnergy": "低い",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "少なめ",
-        "noiseLevel": "静か",
-        "situations": ["誕生日パーティー"],
-        "skills": ["創造性", "社会性"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "安価",
-        "repeatability": "once",
-        "seasonality": "any",
-        "safetyNotes": "無毒で洗えるインクのみ使用しましょう",
-        "parentTips": "すぐに拭けるようウェットティッシュを準備しましょう",
-        "variations": ["写真を追加する", "保護者からのメッセージ"],
-        "source": "original",
-        "tags": ["工作", "社会性"],
-        "difficulty": 2,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday13",
-        "title": "優しい風船バレー",
-        "description": "ペアでする柔らかい風船打ち合い",
-        "instructions": [
-            "1. 大きめの風船を膨らませます",
-            "2. 親子ペアで向かい合って座らせます",
-            "3. 優しく打ち合う様子を見せます",
-            "4. 協力して遊ぶよう促します"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["大きめの風船"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "中程度",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "普通",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["運動", "社会性"],
-        "specialNeeds": ["感覚に優しい"],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "誤飲リスクを減らすため大きめの風船を使いましょう",
-        "parentTips": "成功しやすいよう短い距離で行いましょう",
-        "variations": ["動きが遅いスカーフを使う", "数える要素を加える"],
-        "source": "traditional",
-        "tags": ["運動遊び", "社会性"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday14",
-        "title": "ティッシュ箱のサプライズ",
-        "description": "布引き出しで育む微細運動技能",
-        "instructions": [
-            "1. 空のティッシュ箱を床に固定します",
-            "2. カラフルな布切れを詰めます",
-            "3. 布を引っ張り出す様子を見せます",
-            "4. 子どもたちが色を発見するのを一緒に喜びます"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["空のティッシュ箱", "カラフルな布切れ"],
-        "prep": "簡単",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "2-4",
-        "supervision": "最小限",
-        "messLevel": "少なめ",
-        "noiseLevel": "静か",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["運動", "感覚"],
-        "specialNeeds": ["感覚に優しい", "自閉症スペクトラムに配慮"],
-        "cost": "無料",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "飲み込めない大きさの布を使用しましょう",
-        "parentTips": "感覚探求のために様々な質感の布を使いましょう",
-        "variations": ["鈴を加える", "引き出しの難易度を変える"],
-        "source": "montessori",
-        "tags": ["感覚遊び", "運動"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-        "id": "bday15",
-        "title": "鏡のまねっこ",
-        "description": "安全な鏡を使った表情探求",
-        "instructions": [
-            "1. 割れない鏡を壁に立てかけます",
-            "2. 赤ちゃんと一緒に鏡の前に座ります",
-            "3. 大げさな表情を作ります",
-            "4. 遊びながら感情の名前を言います"
-        ],
-        "ageGroup": "0-2",
-        "duration": 10,
-        "location": "室内",
-        "materials": ["割れない鏡"],
-        "prep": "なし",
-        "parentEnergy": "低い",
-        "kidEnergy": "低い",
-        "kidCount": "2-4",
-        "supervision": "要見守り",
-        "messLevel": "なし",
-        "noiseLevel": "静か",
-        "situations": ["誕生日パーティー", "playdate"],
-        "skills": ["情緒", "社会性"],
-        "specialNeeds": ["感覚に優しい", "自閉症スペクトラムに配慮"],
-        "cost": "安価",
-        "repeatability": "many",
-        "seasonality": "any",
-        "safetyNotes": "鏡が安全に固定され、割れないものを使用しましょう",
-        "parentTips": "視覚的な興味を引くため、鏡の近くにコントラストの高い小道具を使いましょう",
-        "variations": ["仮面を加える", "効果音を取り入れる"],
-        "source": "montessori",
-        "tags": ["社会性", "情緒"],
-        "difficulty": 1,
-        "popularity": 0.0,
-        "lastUpdated": "2025-08-20T10:30:00Z"
+      "id": "1",
+      "title": "毛布でいないいないばあ",
+      "description": "赤ちゃんが大喜びする、隠れたり現れたりする定番の遊び",
+      "instructions": [
+        "1. 毛布をママと赤ちゃんの間にかざします",
+        "2. 2～3秒そのまま待ちます",
+        "3. 素早く顔を出して「いないいないばあ！」と言います",
+        "4. 間を変えながら何度も繰り返します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [
+        "毛布"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "雨の日",
+        "待合室"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "遊んだ後は、必ずすぐに毛布を赤ちゃんから離しましょう",
+      "parentTips": "視覚的に興味を引くため、コントラストの強い布を使うのもおすすめです",
+      "variations": [
+        "毛布の代わりに手で顔を隠す",
+        "赤ちゃん自身に毛布を引っ張らせてみる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "ごっこ遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "title": "カップ積み",
+      "description": "カラフルなカップで塔を作ったり、崩したりして遊びます",
+      "instructions": [
+        "1. カップの積み方をやって見せます",
+        "2. 赤ちゃんにカップを手渡します",
+        "3. 積めたら一緒に喜びます",
+        "4. 崩した時も「わー！」と楽しみます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "積み重ねカップ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "雨の日",
+        "病児の日"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "誤飲しないよう、十分に大きいサイズのカップを使用してください",
+      "parentTips": "最初は3～4個のカップから始めると良いでしょう",
+      "variations": [
+        "大きめのおもちゃをカップで隠す",
+        "色別に分けて遊ぶ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "組み立て遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "3",
+      "title": "毛布そり",
+      "description": "毛布の上に乗せてゆっくり引っ張り、動く楽しさを感じさせます",
+      "instructions": [
+        "1. 赤ちゃんを毛布の上に座らせます",
+        "2. 毛布の端をしっかり持ります",
+        "3. 滑らかな床の上をゆっくり引っ張ります",
+        "4. 「ブーン」などと言いながら動かします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [
+        "毛布"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "few",
+      "seasonality": "any",
+      "safetyNotes": "障害物のない滑らかな床でだけ行いましょう",
+      "parentTips": "赤ちゃんの高さに合わせて、ひざまずいて行うと安心です",
+      "variations": [
+        "ぬいぐるみを同乗させて遊ぶ",
+        "引っ張るスピードを変えてみる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "4",
+      "title": "シャボン玉追いかけ",
+      "description": "浮かぶシャボン玉を追いかけ、つぶして遊びます。視覚的な追従の練習に",
+      "instructions": [
+        "1. ワンドを液につけます",
+        "2. 穏やかに息を吹きかけ、シャボン玉を飛ばします",
+        "3. シャボン玉を指さして見せます",
+        "4. 赤ちゃんが触ったりつぶしたりするよう促します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "屋外",
+      "materials": [
+        "シャボン玉液",
+        "シャボン玉ワンド"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "高い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "beach"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "必ずノントキシック（無毒）のシャボン玉液を使用してください",
+      "parentTips": "シャボン玉が赤ちゃんの手の届く高さに留まるよう、下向きに吹くと良いでしょう",
+      "variations": [
+        "自動のシャボン玉マシンを使う",
+        "大きなシャボン玉に挑戦する"
+      ],
+      "source": "traditional",
+      "tags": [
+        "感覚遊び",
+        "運動遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "5",
+      "title": "ボール転がし",
+      "description": "ボールを転がし合うシンプルなやり取り遊び",
+      "instructions": [
+        "1. 赤ちゃんと向かい合い、1mほど離れて座ります",
+        "2. ボールをゆっくり赤ちゃんに向かって転がします",
+        "3. 赤ちゃんが押し返すよう促します",
+        "4. 返ってきたら拍手して喜びます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "屋外",
+      "materials": [
+        "柔らかいボール"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "誤飲防止のため、直径4.5cm（1.75インチ）以上のボールを使用してください",
+      "parentTips": "最初はごく短い距離から始めましょう",
+      "variations": [
+        "転がす的を作って遊ぶ",
+        "触感が異なるボールを使う"
+      ],
+      "source": "traditional",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "6",
+      "title": "お散歩で自然観察",
+      "description": "外の環境を五感で感じる探索遊び",
+      "instructions": [
+        "1. 抱っこやベビーカーで散歩します",
+        "2. 興味深い自然のものを見つけて指さします",
+        "3. 触感や色、音を言葉で説明します",
+        "4. 安全な植物にそっと触らせてあげます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "屋外",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "認知",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "春・夏・秋",
+      "safetyNotes": "有毒な植物やベリーには近づかないようにしましょう",
+      "parentTips": "集めたお宝（葉っぱや石など）を入れる袋を持っていくのがおすすめ",
+      "variations": [
+        "特定の感覚に焦点を当てる（音探しなど）"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "自然",
+        "感覚遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "7",
+      "title": "ダンスパーティー",
+      "description": "音楽に合わせてママと一緒に体を動かす楽しさ",
+      "instructions": [
+        "1. 赤ちゃんの頭と体をしっかり支えて抱っこします",
+        "2. 明るいリズムの音楽を流します",
+        "3. ゆらゆら揺れたり、軽く跳ねたり、優しく回ります",
+        "4. 曲の変化に合わせて動きを変えてみます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "音楽プレイヤー"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "ADHDに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんの首をしっかり支え、激しい回転は避けましょう",
+      "parentTips": "赤ちゃんの刺激されすぎのサイン（そらす、ぐずる）を見逃さないように",
+      "variations": [
+        "いろいろな音楽のジャンルで試す",
+        "スカーフなどを持たせて遊ぶ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "音楽",
+        "運動遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "8",
+      "title": "鏡遊び",
+      "description": "鏡に映る自分を見つめる自己発見の遊び",
+      "instructions": [
+        "1. 赤ちゃんと一緒に鏡の前に座ります",
+        "2. 大きくわかりやすい表情を作って見せます",
+        "3. 映っている顔のパーツを指さして教えます",
+        "4. 鏡を使って「いないいないばあ」をします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "ベビー用安全ミラー"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "社会性",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "必ずアクリル製など割れない安全なミラーを使用してください",
+      "parentTips": "最初は2分程度の短い時間から始めましょう",
+      "variations": [
+        "帽子や小物を使って遊ぶ",
+        "いろいろな感情の顔を作ってみる"
+      ],
+      "source": "reggio-emilia",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "9",
+      "title": "ぬいぐるみパレード",
+      "description": "ぬいぐるみを使った簡単なごっこ遊び",
+      "instructions": [
+        "1. ぬいぐるみを3～4体並べます",
+        "2. それぞれのぬいぐるみに声色を変えて動きをつけます",
+        "3. テーブルなどの上を行進させます",
+        "4. 赤ちゃんがそれぞれのぬいぐるみと触れ合えるようにします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "ぬいぐるみ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "病児の日"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "取り外し可能な部品のない、刺繍の目をしたおもちゃを使用しましょう",
+      "parentTips": "感情がわかりやすい、シンプルなストーリーにすると良いでしょう",
+      "variations": [
+        "簡単な物語を作る",
+        "段ボールで簡単な背景を作る"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "ごっこ遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "10",
+      "title": "あたま、かた、ひざ、ポン",
+      "description": "体の部位を触れながら歌う触れ合い遊び",
+      "instructions": [
+        "1. 赤ちゃんと向かい合って座ります",
+        "2. 「あたま、かた、ひざ、ポン」の歌を歌います",
+        "3. 歌詞に合わせて、優しく該当する体の部位に触れます",
+        "4. 慣れてきたら、少しずつテンポを速めてみます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "デリケートな部位は避け、優しくタッチしましょう",
+      "parentTips": "ママが歌う途中で少し間を置き、赤ちゃんが自分の体を指さすのを待ってみましょう",
+      "variations": [
+        "オリジナルの体の歌を作る",
+        "耳たぶや肘など、あまり歌われない部位に焦点を当てる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "音楽"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "11",
+      "title": "キッチン太鼓遊び",
+      "description": "家にあるもので音を楽しむ感覚遊び",
+      "instructions": [
+        "1. 床に鍋やフライパンを並べます",
+        "2. スプーンでトントンと叩く様子を見せます",
+        "3. 赤ちゃんが自由に音を探求できるようにします",
+        "4. 赤ちゃんが作るリズムを真似してみます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "鍋",
+        "フライパン",
+        "木べら"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "高い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "雨の日"
+      ],
+      "skills": [
+        "創造性",
+        "運動"
+      ],
+      "specialNeeds": [
+        "ADHDに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "縁が鋭い調理器具は使用しないでください",
+      "parentTips": "音を和らげるために、ラグやマットの上で行うと良いでしょう",
+      "variations": [
+        "水を張った容器で音の変化を楽しむ",
+        "素材（金属、木など）を変えてみる"
+      ],
+      "source": "reggio-emilia",
+      "tags": [
+        "音楽",
+        "感覚遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "12",
+      "title": "雲の観察",
+      "description": "外でゆったりと空を眺めながら想像力を膨らませる遊び",
+      "instructions": [
+        "1. 一緒に毛布の上に寝転がります",
+        "2. 雲の形を指さして「あれは何に見える？」と声をかけます",
+        "3. 見つけた形についてお話を作ります",
+        "4. 雲の動きについて話してみます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "屋外",
+      "materials": [
+        "毛布"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "beach"
+      ],
+      "skills": [
+        "認知",
+        "創造性"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "無料",
+      "repeatability": "few",
+      "seasonality": "春・夏",
+      "safetyNotes": "直射日光を避け、日よけ対策をしましょう",
+      "parentTips": "ママが指示するより、赤ちゃんの見ている方向に合わせて会話をしてみましょう",
+      "variations": [
+        "自然の中にある色々な形を探す",
+        "夜に月や星を観察する"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "自然"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "13",
+      "title": "飛行機ごっこ",
+      "description": "優しく空中に浮かぶ感覚を楽しむ遊び",
+      "instructions": [
+        "1. ママは仰向けに寝て、膝を立てます",
+        "2. 赤ちゃんをうつ伏せにし、すねの上に乗せます",
+        "3. 赤ちゃんの体幹をしっかりと支えます",
+        "4. ゆっくりと優しく揺らしたり持ち上げたりします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "運動",
+        "情緒"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "few",
+      "seasonality": "any",
+      "safetyNotes": "授乳直後は避け、首を必ずしっかり支えてください",
+      "parentTips": "飛行機のエンジン音などを真似して、より楽しめるようにしましょう",
+      "variations": [
+        "柔らかいマットや布団の上に「着陸」させて遊ぶ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "14",
+      "title": "くすぐり遊び",
+      "description": "優しいタッチと期待感で楽しむ触れ合い遊び",
+      "instructions": [
+        "1. 指でくるくると円を描くように動かします",
+        "2. くすぐる前に「おてて～」など部位の名前を言います",
+        "3. 優しく、短くタッチします",
+        "4. 少し間を置いて、期待感を楽しみます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "社会性",
+        "情緒"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "few",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんが嫌がる素振りを見せたら、すぐにやめましょう",
+      "parentTips": "赤ちゃんの反応を見ながら、好きな部位で遊んであげましょう",
+      "variations": [
+        "羽根などを使って、より優しいタッチでくすぐる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "15",
+      "title": "動物のまねっこ",
+      "description": "声や動きを真似っこするごっこ遊び",
+      "instructions": [
+        "1. よく知っている動物を3～4種類選びます",
+        "2. 大げさな動物の鳴き声をやって見せます",
+        "3. 鳴き声に合わせた動きも一緒に見せます",
+        "4. 赤ちゃんのまねっこを促します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "car-ride"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "耳元で大きな声を出さないように注意しましょう",
+      "parentTips": "絵本でよく見る動物から始めるのがおすすめです",
+      "variations": [
+        "動物の指人形を使う",
+        "オリジナルの変な動物を考えてみる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "ごっこ遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "16",
+      "title": "チュッチュ遊び",
+      "description": "優しい愛情を伝える触れ合いの儀式",
+      "instructions": [
+        "1. 「ほっぺにチュー」など部位の名前を言ってからキスします",
+        "2. 「ちゅっ」「むちゅ」など色々な音を楽しみます",
+        "3. 部位を変える時に少し間を置きます",
+        "4. 最後はぎゅっと抱きしめて終わります"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "情緒",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんの嫌がるそぶりがあったらすぐにやめましょう",
+      "parentTips": "赤ちゃんの反応を見ながら、喜ぶタッチをしてあげましょう",
+      "variations": [
+        "お腹に「ブーブー」と唇を当てる遊びを加える"
+      ],
+      "source": "traditional",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "17",
+      "title": "ひざの上でぴょんぴょん",
+      "description": "童謡に合わせてリズミカルに揺れる遊び",
+      "instructions": [
+        "1. 赤ちゃんをひざの上に前向きに座らせます",
+        "2. 歌に合わせてリズミカルに優しく揺らします",
+        "3. 時々少しだけ体を傾ける動きを加えます",
+        "4. 最後に「落ちた！」と言って少し驚かせます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "待合室"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんの背中と首をしっかり支えましょう",
+      "parentTips": "赤ちゃんの機嫌に合わせて、揺れの強さを調節しましょう",
+      "variations": [
+        "「落ちた」のところでくすぐりを加える"
+      ],
+      "source": "traditional",
+      "tags": [
+        "音楽",
+        "運動遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "18",
+      "title": "お庭探検",
+      "description": "自然のものを五感で感じる探索遊び",
+      "instructions": [
+        "1. 赤ちゃんを抱っこしながらお庭を散歩します",
+        "2. 安全な植物にそっと触れるよう手を導きます",
+        "3. 感触や香りを言葉で説明します",
+        "4. 植物や虫の名前を簡単に教えてあげます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "屋外",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "感覚",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "春・夏・秋",
+      "safetyNotes": "有毒な植物は避け、遊んだ後は手を洗いましょう",
+      "parentTips": "色のコントラストがはっきりした花に注目すると喜びます",
+      "variations": [
+        "触って楽しい植物を植えた感覚遊び用のお庭を作る",
+        "落ちている花びらを集める"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "自然",
+        "感覚遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "19",
+      "title": "パタケーキ（手遊び歌）",
+      "description": "手を叩きながら楽しむやり取り遊び",
+      "instructions": [
+        "1. 赤ちゃんの手を優しく持ちます",
+        "2. リズムに合わせて手を叩きます",
+        "3. ひざを軽く上下に動かします",
+        "4. 最後はぎゅっと抱きしめます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "社会性",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "手の動かし方は優しく行いましょう",
+      "parentTips": "初めての時はゆっくりとした動きから始めましょう",
+      "variations": [
+        "オリジナルの歌詞を作ってみる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "音楽",
+        "社会性"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "20",
+      "title": "こぶたの親子（足の指遊び）",
+      "description": "足の指を動かしながら楽しむ期待感のある遊び",
+      "instructions": [
+        "1. 赤ちゃんの足を優しく持ちます",
+        "2. 歌に合わせて一つずつ指を動かします",
+        "3. 「こぶたが泣いた」のところで軽くくすぐります",
+        "4. 反対の足でも繰り返します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんが足を引っ込めたらやめましょう",
+      "parentTips": "間を置くことで期待感を盛り上げましょう",
+      "variations": [
+        "オリジナルの指遊びのお話を作る"
+      ],
+      "source": "traditional",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "21",
+      "title": "ベビーヨガ",
+      "description": "優しいストレッチで体の感覚を育みます",
+      "instructions": [
+        "1. 赤ちゃんを柔らかい場所に寝かせます",
+        "2. 優しく腕を円を描くように動かします",
+        "3. ゆっくりと膝をお腹の方に曲げます",
+        "4. 「のびのびするよ」など声をかけながら動かします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "運動",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "無理に動かすことは絶対にやめましょう",
+      "parentTips": "赤ちゃんの自然な可動域を尊重して行いましょう",
+      "variations": [
+        "優しいマッサージを加える",
+        "呼吸の音を真似てみる"
+      ],
+      "source": "original",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "22",
+      "title": "ちゅっちゅっの飛びキッス",
+      "description": "社会的なジェスチャーを育む遊び",
+      "instructions": [
+        "1. ママが飛びキッスのやり方を見せます",
+        "2. 優しく赤ちゃんの手を導きます",
+        "3. できたことを一緒に喜びます",
+        "4. 赤ちゃんからのキッスに応えてあげます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "社会性",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "大げさな表情でやって見せると伝わりやすいです",
+      "variations": [
+        "家族の写真に向かって飛びキッス",
+        "鏡の前で練習する"
+      ],
+      "source": "traditional",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "23",
+      "title": "わらべうたの時間",
+      "description": "歌と動きで楽しむお話し遊び",
+      "instructions": [
+        "1. 簡単なわらべうたを2～3曲選びます",
+        "2. 大げさな表情で歌います",
+        "3. 手の動きをつけます",
+        "4. ところどころで間を置き、赤ちゃんの反応を待ちます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "お昼寝前の刺激が強すぎないように気をつけましょう",
+      "parentTips": "お気に入りの歌は繰り返し歌うと喜びます",
+      "variations": [
+        "赤ちゃんの名前を入れたオリジナルの歌詞を作る",
+        "落ち着いた時間にはささやき声で歌う"
+      ],
+      "source": "traditional",
+      "tags": [
+        "音楽",
+        "お話"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "24",
+      "title": "高い高い遊び",
+      "description": "上下の動きを楽しむ遊び",
+      "instructions": [
+        "1. 赤ちゃんのわきの下をしっかり支えます",
+        "2. ゆっくりと頭上まで持ち上げます",
+        "3. 優しく下ろします",
+        "4. スピードや効果音を変えて楽しみます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "運動",
+        "情緒"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "few",
+      "seasonality": "any",
+      "safetyNotes": "天井にぶつからないように注意しましょう",
+      "parentTips": "持ち上げる時に目を合わせるとより楽しめます",
+      "variations": [
+        "回転を加える",
+        "ひざの上で弾む動きと組み合わせる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "25",
+      "title": "ベビーサイン",
+      "description": "早い時期からのコミュニケーション発達を促します",
+      "instructions": [
+        "1. 3つの基本サイン（ミルク、もっと、終わり）から始めます",
+        "2. 活動中に一貫してサインを見せます",
+        "3. 言葉に出しながらサインをします",
+        "4. 赤ちゃんのまねっこを褒めて応えます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "時間をかけて",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "食事",
+        "normal"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "反応があるまで数週間かかることもあるので、気長に続けましょう",
+      "variations": [
+        "感情のサイン（嬉しい、痛い）を加える",
+        "絵カードと組み合わせる"
+      ],
+      "source": "original",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "26",
+      "title": "ベビーカーでお散歩サファリ",
+      "description": "外の世界を観察し、語りかけながら楽しむお散歩",
+      "instructions": [
+        "1. 赤ちゃんをベビーカーにしっかり固定します",
+        "2. 周りの景色を劇的に語りかけます",
+        "3. 興味深いものを見つけて指さします",
+        "4. 動物や乗り物の音を真似します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "屋外",
+      "materials": [
+        "ベビーカー"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "grocery-store"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "日差し対策をし、ベビーカーのベルトは締めたままにしましょう。",
+      "parentTips": "触感の異なるおもちゃを持っていくとさらに楽しめます",
+      "variations": [
+        "「きっとみつかるかな」ゲームの要素を取り入れる",
+        "特定の色に注目して探す"
+      ],
+      "source": "original",
+      "tags": [
+        "自然"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "27",
+      "title": "色探検",
+      "description": "色の違いを見分ける視覚的な遊び",
+      "instructions": [
+        "1. 赤ちゃんを抱っこして部屋の中を移動します",
+        "2. 特定の色の物を指さします",
+        "3. 色の名前を何度も繰り返します",
+        "4. 見つけた物に触らせてあげます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "雨の日"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "小さな物は避けましょう",
+      "parentTips": "最初は赤/黒などコントラストのはっきりした色から始めると良いでしょう",
+      "variations": [
+        "色を使った宝探しゲーム",
+        "カラースカーフを使う"
+      ],
+      "source": "montessori",
+      "tags": [
+        "認知"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "28",
+      "title": "うつぶせ遊び",
+      "description": "うつぶせの姿勢で筋力の発達を促す遊び",
+      "instructions": [
+        "1. 赤ちゃんをマットの上にうつぶせに寝かせます",
+        "2. 少し手が届かない所にコントラストの高いおもちゃを置きます",
+        "3. 手を伸ばすよう促します",
+        "4. がんばりを褒めてあげます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [
+        "うつぶせ用マット",
+        "コントラストの高いおもちゃ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "うつぶせの時は必ず見守りましょう",
+      "parentTips": "胸の下に丸めたタオルを置くとやりやすいです",
+      "variations": [
+        "割れないミラーを置く",
+        "光るおもちゃを使う"
+      ],
+      "source": "original",
+      "tags": [
+        "運動"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "29",
+      "title": "絵本タイム",
+      "description": "早い時期から本に親しむ読み聞かせ",
+      "instructions": [
+        "1. 赤ちゃんをひざに乗せ、絵本を見せます",
+        "2. 絵を指さしながら名前を言います",
+        "3. キャラクターごとに声色を変えます",
+        "4. 赤ちゃんに厚紙のページをめくらせてあげます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "ボードブック"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "bedtime"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ページのめくり心地などを事前に確認しましょう",
+      "parentTips": "赤ちゃんの興味に合わせて、すべてのページを読まなくても大丈夫です",
+      "variations": [
+        "触って楽しい要素（ふわふわのアヒルなど）を加える",
+        "家族の写真でオリジナル絵本を作る"
+      ],
+      "source": "traditional",
+      "tags": [
+        "お話"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "30",
+      "title": "変顔遊び",
+      "description": "顔の表情をまねっこする遊び",
+      "instructions": [
+        "1. 大げさに嬉しそうな顔をします",
+        "2. 赤ちゃんの反応を待ちます",
+        "3. 驚いた顔や変な顔も試します",
+        "4. 赤ちゃんの表情を真似します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "待合室"
+      ],
+      "skills": [
+        "社会性",
+        "情緒"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "鏡を使うと、赤ちゃんも自分の表情が見られて楽しめます",
+      "variations": [
+        "効果音を加える",
+        "動物の顔の真似をする"
+      ],
+      "source": "traditional",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "31",
+      "title": "ベビーダンスパーティー",
+      "description": "音楽に合わせて体を動かす探求遊び",
+      "instructions": [
+        "1. 赤ちゃんをしっかり抱っこします",
+        "2. 様々なジャンルの音楽を流します",
+        "3. 曲が変わるごとに動きを変えます",
+        "4. 赤ちゃんの楽しんでいる様子を見ながら行います"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "音楽プレイヤー"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "創造性"
+      ],
+      "specialNeeds": [
+        "ADHDに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "音量は適度な大きさに保ちましょう",
+      "parentTips": "赤ちゃんが好きなリズムを見つけてみましょう",
+      "variations": [
+        "スカーフを使い視覚的に楽しむ",
+        "いろいろな国の音楽を試す"
+      ],
+      "source": "traditional",
+      "tags": [
+        "音楽",
+        "運動遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "32",
+      "title": "いないいない、ばあっ！",
+      "description": "物の永続性の理解を促す遊び",
+      "instructions": [
+        "1. 通気性の良い布で赤ちゃんを優しく覆います",
+        "2. 「赤ちゃん、どこかな？」と声をかけます",
+        "3. 2～3秒待ちます",
+        "4. 布を取り「ばあっ！ここにいたね」と言います"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [
+        "通気性の良い布"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "布を放置したままにしないでください",
+      "parentTips": "最初は透ける素材の布から始めると良いでしょう",
+      "variations": [
+        "お気に入りのおもちゃを部分的に隠す",
+        "赤ちゃん自身に布を取らせてみる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "認知"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "33",
+      "title": "ベビー体操",
+      "description": "関節の可動域を広げる優しい運動",
+      "instructions": [
+        "1. 赤ちゃんを仰向けに寝かせます",
+        "2. 優しく足を自転車をこぐように動かします",
+        "3. 腕を胸の前で交差させます",
+        "4. 「曲げて～、のばして～」など声をかけながら動かします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんが嫌がったらすぐにやめましょう",
+      "parentTips": "おむつ替えの後の習慣にするのがおすすめです",
+      "variations": [
+        "わらべうたを歌いながら行う",
+        "優しいマッサージを組み合わせる"
+      ],
+      "source": "original",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "34",
+      "title": "お腹でドラムロール",
+      "description": "期待感を楽しむ触覚遊び",
+      "instructions": [
+        "1. 指先で赤ちゃんのお腹を軽くトントン叩きます",
+        "2. だんだんスピードを上げていきます",
+        "3. 期待感を盛り上げます",
+        "4. 最後に優しく「ブーブー」と唇を当てます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "diaper change"
+      ],
+      "skills": [
+        "社会性",
+        "情緒"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "授乳直後は避けましょう",
+      "parentTips": "赤ちゃんの反応を見ながら強さを調節しましょう",
+      "variations": [
+        "体のいろいろな部位でやってみる",
+        "効果音を加える"
+      ],
+      "source": "traditional",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "35",
+      "title": "公園ベンチでひと観察",
+      "description": "社会性を育む観察遊び",
+      "instructions": [
+        "1. 公園のベンチに赤ちゃんと座ります",
+        "2. 人々の活動を語りかけます",
+        "3. 服や行動について説明します",
+        "4. 挨拶してくれた人に手を振り返します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "屋外",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "社会性",
+        "認知"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "春・夏・秋",
+      "safetyNotes": "赤ちゃんのそばを離れず、犬や自転車、キックボードに気をつけましょう。",
+      "parentTips": "触感の違うおもちゃを持っていくとさらに楽しめます",
+      "variations": [
+        "特定の色に注目する",
+        "犬や鳥を数える"
+      ],
+      "source": "original",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "36",
+      "title": "容器で遊ぼう",
+      "description": "ものの空間的な関係性を探求する遊び",
+      "instructions": [
+        "1. 様々な種類の容器を用意します",
+        "2. ものを入れたり出したりする様子を見せます",
+        "3. 安全なものを中に入れて遊びます",
+        "4. 赤ちゃんが自分で探求できるようにします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "プラスチック容器",
+        "大きめのおもちゃ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "中程度",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "雨の日"
+      ],
+      "skills": [
+        "認知",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "トイレットペーパーの芯を通る大きさのものは使用しないでください",
+      "parentTips": "新鮮さを保つために、時々容器の種類を変えましょう",
+      "variations": [
+        "くしゃくしゃの紙など感覚遊びの素材を加える",
+        "容器を重ねて遊ぶ"
+      ],
+      "source": "montessori",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "37",
+      "title": "感触あるさんぽ",
+      "description": "様々な触感を楽しむ感覚遊び",
+      "instructions": [
+        "1. 安全な様々な素材で道を作ります",
+        "2. 赤ちゃんの手を支えながら歩きます",
+        "3. 一緒にはだしで歩きます",
+        "4. 「でこぼこだね」「ふわふわだね」と感触を言葉にします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "カーペット",
+        "タイル",
+        "フォームマット"
+      ],
+      "prep": "時間をかけて",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "感覚"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "道に危険なものがないか確認しましょう",
+      "parentTips": "ささくれやざらざらしたエッジがないか確認しましょう",
+      "variations": [
+        "温度の違いを加える",
+        "屋外の素材も含める"
+      ],
+      "source": "reggio-emilia",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "38",
+      "title": "懐中電灯で影遊び",
+      "description": "薄暗い中での視覚的な追従遊び",
+      "instructions": [
+        "1. 部屋を少し暗くします",
+        "2. 懐中電灯の光を壁に当てます",
+        "3. 光をゆっくり動かします",
+        "4. 赤ちゃんが光を目で追うよう促します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "懐中電灯"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "bedtime",
+        "雨の日"
+      ],
+      "skills": [
+        "認知"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "絶対に直接目に光を当てないでください",
+      "parentTips": "ギラつきを抑えるため、暖色系の光を使いましょう",
+      "variations": [
+        "色付きのセロファンを加える",
+        "簡単な影の形を作る"
+      ],
+      "source": "original",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "39",
+      "title": "洗濯かごでドライブ",
+      "description": "室内での動きを楽しむ冒険遊び",
+      "instructions": [
+        "1. 赤ちゃんを頑丈なかごの中に座らせます",
+        "2. 滑らかな床の上をゆっくり押します",
+        "3. 乗り物の音を真似します",
+        "4. 優しく止まったり動いたりします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "洗濯かご"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "滑らかな床でのみ行い、転倒に注意しましょう",
+      "parentTips": "快適さのために柔らかい毛布を敷きましょう",
+      "variations": [
+        "椅子で「トンネル」を作る",
+        "ぬいぐるみの同乗者を加える"
+      ],
+      "source": "original",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "40",
+      "title": "枕の山登り",
+      "description": "柔らかい場所での大きな動きの発達を促す遊び",
+      "instructions": [
+        "1. 床にクッションや枕を並べます",
+        "2. 障害物の上をハイハイするよう促します",
+        "3. すぐ近くで見守ります",
+        "4. 「頂上についたね！」と達成を祝います"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "ソファークッション",
+        "枕"
+      ],
+      "prep": "時間をかけて",
+      "parentEnergy": "中程度",
+      "kidEnergy": "高い",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "中程度",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "高さは30cm以下に抑えましょう",
+      "parentTips": "クッションの下に滑り止めマットを敷きましょう",
+      "variations": [
+        "触感の違う布を加える",
+        "毛布で「洞穴」を作る"
+      ],
+      "source": "original",
+      "tags": [
+        "運動"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "41",
+      "title": "毛布のトンネルくぐり",
+      "description": "自分の体の動きや位置を感じる探求遊び",
+      "instructions": [
+        "1. 家具の間に毛布をかけます",
+        "2. 低いハイハイ用トンネルを作ります",
+        "3. 赤ちゃんが通り抜けるよう促します",
+        "4. 両端で「やったね！」と声をかけます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "毛布"
+      ],
+      "prep": "時間をかけて",
+      "parentEnergy": "中程度",
+      "kidEnergy": "高い",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "トンネルは短く、出口がはっきり見えるようにしましょう",
+      "parentTips": "初心者は透ける素材の布から始めると良いでしょう",
+      "variations": [
+        "中に鈴を付ける",
+        "終点にお気に入りのおもちゃを置く"
+      ],
+      "source": "original",
+      "tags": [
+        "運動"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "42",
+      "title": "光を追いかけて",
+      "description": "視覚的な追従能力を育む遊び",
+      "instructions": [
+        "1. 部屋を少し暗くします",
+        "2. 懐中電灯の光を床に当てます",
+        "3. 光の筋をゆっくり動かします",
+        "4. 赤ちゃんが光に向かってハイハイするよう促します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "懐中電灯"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "bedtime",
+        "雨の日"
+      ],
+      "skills": [
+        "認知",
+        "運動"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "絶対に直接目に光を当てないでください",
+      "parentTips": "刺激を抑えたい時は赤い光を使いましょう",
+      "variations": [
+        "色付きフィルターを加える",
+        "鏡に反射させる"
+      ],
+      "source": "original",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "43",
+      "title": "靴下ボール投げ",
+      "description": "柔らかいものでする協応動作の練習",
+      "instructions": [
+        "1. 靴下をきつく丸めてボールを作ります",
+        "2. かごに投げ入れる様子を見せます",
+        "3. ボールを赤ちゃんに手渡します",
+        "4. すべての挑戦を褒めてあげます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "靴下"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "小さな飾りのついていない靴下を使用しましょう",
+      "parentTips": "最初はごく短い距離から始めましょう",
+      "variations": [
+        "大きさの違う容器を使う",
+        "音の出的を加える"
+      ],
+      "source": "original",
+      "tags": [
+        "運動"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "44",
+      "title": "影絵遊び",
+      "description": "光を使った想像力豊かな遊び",
+      "instructions": [
+        "1. 懐中電灯の光を壁に当てます",
+        "2. 簡単な動物の形を作ります",
+        "3. 短いお話をします",
+        "4. 赤ちゃんが影に触れられるようにします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "懐中電灯"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "bedtime",
+        "雨の日"
+      ],
+      "skills": [
+        "創造性",
+        "認知"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "絶対に直接目に光を当てないでください",
+      "parentTips": "お話はとても短くしましょう",
+      "variations": [
+        "赤ちゃんの手で影を作る",
+        "簡単な小道具を加える"
+      ],
+      "source": "original",
+      "tags": [
+        "ごっこ遊び"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "45",
+      "title": "鏡の前でダンス",
+      "description": "動きを通した自己認識の遊び",
+      "instructions": [
+        "1. 赤ちゃんを抱っこし、鏡の方に向けます",
+        "2. 音楽に合わせてダンスします",
+        "3. 映っている姿を指さします",
+        "4. 一緒に同じ動きをします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "ベビー用安全ミラー"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "運動",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ミラーがしっかり固定されていることを確認しましょう",
+      "parentTips": "追いかけやすいよう、動きはゆっくりにしましょう",
+      "variations": [
+        "視覚効果のためにスカーフを加える",
+        "いろいろなダンススタイルを試す"
+      ],
+      "source": "reggio-emilia",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "46",
+      "title": "段ボール車",
+      "description": "想像力を働かせる乗り物ごっこ遊び",
+      "instructions": [
+        "1. 大きな段ボールをクレヨンで飾ります",
+        "2. 安全な出入り口を切り取ります",
+        "3. 赤ちゃんを中に座らせます",
+        "4. エンジン音を真似しながら優しく押します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "大きな段ボール箱",
+        "クレヨン"
+      ],
+      "prep": "時間をかけて",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "雨の日"
+      ],
+      "skills": [
+        "創造性",
+        "運動"
+      ],
+      "specialNeeds": [],
+      "cost": "安価",
+      "repeatability": "few",
+      "seasonality": "any",
+      "safetyNotes": "取れて飲み込める可能性のある小さな飾りは避けましょう",
+      "parentTips": "快適さのために中に柔らかい毛布を敷きましょう",
+      "variations": [
+        "紙皿で「ハンドル」を作る",
+        "紙皿で車輪を付ける"
+      ],
+      "source": "original",
+      "tags": [
+        "ごっこ遊び"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "47",
+      "title": "室内「雪合戦」",
+      "description": "柔らかいものを使った触覚遊び",
+      "instructions": [
+        "1. 紙を大きなボール状に丸めます",
+        "2. 赤ちゃんと向かい合って座ります",
+        "3. 優しくボールを投げ合います",
+        "4. 柔らかい衝突音を立てます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "白い紙"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "中程度",
+      "noiseLevel": "大きい",
+      "situations": [
+        "normal",
+        "雨の日"
+      ],
+      "skills": [
+        "運動",
+        "感覚"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "顔は避け、柔らかい紙のみ使用しましょう",
+      "parentTips": "最初はスローモーションの投げ方から始めましょう",
+      "variations": [
+        "違う質感の紙を使う",
+        "色紙を加える"
+      ],
+      "source": "original",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "48",
+      "title": "パラシュート遊び",
+      "description": "みんなでする感覚遊び",
+      "instructions": [
+        "1. 大人でシーツの端を持ちます",
+        "2. 中央の床に赤ちゃんを寝かせます",
+        "3. 布を優しく上下に動かします",
+        "4. 布で「波」を作ります"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "シーツ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "2-4",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "家族"
+      ],
+      "skills": [
+        "感覚",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "布が顔にかからないようにしましょう",
+      "parentTips": "視覚的な追従のために透ける布を使いましょう",
+      "variations": [
+        "シーツの上に軽いボールを置く",
+        "優しい音楽を加える"
+      ],
+      "source": "traditional",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "49",
+      "title": "センサリーバランスビーム",
+      "description": "バランス感覚を養う遊び",
+      "instructions": [
+        "1. テープでまっすぐな線を作ります",
+        "2. 赤ちゃんの手を支えます",
+        "3. 線に沿ってゆっくり歩きます",
+        "4. 終わったら一緒に喜びます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "マスキングテープ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "剥がしやすい養生テープを使用しましょう",
+      "parentTips": "初心者は広い道から始めましょう",
+      "variations": [
+        "曲がった道を作る",
+        "感触の変化を加える"
+      ],
+      "source": "original",
+      "tags": [
+        "運動"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "50",
+      "title": "家族の写真でおしゃべり",
+      "description": "身近な人の写真を見ながら触れ合う時間",
+      "instructions": [
+        "1. 簡単なフォトアルバムを作ります",
+        "2. よく知っている人の顔を指さします",
+        "3. 簡単なお話をします",
+        "4. 「おばあちゃんだね」と続柄を言います"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "家族のフォトアルバム"
+      ],
+      "prep": "時間をかけて",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "bedtime",
+        "cuddle"
+      ],
+      "skills": [
+        "認知",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "小さな部品のないボードブック形式のものを使用しましょう",
+      "parentTips": "ペットやお気に入りのおもちゃの写真も入れましょう",
+      "variations": [
+        "家族の声で名前を言ったものを録音する",
+        "触って楽しい要素を加える"
+      ],
+      "source": "original",
+      "tags": [
+        "お話"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "sos1",
+      "title": "ほほをなでなで",
+      "description": "くつろぎ時間の優しいタッチでの触れ合い",
+      "instructions": [
+        "1. 赤ちゃんをひざに乗せ、リラックスして座ります",
+        "2. 指先で優しくほほをなでます",
+        "3. 「やわらかいね」「かわいいね」とささやくように言います",
+        "4. 赤ちゃんの表情を真似します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "bedtime",
+        "病児の日",
+        "restaurant"
+      ],
+      "skills": [
+        "情緒",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "爪は短く切っておきましょう",
+      "parentTips": "赤ちゃんの反応を見ながら強さを調節しましょう",
+      "variations": [
+        "おでこや手のひらもなでてみましょう"
+      ],
+      "source": "original",
+      "tags": [
+        "スキンシップ"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:00:00Z"
+    },
+    {
+      "id": "sos2",
+      "title": "呼吸を合わせて",
+      "description": "呼吸を合わせて行う落ち着く触れ合い",
+      "instructions": [
+        "1. 赤ちゃんを胸に抱き寄せます",
+        "2. 深くゆっくり呼吸します",
+        "3. 息を吐くたびに優しく背中を押します",
+        "4. 息を吐きながら柔らかくハミングします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要常時見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "bedtime",
+        "病児の日",
+        "待合室"
+      ],
+      "skills": [
+        "情緒"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんの鼻が通っていることを確認しましょう",
+      "parentTips": "赤ちゃんが落ち着いている時に行うと効果的です",
+      "variations": [
+        "優しく揺らしながら行う"
+      ],
+      "source": "original",
+      "tags": [
+        "スキンシップ",
+        "静かな時間"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:05:00Z"
+    },
+    {
+      "id": "sos3",
+      "title": "まばたきゲーム",
+      "description": "静かなアイコンタクトでの触れ合い",
+      "instructions": [
+        "1. 赤ちゃんをこちらの方を向かせます",
+        "2. 目を合わせてゆっくりまばたきします",
+        "3. 赤ちゃんがまばたきを返すのを待ちます",
+        "4. 真似してくれたら笑顔で応えます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "どこでも",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "car-ride",
+        "待合室",
+        "grocery-store"
+      ],
+      "skills": [
+        "社会性",
+        "認知"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんが目をそらしたらやめましょう",
+      "parentTips": "生後6ヶ月以降の赤ちゃんに特におすすめです",
+      "variations": [
+        "舌クリックの音を加える"
+      ],
+      "source": "original",
+      "tags": [
+        "スキンシップ"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:10:00Z"
+    },
+    {
+      "id": "sos4",
+      "title": "靴下いないいないばあ",
+      "description": "身近なものを使った優しいサプライズ遊び",
+      "instructions": [
+        "1. 赤ちゃんの靴下を脱がせます",
+        "2. 靴下を背後に隠します",
+        "3. 「いないいないばあ」と言いながらゆっくり見せます",
+        "4. 靴下で優しくお腹をこすります"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [
+        "ベビー用靴下"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "diaper-change",
+        "bedtime"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "few",
+      "seasonality": "any",
+      "safetyNotes": "顔を覆わないように注意しましょう",
+      "parentTips": "触感が楽しい靴下を使うとさらに興味を示します",
+      "variations": [
+        "靴下の代わりにスタイを使う"
+      ],
+      "source": "traditional",
+      "tags": [
+        "スキンシップ"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:15:00Z"
+    },
+    {
+      "id": "sos5",
+      "title": "手のひらなぞなぞ",
+      "description": "手の感覚を探る遊び",
+      "instructions": [
+        "1. 赤ちゃんの手のひらを開きます",
+        "2. 指でゆっくり円を描くようになぞります",
+        "3. 指を一本ずつ優しく握ります",
+        "4. 反対の手も繰り返します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "どこでも",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "待合室",
+        "car-ride",
+        "bedtime"
+      ],
+      "skills": [
+        "感覚",
+        "運動"
+      ],
+      "specialNeeds": [
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "指輪は外しておきましょう",
+      "parentTips": "「やわらかい」「あったかい」など感触を言葉にしましょう",
+      "variations": [
+        "手の代わりに足をなぞる"
+      ],
+      "source": "original",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:20:00Z"
+    },
+    {
+      "id": "sos6",
+      "title": "静かな音の出るおもちゃ",
+      "description": "食品保存庫の材料で作る感覚ボトル",
+      "instructions": [
+        "1. 小さなボトルに1/4カップの米を入れます",
+        "2. テープでしっかり密封します",
+        "3. 赤ちゃんの耳元でゆっくり振ります",
+        "4. 赤ちゃんがボトルを持てるようにします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "プラスチックボトル",
+        "米",
+        "テープ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "普通",
+      "situations": [
+        "雨の日",
+        "待合室"
+      ],
+      "skills": [
+        "感覚",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "口に入れないよう見守りましょう",
+      "parentTips": "中身の違うものを複数作ると良いでしょう",
+      "variations": [
+        "米に食紅で色を付ける"
+      ],
+      "source": "reggio-emilia",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:25:00Z"
+    },
+    {
+      "id": "sos7",
+      "title": "足遊びのわらべうた",
+      "description": "わらべうたに合わせた優しい足遊び",
+      "instructions": [
+        "1. 赤ちゃんが寝ている間に足を持ちます",
+        "2. リズムに合わせて優しく足を動かします",
+        "3. 「こぶたの親子」を歌います",
+        "4. 歌の合間に足の裏をマッサージします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "diaper-change",
+        "bedtime"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんが嫌がるようならくすぐるのは避けましょう",
+      "parentTips": "落ち着いたムードにはささやき声で歌いましょう",
+      "variations": [
+        "オリジナルの歌を作る"
+      ],
+      "source": "traditional",
+      "tags": [
+        "スキンシップ"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:30:00Z"
+    },
+    {
+      "id": "sos8",
+      "title": "スカーフひらひら",
+      "description": "軽い布を使った視覚的な追従遊び",
+      "instructions": [
+        "1. 軽いスカーフを赤ちゃんの上で持ちます",
+        "2. ひらひらと落とします",
+        "3. 視界を横切るようにゆっくり引きます",
+        "4. 布をつかませます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "軽いスカーフやシルク"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "tummy-time",
+        "bedtime"
+      ],
+      "skills": [
+        "視覚",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "絶対に顔を完全に覆わないようにしましょう",
+      "parentTips": "月齢の低い赤ちゃんにはコントラストのはっきりした模様がおすすめ",
+      "variations": [
+        "扇風機の風で動きを付ける"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:35:00Z"
+    },
+    {
+      "id": "sos9",
+      "title": "ささやきエコー",
+      "description": "声のまねっこ遊び",
+      "instructions": [
+        "1. 赤ちゃんを顔の近くに抱きます",
+        "2. 「ば」「だ」などの優しい音を出します",
+        "3. 赤ちゃんが返すのを待ちます",
+        "4. 赤ちゃんの音をそのまま真似します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "どこでも",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "car-ride",
+        "待合室"
+      ],
+      "skills": [
+        "社会性",
+        "言語"
+      ],
+      "specialNeeds": [
+        "おとなしいお子さん向け"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "赤ちゃんがそらしたらやめましょう",
+      "parentTips": "月齢の低い赤ちゃんには母音から始めましょう",
+      "variations": [
+        "音に手の動きを加える"
+      ],
+      "source": "original",
+      "tags": [
+        "スキンシップ"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:40:00Z"
+    },
+    {
+      "id": "sos10",
+      "title": "ひざの上でぴょんぴょん",
+      "description": "簡単なリズムに合わせた優しい動き",
+      "instructions": [
+        "1. 赤ちゃんをひざの上に前向きに座らせます",
+        "2. わきの下をしっかり支えます",
+        "3. 簡単な歌に合わせて優しく弾ませます",
+        "4. スピードや強さを変えます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "fussy-time",
+        "playdate"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "ADHDに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "月齢の低い赤ちゃんは首をしっかり支えましょう",
+      "parentTips": "終わりは落ち着く動きにしましょう",
+      "variations": [
+        "前後左右にゆらゆら揺れる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "運動遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:45:00Z"
+    },
+    {
+      "id": "sos11",
+      "title": "手の影遊び",
+      "description": "壁に映る影の探求",
+      "instructions": [
+        "1. ランプを背後にして壁の近くに座ります",
+        "2. 壁に簡単な手の形を作ります",
+        "3. 赤ちゃんが影に触れられるようにします",
+        "4. 指をゆっくり動かします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "ランプ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "bedtime",
+        "雨の日"
+      ],
+      "skills": [
+        "認知",
+        "視覚"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ランプが熱くなく、安定していることを確認しましょう",
+      "parentTips": "一人で座れる赤ちゃんにおすすめです",
+      "variations": [
+        "ランプの代わりに懐中電灯を使う"
+      ],
+      "source": "original",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:50:00Z"
+    },
+    {
+      "id": "sos12",
+      "title": "感触ウォーク",
+      "description": "足の裏の感覚探求",
+      "instructions": [
+        "1. 赤ちゃんを立たせて支えます",
+        "2. 足の下に様々な布を置きます",
+        "3. それぞれの感触の上で優しく歩かせます",
+        "4. 「でこぼこ」「ふわふわ」と感触を言葉にします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "布切れ（タオル、シルク、カーペットなど）"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "tummy-time",
+        "playdate"
+      ],
+      "skills": [
+        "感覚",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "布は清潔なものを使用しましょう",
+      "parentTips": "歩き始め前の赤ちゃんに最適です",
+      "variations": [
+        "バブルラップなどの家庭用品を使う"
+      ],
+      "source": "reggio-emilia",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T09:55:00Z"
+    },
+    {
+      "id": "sos13",
+      "title": "静かなパペット",
+      "description": "柔らかいパペットとのやり取り",
+      "instructions": [
+        "1. 靴下を手にはめてパペットにします",
+        "2. パペットが体の部位に「キス」するようにします",
+        "3. 声を出さずにゆっくり動かします",
+        "4. 赤ちゃんがパペットに触れられるようにします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "靴下"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "diaper-change",
+        "病児の日"
+      ],
+      "skills": [
+        "社会性",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "急な動きは避けましょう",
+      "parentTips": "大げさな表情を使いましょう",
+      "variations": [
+        "ささやき声で語りかける"
+      ],
+      "source": "original",
+      "tags": [
+        "ごっこ遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T10:00:00Z"
+    },
+    {
+      "id": "sos14",
+      "title": "帽子のパレード",
+      "description": "家庭の帽子を使った簡単なごっこ遊び",
+      "instructions": [
+        "1. 安全な家庭の帽子を集めます",
+        "2. 優しく自分の頭に帽子をかぶせます",
+        "3. 赤ちゃんに帽子を取らせます",
+        "4. 少しだけ赤ちゃんの頭にもかぶせます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "帽子（ニット帽、サンハット、柔らかいキャップなど）"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "fussy-time",
+        "playdate"
+      ],
+      "skills": [
+        "社会性",
+        "認知"
+      ],
+      "specialNeeds": [
+        "ADHDに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ひもや取れやすい部品のないものを選びましょう",
+      "parentTips": "感触の違う帽子を使いましょう",
+      "variations": [
+        "ミトンやマフラーも試す"
+      ],
+      "source": "traditional",
+      "tags": [
+        "ごっこ遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T10:05:00Z"
+    },
+    {
+      "id": "sos15",
+      "title": "温度感じてみよう",
+      "description": "温かさと冷たさの感覚探求",
+      "instructions": [
+        "1. 温かいボトルと冷たいボトルを準備します",
+        "2. それぞれ薄い布で包みます",
+        "3. それぞれのボトルで優しく肌に触れます",
+        "4. 「温かいね」「冷たいね」と温度を言葉にします"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "小さなボトル2本",
+        "水",
+        "薄い布"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "病児の日",
+        "bedtime"
+      ],
+      "skills": [
+        "感覚",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "まず自分の手首内侧で温度を確認しましょう",
+      "parentTips": "温度差は穏やかなものにしましょう",
+      "variations": [
+        "包む布の素材を変えてみる"
+      ],
+      "source": "montessori",
+      "tags": [
+        "感覚遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-03-15T10:10:00Z"
+    },
+    {
+      "id": "bday1",
+      "title": "シャボン玉ボナンザ",
+      "description": "赤ちゃんと幼児が大喜びする夢中になるシャボン玉遊び",
+      "instructions": [
+        "1. 広い場所にシャボン玉マシンを設置します",
+        "2. マシンを作動させてシャボン玉を出します",
+        "3. 一人で座れない赤ちゃんは抱っこして見せます",
+        "4. 動ける子には追いかけたり割ったりするよう促します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "屋外",
+      "materials": [
+        "シャボン玉マシン",
+        "シャボン玉液"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "シャボン玉液が無毒であることを確認し、滑りやすい場所では見守りを強化しましょう",
+      "parentTips": "マシンは倒されないよう高い所に置きましょう",
+      "variations": [
+        "手作りシャボン玉ワンド",
+        "液に食紅を加える"
+      ],
+      "source": "traditional",
+      "tags": [
+        "感覚遊び",
+        "運動遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday2",
+      "title": "センサリーボールプール",
+      "description": "触感を探求するプラスチックボールの柔らかい遊び場",
+      "instructions": [
+        "1. ビニールプールにプラスチックボールを入れます",
+        "2. 赤ちゃんがボールの中に座れるよう助けます",
+        "3. 幼児に優しくボールを投げたりすくったりする様子を見せます",
+        "4. 探求遊びのために柔らかいおもちゃを加えます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "室内",
+      "materials": [
+        "ビニールプール",
+        "ボールプール用ボール",
+        "柔らかいおもちゃ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "中程度",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "運動",
+        "感覚"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "中程度",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "顔がボールで覆われないよう常に見守りましょう",
+      "parentTips": "月齢の低い赤ちゃんには誤飲防止のため大きめのボールを使いましょう",
+      "variations": [
+        "感触の違うボールを加える",
+        "おもちゃを隠して探す遊び"
+      ],
+      "source": "traditional",
+      "tags": [
+        "感覚遊び",
+        "運動"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday3",
+      "title": "いないいないばあパレード",
+      "description": "ママやパパ、柔らかいおもちゃを使ったインタラクティブなかくれんぼ遊び",
+      "instructions": [
+        "1. 大人が大きなシートの周りに円を作ります",
+        "2. ママやパパが人形や柔らかいおもちゃを持ってシートの後から現れます",
+        "3. 現れる時に子供の名前を呼びます",
+        "4. 大きい子には順番に現れるよう促します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "大きなシート",
+        "柔らかいおもちゃ",
+        "人形"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "社会性",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "つまずきのない安全な空間を確保しましょう",
+      "parentTips": "月齢の低い赤ちゃんの視覚発達のためにコントラストの高いおもちゃを使いましょう",
+      "variations": [
+        "いろいろな隠れる場所",
+        "お気に入りのキャラクターを取り入れる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "ごっこ遊び",
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday4",
+      "title": "簡単な色分け遊び",
+      "description": "大きめのアイテムを使った基本的な色合わせ",
+      "instructions": [
+        "1. 色の違うかごを並べます",
+        "2. 色のついたブロックやボールを用意します",
+        "3. 同じ色のかごに入れる様子を見せます",
+        "4. できたことを褒め、間違いは指摘しません"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "色付きかご",
+        "色付きブロック/ボール"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "認知",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "すべてのアイテムが誤飲できない大きさであることを確認しましょう",
+      "parentTips": "小さい子には最初は2～3色から始めましょう",
+      "variations": [
+        "手触りで分ける",
+        "音の要素を加える"
+      ],
+      "source": "montessori",
+      "tags": [
+        "認知",
+        "運動"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday5",
+      "title": "手作りフォトブース",
+      "description": "ベビー安心の小道具を使った簡単な写真スポット",
+      "instructions": [
+        "1. 壁にテーマに沿った背景を設置します",
+        "2. ベビー安心の小道具をかごに入れます",
+        "3. スマホやタブレットで写真を撮ります",
+        "4. ママやパパ、小道具と一緒に写真を撮ります"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "室内",
+      "materials": [
+        "テーマ背景",
+        "ベビー安心小道具",
+        "スマホ/タブレット"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "社会性",
+        "創造性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "安価",
+      "repeatability": "few",
+      "seasonality": "any",
+      "safetyNotes": "小さな部品や尖った部分のある小道具は避けましょう",
+      "parentTips": "感覚探求のため触感のある小道具も入れましょう",
+      "variations": [
+        "テーマに沿った背景",
+        "デジタルフィルター"
+      ],
+      "source": "original",
+      "tags": [
+        "創造性",
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday6",
+      "title": "お話サークル",
+      "description": "インタラクティブなボードブックを使ったグループ読み聞かせ",
+      "instructions": [
+        "1. ママのひざの上に赤ちゃんを乗せて円を作ります",
+        "2. コントラストの高いボードブックを読みます",
+        "3.  animatedな声や音を使います",
+        "4. 本を触って探求するよう促します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "ボードブック",
+        "クッション"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "本が頑丈で取り外し可能な部品がないことを確認しましょう",
+      "parentTips": "触感や音のボタンがある本を選ぶとより楽しめます",
+      "variations": [
+        "テーマに沿ったお話",
+        "多言語での読み聞かせ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "お話",
+        "静かな時間"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday7",
+      "title": "ウォーターテーブル遊び",
+      "description": "安全な道具を使った水の感覚探求",
+      "instructions": [
+        "1. ウォーターテーブルに数センチの水を入れます",
+        "2. コップ、ストレーナー、お風呂のおもちゃを加えます",
+        "3. 注いだりすくったりする様子を見せます",
+        "4. 子供たちが探求する間、しっかり見守ります"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "屋外",
+      "materials": [
+        "ウォーターテーブル",
+        "コップ",
+        "ストレーナー",
+        "お風呂のおもちゃ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "2-4",
+      "supervision": "要常時見守り",
+      "messLevel": "多め",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "感覚",
+        "運動"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "夏",
+      "safetyNotes": "水のあるところに子供だけにしないでください",
+      "parentTips": "タオルを準備し、可能なら温かい水を使いましょう",
+      "variations": [
+        "食紅を加える",
+        "氷を加える"
+      ],
+      "source": "reggio-emilia",
+      "tags": [
+        "水遊び",
+        "感覚遊び"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday8",
+      "title": "幼児向けダンスフリーズ",
+      "description": "簡単なストップでする音楽に合わせた動きの遊び",
+      "instructions": [
+        "1. 明るい子供向けの音楽を流します",
+        "2. 自由にダンスするよう促します",
+        "3. 時々音楽を止めます",
+        "4. 音楽が止まったらピタッと止まる様子を見せます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "音楽プレイヤー",
+        "子供向け音楽"
+      ],
+      "prep": "なし",
+      "parentEnergy": "中程度",
+      "kidEnergy": "高い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "大きい",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "ADHDに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "つまずくものがないようスペースを確保しましょう",
+      "parentTips": "小さい子にはスカーフなどの視覚的合図を使いましょう",
+      "variations": [
+        "音楽の速さを変える",
+        "動物の動きのテーマ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "音楽",
+        "運動遊び"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday9",
+      "title": "プレイドウ探求",
+      "description": "簡単な道具を使った感触遊び",
+      "instructions": [
+        "1. 幼児向け安全なプレイドウを用意します",
+        "2. 簡単な道具や型を提供します",
+        "3. 押したりつついたりする様子を見せます",
+        "4. 口に入れないよう見守ります"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "幼児向け安全プレイドウ",
+        "簡単な道具"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "中程度",
+      "noiseLevel": "静か",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "感覚",
+        "創造性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "幼児向け安全で無毒の材料のみ使用しましょう",
+      "parentTips": "洗える場所で行い、ウェットティッシュを準備しましょう",
+      "variations": [
+        "自然の素材を加える",
+        "香り付きの dough"
+      ],
+      "source": "traditional",
+      "tags": [
+        "感覚遊び",
+        "工作"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday10",
+      "title": "ビーチボールでポンポン",
+      "description": "大きくて軽いビーチボールをやさしくたたく遊び",
+      "instructions": [
+        "1. 大きなビーチボールをふくらませます（大人が行う）",
+        "2. やさしくたたくお手本を見せます",
+        "3. 落とさないように続けてみましょう",
+        "4. どんなにできてもたくさんほめます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "大きなビーチボール"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "安価",
+      "repeatability": "few",
+      "seasonality": "any",
+      "safetyNotes": "3歳までは風船は窒息の危険があるので使いません。大きなビーチボールはゆっくり動いて安全です。",
+      "parentTips": "空気を少し抜くと、やわらかくてつかみやすくなります",
+      "variations": [
+        "ふわっと落ちる軽いスカーフで",
+        "ボールの色の名前を言う遊び"
+      ],
+      "source": "traditional",
+      "tags": [
+        "運動遊び",
+        "運動"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday11",
+      "title": "ミニ障害物コース",
+      "description": "簡単なハイハイやよじ登りの挑戦",
+      "instructions": [
+        "1. 床にクッションや枕を並べます",
+        "2. ポップアップトンネルや段ボール箱を追加します",
+        "3. ハイハイでくぐる様子を見せます",
+        "4. 子どもたちがコースを進むよう促します"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "クッション",
+        "枕",
+        "ポップアップトンネル"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "高い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [
+        "ADHDに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "柔らかい着地場所を確保し、よじ登りは見守りましょう",
+      "parentTips": "安全性のために障害物は低く保ちましょう",
+      "variations": [
+        "感覚的な要素を加える",
+        "大きい子にはタイムチャレンジ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "運動遊び",
+        "運動"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday12",
+      "title": "思い出のタイムカプセル",
+      "description": "誕生日の記念に作る簡単な記念品",
+      "instructions": [
+        "1. 紙と子ども用安全スタンプ台を準備します",
+        "2. 手形や足形を取るのを手伝います",
+        "3. 日付と子どもの名前を書き加えます",
+        "4. 保護者のための思い出箱に集めます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "紙",
+        "子ども用安全スタンプ台",
+        "思い出箱"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "誕生日パーティー"
+      ],
+      "skills": [
+        "創造性",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "安価",
+      "repeatability": "once",
+      "seasonality": "any",
+      "safetyNotes": "無毒で洗えるインクのみ使用しましょう",
+      "parentTips": "すぐに拭けるようウェットティッシュを準備しましょう",
+      "variations": [
+        "写真を追加する",
+        "保護者からのメッセージ"
+      ],
+      "source": "original",
+      "tags": [
+        "工作",
+        "社会性"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday13",
+      "title": "ビーチボールでやさしくバレー",
+      "description": "親子でビーチボールをやさしく打ち合う遊び",
+      "instructions": [
+        "1. 大きなビーチボールをふくらませます（大人が行う）",
+        "2. 近くで向かい合って座ります",
+        "3. やさしく打ち返すお手本を見せます",
+        "4. いっしょに回数を数えましょう"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "大きなビーチボール"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "運動",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "3歳までは風船は窒息の危険があるので使いません。大きなビーチボールを使いましょう。",
+      "parentTips": "成功しやすいよう短い距離で行いましょう",
+      "variations": [
+        "動きが遅いスカーフを使う",
+        "打つかわりに転がす"
+      ],
+      "source": "traditional",
+      "tags": [
+        "運動遊び",
+        "社会性"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday14",
+      "title": "ティッシュ箱のサプライズ",
+      "description": "布引き出しで育む微細運動技能",
+      "instructions": [
+        "1. 空のティッシュ箱を床に固定します",
+        "2. カラフルな布切れを詰めます",
+        "3. 布を引っ張り出す様子を見せます",
+        "4. 子どもたちが色を発見するのを一緒に喜びます"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "空のティッシュ箱",
+        "カラフルな布切れ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "運動",
+        "感覚"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "無料",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "飲み込めない大きさの布を使用しましょう",
+      "parentTips": "感覚探求のために様々な質感の布を使いましょう",
+      "variations": [
+        "鈴を加える",
+        "引き出しの難易度を変える"
+      ],
+      "source": "montessori",
+      "tags": [
+        "感覚遊び",
+        "運動"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "bday15",
+      "title": "鏡のまねっこ",
+      "description": "安全な鏡を使った表情探求",
+      "instructions": [
+        "1. 割れない鏡を壁に立てかけます",
+        "2. 赤ちゃんと一緒に鏡の前に座ります",
+        "3. 大げさな表情を作ります",
+        "4. 遊びながら感情の名前を言います"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "室内",
+      "materials": [
+        "割れない鏡"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "要見守り",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "誕生日パーティー",
+        "playdate"
+      ],
+      "skills": [
+        "情緒",
+        "社会性"
+      ],
+      "specialNeeds": [
+        "感覚に優しい",
+        "自閉症スペクトラムに配慮"
+      ],
+      "cost": "安価",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "鏡が安全に固定され、割れないものを使用しましょう",
+      "parentTips": "視覚的な興味を引くため、鏡の近くにコントラストの高い小道具を使いましょう",
+      "variations": [
+        "仮面を加える",
+        "効果音を取り入れる"
+      ],
+      "source": "montessori",
+      "tags": [
+        "社会性",
+        "情緒"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-20T10:30:00Z"
     }
   ]
 }

@@ -207,7 +207,7 @@
       ],
       "cost": "free",
       "repeatability": "many",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "Avoid structures taller than child's waist",
       "parentTips": "Use clothespins for easy blanket attachment. Add nature books for themed play",
       "variations": [
@@ -259,7 +259,7 @@
       ],
       "cost": "low",
       "repeatability": "many",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "Avoid slippery surfaces. Wear closed-toe shoes",
       "parentTips": "Incorporate learning: Number hopscotch, shape jumps",
       "variations": [
@@ -640,7 +640,7 @@
       ],
       "cost": "low",
       "repeatability": "few",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "Watch for traffic in driveways",
       "parentTips": "Incorporate local landmarks. Use toy cars for play extension",
       "variations": [
@@ -746,7 +746,7 @@
       ],
       "cost": "free",
       "repeatability": "few",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "Check for insect nests in materials",
       "parentTips": "Pre-make loom for beginners. Emphasize fallen materials only",
       "variations": [
@@ -855,7 +855,7 @@
       ],
       "cost": "low",
       "repeatability": "many",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "No handling of insects. Avoid wasp nests",
       "parentTips": "Provide field guide. Teach respectful observation distance",
       "variations": [
@@ -963,7 +963,7 @@
       ],
       "cost": "free",
       "repeatability": "many",
-      "seasonality": "summer|fall",
+      "seasonality": "summer,fall",
       "safetyNotes": "Avoid poison ivy areas",
       "parentTips": "Use fresh flexible leaves. Tape paper corners for stability",
       "variations": [
@@ -1240,7 +1240,7 @@
       ],
       "cost": "free",
       "repeatability": "few",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "Check for skin allergies; avoid poison ivy areas",
       "parentTips": "Use paper strip base for sensitive skin; focus on fallen items only",
       "variations": [
@@ -1985,7 +1985,7 @@
       "specialNeeds": [],
       "cost": "free",
       "repeatability": "many",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "Adult handles bottle cutting; supervise marker use",
       "parentTips": "Compare with weather reports; create data charts",
       "variations": [
@@ -2252,7 +2252,7 @@
       ],
       "cost": "free",
       "repeatability": "many",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "Hand washing after handling natural items; avoid toxic plants",
       "parentTips": "Focus on process not product; discuss impermanence",
       "variations": [
@@ -2573,7 +2573,7 @@
       ],
       "cost": "free",
       "repeatability": "many",
-      "seasonality": "spring|summer|fall",
+      "seasonality": "spring,summer,fall",
       "safetyNotes": "Use fallen materials only; avoid toxic plants",
       "parentTips": "Label specimens during collection; use phone for plant ID",
       "variations": [
@@ -2604,7 +2604,10 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["paper", "crayons/pencils"],
+      "materials": [
+        "paper",
+        "crayons/pencils"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2612,17 +2615,32 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["waiting-room", "travel", "sick-day"],
-      "skills": ["creative", "social"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "waiting-room",
+        "travel",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Use clipboards for stability",
-      "variations": ["Themed drawings (animals, robots)", "Use colored paper"],
+      "variations": [
+        "Themed drawings (animals, robots)",
+        "Use colored paper"
+      ],
       "source": "original",
-      "tags": ["art", "quiet-time"],
+      "tags": [
+        "art",
+        "quiet-time"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2641,7 +2659,9 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["music player (optional)"],
+      "materials": [
+        "music player (optional)"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -2649,17 +2669,29 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["rainy-day", "playdate"],
-      "skills": ["motor", "creative"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "rainy-day",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "creative"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Clear space for movement",
       "parentTips": "Hum instead of music if needed",
-      "variations": ["Theme statues (animals, superheroes)"],
+      "variations": [
+        "Theme statues (animals, superheroes)"
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2685,17 +2717,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["car-ride", "waiting-room"],
-      "skills": ["cognitive", "creative"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "car-ride",
+        "waiting-room"
+      ],
+      "skills": [
+        "cognitive",
+        "creative"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Allow nonsense words for hard letters",
-      "variations": ["Use only nouns/adjectives", "Time limit per letter"],
+      "variations": [
+        "Use only nouns/adjectives",
+        "Time limit per letter"
+      ],
       "source": "original",
-      "tags": ["storytelling"],
+      "tags": [
+        "storytelling"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2713,7 +2758,11 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["blankets", "pillows", "chairs/furniture"],
+      "materials": [
+        "blankets",
+        "pillows",
+        "chairs/furniture"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2721,17 +2770,30 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["rainy-day", "sick-day"],
-      "skills": ["creative", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "rainy-day",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid unstable structures",
       "parentTips": "Pre-approve furniture for safety",
-      "variations": ["Theme forts (spaceship, castle)", "Flashlight stories"],
+      "variations": [
+        "Theme forts (spaceship, castle)",
+        "Flashlight stories"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2757,17 +2819,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["normal", "rainy-day"],
-      "skills": ["cognitive", "sensory"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid fragile/dangerous items",
       "parentTips": "Start with easy textures",
-      "variations": ["Temperature hunt", "Color grouping"],
+      "variations": [
+        "Temperature hunt",
+        "Color grouping"
+      ],
       "source": "reggio-emilia",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2785,7 +2860,9 @@
       "ageGroup": "6-8",
       "duration": 5,
       "location": "indoor",
-      "materials": ["stuffed animal"],
+      "materials": [
+        "stuffed animal"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2793,17 +2870,29 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["bedtime", "sick-day"],
-      "skills": ["emotional"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "bedtime",
+        "sick-day"
+      ],
+      "skills": [
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Demonstrate slow breaths first",
-      "variations": ["Flower/candle breathing", "4-7-8 technique"],
+      "variations": [
+        "Flower/candle breathing",
+        "4-7-8 technique"
+      ],
       "source": "montessori",
-      "tags": ["quiet-time"],
+      "tags": [
+        "quiet-time"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2821,7 +2910,9 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["flashlight/lamp"],
+      "materials": [
+        "flashlight/lamp"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2829,17 +2920,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["bedtime", "waiting-room"],
-      "skills": ["creative", "motor"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "bedtime",
+        "waiting-room"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid bright lights in eyes",
       "parentTips": "Start with simple designs (dog, bird)",
-      "variations": ["Create shadow stories", "Add props"],
+      "variations": [
+        "Create shadow stories",
+        "Add props"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2857,7 +2961,11 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["tray", "small household items", "paper"],
+      "materials": [
+        "tray",
+        "small household items",
+        "paper"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -2865,17 +2973,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["waiting-room", "travel"],
-      "skills": ["cognitive", "academic"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "waiting-room",
+        "travel"
+      ],
+      "skills": [
+        "cognitive",
+        "academic"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid choking hazards",
       "parentTips": "Use themed items (kitchen, toys)",
-      "variations": ["Remove one item secretly", "Add timer challenge"],
+      "variations": [
+        "Remove one item secretly",
+        "Add timer challenge"
+      ],
       "source": "waldorf",
-      "tags": ["cleanup-game"],
+      "tags": [
+        "cleanup-game"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2901,17 +3022,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["grocery-store", "car-ride"],
-      "skills": ["social", "motor"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "grocery-store",
+        "car-ride"
+      ],
+      "skills": [
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Maintain personal space",
       "parentTips": "Start with basic gestures",
-      "variations": ["Emotion charades", "Speed challenge"],
+      "variations": [
+        "Emotion charades",
+        "Speed challenge"
+      ],
       "source": "original",
-      "tags": ["social"],
+      "tags": [
+        "social"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2937,17 +3071,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["beach", "normal"],
-      "skills": ["creative", "cognitive"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "beach",
+        "normal"
+      ],
+      "skills": [
+        "creative",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Use sun protection",
       "parentTips": "Try different times of day",
-      "variations": ["Shadow stories indoors", "Draw cloud creatures"],
+      "variations": [
+        "Shadow stories indoors",
+        "Draw cloud creatures"
+      ],
       "source": "waldorf",
-      "tags": ["nature"],
+      "tags": [
+        "nature"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -2973,17 +3120,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["restaurant", "waiting-room"],
-      "skills": ["cognitive", "social"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "restaurant",
+        "waiting-room"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid complex physical challenges",
       "parentTips": "Start with simple actions (nod, blink)",
-      "variations": ["Theme rounds (animal actions)", "Add silly rewards"],
+      "variations": [
+        "Theme rounds (animal actions)",
+        "Add silly rewards"
+      ],
       "source": "original",
-      "tags": ["social"],
+      "tags": [
+        "social"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -3001,7 +3161,11 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["paper", "scissors", "tape/staple"],
+      "materials": [
+        "paper",
+        "scissors",
+        "tape/staple"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3009,17 +3173,30 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["sick-day", "rainy-day"],
-      "skills": ["motor", "creative"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "sick-day",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "creative"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Scissors supervision for younger kids",
       "parentTips": "Use recycled paper/magazines",
-      "variations": ["Patterned chains", "Measurement challenge"],
+      "variations": [
+        "Patterned chains",
+        "Measurement challenge"
+      ],
       "source": "reggio-emilia",
-      "tags": ["crafts"],
+      "tags": [
+        "crafts"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -3038,7 +3215,9 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["ball of yarn/string"],
+      "materials": [
+        "ball of yarn/string"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3046,17 +3225,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["bedtime", "normal"],
-      "skills": ["emotional", "social"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "bedtime",
+        "normal"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid trip hazards with yarn",
       "parentTips": "Model specific appreciations",
-      "variations": ["Theme rounds (family, nature)", "One-word gratitude"],
+      "variations": [
+        "Theme rounds (family, nature)",
+        "One-word gratitude"
+      ],
       "source": "original",
-      "tags": ["emotional"],
+      "tags": [
+        "emotional"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -3082,17 +3274,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["waiting-room", "playdate"],
-      "skills": ["motor", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "waiting-room",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Clear space for movement",
       "parentTips": "Start with facial expressions",
-      "variations": ["Emotion mirrors", "Add storytelling elements"],
+      "variations": [
+        "Emotion mirrors",
+        "Add storytelling elements"
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -3110,7 +3315,9 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["basket of clean socks"],
+      "materials": [
+        "basket of clean socks"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3118,17 +3325,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["normal", "rainy-day"],
-      "skills": ["cognitive", "motor"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Use socks with distinct patterns",
-      "variations": ["Blindfolded challenge", "Sort by family member"],
+      "variations": [
+        "Blindfolded challenge",
+        "Sort by family member"
+      ],
       "source": "original",
-      "tags": ["cleanup-game"],
+      "tags": [
+        "cleanup-game"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
@@ -3146,7 +3366,10 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["balloon", "string or tape"],
+      "materials": [
+        "balloon",
+        "string or tape"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "high",
@@ -3154,17 +3377,29 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate", "rainy-day"],
-      "skills": ["motor", "social"],
+      "situations": [
+        "birthday-party",
+        "playdate",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Watch for slipping on smooth floors. Be mindful of balloon popping and choking hazards.",
+      "safetyNotes": "Watch for slipping on smooth floors. Balloons are a choking hazard for children under 8: an adult inflates them, and pick up any burst pieces straight away.",
       "parentTips": "Have a few extra balloons on hand. Keeps kids contained and active in a small space.",
-      "variations": ["Play without a net, just keep it up in the air.", "Use fly swatters or paper plates as rackets."],
+      "variations": [
+        "Play without a net, just keep it up in the air.",
+        "Use fly swatters or paper plates as rackets."
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3182,7 +3417,12 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["cushions", "tape or hula hoop", "chair", "stopwatch (phone)"],
+      "materials": [
+        "cushions",
+        "tape or hula hoop",
+        "chair",
+        "stopwatch (phone)"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "high",
@@ -3190,17 +3430,30 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "cognitive"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure the area is clear of sharp corners or hard objects.",
       "parentTips": "Let the kids help design the next course to keep them engaged longer.",
-      "variations": ["Add a 'carry an egg on a spoon' segment.", "Do it blindfolded with verbal guidance from a friend."],
+      "variations": [
+        "Add a 'carry an egg on a spoon' segment.",
+        "Do it blindfolded with verbal guidance from a friend."
+      ],
       "source": "original",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3218,7 +3471,10 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["paper", "tape"],
+      "materials": [
+        "paper",
+        "tape"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3226,17 +3482,31 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["creative", "motor", "cognitive"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "creative",
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure no one throws planes at others' faces.",
       "parentTips": "Have a 'judge' award silly prizes for 'most colorful', 'silliest flight', etc.",
-      "variations": ["Decorate planes with markers first.", "Create targets to fly through."],
+      "variations": [
+        "Decorate planes with markers first.",
+        "Create targets to fly through."
+      ],
       "source": "traditional",
-      "tags": ["crafts"],
+      "tags": [
+        "crafts"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3254,7 +3524,10 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["music source", "speaker"],
+      "materials": [
+        "music source",
+        "speaker"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
@@ -3262,17 +3535,30 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "social", "cognitive"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "social",
+        "cognitive"
+      ],
       "specialNeeds": [],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Clear space to prevent collisions.",
       "parentTips": "Use a playlist of popular kid-friendly songs. Let kids take turns being the DJ.",
-      "variations": ["Freeze in a specific pose (like an animal).", "Play 'Statues' outdoors."],
+      "variations": [
+        "Freeze in a specific pose (like an animal).",
+        "Play 'Statues' outdoors."
+      ],
       "source": "traditional",
-      "tags": ["music", "movement"],
+      "tags": [
+        "music",
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3290,7 +3576,14 @@
       "ageGroup": "6-8",
       "duration": 20,
       "location": "indoor",
-      "materials": ["blankets", "sheets", "pillows", "cushions", "chairs", "clips or books"],
+      "materials": [
+        "blankets",
+        "sheets",
+        "pillows",
+        "cushions",
+        "chairs",
+        "clips or books"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3298,17 +3591,31 @@
       "supervision": "minimal",
       "messLevel": "medium",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate", "rainy-day"],
-      "skills": ["creative", "social", "motor"],
+      "situations": [
+        "birthday-party",
+        "playdate",
+        "rainy-day"
+      ],
+      "skills": [
+        "creative",
+        "social",
+        "motor"
+      ],
       "specialNeeds": [],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure the structure is stable and won't collapse on kids. Avoid using heavy objects.",
       "parentTips": "Embrace the mess! This activity buys a long stretch of imaginative play afterwards.",
-      "variations": ["Add fairy lights or a flashlight for ambiance.", "Use a card table as a ready-made frame."],
+      "variations": [
+        "Add fairy lights or a flashlight for ambiance.",
+        "Use a card table as a ready-made frame."
+      ],
       "source": "traditional",
-      "tags": ["building", "pretend-play"],
+      "tags": [
+        "building",
+        "pretend-play"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3326,7 +3633,10 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "any",
-      "materials": ["paper", "markers"],
+      "materials": [
+        "paper",
+        "markers"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3334,17 +3644,34 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate", "waiting-room", "car-ride"],
-      "skills": ["creative", "cognitive", "social"],
-      "specialNeeds": ["quiet-child-friendly", "autism-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate",
+        "waiting-room",
+        "car-ride"
+      ],
+      "skills": [
+        "creative",
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Pre-make the dice for zero prep. Encourage silly and absurd plot twists.",
-      "variations": ["Use store-bought story dice.", "Act out the finished story."],
+      "variations": [
+        "Use store-bought story dice.",
+        "Act out the finished story."
+      ],
       "source": "traditional",
-      "tags": ["storytelling"],
+      "tags": [
+        "storytelling"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3362,7 +3689,9 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["cookies (one per player per round)"],
+      "materials": [
+        "cookies (one per player per round)"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3370,17 +3699,28 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor", "social"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "low",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Ensure kids are on a soft surface. Watch for choking if cookies break.",
       "parentTips": "Have a camera ready! This is pure comedy. Use a different small snack for allergies.",
-      "variations": ["Do it as a relay race.", "Use small crackers instead."],
+      "variations": [
+        "Do it as a relay race.",
+        "Use small crackers instead."
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3398,7 +3738,9 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "outdoor",
-      "materials": ["masking tape"],
+      "materials": [
+        "masking tape"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3406,17 +3748,32 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["creative", "cognitive"],
-      "specialNeeds": ["sensory-friendly", "quiet-child-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "creative",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "Teach children to only pick up safe items and to avoid unknown plants/berries.",
       "parentTips": "A perfect activity to transition from a high-energy game to a calmer one.",
-      "variations": ["Do the same with contact paper taped to a table for a collage.", "Make nature crowns."],
+      "variations": [
+        "Do the same with contact paper taped to a table for a collage.",
+        "Make nature crowns."
+      ],
       "source": "original",
-      "tags": ["nature", "crafts"],
+      "tags": [
+        "nature",
+        "crafts"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3434,7 +3791,11 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["sheet or parchment paper", "lamp or flashlight", "tape"],
+      "materials": [
+        "sheet or parchment paper",
+        "lamp or flashlight",
+        "tape"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3442,17 +3803,31 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate", "bedtime"],
-      "skills": ["creative", "social"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate",
+        "bedtime"
+      ],
+      "skills": [
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure the lamp is not hot to the touch and is placed securely.",
       "parentTips": "Look up a few simple animal shapes (dog, bird, rabbit) beforehand to teach them.",
-      "variations": ["Cut out simple cardboard shapes and tape them to sticks.", "Record the show on a phone."],
+      "variations": [
+        "Cut out simple cardboard shapes and tape them to sticks.",
+        "Record the show on a phone."
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3478,17 +3853,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["social", "cognitive", "motor"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "social",
+        "cognitive",
+        "motor"
+      ],
       "specialNeeds": [],
       "cost": "free",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Remind kids to be gentle and not to pull or yank on arms. Watch for tripping.",
       "parentTips": "This is a great icebreaker. If they get too stuck, you can allow one strategic 'un-grab'.",
-      "variations": ["Time them to see how fast they can do it.", "Play with a larger group."],
+      "variations": [
+        "Time them to see how fast they can do it.",
+        "Play with a larger group."
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3506,7 +3893,14 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["empty containers", "rice/beans/pasta", "balloons", "rubber bands", "markers", "stickers"],
+      "materials": [
+        "empty containers",
+        "rice/beans/pasta",
+        "balloons",
+        "rubber bands",
+        "markers",
+        "stickers"
+      ],
       "prep": "quick",
       "parentEnergy": "medium",
       "kidEnergy": "medium",
@@ -3514,17 +3908,32 @@
       "supervision": "active",
       "messLevel": "medium",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate", "rainy-day"],
-      "skills": ["creative", "motor"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate",
+        "rainy-day"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "free",
       "repeatability": "once",
       "seasonality": "any",
       "safetyNotes": "Supervise closely if using small items like beans that could be a choking hazard for younger siblings.",
       "parentTips": "Do this over a tray or tablecloth to contain the mess. The crafting is half the fun!",
-      "variations": ["Make guitars with rubber bands stretched over boxes.", "Use pots and pans as drums."],
+      "variations": [
+        "Make guitars with rubber bands stretched over boxes.",
+        "Use pots and pans as drums."
+      ],
       "source": "traditional",
-      "tags": ["music", "crafts"],
+      "tags": [
+        "music",
+        "crafts"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3542,7 +3951,11 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["paper", "pen", "bowl"],
+      "materials": [
+        "paper",
+        "pen",
+        "bowl"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3550,17 +3963,29 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["social", "creative", "cognitive"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "social",
+        "creative",
+        "cognitive"
+      ],
       "specialNeeds": [],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Pre-make the charades cards to save time. Encourage silly guesses to keep it fun.",
-      "variations": ["Use store-bought kids' charades cards.", "Play in teams."],
+      "variations": [
+        "Use store-bought kids' charades cards.",
+        "Play in teams."
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3578,7 +4003,11 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["socks", "smooth floor", "music"],
+      "materials": [
+        "socks",
+        "smooth floor",
+        "music"
+      ],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
@@ -3586,17 +4015,29 @@
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Clear the area of all obstacles and hard corners. Watch for collisions.",
       "parentTips": "This is the perfect way to burn off cake-induced energy. A classic for a reason!",
-      "variations": ["Have 'figure skating' competitions with spins and jumps.", "Set up a 'slalom' course with pillows."],
+      "variations": [
+        "Have 'figure skating' competitions with spins and jumps.",
+        "Set up a 'slalom' course with pillows."
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3614,7 +4055,14 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["paper bags", "markers", "googly eyes", "yarn", "glue", "scraps"],
+      "materials": [
+        "paper bags",
+        "markers",
+        "googly eyes",
+        "yarn",
+        "glue",
+        "scraps"
+      ],
       "prep": "quick",
       "parentEnergy": "medium",
       "kidEnergy": "low",
@@ -3622,17 +4070,31 @@
       "supervision": "active",
       "messLevel": "medium",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["creative", "motor"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "low",
       "repeatability": "once",
       "seasonality": "any",
       "safetyNotes": "Supervise use of scissors if needed.",
       "parentTips": "Use glue sticks for less mess. Have wet wipes on hand for sticky fingers.",
-      "variations": ["Use old socks instead of bags.", "Create a specific theme, like 'under the sea'."],
+      "variations": [
+        "Use old socks instead of bags.",
+        "Create a specific theme, like 'under the sea'."
+      ],
       "source": "traditional",
-      "tags": ["crafts", "pretend-play"],
+      "tags": [
+        "crafts",
+        "pretend-play"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3650,7 +4112,11 @@
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": ["10 empty water bottles", "soft ball", "tape"],
+      "materials": [
+        "10 empty water bottles",
+        "soft ball",
+        "tape"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -3658,17 +4124,27 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["motor"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "motor"
+      ],
       "specialNeeds": [],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure the ball is soft to avoid damaging walls or furniture.",
       "parentTips": "Put a little sand or water in the bottles to make them heavier and less likely to tip over easily.",
-      "variations": ["Decorate the bottles like characters first.", "Keep score for a full game."],
+      "variations": [
+        "Decorate the bottles like characters first.",
+        "Keep score for a full game."
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3686,7 +4162,13 @@
       "ageGroup": "6-8",
       "duration": 20,
       "location": "indoor",
-      "materials": ["large paper", "tape", "markers", "crayons", "stickers"],
+      "materials": [
+        "large paper",
+        "tape",
+        "markers",
+        "crayons",
+        "stickers"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3694,17 +4176,31 @@
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "quiet",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["creative", "social"],
-      "specialNeeds": ["sensory-friendly", "quiet-child-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "quiet-child-friendly"
+      ],
       "cost": "low",
       "repeatability": "once",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "This is a great quiet-time activity. The mural can also serve as a fun party decoration.",
-      "variations": ["Use paint for a bigger mess and more fun.", "Make it a birthday gift for the guest of honor."],
+      "variations": [
+        "Use paint for a bigger mess and more fun.",
+        "Make it a birthday gift for the guest of honor."
+      ],
       "source": "reggio-emilia",
-      "tags": ["art"],
+      "tags": [
+        "art"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3722,7 +4218,10 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["wrapping paper", "small identical treats (e.g., stickers)"],
+      "materials": [
+        "wrapping paper",
+        "small identical treats (e.g., stickers)"
+      ],
       "prep": "extended",
       "parentEnergy": "medium",
       "kidEnergy": "medium",
@@ -3730,15 +4229,22 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "loud",
-      "situations": ["birthday-party"],
-      "skills": ["social"],
+      "situations": [
+        "birthday-party"
+      ],
+      "skills": [
+        "social"
+      ],
       "specialNeeds": [],
       "cost": "low",
       "repeatability": "once",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Pre-wrap this before the party. This version ensures no one feels left out.",
-      "variations": ["Put a bigger prize in the very center.", "Write silly dares on some layers instead of treats."],
+      "variations": [
+        "Put a bigger prize in the very center.",
+        "Write silly dares on some layers instead of treats."
+      ],
       "source": "traditional",
       "tags": [],
       "difficulty": 2,
@@ -3758,7 +4264,10 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
-      "materials": ["tray", "assorted small objects"],
+      "materials": [
+        "tray",
+        "assorted small objects"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -3766,15 +4275,27 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "moderate",
-      "situations": ["birthday-party", "playdate", "waiting-room"],
-      "skills": ["cognitive"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "birthday-party",
+        "playdate",
+        "waiting-room"
+      ],
+      "skills": [
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Start easy and get harder. Let kids take turns being the one to remove the object.",
-      "variations": ["Add more objects.", "Remove two or three objects at once.", "Use a theme (e.g., all kitchen items)."],
+      "variations": [
+        "Add more objects.",
+        "Remove two or three objects at once.",
+        "Use a theme (e.g., all kitchen items)."
+      ],
       "source": "traditional",
       "tags": [],
       "difficulty": 2,
@@ -3802,17 +4323,28 @@
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "loud",
-      "situations": ["birthday-party", "playdate"],
-      "skills": ["cognitive", "motor"],
+      "situations": [
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
       "specialNeeds": [],
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
       "parentTips": "Be the first Simon to model the game. Encourage silly commands to keep it fun.",
-      "variations": ["Play 'Captain Says' or '[Birthday Kid's Name] Says'.", "Increase the speed of commands."],
+      "variations": [
+        "Play 'Captain Says' or '[Birthday Kid's Name] Says'.",
+        "Increase the speed of commands."
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
@@ -3830,7 +4362,10 @@
       "ageGroup": "6-8",
       "duration": 10,
       "location": "outdoor",
-      "materials": ["balloons (one per player)", "string"],
+      "materials": [
+        "balloons (one per player)",
+        "string"
+      ],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "high",
@@ -3838,17 +4373,25 @@
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "loud",
-      "situations": ["birthday-party"],
-      "skills": ["motor"],
+      "situations": [
+        "birthday-party"
+      ],
+      "skills": [
+        "motor"
+      ],
       "specialNeeds": [],
       "cost": "low",
       "repeatability": "once",
       "seasonality": "any",
       "safetyNotes": "Play on grass to prevent falls. Ensure kids are careful not to collide. Be mindful of balloon popping sounds for sensitive children.",
       "parentTips": "This is a guaranteed hit for burning off the last bits of sugar-fueled energy before parents arrive.",
-      "variations": ["Play in teams, trying to protect a teammate's balloon."],
+      "variations": [
+        "Play in teams, trying to protect a teammate's balloon."
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"

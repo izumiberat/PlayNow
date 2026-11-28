@@ -531,7 +531,7 @@
       "parentEnergy": "faible",
       "kidEnergy": "élevée",
       "kidCount": "1",
-      "supervision": "minimale",
+      "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "bruyant",
       "situations": [
@@ -1272,7 +1272,7 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Garde une distance sûre avec les inconnus",
+      "safetyNotes": "Protège bébé du soleil et garde le harnais de la poussette attaché.",
       "parentTips": "Apporte des objets texturés pour l'éveil tactile",
       "variations": [
         "Ajoute des éléments de 'Je vois'",
@@ -1711,7 +1711,7 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
-      "safetyNotes": "Maintiens une distance sociale",
+      "safetyNotes": "Garde bébé près de toi et fais attention aux chiens, vélos et trottinettes.",
       "parentTips": "Apporte des jouets texturés pour l'éveil tactile",
       "variations": [
         "Concentre-toi sur des couleurs spécifiques",
@@ -1746,7 +1746,7 @@
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
       "kidCount": "1",
-      "supervision": "minimale",
+      "supervision": "nécessaire",
       "messLevel": "moyen",
       "noiseLevel": "modéré",
       "situations": [
@@ -2504,17 +2504,31 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["bedtime", "jour de maladie", "restaurant"],
-      "skills": ["emotional", "social"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "bedtime",
+        "jour de maladie",
+        "restaurant"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que tes ongles sont courts",
       "parentTips": "Adapte la pression selon ses réactions",
-      "variations": ["Essaie des caresses sur le front ou la paume"],
+      "variations": [
+        "Essaie des caresses sur le front ou la paume"
+      ],
       "source": "original",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:00:00Z"
@@ -2540,17 +2554,30 @@
       "supervision": "constante",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["bedtime", "jour de maladie", "salle d'attente"],
-      "skills": ["emotional"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "bedtime",
+        "jour de maladie",
+        "salle d'attente"
+      ],
+      "skills": [
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que son nez est dégagé",
       "parentTips": "Fonctionne mieux quand bébé est déjà calme",
-      "variations": ["Ajoute un balancement doux"],
+      "variations": [
+        "Ajoute un balancement doux"
+      ],
       "source": "original",
-      "tags": ["bonding", "quiet-time"],
+      "tags": [
+        "bonding",
+        "quiet-time"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:05:00Z"
@@ -2576,17 +2603,30 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["trajet en voiture", "salle d'attente", "supermarché"],
-      "skills": ["social", "cognitive"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "trajet en voiture",
+        "salle d'attente",
+        "supermarché"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Arrête si bébé détourne le regard",
       "parentTips": "Fonctionne mieux avec les bébés de 6+ mois",
-      "variations": ["Ajoute des claquements de langue"],
+      "variations": [
+        "Ajoute des claquements de langue"
+      ],
       "source": "original",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:10:00Z"
@@ -2604,7 +2644,9 @@
       "ageGroup": "0-2",
       "duration": 5,
       "location": "à l'intérieur",
-      "materials": ["chaussette de bébé"],
+      "materials": [
+        "chaussette de bébé"
+      ],
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -2612,17 +2654,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["changement de couche", "bedtime"],
-      "skills": ["cognitive", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "changement de couche",
+        "bedtime"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Évite de couvrir le visage",
       "parentTips": "Utilise des chaussettes texturées pour plus d'intérêt",
-      "variations": ["Utilise un bavoir à la place"],
+      "variations": [
+        "Utilise un bavoir à la place"
+      ],
       "source": "traditional",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:15:00Z"
@@ -2648,17 +2702,30 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["salle d'attente", "trajet en voiture", "bedtime"],
-      "skills": ["sensoriel", "moteur"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "salle d'attente",
+        "trajet en voiture",
+        "bedtime"
+      ],
+      "skills": [
+        "sensoriel",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Enlève tes bagues d'abord",
       "parentTips": "Décris les sensations ('doux', 'chaud')",
-      "variations": ["Trace les pieds à la place"],
+      "variations": [
+        "Trace les pieds à la place"
+      ],
       "source": "original",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:20:00Z"
@@ -2676,7 +2743,11 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["bouteille en plastique", "riz", "scotch"],
+      "materials": [
+        "bouteille en plastique",
+        "riz",
+        "scotch"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -2684,17 +2755,29 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["jour de pluie", "salle d'attente"],
-      "skills": ["sensoriel", "moteur"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jour de pluie",
+        "salle d'attente"
+      ],
+      "skills": [
+        "sensoriel",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Surveille s'il porte à la bouche",
       "parentTips": "Fais-en plusieurs avec différents contenus",
-      "variations": ["Ajoute du colorant alimentaire au riz"],
+      "variations": [
+        "Ajoute du colorant alimentaire au riz"
+      ],
       "source": "reggio-emilia",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:25:00Z"
@@ -2720,17 +2803,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["changement de couche", "bedtime"],
-      "skills": ["cognitive", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "changement de couche",
+        "bedtime"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite de chatouiller si bébé résiste",
       "parentTips": "Utilise une voix chuchotée pour une ambiance calme",
-      "variations": ["Invente des comptines personnalisées"],
+      "variations": [
+        "Invente des comptines personnalisées"
+      ],
       "source": "traditional",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:30:00Z"
@@ -2748,7 +2843,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["foulard léger/soie"],
+      "materials": [
+        "foulard léger/soie"
+      ],
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -2756,17 +2853,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["jeu sur le ventre", "bedtime"],
-      "skills": ["visuel", "moteur"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jeu sur le ventre",
+        "bedtime"
+      ],
+      "skills": [
+        "visuel",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ne couvre jamais complètement le visage",
       "parentTips": "Utilise des motifs à fort contraste pour les jeunes bébés",
-      "variations": ["Ajoute un ventilateur doux pour le mouvement"],
+      "variations": [
+        "Ajoute un ventilateur doux pour le mouvement"
+      ],
       "source": "waldorf",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:35:00Z"
@@ -2792,17 +2901,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["trajet en voiture", "salle d'attente"],
-      "skills": ["social", "langage"],
-      "specialNeeds": ["quiet-child-friendly"],
+      "situations": [
+        "trajet en voiture",
+        "salle d'attente"
+      ],
+      "skills": [
+        "social",
+        "langage"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Arrête si bébé se détourne",
       "parentTips": "Commence avec des voyelles pour les jeunes nourrissons",
-      "variations": ["Ajoute des gestes de main aux sons"],
+      "variations": [
+        "Ajoute des gestes de main aux sons"
+      ],
       "source": "original",
-      "tags": ["bonding"],
+      "tags": [
+        "bonding"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:40:00Z"
@@ -2828,17 +2949,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["moment d'agitation", "jeu en duo"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "moment d'agitation",
+        "jeu en duo"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Soutiens sa nuque pour les jeunes nourrissons",
       "parentTips": "Utilise des mouvements apaisants pour le calmer",
-      "variations": ["Balancement latéral à la place"],
+      "variations": [
+        "Balancement latéral à la place"
+      ],
       "source": "traditional",
-      "tags": ["movement"],
+      "tags": [
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:45:00Z"
@@ -2856,7 +2989,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["lampe"],
+      "materials": [
+        "lampe"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -2864,17 +2999,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["bedtime", "jour de pluie"],
-      "skills": ["cognitive", "visuel"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "bedtime",
+        "jour de pluie"
+      ],
+      "skills": [
+        "cognitive",
+        "visuel"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que la lampe est froide et stable",
       "parentTips": "Idéal pour les bébés qui tiennent assis seuls",
-      "variations": ["Utilise une lampe torche à la place"],
+      "variations": [
+        "Utilise une lampe torche à la place"
+      ],
       "source": "original",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:50:00Z"
@@ -2892,7 +3039,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["chutes de tissu (serviette, soie, moquette)"],
+      "materials": [
+        "chutes de tissu (serviette, soie, moquette)"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -2900,17 +3049,29 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["jeu sur le ventre", "jeu en duo"],
-      "skills": ["sensoriel", "moteur"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jeu sur le ventre",
+        "jeu en duo"
+      ],
+      "skills": [
+        "sensoriel",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que les tissus sont propres",
       "parentTips": "Excellent pour les bébés qui ne marchent pas encore",
-      "variations": ["Utilise des objets domestiques comme du papier bulle"],
+      "variations": [
+        "Utilise des objets domestiques comme du papier bulle"
+      ],
       "source": "reggio-emilia",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:55:00Z"
@@ -2928,7 +3089,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["chaussette"],
+      "materials": [
+        "chaussette"
+      ],
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -2936,17 +3099,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["changement de couche", "jour de maladie"],
-      "skills": ["social", "emotional"],
-      "specialNeeds": ["autism-friendly"],
+      "situations": [
+        "changement de couche",
+        "jour de maladie"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite les mouvements brusques",
       "parentTips": "Utilise des expressions faciales exagérées",
-      "variations": ["Ajoute une narration chuchotée"],
+      "variations": [
+        "Ajoute une narration chuchotée"
+      ],
       "source": "original",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T10:00:00Z"
@@ -2964,7 +3139,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["chapeaux (bonnet, chapeau de soleil, casquette souple)"],
+      "materials": [
+        "chapeaux (bonnet, chapeau de soleil, casquette souple)"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -2972,17 +3149,29 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["moment d'agitation", "jeu en duo"],
-      "skills": ["social", "cognitive"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "moment d'agitation",
+        "jeu en duo"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évite les cordons ou parties détachables",
       "parentTips": "Utilise des chapeaux avec différentes textures",
-      "variations": ["Essaie des moufles ou des écharpes"],
+      "variations": [
+        "Essaie des moufles ou des écharpes"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play"],
+      "tags": [
+        "pretend-play"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T10:05:00Z"
@@ -3000,7 +3189,11 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["2 petites bouteilles", "eau", "tissus fins"],
+      "materials": [
+        "2 petites bouteilles",
+        "eau",
+        "tissus fins"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -3008,17 +3201,29 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["jour de maladie", "bedtime"],
-      "skills": ["sensoriel", "cognitif"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "jour de maladie",
+        "bedtime"
+      ],
+      "skills": [
+        "sensoriel",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Teste d'abord les températures sur ton poignet",
       "parentTips": "Utilise des différences de température légères",
-      "variations": ["Essaie avec différents tissus d'emballage"],
+      "variations": [
+        "Essaie avec différents tissus d'emballage"
+      ],
       "source": "montessori",
-      "tags": ["sensory"],
+      "tags": [
+        "sensory"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T10:10:00Z"
@@ -3036,7 +3241,10 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "en extérieur",
-      "materials": ["machine à bulles", "solution à bulles"],
+      "materials": [
+        "machine à bulles",
+        "solution à bulles"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -3044,17 +3252,31 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["moteur", "cognitif"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que la solution à bulles est non toxique et surveille près des surfaces glissantes",
       "parentTips": "Place la machine en hauteur pour éviter que les tout-petits ne la fassent tomber",
-      "variations": ["Fabrique des baguettes à bulles maison", "Ajoute du colorant alimentaire à la solution"],
+      "variations": [
+        "Fabrique des baguettes à bulles maison",
+        "Ajoute du colorant alimentaire à la solution"
+      ],
       "source": "traditional",
-      "tags": ["sensory", "movement"],
+      "tags": [
+        "sensory",
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3072,7 +3294,11 @@
       "ageGroup": "0-2",
       "duration": 20,
       "location": "à l'intérieur",
-      "materials": ["piscine gonflable", "balles de piscine à balles en plastique", "jouets doux"],
+      "materials": [
+        "piscine gonflable",
+        "balles de piscine à balles en plastique",
+        "jouets doux"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -3080,17 +3306,32 @@
       "supervision": "nécessaire",
       "messLevel": "moyen",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["moteur", "sensoriel"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "moteur",
+        "sensoriel"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "moyen",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure une surveillance constante pour éviter que les balles ne couvrent les visages",
       "parentTips": "Utilise des balles plus grandes pour les jeunes bébés pour réduire les risques d'étouffement",
-      "variations": ["Ajoute des balles texturées", "Cache des jouets pour la découverte"],
+      "variations": [
+        "Ajoute des balles texturées",
+        "Cache des jouets pour la découverte"
+      ],
       "source": "traditional",
-      "tags": ["sensory", "motor"],
+      "tags": [
+        "sensory",
+        "motor"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3108,7 +3349,11 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["grand drap", "jouets doux", "marionnettes"],
+      "materials": [
+        "grand drap",
+        "jouets doux",
+        "marionnettes"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -3116,17 +3361,32 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["social", "emotional"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure un espace dégagé sans danger de trébuchement",
       "parentTips": "Utilise des jouets à fort contraste pour le développement visuel des jeunes bébés",
-      "variations": ["Différents endroits de cachette", "Intégration de personnages favoris"],
+      "variations": [
+        "Différents endroits de cachette",
+        "Intégration de personnages favoris"
+      ],
       "source": "traditional",
-      "tags": ["pretend-play", "social"],
+      "tags": [
+        "pretend-play",
+        "social"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3144,25 +3404,43 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["paniers colorés", "blocs/balles colorés"],
+      "materials": [
+        "paniers colorés",
+        "blocs/balles colorés"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
       "kidCount": "2-4",
-      "supervision": "minimale",
+      "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["cognitif", "moteur"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "cognitif",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que tous les objets sont trop gros pour être avalés",
       "parentTips": "Commence avec seulement 2-3 couleurs pour les jeunes tout-petits",
-      "variations": ["Trier par texture", "Ajouter des éléments sonores"],
+      "variations": [
+        "Trier par texture",
+        "Ajouter des éléments sonores"
+      ],
       "source": "montessori",
-      "tags": ["cognitive", "motor"],
+      "tags": [
+        "cognitive",
+        "motor"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3180,25 +3458,44 @@
       "ageGroup": "0-2",
       "duration": 20,
       "location": "à l'intérieur",
-      "materials": ["fond à thème", "accessoires sans danger pour bébé", "téléphone/tablette"],
+      "materials": [
+        "fond à thème",
+        "accessoires sans danger pour bébé",
+        "téléphone/tablette"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
       "kidCount": "2-4",
-      "supervision": "minimale",
+      "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["social", "créatif"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "social",
+        "créatif"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Évite les accessoires avec de petites pièces ou des bords tranchants",
       "parentTips": "Inclus des accessoires texturés pour l'exploration sensorielle",
-      "variations": ["Fonds à thèmes", "Filtres numériques"],
+      "variations": [
+        "Fonds à thèmes",
+        "Filtres numériques"
+      ],
       "source": "original",
-      "tags": ["creative", "social"],
+      "tags": [
+        "creative",
+        "social"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3216,7 +3513,10 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["livres cartonnés", "coussins"],
+      "materials": [
+        "livres cartonnés",
+        "coussins"
+      ],
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -3224,17 +3524,32 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["cognitif", "social"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que les livres sont solides sans parties détachables",
       "parentTips": "Choisis des livres avec des textures ou des boutons sonores pour captiver",
-      "variations": ["Histoires à thème", "Lecture multilingue"],
+      "variations": [
+        "Histoires à thème",
+        "Lecture multilingue"
+      ],
       "source": "traditional",
-      "tags": ["storytelling", "quiet-time"],
+      "tags": [
+        "storytelling",
+        "quiet-time"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3252,7 +3567,12 @@
       "ageGroup": "0-2",
       "duration": 20,
       "location": "en extérieur",
-      "materials": ["table à eau", "verres", "passoires", "jouets de bain"],
+      "materials": [
+        "table à eau",
+        "verres",
+        "passoires",
+        "jouets de bain"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -3260,17 +3580,31 @@
       "supervision": "constante",
       "messLevel": "élevé",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["sensoriel", "moteur"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "sensoriel",
+        "moteur"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "summer",
       "safetyNotes": "Ne laisse jamais les enfants sans surveillance avec de l'eau",
       "parentTips": "Aie des serviettes à portée de main et utilise de l'eau tiède si possible",
-      "variations": ["Ajoute du colorant alimentaire", "Ajoute des glaçons"],
+      "variations": [
+        "Ajoute du colorant alimentaire",
+        "Ajoute des glaçons"
+      ],
       "source": "reggio-emilia",
-      "tags": ["water-play", "sensory"],
+      "tags": [
+        "water-play",
+        "sensory"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3288,7 +3622,10 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["lecteur de musique", "musique pour enfants"],
+      "materials": [
+        "lecteur de musique",
+        "musique pour enfants"
+      ],
       "prep": "aucune",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -3296,17 +3633,31 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Dégage l'espace des dangers de trébuchement",
       "parentTips": "Utilise des signaux visuels comme des foulards pour les jeunes tout-petits",
-      "variations": ["Varier les vitesses de musique", "Thèmes de mouvement d'animaux"],
+      "variations": [
+        "Varier les vitesses de musique",
+        "Thèmes de mouvement d'animaux"
+      ],
       "source": "traditional",
-      "tags": ["music", "movement"],
+      "tags": [
+        "music",
+        "movement"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3324,7 +3675,10 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["pâte à modeler sans danger pour tout-petits", "outils simples"],
+      "materials": [
+        "pâte à modeler sans danger pour tout-petits",
+        "outils simples"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -3332,35 +3686,51 @@
       "supervision": "nécessaire",
       "messLevel": "moyen",
       "noiseLevel": "calme",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["sensoriel", "créatif"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "sensoriel",
+        "créatif"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilise uniquement des matériaux non toxiques sans danger pour les tout-petits",
       "parentTips": "Place sur une surface lavable et aie des lingettes à portée de main",
-      "variations": ["Ajoute des éléments naturels", "Pâte parfumée"],
+      "variations": [
+        "Ajoute des éléments naturels",
+        "Pâte parfumée"
+      ],
       "source": "traditional",
-      "tags": ["sensory", "crafts"],
+      "tags": [
+        "sensory",
+        "crafts"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
       "id": "bday10",
-      "title": "Ballons en l'air",
-      "description": "Jeu de ballons à frapper doucement",
+      "title": "Ballon de plage en l'air",
+      "description": "Jeu tout doux pour frapper un grand ballon de plage léger",
       "instructions": [
-        "1. Gonfle plusieurs ballons",
-        "2. Montre comment frapper doucement les ballons",
-        "3. Encourage à garder les ballons en l'air",
-        "4. Célèbre les efforts avec enthousiasme"
+        "1. Gonfle un grand ballon de plage (adulte uniquement)",
+        "2. Montre comment le frapper doucement",
+        "3. Encourage à le garder en l'air",
+        "4. Félicite chaque essai"
       ],
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["ballons"],
+      "materials": [
+        "grand ballon de plage"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -3368,17 +3738,31 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Surveille de près avec les ballons pour prévenir les risques d'étouffement",
-      "parentTips": "Utilise des ballons plus grands pour réduire le risque d'éclatement",
-      "variations": ["Ballons de différentes tailles", "Jeu d'association de couleurs"],
+      "safetyNotes": "Pas de ballons de baudruche avant 3 ans : risque d'étouffement. Un grand ballon de plage est plus sûr et va lentement.",
+      "parentTips": "Dégonfle-le un peu : il sera plus mou et plus facile à attraper",
+      "variations": [
+        "Utilise un foulard léger qui retombe lentement",
+        "Jeu des couleurs : nomme les couleurs du ballon"
+      ],
       "source": "traditional",
-      "tags": ["movement", "motor"],
+      "tags": [
+        "movement",
+        "motor"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3396,7 +3780,11 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["coussins", "oreillers", "tunnel pop-up"],
+      "materials": [
+        "coussins",
+        "oreillers",
+        "tunnel pop-up"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "élevée",
@@ -3404,17 +3792,31 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["moteur", "cognitif"],
-      "specialNeeds": ["adhd-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure des surfaces d'atterrissage molles et surveille l'escalade",
       "parentTips": "Garde les obstacles bas pour la sécurité",
-      "variations": ["Ajoute des éléments sensoriels", "Défis chronométrés pour les plus grands"],
+      "variations": [
+        "Ajoute des éléments sensoriels",
+        "Défis chronométrés pour les plus grands"
+      ],
       "source": "traditional",
-      "tags": ["movement", "motor"],
+      "tags": [
+        "movement",
+        "motor"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3432,7 +3834,11 @@
       "ageGroup": "0-2",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": ["papier", "tampons encreurs sans danger", "boîte souvenir"],
+      "materials": [
+        "papier",
+        "tampons encreurs sans danger",
+        "boîte souvenir"
+      ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "faible",
@@ -3440,35 +3846,50 @@
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["anniversaire"],
-      "skills": ["créatif", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "anniversaire"
+      ],
+      "skills": [
+        "créatif",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "une fois",
       "seasonality": "any",
       "safetyNotes": "Utilise uniquement des encres non toxiques et lavables",
       "parentTips": "Aie des lingettes à portée de main pour un nettoyage rapide",
-      "variations": ["Ajoute des photos", "Messages des parents"],
+      "variations": [
+        "Ajoute des photos",
+        "Messages des parents"
+      ],
       "source": "original",
-      "tags": ["crafts", "social"],
+      "tags": [
+        "crafts",
+        "social"
+      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
       "id": "bday13",
-      "title": "Volley-ball doux avec ballon",
-      "description": "Jeu de ballon à taper doucement entre partenaires",
+      "title": "Volley tout doux au ballon de plage",
+      "description": "Se renvoyer doucement un ballon de plage entre parent et enfant",
       "instructions": [
-        "1. Gonfle un gros ballon",
-        "2. Fais asseoir les binômes parent-enfant face à face",
-        "3. Montre comment se renvoyer le ballon doucement",
-        "4. Encourage le jeu coopératif"
+        "1. Gonfle un grand ballon de plage (adulte uniquement)",
+        "2. Asseyez-vous face à face, tout près",
+        "3. Montre comment le renvoyer doucement",
+        "4. Comptez les passes ensemble"
       ],
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["gros ballon"],
+      "materials": [
+        "grand ballon de plage"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -3476,17 +3897,31 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["moteur", "social"],
-      "specialNeeds": ["sensory-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Utilise des ballons plus grands pour réduire le risque d'étouffement",
+      "safetyNotes": "Pas de ballons de baudruche avant 3 ans : risque d'étouffement. Utilise plutôt un grand ballon de plage.",
       "parentTips": "Garde de courtes distances pour faciliter la réussite",
-      "variations": ["Utilise des foulards pour un mouvement plus lent", "Ajoute un décompte"],
+      "variations": [
+        "Utilise des foulards pour un mouvement plus lent",
+        "Fais rouler le ballon au lieu de le frapper"
+      ],
       "source": "traditional",
-      "tags": ["movement", "social"],
+      "tags": [
+        "movement",
+        "social"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3504,25 +3939,43 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["boîte à mouchoirs vide", "chutes de tissu colorées"],
+      "materials": [
+        "boîte à mouchoirs vide",
+        "chutes de tissu colorées"
+      ],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
       "kidCount": "2-4",
-      "supervision": "minimale",
+      "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "calme",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["moteur", "sensoriel"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "moteur",
+        "sensoriel"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que les tissus sont trop grands pour être avalés",
       "parentTips": "Utilise différentes textures pour l'exploration sensorielle",
-      "variations": ["Ajoute des grelots", "Varie la difficulté d'extraction"],
+      "variations": [
+        "Ajoute des grelots",
+        "Varie la difficulté d'extraction"
+      ],
       "source": "montessori",
-      "tags": ["sensory", "motor"],
+      "tags": [
+        "sensory",
+        "motor"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
@@ -3540,7 +3993,9 @@
       "ageGroup": "0-2",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": ["miroir incassable"],
+      "materials": [
+        "miroir incassable"
+      ],
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -3548,17 +4003,32 @@
       "supervision": "nécessaire",
       "messLevel": "aucun",
       "noiseLevel": "calme",
-      "situations": ["anniversaire", "jeu en duo"],
-      "skills": ["emotional", "social"],
-      "specialNeeds": ["sensory-friendly", "autism-friendly"],
+      "situations": [
+        "anniversaire",
+        "jeu en duo"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "autism-friendly"
+      ],
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assure-toi que le miroir est bien positionné et incassable",
       "parentTips": "Utilise des accessoires à fort contraste près du miroir pour l'intérêt visuel",
-      "variations": ["Ajouter des masques", "Incorporer des bruitages"],
+      "variations": [
+        "Ajouter des masques",
+        "Incorporer des bruitages"
+      ],
       "source": "montessori",
-      "tags": ["social", "emotional"],
+      "tags": [
+        "social",
+        "emotional"
+      ],
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"

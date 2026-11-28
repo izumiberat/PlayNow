@@ -1,0 +1,1070 @@
+{
+  "activities": [
+    {
+      "id": "t13001",
+      "title": "10代が晩ごはん担当",
+      "description": "献立、買い物、調理まで、子どもが家族の食事をまるごと担当。親はアシスタント役です。",
+      "instructions": [
+        "1. いっしょにかんたんなレシピを選ぶ（グラタン、カレー、オムレツとサラダなど）",
+        "2. 子どもが買い物リストを書き、家にあるものを確認する",
+        "3. 子どもが料理し、親は頼まれたときだけ手伝う",
+        "4. みんなで食べて、ひとりひとつずつほめる",
+        "5. 次の週の献立も子どもが決める"
+      ],
+      "ageGroup": "13-16",
+      "duration": 90,
+      "location": "室内",
+      "materials": [
+        "レシピの材料",
+        "基本の調理道具"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "中程度",
+      "noiseLevel": "普通",
+      "situations": [
+        "普段",
+        "家族で",
+        "食事"
+      ],
+      "skills": [
+        "運動",
+        "学習",
+        "社会性"
+      ],
+      "specialNeeds": [],
+      "cost": "中程度",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "包丁とオーブンの使い方を先に確認しましょう。火を使っている間は家にいてください。",
+      "parentTips": "一つ一つ口を出したくなるのをがまん。最後に「次はどこを変えてみる？」と聞いてみましょう。",
+      "variations": [
+        "外国の料理に挑戦する「世界のごはんの日」",
+        "冷蔵庫の残りものだけで作る"
+      ],
+      "source": "original",
+      "tags": [
+        "料理"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13002",
+      "title": "家族ディベートの夜",
+      "description": "おもしろいテーマを選び、賛成・反対をくじで決めて（自分の意見とちがっても）、かんたんなルールで討論しよう。",
+      "instructions": [
+        "1. 気軽なテーマを選ぶ：「ホットドッグはサンドイッチ？」「宿題はなくすべき？」",
+        "2. 意見ではなく、くじで立場を決める",
+        "3. それぞれ2分で主張し、1分で反論する",
+        "4. 話をさえぎらない。聞く側は相手のいちばんよい意見をくり返す",
+        "5. 投票したら、立場を交代してもう一回"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "室内",
+      "materials": [],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "普段",
+        "家族で",
+        "食事",
+        "車移動"
+      ],
+      "skills": [
+        "社会性",
+        "認知",
+        "情緒"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "自分とちがう意見を弁護すると、相手の立場で考える力がつきます。楽しい雰囲気で、ときには子どもに勝たせてあげましょう。",
+      "variations": [
+        "テーマを子どもに選んでもらう",
+        "タイマーと点数をつける「審判」を用意する"
+      ],
+      "source": "original",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13003",
+      "title": "トランプ大会",
+      "description": "大人向けのトランプ（ラミー、大富豪、スピード）をいっしょにおぼえて、1週間のミニ大会をしよう。",
+      "instructions": [
+        "1. 家族のだれもよく知らないゲームを選ぶ",
+        "2. ルールをいっしょに読み、カードを見せたまま練習する",
+        "3. 毎晩3回戦して、点数を冷蔵庫にはる",
+        "4. 週の優勝者が次のゲームを決める"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "室内",
+      "materials": [
+        "トランプ",
+        "点数用の紙"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "雨の日",
+        "旅行中",
+        "家族で",
+        "普段"
+      ],
+      "skills": [
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "10代は正々堂々と親に勝つのが大好き。下の子へのルール説明をまかせてみましょう。",
+      "variations": [
+        "おじいちゃん・おばあちゃんからゲームを教わる",
+        "元気を出したいときはスピードで"
+      ],
+      "source": "original",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13004",
+      "title": "おでかけプランは子どもにおまかせ",
+      "description": "予算と日にちをわたして、行き先からお弁当まで家族のおでかけを子どもが計画します。",
+      "instructions": [
+        "1. 予算、日にち、移動時間の上限などルールを決める",
+        "2. 子どもが行き先を調べ、営業時間や料金を確認する",
+        "3. 時間、交通手段、食事を入れたプランを発表する",
+        "4. 当日は子どもがガイド役で、スケジュールを管理する"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "室内",
+      "materials": [
+        "紙かメモアプリ",
+        "地図や時刻表"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "普段",
+        "家族で",
+        "雨の日"
+      ],
+      "skills": [
+        "認知",
+        "学習",
+        "社会性"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "自分なら選ばないプランでも受け入れましょう。完璧なおでかけより「任された」という気持ちが大切です。",
+      "variations": [
+        "お金を使わない「0円おでかけ」",
+        "休みの日を一人一日ずつ計画する"
+      ],
+      "source": "original",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13005",
+      "title": "おうち脱出ゲーム",
+      "description": "子どもがなぞときや鍵つきの箱で脱出ゲームをつくり、家族は30分以内のクリアを目指します。",
+      "instructions": [
+        "1. ストーリーを決める（なくした宝、スパイの任務など）",
+        "2. 暗号、なぞなぞ、隠れたもの、文字の暗号など、なぞを4〜5個つくる",
+        "3. ひとつ解くと次のヒントが出て、最後のなぞで「出口」が開くようにする",
+        "4. 30分のタイマーをセットし、子どもはゲームマスター役に"
+      ],
+      "ageGroup": "13-16",
+      "duration": 90,
+      "location": "室内",
+      "materials": [
+        "紙",
+        "封筒",
+        "箱か小さな南京錠（なくてもよい）",
+        "タイマー"
+      ],
+      "prep": "時間がかかる",
+      "parentEnergy": "低い",
+      "kidEnergy": "中程度",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日会",
+        "プレイデート",
+        "雨の日",
+        "家族で"
+      ],
+      "skills": [
+        "創造性",
+        "認知",
+        "社会性"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "一度",
+      "seasonality": "いつでも",
+      "safetyNotes": "本当に部屋に閉じこめるのはやめましょう。",
+      "parentTips": "親の役目は、本気で遊んで少し苦戦すること。自分のなぞで親が悩む姿が、いちばんのごほうびです。",
+      "variations": [
+        "友だちとの誕生日会用につくる",
+        "なぞを2セット用意してチーム対抗に"
+      ],
+      "source": "original",
+      "tags": [
+        "ごっこ遊び"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13006",
+      "title": "スケッチさんぽ",
+      "description": "カフェや公園、街角まで歩いて、同じ景色を15分でふたりともスケッチしよう。",
+      "instructions": [
+        "1. 小さなノートとペンをひとりずつ持つ",
+        "2. 建物、木、ベンチの人など、気になるものが見つかるまで歩く",
+        "3. 15分タイマーをかけて、同じ景色をかく",
+        "4. 評価せずに見せ合い、次の場所を選ぶ"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "屋外",
+      "materials": [
+        "小さなノート",
+        "ペンかえんぴつ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "お散歩",
+        "旅行中",
+        "普段"
+      ],
+      "skills": [
+        "創造性",
+        "運動"
+      ],
+      "specialNeeds": [
+        "大人しい子向け",
+        "自閉症のお子さん向け"
+      ],
+      "cost": "安価",
+      "repeatability": "何度も",
+      "seasonality": "春,夏,秋",
+      "safetyNotes": "",
+      "parentTips": "親も下手でいいのでかきましょう。大切なのはうまさではなく、よく見ることだと伝わります。",
+      "variations": [
+        "1枚5分で4枚連続",
+        "そこで聞こえた音をひとことメモする"
+      ],
+      "source": "original",
+      "tags": [
+        "アート"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13007",
+      "title": "自転車の点検と修理",
+      "description": "自転車の点検、空気入れ、ブレーキ調整、パンク修理をいっしょにおぼえよう。",
+      "instructions": [
+        "1. マットや芝生の上で自転車をさかさまにする",
+        "2. タイヤ、ブレーキ、チェーン、ライトをひとつずつ確認する",
+        "3. タイヤの横に書いてある空気圧まで空気を入れる",
+        "4. 車輪の外し方と、古いチューブでパンク修理を練習する",
+        "5. 最後にいっしょに試し乗りする"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "屋外",
+      "materials": [
+        "自転車",
+        "空気入れ",
+        "パンク修理キット",
+        "タイヤレバー",
+        "布"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "中程度",
+      "noiseLevel": "普通",
+      "situations": [
+        "普段",
+        "晴れた日"
+      ],
+      "skills": [
+        "運動",
+        "認知"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "春,夏,秋",
+      "safetyNotes": "試し乗りはヘルメットを着用し、乗る前にブレーキを確認してください。",
+      "parentTips": "どちらもやり方を知らなければ、先に短い動画をいっしょに見ましょう。並んでおぼえるのも楽しさのうちです。",
+      "variations": [
+        "チェーンを掃除して油をさす",
+        "点検した自転車で家族サイクリング"
+      ],
+      "source": "original",
+      "tags": [
+        "組み立て"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13008",
+      "title": "一からパンを焼こう",
+      "description": "小麦粉、水、塩、イーストだけで本物のパンを焼こう。ほとんどは待ち時間です。",
+      "instructions": [
+        "1. 強力粉500g、塩小さじ1、ドライイースト1袋、ぬるま湯320mlを混ぜる",
+        "2. 10分こねる（交代で。いい運動になります）",
+        "3. ふたをして、2倍にふくらむまで1時間発酵させる",
+        "4. 形をととのえて30分おき、上に切りこみを入れる",
+        "5. 220℃で30〜35分焼き、冷めてから切る"
+      ],
+      "ageGroup": "13-16",
+      "duration": 180,
+      "location": "室内",
+      "materials": [
+        "強力粉",
+        "塩",
+        "ドライイースト",
+        "水",
+        "オーブン"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "中程度",
+      "noiseLevel": "普通",
+      "situations": [
+        "雨の日",
+        "普段",
+        "家族で"
+      ],
+      "skills": [
+        "運動",
+        "科学"
+      ],
+      "specialNeeds": [],
+      "cost": "安価",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "熱いオーブンと天板は大人が手伝いましょう。",
+      "parentTips": "こねながらおしゃべりを。発酵の待ち時間はトランプや会話にぴったりです。",
+      "variations": [
+        "種、オリーブ、チーズを入れる",
+        "次の日のお昼用に小さなパンをつくる"
+      ],
+      "source": "original",
+      "tags": [
+        "料理"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13009",
+      "title": "夜ふかし星空観察",
+      "description": "いつもより少し夜ふかしして、外に寝ころび空をながめよう。惑星、人工衛星、流れ星が見えるかも。",
+      "instructions": [
+        "1. 天気を確認し、できれば晴れて月のない夜を選ぶ",
+        "2. 毛布とあたたかい飲み物を持って、明かりから離れて寝ころぶ",
+        "3. 惑星を探す（またたかない、いちばん明るい「星」）",
+        "4. 一定の速さで空を横切る人工衛星を探す",
+        "5. 空を見ながら大きな疑問について話す"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "屋外",
+      "materials": [
+        "毛布",
+        "あたたかい飲み物",
+        "双眼鏡（なくてもよい）"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "就寝前",
+        "旅行中",
+        "家族で"
+      ],
+      "skills": [
+        "科学",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "大人しい子向け"
+      ],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "安全な場所を選び、いっしょに行動しましょう。",
+      "parentTips": "暗さと星空のおかげで、向かい合って話すより10代がよく話してくれることがあります。ただ聞いてあげましょう。",
+      "variations": [
+        "流星群の夜に計画する（8月ペルセウス座、12月ふたご座）",
+        "双眼鏡で月のクレーターを見る"
+      ],
+      "source": "original",
+      "tags": [
+        "自然",
+        "科学"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13010",
+      "title": "子どもが作る家族クイズ",
+      "description": "家族、音楽、映画、自分の好きなことなどのクイズを子どもが作り、テレビ番組のように司会をします。",
+      "instructions": [
+        "1. 4つのテーマで20問つくる",
+        "2. 少なくとも1つは、大人よりずっとくわしいテーマにする",
+        "3. チームに分かれて遊び、子どもは司会と点数係",
+        "4. 負けたチームはお皿洗い"
+      ],
+      "ageGroup": "13-16",
+      "duration": 40,
+      "location": "室内",
+      "materials": [
+        "紙とペン"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "誕生日会",
+        "家族で",
+        "プレイデート",
+        "旅行中"
+      ],
+      "skills": [
+        "認知",
+        "社会性",
+        "創造性"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "選んだテーマから子どもの世界がよく見えます。あとで本気の好奇心で質問してみましょう。",
+      "variations": [
+        "絵や家族写真を使った写真クイズ",
+        "家族一人ずつ1ラウンドを担当"
+      ],
+      "source": "original",
+      "tags": [
+        "社会性"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13011",
+      "title": "新しい文字をいっしょにおぼえよう",
+      "description": "ひらがな、ギリシャ文字、ロシア文字など新しい文字を1日5つずつおぼえて、クイズを出し合おう。",
+      "instructions": [
+        "1. どの文字にするかいっしょに決める",
+        "2. カードに5文字書き写し、裏に読み方を書く",
+        "3. おぼえやすいおもしろい絵をそれぞれ考える",
+        "4. 夕食のときにクイズを出し合い、勝った人が明日の5文字を選ぶ",
+        "5. 1週間たったら、新しい文字で自分の名前を書く"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "室内",
+      "materials": [
+        "カードか紙",
+        "ペン"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "普段",
+        "旅行中",
+        "車移動",
+        "待合室"
+      ],
+      "skills": [
+        "学習",
+        "認知"
+      ],
+      "specialNeeds": [
+        "大人しい子向け"
+      ],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "同じペースで新しいことを学ぶと対等になれます。10代のほうがおぼえるのが早いことも多いので、勝たせてあげましょう。",
+      "variations": [
+        "新しい文字でひみつのメモを送り合う",
+        "その言葉で「こんにちは」「ありがとう」をおぼえる"
+      ],
+      "source": "original",
+      "tags": [
+        "学習",
+        "ことば"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13012",
+      "title": "近所のごみ拾いさんぽ",
+      "description": "手袋と袋を持って、道や公園、海辺をいっしょにきれいにし、見つけたものを数えよう。",
+      "instructions": [
+        "1. 近くでごみが多い場所を選ぶ",
+        "2. 手袋をして、ごみ用と資源用の袋を2つ持つ",
+        "3. 30分タイマーをかけて拾う",
+        "4. 分けて数え、いちばん変わったものをメモする",
+        "5. よければビフォー・アフターの写真をとる"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "屋外",
+      "materials": [
+        "軍手か使い捨て手袋",
+        "袋2枚",
+        "トング（なくてもよい）"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "中程度",
+      "noiseLevel": "普通",
+      "situations": [
+        "お散歩",
+        "普段",
+        "公園"
+      ],
+      "skills": [
+        "社会性",
+        "情緒",
+        "運動"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "春,夏,秋",
+      "safetyNotes": "注射針、割れたガラス、とがったものはさわらず大人に知らせてください。終わったら手を洗いましょう。",
+      "parentTips": "10代は地球のことを気にかけています。いっしょに具体的に行動すると、不安が前向きな気持ちに変わります。",
+      "variations": [
+        "地域の清掃イベントに参加する",
+        "毎月見つけたものを表にする"
+      ],
+      "source": "original",
+      "tags": [
+        "自然"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13013",
+      "title": "いっしょに替え歌をつくろう",
+      "description": "ふたりとも知っている曲を選んで、家族の生活についてのおもしろい歌詞をつくり、歌ってみよう。",
+      "instructions": [
+        "1. よく知っている曲を選ぶ（ヒット曲や定番曲）",
+        "2. テーマを決める：犬、月曜の朝、なくなる靴下など",
+        "3. ひとり1番ずつ書き、サビはいっしょに書く",
+        "4. 練習して家族の前で歌う（ふたりだけで録音してもOK）"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "室内",
+      "materials": [
+        "紙とペン",
+        "元の曲を流すスマホ（なくてもよい）"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "雨の日",
+        "家族で",
+        "車移動"
+      ],
+      "skills": [
+        "創造性",
+        "情緒"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "まず親が自分を笑いましょう。楽器ができる子なら、音楽はまかせてみて。",
+      "variations": [
+        "家族の誕生日の歌をつくる",
+        "勉強の内容を歌にしておぼえる"
+      ],
+      "source": "original",
+      "tags": [
+        "音楽"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13014",
+      "title": "子どもが先生になる日",
+      "description": "ゲーム、ダンス、絵のかき方、スケボーの技など、子どもが得意なことを親に教えます。",
+      "instructions": [
+        "1. 「30分で何を教えてくれる？」と聞く",
+        "2. 子どもが手順を考えて、やって見せる",
+        "3. 親は本気で練習し、質問し、失敗する",
+        "4. 最後にできるようになったことを見せて、「先生」にお礼を言う"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "室内",
+      "materials": [
+        "教えるものによる"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "普段",
+        "家族で",
+        "雨の日"
+      ],
+      "skills": [
+        "社会性",
+        "情緒",
+        "認知"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "親が初心者になることがプレゼントです。子どもの世界を大切に思っていることが伝わります。",
+      "variations": [
+        "次の週は交代して、親が若いころの特技を教える",
+        "いっしょにおじいちゃん・おばあちゃんに教える"
+      ],
+      "source": "original",
+      "tags": [
+        "社会性",
+        "ふれあい"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13015",
+      "title": "見ないで似顔絵チャレンジ",
+      "description": "紙を見ないで相手の顔をかこう。できあがりはいつも大笑いです。",
+      "instructions": [
+        "1. 紙とペンを持って向かい合ってすわる",
+        "2. 1分タイマーをかける",
+        "3. 相手の顔だけを見て、紙は見ないでかく",
+        "4. いっしょに見せ合って、タイトルをつける"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "室内",
+      "materials": [
+        "紙",
+        "ペン"
+      ],
+      "prep": "なし",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "2-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "雨の日",
+        "待合室",
+        "レストラン",
+        "家族で"
+      ],
+      "skills": [
+        "創造性",
+        "社会性"
+      ],
+      "specialNeeds": [],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "だれもうまくかけないからこそ、プレッシャーなしで笑えます。乗り気でない10代とも楽しめます。",
+      "variations": [
+        "利き手と反対の手でかく",
+        "家族の「ギャラリー」に全部とっておく"
+      ],
+      "source": "original",
+      "tags": [
+        "アート"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13016",
+      "title": "地図とコンパスでオリエンテーリング",
+      "description": "公園や森で、紙の地図とコンパスだけを使って道を見つけよう。",
+      "instructions": [
+        "1. 公園の地図を印刷するかかいて、チェックポイントを5つ書く",
+        "2. コンパスを使って、地図の北と実際の北を合わせる方法をおぼえる",
+        "3. 子どもが先頭になって各チェックポイントへ案内する",
+        "4. タイムを記録して、次回の目標にする"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "屋外",
+      "materials": [
+        "紙の地図",
+        "コンパス",
+        "水とおやつ"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "高い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "公園",
+        "お散歩",
+        "旅行中"
+      ],
+      "skills": [
+        "認知",
+        "運動"
+      ],
+      "specialNeeds": [
+        "ADHDのお子さん向け"
+      ],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "春,夏,秋",
+      "safetyNotes": "知っている場所を選び、集合場所を決め、緊急用に携帯電話を持っていきましょう。",
+      "parentTips": "道をまちがえても、自分で直させましょう。帰り道を見つけることが本当の学びです。",
+      "variations": [
+        "地域のオリエンテーリングのコースに参加する（無料のものも多い）",
+        "チェックポイントに小物を隠して下の子用にする"
+      ],
+      "source": "original",
+      "tags": [
+        "自然",
+        "運動"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13017",
+      "title": "予算内でお買いものチャレンジ",
+      "description": "決まった予算をわたして、家族の夕食1回分の買いものを子どもにまかせます。おいしく、予算内におさまるかな？",
+      "instructions": [
+        "1. 予算と何人分かを決める",
+        "2. 子どもが献立を考え、値段を予想する",
+        "3. お店で値段をくらべながら、合計をメモしていく",
+        "4. いっしょに料理して、レシートを確認：いくら残った？"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "どこでも",
+      "materials": [
+        "買いもの袋",
+        "合計を書く紙かメモアプリ"
+      ],
+      "prep": "なし",
+      "parentEnergy": "中程度",
+      "kidEnergy": "中程度",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "買いもの",
+        "普段",
+        "食事"
+      ],
+      "skills": [
+        "学習",
+        "認知"
+      ],
+      "specialNeeds": [],
+      "cost": "中程度",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "実際の値段を知ることは、生きていく上でとても役立つ力です。子どもは意外とかしこく工夫します。",
+      "variations": [
+        "同じ予算で、旬のものだけを使う",
+        "1週間分の朝ごはんを計画する"
+      ],
+      "source": "original",
+      "tags": [
+        "学習"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13018",
+      "title": "ジャグリングに挑戦",
+      "description": "3つのボールのジャグリングを一歩ずつおぼえて、だれが先に10回キャッチできるか競おう。",
+      "instructions": [
+        "1. ボールを3つつくる：風船に米を入れるか、靴下に米を入れて結ぶ",
+        "2. まずは1つ。目の高さで左右の手に投げわたす",
+        "3. 次は2つ。1つめがいちばん高くなったら2つめを投げる",
+        "4. そして3つ。落としても転がらないようにベッドの前で",
+        "5. 毎日キャッチ数を数えて、記録をつける"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "どこでも",
+      "materials": [
+        "小さなボール3つか手づくりお手玉"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "中程度",
+      "kidEnergy": "高い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "普通",
+      "situations": [
+        "普段",
+        "公園",
+        "雨の日"
+      ],
+      "skills": [
+        "運動"
+      ],
+      "specialNeeds": [
+        "ADHDのお子さん向け"
+      ],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "いっしょにおぼえることがポイント。最初はふたりとも下手で、それが楽しいのです。",
+      "variations": [
+        "ふたりでボールをパスし合う",
+        "ゆっくりなスカーフから始める"
+      ],
+      "source": "original",
+      "tags": [
+        "運動"
+      ],
+      "difficulty": 4,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13019",
+      "title": "おじいちゃん・おばあちゃんにインタビュー",
+      "description": "子どもが質問を準備して、祖父母や年上の親せきに、同じ年ごろの生活についてインタビューします。",
+      "instructions": [
+        "1. いっしょに質問を10個考える：はじめての仕事、学校、音楽、物の値段など",
+        "2. 電話か訪問で、子どもが質問し、メモをとるか録音する（許可をとって）",
+        "3. 思い出のある物や写真をひとつ見せてもらう",
+        "4. 短い紹介文や小さな冊子にして、プレゼントする"
+      ],
+      "ageGroup": "13-16",
+      "duration": 45,
+      "location": "室内",
+      "materials": [
+        "ノート",
+        "録音用のスマホ（なくてもよい・許可をとって）"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "なし",
+      "noiseLevel": "静か",
+      "situations": [
+        "家族で",
+        "旅行中",
+        "普段"
+      ],
+      "skills": [
+        "社会性",
+        "情緒"
+      ],
+      "specialNeeds": [
+        "大人しい子向け"
+      ],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "家族の大切な思い出になります。子どもにまかせて、親は「あのときの話をしてあげて」と添えるだけで十分です。",
+      "variations": [
+        "同じ年ごろの自分の答えとくらべる",
+        "長い紙に家族の年表をつくる"
+      ],
+      "source": "original",
+      "tags": [
+        "ストーリーテリング",
+        "ふれあい"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13020",
+      "title": "ぬわないTシャツバッグ",
+      "description": "古いTシャツを、はさみだけでエコバッグに変身させよう。ぬう必要はありません。",
+      "instructions": [
+        "1. そでを切り、えりぐりを大きく切る（ここが持ち手になる）",
+        "2. Tシャツを裏返す",
+        "3. すその部分に、長さ8cm・幅2cmの切りこみを入れる",
+        "4. 前と後ろの向かい合うひもを、かた結びで2回結ぶ",
+        "5. 表に返して、買いものに持っていこう"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "室内",
+      "materials": [
+        "古いTシャツ",
+        "よく切れるはさみ",
+        "定規"
+      ],
+      "prep": "簡単",
+      "parentEnergy": "低い",
+      "kidEnergy": "低い",
+      "kidCount": "1-4",
+      "supervision": "最小限",
+      "messLevel": "少なめ",
+      "noiseLevel": "静か",
+      "situations": [
+        "雨の日",
+        "プレイデート",
+        "普段"
+      ],
+      "skills": [
+        "創造性",
+        "運動"
+      ],
+      "specialNeeds": [
+        "大人しい子向け"
+      ],
+      "cost": "無料",
+      "repeatability": "何度も",
+      "seasonality": "いつでも",
+      "safetyNotes": "",
+      "parentTips": "思い出のあるTシャツを選んでもらいましょう。バッグを使うたびに、その思い出話ができます。",
+      "variations": [
+        "布用ペンでかざる",
+        "いくつかつくってプレゼントにする"
+      ],
+      "source": "original",
+      "tags": [
+        "工作"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    }
+  ]
+}
