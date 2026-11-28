@@ -407,6 +407,8 @@ function open(a){
   $('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
   $('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();
 }
+// Android app back button: close what is open first, return false when there is nothing left to close
+window.pnBack=function(){if(!$('sheet').hidden){closeSheet();return true;}if(S.tab!=='ideas'){S.tab='ideas';sync();window.scrollTo(0,0);return true;}return false;};
 function closeSheet(){$('sheet').hidden=true;document.body.style.overflow='';if(S.tab==='favs')renderFavs();}
 function fkey(a){return a.age+':'+a.f.id;}
 function syncFav(){var on=current&&getList('play.favs').indexOf(fkey(current))>=0,b=$('s-fav');b.setAttribute('aria-pressed',!!on);b.textContent=on?L().on:L().add;}
@@ -498,7 +500,7 @@ function nextSong(){var o=songList.filter(function(x){return x!==openSong.last;}
 
 // Install to home screen
 var deferred=null;
-function standalone(){return (window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;}
+function standalone(){return /PlayNowAndroid/.test(navigator.userAgent)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;}
 function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);}
 function showInstall(){
   var box=$('install');if(standalone()||store('play.installHide')){box.hidden=true;return;}
