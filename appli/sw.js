@@ -1,6 +1,6 @@
 // Play Now (web app) — keeps the app and the activities available offline.
 // Bump VERSION whenever appli/ files or activity files change.
-var VERSION = 'playnow-appli-v5';
+var VERSION = 'playnow-appli-v6';
 var SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png'];
 
 self.addEventListener('install', function (e) {
@@ -20,7 +20,8 @@ self.addEventListener('fetch', function (e) {
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   e.respondWith(
-    fetch(req).then(function (res) {
+    // no-cache: always ask the server if the file changed, so updates show up at once
+    fetch(req, { cache: 'no-cache' }).then(function (res) {
       if (res && res.ok) { var copy = res.clone(); caches.open(VERSION).then(function (c) { c.put(req, copy); }); }
       return res;
     }).catch(function () {
