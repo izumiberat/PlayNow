@@ -40,6 +40,7 @@ header{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.05);position:sticky;top:
 .langs button{background:none;border:0;padding:6px 11px;font:inherit;font-size:.85rem;cursor:pointer;color:var(--muted)}
 .langs button[aria-pressed="true"]{background:var(--primary);color:#fff}
 .head-link{font-size:.9rem;text-decoration:none;color:var(--accent-dark);font-weight:600;white-space:nowrap}
+.sibs ul{padding-left:18px;margin:0}.sibs li{margin-bottom:4px}
 .applink{display:flex;align-items:center;gap:14px;margin:0 0 22px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#4a6fa5,#6b8cc4);color:#fff;text-decoration:none;box-shadow:0 6px 18px rgba(74,111,165,.25)}
 .applink:hover{filter:brightness(1.05)}
 .applink img{display:block;width:48px;height:48px;border-radius:12px;background:#fff}
@@ -199,7 +200,7 @@ footer li{margin-bottom:6px}
 
   <section class="quick" id="vite" aria-labelledby="quick-title">
     <h2 id="quick-title" data-i18n="q.title">Une envie ? On vous trouve une idée</h2>
-    <p class="sub" data-i18n="q.sub">Choisissez l'âge de l'enfant, puis touchez une envie.</p>
+    <p class="sub" data-i18n="q.sub">Choisissez l'âge (plusieurs si vous avez des frères et sœurs), puis touchez une envie.</p>
     <div class="chips age-chips" role="group" aria-labelledby="quick-title">
       <button type="button" class="chip" data-age="0-2"></button>
       <button type="button" class="chip" data-age="3-5"></button>
@@ -380,7 +381,7 @@ var T = {
   'hero.title':"Une idée de jeu, tout de suite",
   'hero.text':"Plus de 300 activités sans écran pour jouer avec votre enfant de 0 à 12 ans. Choisissez son âge, l'endroit et le temps que vous avez : une idée en quelques secondes. C'est gratuit et sans inscription.",
   'e.label':"Et vous, quelle énergie aujourd'hui ?", 'e.opt':"(facultatif)", 'e.low':"🔋 Pas beaucoup", 'e.medium':"🙂 Moyenne", 'e.high':"⚡ En forme", 'q.moods':"Une envie", 'p.label':"Ou un petit programme de plusieurs activités", 'p.morning':"🌅 Ma matinée", 'p.morningS':"4 activités", 'p.afternoon':"🌞 Mon après-midi", 'p.afternoonS':"3 activités, après la sieste", 'p.rainy':"🌧️ Jour de pluie", 'p.rainyS':"4 activités dedans", 'p.quiet':"🤫 Moment calme", 'p.quietS':"3 activités tranquilles", 'p.again':"Un autre programme", 'p.save':"☆ Garder ce programme", 'p.saved':"★ Programme gardé", 'p.total':"Environ {m} minutes en tout", 'p.open':"Ouvrir", 'p.remove':"Retirer", 'p.few':"Pas assez d'idées avec ces choix pour un programme complet. Essayez sans le niveau d'énergie.",
-  'q.title':"Une envie ? On vous trouve une idée", 'q.sub':"Choisissez l'âge de l'enfant, puis touchez une envie.", 'f.title':"Ou cherchez vous-même", 'fav.title':"Mes favoris et programmes", 'fav.note':"Gardés sur cet appareil uniquement.", 'fav.nav':"Favoris", 'fav.add':"☆ Garder en favori", 'fav.on':"★ Dans mes favoris", 'q.cycle':"Vous avez vu toutes les idées de ce type pour cet âge. On recommence !",
+  'q.title':"Une envie ? On vous trouve une idée", sib:{title:"Pour jouer à plusieurs âges",role:"Donnez un rôle au plus grand : il montre l'exemple, explique les règles ou fait l'arbitre.",easier:"Pour le plus petit ({y}) : gardez seulement les premières étapes, ou faites équipe avec lui.",harder:"Pour le plus grand ({o}) : ajoutez un défi (chrono, version plus difficile) ou laissez-le inventer une variante.",small:"Avec un enfant de moins de 3 ans : rangez les petits objets qu'il pourrait mettre à la bouche.",solo:"Prévu pour un seul enfant : jouez à tour de rôle, le plus grand peut commencer pour montrer."}, 'q.sub':"Choisissez l'âge (plusieurs si vous avez des frères et sœurs), puis touchez une envie.", 'f.title':"Ou cherchez vous-même", 'fav.title':"Mes favoris et programmes", 'fav.note':"Gardés sur cet appareil uniquement.", 'fav.nav':"Favoris", 'fav.add':"☆ Garder en favori", 'fav.on':"★ Dans mes favoris", 'q.cycle':"Vous avez vu toutes les idées de ce type pour cet âge. On recommence !",
   cats:{"bonding": "Moment complice", "sensory": "Éveil des sens", "calm": "Pour se calmer", "quick": "Vite fait", "energy": "Se dépenser", "pretend": "Faire semblant", "learning": "Apprendre en jouant", "family": "En famille", "alone": "Jouer seul", "challenge": "Des défis", "friends": "Entre copains", "surprise": "Surprise !"},
   'f.age':"Âge de l'enfant", 'f.where':"Où ?", 'f.any':"Peu importe",
   'f.indoor':"Dedans", 'f.outdoor':"Dehors", 'f.time':"Combien de temps ?", 'f.t10':"10 min ou moins",
@@ -421,7 +422,7 @@ var T = {
   'hero.title':"A play idea, right now",
   'hero.text':"Over 300 screen-free activities to play with your child aged 0 to 12. Pick their age, the place and the time you have: an idea in seconds. Free, no sign-up.",
   'e.label':"And you, how's your energy today?", 'e.opt':"(optional)", 'e.low':"🔋 Running low", 'e.medium':"🙂 So-so", 'e.high':"⚡ Full of beans", 'q.moods':"What you feel like", 'p.label':"Or a little plan with several activities", 'p.morning':"🌅 My morning", 'p.morningS':"4 activities", 'p.afternoon':"🌞 My afternoon", 'p.afternoonS':"3 activities, after nap time", 'p.rainy':"🌧️ Rainy day", 'p.rainyS':"4 indoor activities", 'p.quiet':"🤫 Quiet time", 'p.quietS':"3 calm activities", 'p.again':"Another plan", 'p.save':"☆ Save this plan", 'p.saved':"★ Plan saved", 'p.total':"About {m} minutes in all", 'p.open':"Open", 'p.remove':"Remove", 'p.few':"Not enough ideas with these choices for a full plan. Try without the energy level.",
-  'q.title':"In the mood for something? We'll find an idea", 'q.sub':"Pick the child's age, then tap what you feel like.", 'f.title':"Or search yourself", 'fav.title':"My favourites and plans", 'fav.note':"Kept on this device only.", 'fav.nav':"Favourites", 'fav.add':"☆ Save as favourite", 'fav.on':"★ In my favourites", 'q.cycle':"You've seen every idea of this kind for this age. Starting again!",
+  'q.title':"In the mood for something? We'll find an idea", sib:{title:"Playing with different ages",role:"Give the older child a role: showing how, explaining the rules or being the referee.",easier:"For the younger one ({y}): keep just the first steps, or team up with them.",harder:"For the older one ({o}): add a challenge (a timer, a harder version) or let them invent a variation.",small:"With a child under 3: put away small objects they could put in their mouth.",solo:"Made for one child: take turns, and let the older one go first to show how."}, 'q.sub':"Pick the age (several for siblings), then tap what you feel like.", 'f.title':"Or search yourself", 'fav.title':"My favourites and plans", 'fav.note':"Kept on this device only.", 'fav.nav':"Favourites", 'fav.add':"☆ Save as favourite", 'fav.on':"★ In my favourites", 'q.cycle':"You've seen every idea of this kind for this age. Starting again!",
   cats:{"bonding": "Bonding time", "sensory": "Sensory play", "calm": "Calm & soothing", "quick": "Quick & easy", "energy": "Burn energy", "pretend": "Pretend play", "learning": "Learning", "family": "Family fun", "alone": "Playing alone", "challenge": "Challenges", "friends": "With friends", "surprise": "Surprise me!"},
   'f.age':"Child's age", 'f.where':"Where?", 'f.any':"Any",
   'f.indoor':"Indoors", 'f.outdoor':"Outdoors", 'f.time':"How long?", 'f.t10':"10 min or less",
@@ -462,7 +463,7 @@ var T = {
   'hero.title':"今すぐ遊べるアイデア",
   'hero.text':"0〜12歳のお子さんと一緒に楽しめる、画面を使わない遊びを300以上。年齢・場所・時間を選ぶだけで、すぐにアイデアが見つかります。無料・登録不要です。",
   'e.label':"あなたの今日の元気度は？", 'e.opt':"（任意）", 'e.low':"🔋 ちょっと疲れ気味", 'e.medium':"🙂 ふつう", 'e.high':"⚡ 元気いっぱい", 'q.moods':"気分で選ぶ", 'p.label':"いくつかの遊びを組み合わせたプラン", 'p.morning':"🌅 午前のプラン", 'p.morningS':"4つの遊び", 'p.afternoon':"🌞 午後のプラン", 'p.afternoonS':"お昼寝のあとに3つ", 'p.rainy':"🌧️ 雨の日", 'p.rainyS':"室内で4つ", 'p.quiet':"🤫 静かな時間", 'p.quietS':"落ち着いた遊びを3つ", 'p.again':"ほかのプラン", 'p.save':"☆ このプランを保存", 'p.saved':"★ 保存済み", 'p.total':"全部で約{m}分", 'p.open':"開く", 'p.remove':"削除", 'p.few':"この条件ではプランを作れるだけの遊びがありません。元気度の選択を外してみてください。",
-  'q.title':"どんな遊びがいい？アイデアをお届けします", 'q.sub':"子どもの年齢を選んで、気分に合うボタンを押してください。", 'f.title':"自分で条件を選ぶ", 'fav.title':"お気に入りとプラン", 'fav.note':"この端末にだけ保存されます。", 'fav.nav':"お気に入り", 'fav.add':"☆ お気に入りに追加", 'fav.on':"★ お気に入り登録済み", 'q.cycle':"この年齢のこのタイプの遊びはすべて見ました。最初からもう一度！",
+  'q.title':"どんな遊びがいい？アイデアをお届けします", sib:{title:"年齢のちがうきょうだいで遊ぶとき",role:"上の子に役割をあげましょう：お手本、ルールの説明、審判など。",easier:"下の子（{y}）には：はじめの手順だけにするか、大人と組んで参加。",harder:"上の子（{o}）には：タイムを計る、難しいバージョンにする、自分でアレンジを考える。",small:"3歳未満の子がいるときは、口に入れられる小さな物を片づけましょう。",solo:"ひとり用の遊びなので、順番に。上の子が先にやってお手本に。"}, 'q.sub':"年齢を選んで（きょうだいなら複数OK）、気分に合うボタンを押してください。", 'f.title':"自分で条件を選ぶ", 'fav.title':"お気に入りとプラン", 'fav.note':"この端末にだけ保存されます。", 'fav.nav':"お気に入り", 'fav.add':"☆ お気に入りに追加", 'fav.on':"★ お気に入り登録済み", 'q.cycle':"この年齢のこのタイプの遊びはすべて見ました。最初からもう一度！",
   cats:{"bonding": "ふれあい遊び", "sensory": "感覚あそび", "calm": "落ち着く遊び", "quick": "すぐできる", "energy": "体を動かす", "pretend": "ごっこ遊び", "learning": "学びの遊び", "family": "家族で", "alone": "ひとりで遊ぶ", "challenge": "チャレンジ", "friends": "友だちと", "surprise": "おまかせ！"},
   'f.age':"子どもの年齢", 'f.where':"どこで？", 'f.any':"どこでも",
   'f.indoor':"室内", 'f.outdoor':"屋外", 'f.time':"時間は？", 'f.t10':"10分以内",
@@ -521,6 +522,9 @@ var LOC = {indoor:'f.indoor', outdoor:'f.outdoor'};
 
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
 var params = new URLSearchParams(location.search);
+var AGES = ['0-2','3-5','6-8','9-12'];
+function multi(){ return state.ages.length>1; }
+function akey(){ return state.ages.join('+'); }
 
 function pickLang(){
   var p = params.get('lang'); if (T[p]) return p;
@@ -532,12 +536,16 @@ function pickLang(){
 }
 var state = {
   lang: pickLang(),
-  age: ['0-2','3-5','6-8','9-12'].indexOf(params.get('age'))>=0 ? params.get('age') : (store('play.age') || '3-5'),
+  ages: (function(){
+    var q = (params.get('age')||'').split(/[ ,+]/).filter(function(a){ return AGES.indexOf(a)>=0; }); if (q.length) return q;
+    var s = []; try { s = JSON.parse(store('play.ages')||'[]').filter(function(a){ return AGES.indexOf(a)>=0; }); } catch(e){}
+    if (s.length) return s; var o = store('play.age'); return [AGES.indexOf(o)>=0 ? o : '3-5'];
+  })(),
   where:'all', time:'all', situation:'all', penergy:null,
   toggles:{gp:false, quiet:false, clean:false, nomat:false},
   shown: PAGE
 };
-if (['0-2','3-5','6-8','9-12'].indexOf(state.age)<0) state.age='3-5';
+
 if (params.get('pour')==='grands-parents' || params.get('for')==='grandparents') state.toggles.gp = true;
 
 var mode = null, seen = {}, cycleNote = false, scrolled = false, cache = {}, list = [], filtered = [], current = null;
@@ -567,7 +575,9 @@ function applyLang(){
 
 function renderQuick(){
   var g = $('qgrid'); g.innerHTML='';
-  (AGE_CATS[state.age]||[]).concat(['surprise']).forEach(function(k){
+  var cats = []; state.ages.forEach(function(a){ (AGE_CATS[a]||[]).forEach(function(k){ if (cats.indexOf(k)<0) cats.push(k); }); });
+  if (multi()) cats = cats.filter(function(k){ return k!=='alone'; }).slice(0,6);
+  cats.concat(['surprise']).forEach(function(k){
     var b = el('button','qbtn'+(k==='surprise'?' surprise':'')); b.type='button';
     var i = el('span','ico',CAT_ICON[k]); i.setAttribute('aria-hidden','true');
     b.appendChild(i); b.appendChild(el('span',null,T[state.lang].cats[k]));
@@ -578,10 +588,11 @@ function renderQuick(){
 function quickIdea(k){
   mode = k;
   var pool = list.filter(function(a){ return CAT_TEST[k](a.f) && energyOk(a.f); });
+  if (multi()){ var g = pool.filter(function(a){ return a.f.kidCount!=='1'; }); if (g.length) pool = g; }
   if (!pool.length) pool = list.filter(function(a){ return energyOk(a.f); });
   if (!pool.length) pool = list;
   if (!pool.length) return;
-  var key = state.age+'|'+k; seen[key] = seen[key] || {};
+  var key = akey()+'|'+k; seen[key] = seen[key] || {};
   var fresh = pool.filter(function(a){ return !seen[key][a.f.id]; });
   cycleNote = false;
   if (!fresh.length){ seen[key] = {}; fresh = pool; cycleNote = true; }
@@ -608,7 +619,7 @@ function card(a, onOpen){
   c.appendChild(el('h3',null,a.x.title));
   c.appendChild(el('p',null,a.x.description));
   var tags = el('div','tags');
-  if (a.age!==state.age) tags.appendChild(el('span','tag',T[state.lang].ages[a.age]));
+  if (multi() || state.ages.indexOf(a.age)<0) tags.appendChild(el('span','tag',T[state.lang].ages[a.age]));
   tags.appendChild(el('span','tag',(a.f.duration||'?')+t('min')));
   if (LOC[a.f.location]) tags.appendChild(el('span','tag',t(LOC[a.f.location])));
   if (!(a.f.materials||[]).length) tags.appendChild(el('span','tag',t('f.nomat')));
@@ -652,13 +663,14 @@ function shuffle(a){ for (var i=a.length-1;i>0;i--){ var j=Math.floor(Math.rando
 function makePlan(type){
   var P = PLAN[type];
   var pool = shuffle(list.filter(function(a){ return P.ok(a.f) && energyOk(a.f); }));
+  if (multi()){ var g = pool.filter(function(a){ return a.f.kidCount!=='1'; }); if (g.length>=P.n) pool = g; }
   if (P.prefer){ pool.sort(function(a,b){ return (P.prefer(b.f)?1:0)-(P.prefer(a.f)?1:0); }); pool = shuffle(pool.slice(0, Math.max(P.n*3, 8))); }
   var picks = [], tags = {};
   // vary the kind of activity: avoid two with the same first tag when possible
   pool.forEach(function(a){ if (picks.length<P.n){ var t=(a.f.tags||[])[0]||''; if (!tags[t] || pool.length < P.n*2){ tags[t]=1; picks.push(a); } } });
   pool.forEach(function(a){ if (picks.length<P.n && picks.indexOf(a)<0) picks.push(a); });
   if (P.order==='down') picks.sort(function(a,b){ return (ENERGY[b.f.kidEnergy]||1)-(ENERGY[a.f.kidEnergy]||1); });
-  return {type:type, age:state.age, items:picks};
+  return {type:type, age:akey(), items:picks};
 }
 function showPlan(plan){
   currentPlan = plan;
@@ -690,7 +702,7 @@ function planFromKey(k){
   return {type:p[0], age:p[1], items: ids.map(function(id){ return src.filter(function(a){ return String(a.f.id)===id; })[0]; }).filter(Boolean)};
 }
 function syncChips(){
-  document.querySelectorAll('.age-chips .chip').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.age===state.age); });
+  document.querySelectorAll('.age-chips .chip').forEach(function(b){ b.setAttribute('aria-pressed', state.ages.indexOf(b.dataset.age)>=0); });
   document.querySelectorAll('[data-where]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.where===state.where); });
   document.querySelectorAll('[data-time]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.time===state.time); });
   document.querySelectorAll('[data-toggle]').forEach(function(b){ b.setAttribute('aria-pressed', !!state.toggles[b.dataset.toggle]); });
@@ -719,9 +731,9 @@ function load(){
   $('grid').innerHTML = '<div class="loading"></div>';
   $('grid').firstChild.textContent = t('loading');
   byAge = {};
-  return getAge(state.age)
-    .then(function(l){
-      list = l;
+  return Promise.all(state.ages.map(getAge))
+    .then(function(r){
+      list = [].concat.apply([], r);
       render(); renderQuick(); renderFavs();
       if (!scrolled && location.hash.length>1){ scrolled=true; var h=document.getElementById(location.hash.slice(1)); if(h) h.scrollIntoView(); }
     })
@@ -773,12 +785,19 @@ function openModal(a){
   $('m-title').textContent = x.title;
   b.appendChild(el('p','m-desc',x.description));
   var tags = el('div','tags'); tags.style.marginTop='8px';
-  tags.appendChild(el('span','tag',T[state.lang].ages[a.age||state.age]));
+  tags.appendChild(el('span','tag',T[state.lang].ages[a.age||state.ages[0]]));
   tags.appendChild(el('span','tag',(a.f.duration||'?')+t('min')));
   if (LOC[a.f.location]) tags.appendChild(el('span','tag',t(LOC[a.f.location])));
   b.appendChild(tags);
   if (cycleNote && mode){ b.insertBefore(el('p','cycle',t('q.cycle')), b.firstChild); cycleNote=false; }
   syncFavBtn();
+  if (multi()){
+    var S = T[state.lang].sib, y = state.ages[0], o = state.ages[state.ages.length-1], ul = el('ul');
+    [S.role, a.age!==y ? S.easier.replace('{y}',T[state.lang].ages[y]) : null, a.age!==o ? S.harder.replace('{o}',T[state.lang].ages[o]) : null,
+     y==='0-2' && (a.f.materials||[]).length ? S.small : null, a.f.kidCount==='1' ? S.solo : null]
+     .filter(Boolean).forEach(function(tx){ ul.appendChild(el('li',null,tx)); });
+    var bx = el('div','note sibs'); bx.appendChild(ul); section(b, '👧👦 '+S.title, bx);
+  }
   var mats = x.materials||[];
   section(b, t('m.materials'), mats.length ? listNode('ul',mats) : el('p',null,t('m.none')));
   if ((x.instructions||[]).length) section(b, t('m.steps'), listNode('ol',x.instructions));
@@ -816,7 +835,11 @@ document.querySelectorAll('.langs button').forEach(function(b){
   });
 });
 document.querySelectorAll('.age-chips .chip').forEach(function(b){
-  b.addEventListener('click', function(){ state.age=b.dataset.age; store('play.age',state.age); state.shown=PAGE; syncChips(); load(); });
+  b.addEventListener('click', function(){
+    var a = b.dataset.age, i = state.ages.indexOf(a);
+    if (i>=0){ if (state.ages.length===1) return; state.ages.splice(i,1); }
+    else { state.ages.push(a); state.ages.sort(function(x,y){ return AGES.indexOf(x)-AGES.indexOf(y); }); }
+    store('play.ages', JSON.stringify(state.ages)); store('play.age', state.ages[0]); state.shown=PAGE; syncChips(); load(); });
 });
 document.querySelectorAll('[data-where]').forEach(function(b){ b.addEventListener('click', function(){ state.where=b.dataset.where; state.shown=PAGE; syncChips(); render(); }); });
 document.querySelectorAll('[data-time]').forEach(function(b){ b.addEventListener('click', function(){ state.time=b.dataset.time; state.shown=PAGE; syncChips(); render(); }); });
