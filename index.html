@@ -620,12 +620,12 @@ function renderFavs(){
   var f = favs(), pl = plans(), nav = $('nav-fav'), n = f.length + pl.length;
   nav.hidden = !n; nav.textContent = '★ '; var sp = el('span','nav-long',t('fav.nav')+' '); nav.appendChild(sp); nav.appendChild(document.createTextNode('('+n+')')); nav.setAttribute('aria-label', t('fav.nav')+' ('+n+')');
   if (!n){ $('favoris').hidden = true; return; }
-  var ages = {}; f.forEach(function(k){ ages[k.split(':')[0]] = true; }); pl.forEach(function(k){ ages[k.split('|')[1]] = true; });
+  var ages = {}; f.forEach(function(k){ ages[k.split(':')[0]] = true; }); pl.forEach(function(k){ String(k.split('|')[1]).split('+').forEach(function(a){ ages[a] = true; }); });
   Promise.all(Object.keys(ages).map(function(age){ return getAge(age); })).then(function(){
     var ul = $('plan-list'); ul.innerHTML='';
     pl.forEach(function(k){
       var p = planFromKey(k); if (p.items.length<2) return;
-      var li = el('li'); li.appendChild(el('span',null,t('p.'+p.type)+' · '+T[state.lang].ages[p.age]+' · '+p.items.map(function(a){ return a.x.title; }).join(', ')));
+      var li = el('li'); li.appendChild(el('span',null,t('p.'+p.type)+' · '+String(p.age).split('+').map(function(x){ return T[state.lang].ages[x]; }).join(' + ')+' · '+p.items.map(function(a){ return a.x.title; }).join(', ')));
       var o = el('button','linkbtn',t('p.open')); o.type='button'; o.addEventListener('click', function(){ showPlan(p); });
       var r = el('button','linkbtn',t('p.remove')); r.type='button'; r.addEventListener('click', function(){ var l=plans(); l.splice(l.indexOf(k),1); store('play.plans',JSON.stringify(l)); syncPlanBtn(); renderFavs(); });
       li.appendChild(o); li.appendChild(r); ul.appendChild(li);
@@ -663,7 +663,7 @@ function makePlan(type){
 function showPlan(plan){
   currentPlan = plan;
   var sec = $('plan'), ol = $('plan-steps'); ol.innerHTML='';
-  $('plan-title').textContent = t('p.'+plan.type) + ' · ' + T[state.lang].ages[plan.age];
+  $('plan-title').textContent = t('p.'+plan.type) + ' · ' + String(plan.age).split('+').map(function(x){ return T[state.lang].ages[x]; }).join(' + ');
   if (plan.items.length < 2){ $('plan-meta').textContent = t('p.few'); }
   else {
     var m = plan.items.reduce(function(s,a){ return s+(Number(a.f.duration)||0); },0);
@@ -686,7 +686,7 @@ function togglePlan(){
   store('play.plans', JSON.stringify(l.slice(0,20))); syncPlanBtn(); renderFavs();
 }
 function planFromKey(k){
-  var p = k.split('|'), ids = p[2].split(','), src = byAge[p[1]]||[];
+  var p = k.split('|'), ids = p[2].split(','), src = [].concat.apply([], String(p[1]).split('+').map(function(a){ return byAge[a]||[]; }));
   return {type:p[0], age:p[1], items: ids.map(function(id){ return src.filter(function(a){ return String(a.f.id)===id; })[0]; }).filter(Boolean)};
 }
 function syncChips(){
