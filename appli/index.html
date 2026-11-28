@@ -295,7 +295,8 @@ var params=new URLSearchParams(location.search);
 function pickLang(){var p=params.get('lang');if(T[p])return p;var s=store('play.lang');if(T[s])return s;
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
   if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';return 'en';}
-var S={lang:pickLang(),age:AGES.indexOf(store('play.age'))>=0?store('play.age'):'3-5',pe:null,where:null,short:false,nomat:false,tab:['ideas','plans','songs','favs'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:'all'};
+var S={lang:pickLang(),age:AGES.indexOf(store('play.age'))>=0?store('play.age'):'3-5',pe:null,where:null,short:false,nomat:false,tab:['ideas','plans','songs','favs'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null};
+S.sl=S.lang;
 var songs=null,songList=[],cache={},byAge={},current=null,mode=null,seen={},cycle=false,relaxed=false,plan=null;
 function L(){return T[S.lang];}
 
