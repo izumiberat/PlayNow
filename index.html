@@ -588,9 +588,10 @@ function applyLang(){
   SITS.forEach(function(s){ var o=document.createElement('option'); o.value=s; o.textContent=L.sit[s]; sel.appendChild(o); });
   sel.value = state.situation;
   $('m-close').setAttribute('aria-label', L['m.close']);
-  $('applink').href = 'appli/?lang='+state.lang;
+  var inst = (window.matchMedia && matchMedia('(pointer:coarse)').matches) ? 'install=1&' : '';
+  $('applink').href = 'appli/?'+inst+'lang='+state.lang;
   $('songs-link').href = 'appli/?tab=songs&lang='+state.lang;
-  $('web-link').href = 'appli/?lang='+state.lang;
+  $('web-link').href = 'appli/?'+inst+'lang='+state.lang;
   // Seniors link per language
   var sl = state.lang==='fr' ? 'https://seniors.izutech.fr/' : 'https://seniors.izutech.fr/'+state.lang+'/';
   document.querySelectorAll('a[href^="https://seniors.izutech.fr"]').forEach(function(a){ a.href = sl; });

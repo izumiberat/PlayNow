@@ -32,6 +32,11 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #f4b
 /* Top */
 .top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0 12px}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:1.15rem}
+.addhome{display:block;width:100%;border:1.5px solid var(--accent);background:var(--warm);color:var(--accent-dark);border-radius:14px;padding:10px 14px;font-weight:700;font-size:.98rem;min-height:48px;cursor:pointer;text-align:left;margin-bottom:14px}
+.howto{counter-reset:h;list-style:none;display:grid;gap:14px;margin:14px 0}
+.howto li{display:flex;gap:12px;align-items:flex-start;font-size:1.08rem;line-height:1.45}
+.howto li::before{counter-increment:h;content:counter(h);flex-shrink:0;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.howto li>span{flex:1}
 .brand img{width:32px;height:32px;border-radius:8px}
 .lang{border:1px solid var(--border);border-radius:999px;padding:6px 10px;background:#fff;font-size:.9rem}
 .ages{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;background:linear-gradient(135deg,#dfe9f7,#eef3fa);border-radius:18px;padding:10px;margin-bottom:14px}
@@ -157,6 +162,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     </select>
   </div>
 
+  <button type="button" class="addhome" id="addhome" hidden><span aria-hidden="true">📲</span> <span id="addhome-t"></span> <span aria-hidden="true">›</span></button>
   <div class="install" id="install" hidden>
     <p id="install-text"></p>
     <button type="button" class="btn btn-p" id="install-btn" hidden></button>
@@ -308,7 +314,7 @@ var T={
   relaxed:"Pas d'idée avec tous ces choix pour cet âge, voici la plus proche.",cycle:"Vous avez vu toutes les idées de ce type pour cet âge. On recommence"+N+"!",loading:"Chargement…",error:"Impossible de charger les activités. Vérifiez votre connexion.",
   site:"Le site complet",idea:"Proposer une idée",
   installAndroid:"Ajoutez Play Now à votre écran d'accueil : elle s'ouvrira comme une appli, même sans connexion.",installBtn:"Ajouter",
-  installIOS:"Pour l'avoir comme une appli : touchez Partager ⬆️ puis « Sur l'écran d'accueil ».",offline:"Hors connexion : les idées déjà chargées restent disponibles."},
+  offline:"Hors connexion : les idées déjà chargées restent disponibles."},
  en:{doc:"Play Now · the app",agesHint:"Children's ages (tap several for siblings)",sib:{title:"Playing with different ages",role:"Give the older child a role: showing how, explaining the rules or being the referee.",easier:"For the younger one ({y}): keep just the first steps, or team up with them.",harder:"For the older one ({o}): add a challenge (a timer, a harder version) or let them invent a variation.",small:"With a child under 3: put away small objects they could put in their mouth.",solo:"Made for one child: take turns, and let the older one go first to show how."},ages:{'0-2':"0–2 yrs",'3-5':"3–5 yrs",'6-8':"6–8 yrs",'9-12':"9–12 yrs",'13-16':"13–16 yrs"},
   energy:"Your energy today",narrow:"Narrow it down (optional)",nw:{indoor:"🏠 Indoors",outdoor:"🌳 Outdoors",short:"⏱️ 10 min max",nomat:"✋ Nothing needed"},pe:{low:"🔋 Running low",medium:"🙂 So-so",high:"⚡ Full of beans"},
   surprise:"🎲 Surprise me!",tabIdeas:"Ideas",tabPlans:"Plans",tabFavs:"Favourites",tabSongs:"Songs",songsTitle:"Songs to sing together",songsNote:"No need to sing well: children love your voice. Lyrics, actions and, for songs from other countries, pronunciation and translation.",slAll:"All",lyrics:"Lyrics",romaji:"Pronunciation",meaning:"What it means",gestures:"Actions",about:"Did you know?",listen:"▶ Listen on YouTube",nextSong:"Another song",prot:"The lyrics are protected by copyright, so we can't print them here. Use the link below to listen and learn it together.",noSong:"No song in this language for this age yet.",otherAges:"More songs are listed under the other ages.",
@@ -321,7 +327,7 @@ var T={
   relaxed:"No idea matches all these choices for this age, so here is the closest one.",cycle:"You've seen every idea of this kind for this age. Starting again!",loading:"Loading…",error:"Couldn't load the activities. Check your connection.",
   site:"Full website",idea:"Share an idea",
   installAndroid:"Add Play Now to your home screen: it opens like an app, even offline.",installBtn:"Add",
-  installIOS:"To use it like an app: tap Share ⬆️ then \"Add to Home Screen\".",offline:"Offline: ideas already loaded are still available."},
+  offline:"Offline: ideas already loaded are still available."},
  ja:{doc:"Play Now · アプリ版",agesHint:"子どもの年齢（きょうだいなら複数えらべます）",sib:{title:"年齢のちがうきょうだいで遊ぶとき",role:"上の子に役割をあげましょう：お手本、ルールの説明、審判など。",easier:"下の子（{y}）には：はじめの手順だけにするか、大人と組んで参加。",harder:"上の子（{o}）には：タイムを計る、難しいバージョンにする、自分でアレンジを考える。",small:"3歳未満の子がいるときは、口に入れられる小さな物を片づけましょう。",solo:"ひとり用の遊びなので、順番に。上の子が先にやってお手本に。"},ages:{'0-2':"0〜2歳",'3-5':"3〜5歳",'6-8':"6〜8歳",'9-12':"9〜12歳",'13-16':"13〜16歳"},
   energy:"今日の元気度",narrow:"条件をしぼる（任意）",nw:{indoor:"🏠 室内",outdoor:"🌳 屋外",short:"⏱️ 10分以内",nomat:"✋ 道具なし"},pe:{low:"🔋 ちょっと疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
   surprise:"🎲 おまかせ！",tabIdeas:"アイデア",tabPlans:"プラン",tabFavs:"お気に入り",tabSongs:"うた",songsTitle:"いっしょに歌おう",songsNote:"上手に歌えなくても大丈夫。子どもはあなたの声が大好きです。歌詞と手あそび、外国の歌には意味も紹介しています。",slAll:"すべて",lyrics:"歌詞",romaji:"読み方",meaning:"意味",gestures:"手あそび・動き",about:"豆知識",listen:"▶ YouTubeで聴く",nextSong:"ほかの歌",prot:"歌詞は著作権で保護されているため、ここには掲載していません。下のリンクから聴いて、いっしょに覚えましょう。",noSong:"この年齢・この言語の歌はまだありません。",otherAges:"ほかの歌は別の年齢に入っています。",
@@ -334,11 +340,11 @@ var T={
   relaxed:"すべての条件に合う遊びがないので、近いものを表示しています。",cycle:"この年齢のこのタイプの遊びはすべて見ました。最初からもう一度！",loading:"読み込み中…",error:"読み込めませんでした。接続を確認してください。",
   site:"サイト版",idea:"アイデアを送る",
   installAndroid:"ホーム画面に追加すると、アプリのように開けます（オフラインでも使えます）。",installBtn:"追加",
-  installIOS:"アプリのように使うには：共有ボタン ⬆️ →「ホーム画面に追加」。",offline:"オフライン：読み込み済みのアイデアは使えます。"}
+  offline:"オフライン：読み込み済みのアイデアは使えます。"}
 };
 // Together tab, special time, journal, sharing (added Nov 2026)
 var X={
- fr:{calHint:"Choisissez l'heure, puis ajoutez le rappel à votre agenda : un petit événement de 10 minutes, chaque jour. Pour l'arrêter, supprimez-le simplement de votre agenda.",calIcs:"📅 Ajouter à mon agenda",calGoogle:"Google Agenda",calTitle:"Play Now : 10 minutes ensemble 💞",calDone:"Ouvrez le fichier téléchargé pour l'ajouter à votre agenda.",remLabel:"🔔 Un petit rappel chaque jour",remHint:"Une seule notification par jour, à l'heure de votre choix. Vous pouvez l'arrêter quand vous voulez.",remOn:"Activer le rappel",remOff:"Arrêter le rappel",remSave:"Changer l'heure",remIs:"✓ Rappel chaque jour à {t}.",remNone:"Pas de rappel pour l'instant.",remDenied:"Les notifications sont bloquées : autorisez-les pour Play Now dans les réglages du téléphone, puis réessayez.",remBody:"Une idée de 10 minutes pour un moment ensemble ? 💞",remChannel:"Rappel quotidien",tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
+ fr:{homeBtn:"Mettre Play Now sur l'écran d'accueil",homeTitle:"📲 Mettre Play Now sur l'écran d'accueil",homeIntro:"En 3 gestes, Play Now aura son icône sur votre téléphone. Elle s'ouvrira en plein écran, comme une appli, même sans connexion.",homeIOS:["Touchez le bouton <b>Partager ⬆️</b> (en bas de l'écran dans Safari).","Faites glisser la liste vers le haut et touchez <b>« Sur l'écran d'accueil » ➕</b>.","Touchez <b>Ajouter</b> en haut à droite. C'est fait !"],homeIOSOther:["Touchez le bouton <b>Partager ⬆️</b>, en haut à droite dans la barre d'adresse.","Touchez <b>« Sur l'écran d'accueil »</b> (si vous ne le voyez pas : <b>Plus</b>, puis cette option).","Touchez <b>Ajouter</b>. C'est fait !"],homeIOSHelp:"Ça ne marche pas ? Ouvrez play.izutech.fr/appli dans Safari et suivez les mêmes étapes.",homeAndroid:["Touchez le menu <b>⋮</b> en haut à droite du navigateur.","Touchez <b>« Ajouter à l'écran d'accueil »</b> ou <b>« Installer l'application »</b>.","Confirmez avec <b>Ajouter</b> / <b>Installer</b>. C'est fait !"],homeDesktop:"Sur ordinateur, ouvrez plutôt play.izutech.fr/appli sur votre téléphone, puis touchez « 📲 Mettre Play Now sur l'écran d'accueil » en haut de la page.",homeAfter:"Ensuite, ouvrez Play Now depuis sa nouvelle icône 🎉",homeInstall:"📲 Installer Play Now",installIOS:"Pour ouvrir Play Now depuis une icône, comme une appli :",installHow:"Comment faire ?",calHint:"Choisissez l'heure, puis ajoutez le rappel à votre agenda : un petit événement de 10 minutes, chaque jour. Pour l'arrêter, supprimez-le simplement de votre agenda.",calIcs:"📅 Ajouter à mon agenda",calGoogle:"Google Agenda",calTitle:"Play Now : 10 minutes ensemble 💞",calDone:"Ouvrez le fichier téléchargé pour l'ajouter à votre agenda.",remLabel:"🔔 Un petit rappel chaque jour",remHint:"Une seule notification par jour, à l'heure de votre choix. Vous pouvez l'arrêter quand vous voulez.",remOn:"Activer le rappel",remOff:"Arrêter le rappel",remSave:"Changer l'heure",remIs:"✓ Rappel chaque jour à {t}.",remNone:"Pas de rappel pour l'instant.",remDenied:"Les notifications sont bloquées : autorisez-les pour Play Now dans les réglages du téléphone, puis réessayez.",remBody:"Une idée de 10 minutes pour un moment ensemble ? 💞",remChannel:"Rappel quotidien",tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
   peHint:"Ces idées se font sans trop bouger. Et pour les soirs où vous êtes vraiment à plat :",peHintGo:"🛋️ Jeux pour parent épuisé",
   kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
   togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée.",
@@ -351,7 +357,7 @@ var X={
    steps:["Pose ton téléphone (ou laisse juste le minuteur ouvert).","Dis-lui : « J'ai 10 minutes rien que pour toi. À quoi on joue ? »","Laisse-le mener : pas de consignes, pas de leçon, pas de questions-tests.","Décris ce qu'il fait (« Tu mets le bloc rouge tout en haut ») et montre que tu t'amuses.","Quand ça sonne, préviens-le et remercie-le : « J'ai adoré jouer avec toi. »"],
    teen:"Avec un ado : 10 minutes à faire ce qu'il aime, lui (un jeu, sa musique, une balade), sans parler des devoirs ni des écrans.",
    start:"▶ Lancer les 10 minutes",pause:"⏸ Pause",resume:"▶ Reprendre",reset:"↺ Recommencer",done:"C'est fini. Bravo, ce moment compte 💛",note:"✍️ Noter ce moment",entry:"Temps spécial (10 min)"}},
- en:{calHint:"Pick a time, then add the reminder to your calendar: a small 10-minute event, every day. To stop it, just delete it from your calendar.",calIcs:"📅 Add to my calendar",calGoogle:"Google Calendar",calTitle:"Play Now: 10 minutes together 💞",calDone:"Open the downloaded file to add it to your calendar.",remLabel:"🔔 A little reminder every day",remHint:"Just one notification a day, at the time you choose. You can stop it whenever you like.",remOn:"Turn on the reminder",remOff:"Stop the reminder",remSave:"Change the time",remIs:"✓ Reminder every day at {t}.",remNone:"No reminder for now.",remDenied:"Notifications are blocked: allow them for Play Now in your phone settings, then try again.",remBody:"A 10-minute idea for a moment together? 💞",remChannel:"Daily reminder",tabTog:"Together",chalLabel:"🌱 This week's small challenge",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
+ en:{homeBtn:"Put Play Now on your home screen",homeTitle:"📲 Put Play Now on your home screen",homeIntro:"In 3 taps, Play Now gets its own icon on your phone. It opens full screen, like an app, even offline.",homeIOS:["Tap the <b>Share ⬆️</b> button (at the bottom of the screen in Safari).","Swipe the list up and tap <b>“Add to Home Screen” ➕</b>.","Tap <b>Add</b> at the top right. Done!"],homeIOSOther:["Tap the <b>Share ⬆️</b> button, at the top right in the address bar.","Tap <b>“Add to Home Screen”</b> (if you don't see it: <b>More</b>, then that option).","Tap <b>Add</b>. Done!"],homeIOSHelp:"Not working? Open play.izutech.fr/appli in Safari and follow the same steps.",homeAndroid:["Tap the <b>⋮</b> menu at the top right of the browser.","Tap <b>“Add to Home screen”</b> or <b>“Install app”</b>.","Confirm with <b>Add</b> / <b>Install</b>. Done!"],homeDesktop:"On a computer, open play.izutech.fr/appli on your phone instead, then tap “📲 Put Play Now on your home screen” at the top of the page.",homeAfter:"Then open Play Now from its new icon 🎉",homeInstall:"📲 Install Play Now",installIOS:"To open Play Now from an icon, like an app:",installHow:"How?",calHint:"Pick a time, then add the reminder to your calendar: a small 10-minute event, every day. To stop it, just delete it from your calendar.",calIcs:"📅 Add to my calendar",calGoogle:"Google Calendar",calTitle:"Play Now: 10 minutes together 💞",calDone:"Open the downloaded file to add it to your calendar.",remLabel:"🔔 A little reminder every day",remHint:"Just one notification a day, at the time you choose. You can stop it whenever you like.",remOn:"Turn on the reminder",remOff:"Stop the reminder",remSave:"Change the time",remIs:"✓ Reminder every day at {t}.",remNone:"No reminder for now.",remDenied:"Notifications are blocked: allow them for Play Now in your phone settings, then try again.",remBody:"A 10-minute idea for a moment together? 💞",remChannel:"Daily reminder",tabTog:"Together",chalLabel:"🌱 This week's small challenge",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
   peHint:"These ideas don't need much moving. And for the evenings when you're running on empty:",peHintGo:"🛋️ Games for exhausted parents",
   kidPick:"🃏 Let them choose",kidTitle:"Your child chooses!",kidText:"Hand your child the phone: they tap a card, and that's what you play now.",
   togTitle:"Time together, even when you're tired",togNote:"You don't need a whole afternoon: a few minutes of real attention count. Pick whatever fits into your day.",
@@ -364,7 +370,7 @@ var X={
    steps:["Put your phone down (or just leave the timer open).","Tell them: \"I've got 10 minutes just for you. What shall we play?\"","Let them lead: no instructions, no lessons, no quiz questions.","Describe what they're doing (\"You're putting the red block right on top\") and show you're having fun.","When it rings, let them know and thank them: \"I loved playing with you.\""],
    teen:"With a teenager: 10 minutes doing what they like (a game, their music, a walk), without mentioning homework or screens.",
    start:"▶ Start the 10 minutes",pause:"⏸ Pause",resume:"▶ Resume",reset:"↺ Start again",done:"Time's up. Well done, this moment counts 💛",note:"✍️ Note this moment",entry:"Special time (10 min)"}},
- ja:{calHint:"時間を選んで、カレンダーに追加しましょう。毎日10分の小さな予定になります。やめたいときは、カレンダーから削除するだけです。",calIcs:"📅 カレンダーに追加",calGoogle:"Googleカレンダー",calTitle:"Play Now：いっしょに10分 💞",calDone:"ダウンロードしたファイルを開いて、カレンダーに追加してください。",remLabel:"🔔 毎日の小さなリマインダー",remHint:"1日1回だけ、好きな時間にお知らせします。いつでも止められます。",remOn:"リマインダーをオンにする",remOff:"リマインダーを止める",remSave:"時間を変更",remIs:"✓ 毎日{t}にお知らせします。",remNone:"リマインダーは設定されていません。",remDenied:"通知がオフになっています。スマホの設定でPlay Nowの通知を許可してから、もう一度お試しください。",remBody:"いっしょに過ごす10分間のアイデアはいかが？💞",remChannel:"毎日のリマインダー",tabTog:"いっしょに",chalLabel:"🌱 今週の小さなチャレンジ",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
+ ja:{homeBtn:"Play Nowをホーム画面に追加",homeTitle:"📲 Play Nowをホーム画面に追加",homeIntro:"3ステップで、スマホにPlay Nowのアイコンができます。アプリのように全画面で開き、オフラインでも使えます。",homeIOS:["<b>共有ボタン ⬆️</b> をタップ（Safariでは画面の下）。","一覧を上にスクロールして <b>「ホーム画面に追加」➕</b> をタップ。","右上の <b>追加</b> をタップ。完了です！"],homeIOSOther:["アドレスバーの右上にある <b>共有ボタン ⬆️</b> をタップ。","<b>「ホーム画面に追加」</b> をタップ（見つからないときは <b>その他</b> から）。","<b>追加</b> をタップ。完了です！"],homeIOSHelp:"うまくいかないときは、Safariで play.izutech.fr/appli を開いて同じ手順をお試しください。",homeAndroid:["ブラウザ右上の <b>⋮</b> メニューをタップ。","<b>「ホーム画面に追加」</b> または <b>「アプリをインストール」</b> をタップ。","<b>追加</b> / <b>インストール</b> で確定。完了です！"],homeDesktop:"パソコンの場合は、スマホで play.izutech.fr/appli を開き、ページ上部の「📲 Play Nowをホーム画面に追加」をタップしてください。",homeAfter:"あとは新しいアイコンからPlay Nowを開くだけ 🎉",homeInstall:"📲 Play Nowをインストール",installIOS:"アイコンからアプリのように開くには：",installHow:"やり方を見る",calHint:"時間を選んで、カレンダーに追加しましょう。毎日10分の小さな予定になります。やめたいときは、カレンダーから削除するだけです。",calIcs:"📅 カレンダーに追加",calGoogle:"Googleカレンダー",calTitle:"Play Now：いっしょに10分 💞",calDone:"ダウンロードしたファイルを開いて、カレンダーに追加してください。",remLabel:"🔔 毎日の小さなリマインダー",remHint:"1日1回だけ、好きな時間にお知らせします。いつでも止められます。",remOn:"リマインダーをオンにする",remOff:"リマインダーを止める",remSave:"時間を変更",remIs:"✓ 毎日{t}にお知らせします。",remNone:"リマインダーは設定されていません。",remDenied:"通知がオフになっています。スマホの設定でPlay Nowの通知を許可してから、もう一度お試しください。",remBody:"いっしょに過ごす10分間のアイデアはいかが？💞",remChannel:"毎日のリマインダー",tabTog:"いっしょに",chalLabel:"🌱 今週の小さなチャレンジ",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
   peHint:"あまり動かずにできる遊びです。本当にくたくたな夜は、こちらも：",peHintGo:"🛋️ くたくたな日の遊び",
   kidPick:"🃏 子どもにえらんでもらう",kidTitle:"どれにする？",kidText:"スマホを子どもにわたして、カードを1枚えらんでもらいましょう。それが今の遊びです。",
   togTitle:"疲れていても、いっしょの時間を",togNote:"まる一日はいりません。ほんの数分でも、しっかり向き合う時間には意味があります。今日の生活に合うものをえらんでください。",
@@ -776,13 +782,28 @@ var deferred=null;
 function standalone(){return /PlayNowAndroid/.test(navigator.userAgent)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;}
 function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);}
 function showInstall(){
+  showAddHome();$('install').hidden=true;return;
   var box=$('install');if(standalone()||store('play.installHide')){box.hidden=true;return;}
   if(deferred){$('install-text').textContent=L().installAndroid;$('install-btn').textContent=L().installBtn;$('install-btn').hidden=false;box.hidden=false;}
-  else if(isIOS()){$('install-text').textContent=L().installIOS;$('install-btn').hidden=true;box.hidden=false;}
+  else if(isIOS()){$('install-text').textContent=L().installIOS;$('install-btn').textContent=L().installHow;$('install-btn').hidden=false;box.hidden=false;}
   else box.hidden=true;
 }
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;showInstall();});
-$('install-btn').addEventListener('click',function(){if(!deferred)return;deferred.prompt();deferred.userChoice.then(function(){deferred=null;$('install').hidden=true;});});
+$('install-btn').addEventListener('click',function(){if(!deferred){openHowto();return;}deferred.prompt();deferred.userChoice.then(function(){deferred=null;$('install').hidden=true;showAddHome();});});
+// Step-by-step "add to home screen", for every browser
+function isAndroid(){return /android/i.test(navigator.userAgent);}
+function showAddHome(){var b=$('addhome');b.hidden=standalone();$('addhome-t').textContent=L().homeBtn;}
+function openHowto(){
+  if(deferred){deferred.prompt();deferred.userChoice.then(function(){deferred=null;showAddHome();});return;}
+  var l=L(),b=$('s-body'),ua=navigator.userAgent;current=null;mode=null;b.innerHTML='';
+  var h=el('h2',null,l.homeTitle);h.id='s-title';b.appendChild(h);b.appendChild(el('p','muted',l.homeIntro));
+  var steps=isIOS()?(/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua)?l.homeIOSOther:l.homeIOS):(isAndroid()?l.homeAndroid:null);
+  if(steps){var ol=el('ol','howto');steps.forEach(function(t){var li=el('li');li.innerHTML='<span>'+t+'</span>';ol.appendChild(li);});b.appendChild(ol);
+    b.appendChild(el('p','box tip',l.homeAfter));if(isIOS())b.appendChild(el('p','muted',l.homeIOSHelp));}
+  else b.appendChild(el('p','box tip',l.homeDesktop));
+  $('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
+}
+$('addhome').addEventListener('click',openHowto);
 $('install-x').addEventListener('click',function(){store('play.installHide','1');$('install').hidden=true;});
 
 function loadAge(){
@@ -821,6 +842,7 @@ $('plan-again').addEventListener('click',function(){if(plan)showPlan(makePlan(pl
 $('plan-save').addEventListener('click',function(){if(plan)togglePlan();});
 
 applyLang();sync();loadAge();
+if(params.get('install')==='1'&&!standalone())setTimeout(openHowto,300);
 (function(){var a=String(params.get('a')||'').split(':');if(AGES.indexOf(a[0])<0||!a[1])return;
   getAge(a[0]).then(function(l){var x=l.filter(function(y){return String(y.f.id)===a[1];})[0];if(x){mode=null;open(x);}}).catch(function(){});})();
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
