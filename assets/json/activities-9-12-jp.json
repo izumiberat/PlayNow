@@ -3756,6 +3756,307 @@
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9109",
+      "title": "ゲームを教えて",
+      "description": "子どもが大好きなゲームを大人に教えてくれます。大人は初心者、子どもはコーチ。",
+      "instructions": [
+        "1. 「そのゲーム教えてくれる？まったくの初心者なんだ」と聞きます",
+        "2. ルールや好きなところを説明してもらいます",
+        "3. 本気で1回プレイして、コツを聞きます",
+        "4. 自分の失敗は笑いとばしましょう",
+        "5. お礼を言って、次は何を教えてくれるか聞きます"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "子どものゲーム機やゲーム"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "この時間はゲーム時間の注意はなしで。子どもの世界におじゃまする時間です。",
+      "variations": [
+        "好きなゲームのベスト3と理由を聞く",
+        "交代：大人が子どものころのゲームを教える"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "social"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9110",
+      "title": "ふたりでおさんぽ",
+      "description": "パン屋さんまで、または近所を一周。ふたりだけのおさんぽです。となりに並ぶと、話しやすくなります。",
+      "instructions": [
+        "1. ちょっとした用事をいっしょに（パン、郵便、おやつ）",
+        "2. 道は子どもにえらんでもらいます",
+        "3. スマホはポケットに入れて、並んで歩きます",
+        "4. 答えが自由な質問をひとつして、あとは沈黙もOK",
+        "5. 帰りに小さなごほうびを"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "音楽用のスマホ（なくてもOK）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "目を合わせなくていいと、話しやすくなる子も多いです。歩きながらがぴったり。",
+      "variations": [
+        "道中、ひとり1曲ずつ聞かせ合う",
+        "近所のおもしろいものを写真に撮る"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9111",
+      "title": "シュート対決 H-O-R-S-E",
+      "description": "バスケ（またはサッカー）のシュート対決。相手と同じシュートを外したら1文字もらいます。",
+      "instructions": [
+        "1. プレーヤー1がシュートを宣言して打ちます（「左手で、ベンチから」）",
+        "2. 決まったら、プレーヤー2が同じシュートに挑戦",
+        "3. 外したら1文字：H、次はO…",
+        "4. 先にHORSEがそろった人の負け",
+        "5. 再戦：負けた人が最初のシュートを決めます"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "ボール（バスケ、サッカーなど）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "めちゃくちゃなシュートを考えるのは子どもにまかせて。大人は挑戦者です。",
+      "variations": [
+        "サッカーなら壁の的をねらう",
+        "HORSEの代わりに名字を使うと長く遊べます"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9112",
+      "title": "ふたりのプロジェクト",
+      "description": "ぐらぐらのいす、自転車、棚、巣箱など、本物を直したり作ったり。決めるのは子ども、大人はアシスタント。",
+      "instructions": [
+        "1. 小さな本物のプロジェクトをいっしょにえらびます",
+        "2. 手順と必要なものは子どもに考えてもらいます",
+        "3. 道具をわたして、大人はアシスタントに",
+        "4. 口を出すのは安全のときだけ",
+        "5. できあがりをほめて、家族に見せてもらいます"
+      ],
+      "ageGroup": "9-12",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "直したいもの・作りたいもの",
+        "かんたんな道具"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "刃物や電動工具を使うときは、そばにいてください。",
+      "parentTips": "となりに並んで手を動かしているときに、いい会話が生まれることが多いです。",
+      "variations": [
+        "作業前と後の写真を残す",
+        "次のプロジェクトをいっしょに考える"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "building"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9113",
+      "title": "音楽の交換会",
+      "description": "好きな曲を3つずつ聞かせ合い、どこが好きかを話します。けなすのは禁止。",
+      "instructions": [
+        "1. それぞれ3曲えらびます（子どもから）",
+        "2. ほかのことはせず、ちゃんと聞きます",
+        "3. 1曲ごとに、えらんだ人が好きなところを話します",
+        "4. 聞いた人は、よかったところをひとつ伝えます",
+        "5. お気に入りでふたりのプレイリストを作ります"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "スマホかスピーカー"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "子どもの音楽に意見するより、質問を。今の気持ちがたくさん見えてきます。",
+      "variations": [
+        "テーマを決める：ドライブ用、運動用、悲しいとき用",
+        "相手の曲の年を当てる"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "music"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9114",
+      "title": "リベンジ戦！",
+      "description": "毎週くり返すふたりのトランプ勝負（スピード、ページワン、ラミーなど）。続いていくスコアが楽しみの半分です。",
+      "instructions": [
+        "1. ゲームは子どもがえらびます（教えてもらうのも◎）",
+        "2. 3回勝負",
+        "3. スコアをノートに記録して、とっておきます",
+        "4. 勝った人がおやつか次のゲームを決めます",
+        "5. リベンジの日を決めます"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "トランプ"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "毎週の小さな習慣は、「もう大きいから」と言いながらも楽しみにしている時間になります。",
+      "variations": [
+        "わが家だけのルールを作る",
+        "ビデオ通話でおじいちゃん・おばあちゃんに挑戦"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "social"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
     }
   ]
 }
