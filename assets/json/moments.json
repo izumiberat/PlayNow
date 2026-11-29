@@ -1,0 +1,675 @@
+{
+ "moments": [
+  {
+   "id": "tired",
+   "icon": "🛋️",
+   "label": {
+    "fr": "Je suis à plat",
+    "en": "I'm exhausted",
+    "ja": "くたくたです"
+   },
+   "hint": {
+    "fr": "Des jeux où tu peux rester assis ou allongé. L'enfant bouge, toi tu te reposes.",
+    "en": "Games where you can stay sitting or lying down. Your child moves, you rest.",
+    "ja": "座ったまま、寝転んだままでできる遊び。動くのは子ども、大人は休めます。"
+   },
+   "items": [
+    {
+     "ages": [
+      "0-2",
+      "3-5"
+     ],
+     "fr": "Le tapis-montagne : allonge-toi sur le dos, ton enfant grimpe sur toi, passe dessous, s'y endort parfois. Tu n'as qu'à respirer.",
+     "en": "Mountain mat: lie on your back and let your child climb over you, crawl under your legs, maybe even doze off on you. All you do is breathe.",
+     "ja": "お山ごっこ：大人があおむけに寝転び、子どもが上に登ったり、足の下をくぐったり。大人は呼吸しているだけでOK。"
+    },
+    {
+     "ages": [
+      "0-2"
+     ],
+     "fr": "Coucou-couverture : allongé, cache ton visage sous un plaid, puis « Coucou ! ». Recommence aussi longtemps qu'il rit.",
+     "en": "Blanket peekaboo: lying down, hide your face under a throw, then \"Peekaboo!\". Repeat for as long as they laugh.",
+     "ja": "ブランケットいないいないばあ：寝転んだままブランケットで顔をかくして「ばあ！」。笑っているあいだ、何度でも。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Le massage-météo : dessine dans son dos le soleil (cercles), la pluie (pianoter), le vent (glisser), l'orage (petits tapotements). Puis on échange.",
+     "en": "Weather massage: draw the weather on their back: sun (circles), rain (tapping fingers), wind (long strokes), thunder (little pats). Then swap.",
+     "ja": "お天気マッサージ：背中に、お日さま（ぐるぐる）、雨（指でトントン）、風（スーッ）、かみなり（ポンポン）。次は交代。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Le docteur : tu es le patient allongé, ton enfant est le médecin. Il t'examine, te soigne, te met des pansements imaginaires.",
+     "en": "Doctor's visit: you're the patient lying on the sofa, your child is the doctor. They examine you, treat you and stick on pretend plasters.",
+     "ja": "お医者さんごっこ：大人がソファで寝ている患者さん、子どもがお医者さん。診察して、手当てして、見えないばんそうこうをはってもらいます。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Le chef d'orchestre : allongé, tu fais « bouger » ton enfant avec des mots : « saute comme une grenouille », « marche comme un géant », « fige-toi ! ».",
+     "en": "Remote control: lying down, you steer your child with words: \"hop like a frog\", \"walk like a giant\", \"freeze!\".",
+     "ja": "リモコンあそび：大人は寝転んだまま「カエルみたいにジャンプ」「巨人みたいに歩いて」「ストップ！」と声だけで動かします。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "L'histoire à deux voix : tu commences une phrase (« Il était une fois un chat qui… »), il la finit. Chacun son tour, les yeux fermés si vous voulez.",
+     "en": "Two-voice story: you start a sentence (\"Once upon a time there was a cat who…\"), they finish it. Take turns, eyes closed if you like.",
+     "ja": "ふたりでお話づくり：大人が「むかしむかし、ネコがいて…」と始め、子どもが続きを。交代で。目を閉じてもOK。"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Devine ce que je dessine : avec ton doigt dans son dos, dessine un objet ou une lettre. Il devine, puis c'est son tour.",
+     "en": "Back drawing: with your finger, draw an object or a letter on their back. They guess, then it's their turn.",
+     "ja": "背中おえかき：指で背中に物や文字をかいて、当ててもらいます。次は交代。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Le jeu du « Qui suis-je ? » : il pense à un animal ou un personnage, tu poses des questions auxquelles il répond par oui ou non.",
+     "en": "Who am I?: they think of an animal or a character, you ask yes-or-no questions until you guess.",
+     "ja": "だれでしょうゲーム：子どもが動物やキャラクターを思いうかべ、大人が「はい・いいえ」で答えられる質問をして当てます。"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Montre-moi ta musique : il te fait écouter 3 morceaux qu'il aime et te dit pourquoi. Toi, tu écoutes, allongé, sans juger.",
+     "en": "Show me your music: they play you 3 songs they love and tell you why. You just listen, lying down, without judging.",
+     "ja": "好きな音楽を教えて：子どもが好きな曲を3つ聞かせて、理由を話してくれます。大人は寝転んで、口をはさまずに聞くだけ。"
+    },
+    {
+     "ages": [
+      "13-16"
+     ],
+     "fr": "Le conseil de l'expert : demande-lui de t'apprendre quelque chose qu'il maîtrise (un jeu, une appli, une astuce). Les ados adorent être le prof.",
+     "en": "Ask the expert: ask them to teach you something they're good at (a game, a trick, a skill). Teens love being the teacher.",
+     "ja": "先生になってもらう：子どもが得意なこと（ゲーム、ちょっとしたコツなど）を教えてもらいます。ティーンは先生役が大好き。"
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "icon": "🚗",
+   "label": {
+    "fr": "En voiture ou à pied",
+    "en": "In the car or walking",
+    "ja": "車・おさんぽ中"
+   },
+   "hint": {
+    "fr": "Le trajet devient un moment à deux, sans rien à sortir du sac.",
+    "en": "The journey becomes time together, with nothing to take out of your bag.",
+    "ja": "移動時間がふたりの時間に。何も用意しなくてOK。"
+   },
+   "items": [
+    {
+     "ages": [
+      "0-2",
+      "3-5"
+     ],
+     "fr": "Chante son prénom sur l'air d'une comptine qu'il connaît, puis le tien, puis celui du chien ou du doudou.",
+     "en": "Sing their name to the tune of a nursery rhyme they know, then yours, then the dog's or their teddy's.",
+     "ja": "知っている童謡のメロディーで、子どもの名前を歌います。次は大人の名前、ペットやぬいぐるみの名前も。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Je vois, je vois… quelque chose de rouge ! Il cherche ce que tu as vu. Puis c'est lui qui fait deviner.",
+     "en": "I spy with my little eye… something red! They look for it. Then it's their turn to choose.",
+     "ja": "「赤いもの、見つけた！」何を見たか当ててもらいます。次は子どもが出題。"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Le jeu des catégories : à tour de rôle, citez un animal (ou un fruit, un pays…) jusqu'à ce que quelqu'un sèche.",
+     "en": "Categories: take turns naming an animal (or a fruit, a country…) until someone runs out.",
+     "ja": "カテゴリーゲーム：動物（果物、国など）を順番に言っていき、出てこなくなったら終わり。"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "L'histoire en route : chacun ajoute une phrase à l'histoire, en y glissant quelque chose qu'il voit par la fenêtre.",
+     "en": "Road story: each of you adds a sentence to a story, including something you can see out of the window.",
+     "ja": "車窓ストーリー：ひとり一文ずつお話をつなげます。窓から見えたものを必ず入れるのがルール。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Plutôt ceci ou cela ? « Plutôt voler ou être invisible ? », « Plutôt vivre dans la mer ou dans la forêt ? ». Chacun explique son choix.",
+     "en": "Would you rather? \"Fly or be invisible?\", \"Live under the sea or in the forest?\". Each of you explains why.",
+     "ja": "どっちがいい？「空を飛べる？透明になれる？」「海で暮らす？森で暮らす？」それぞれ理由も話します。"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "fr": "La playlist à deux : chacun choisit une chanson à tour de rôle et raconte un souvenir qui va avec.",
+     "en": "Shared playlist: take turns choosing a song and tell a memory that goes with it.",
+     "ja": "ふたりのプレイリスト：交代で1曲ずつ選び、その曲にまつわる思い出を話します。"
+    },
+    {
+     "ages": [
+      "13-16"
+     ],
+     "fr": "Sans écran pour toi non plus : pose une vraie question (« Qu'est-ce qui t'a fait rire cette semaine ? ») et laisse le silence faire, il finira souvent par parler.",
+     "en": "No screen for you either: ask a real question (\"What made you laugh this week?\") and let the silence work; they'll often end up talking.",
+     "ja": "大人もスマホを置いて：「今週いちばん笑ったことは？」と聞いて、あとは待つだけ。沈黙のあとに話してくれることも多いです。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "À pied : marchez comme des animaux sur 10 pas (pingouin, éléphant, souris), puis à lui de choisir.",
+     "en": "Walking: walk like animals for 10 steps (penguin, elephant, mouse), then let them choose the next one.",
+     "ja": "歩きながら：10歩ずつ動物になって歩きます（ペンギン、ゾウ、ネズミ）。次は子どもが選んで。"
+    }
+   ]
+  },
+  {
+   "id": "bath",
+   "icon": "🛁",
+   "label": {
+    "fr": "Au bain",
+    "en": "Bath time",
+    "ja": "おふろで"
+   },
+   "hint": {
+    "fr": "Tu es là de toute façon : quelques minutes de jeu, et le bain devient un rendez-vous.",
+    "en": "You're there anyway: a few minutes of play and bath time becomes a little date.",
+    "ja": "どうせいっしょにいる時間。少し遊ぶだけで、おふろが楽しみな時間に。"
+   },
+   "items": [
+    {
+     "ages": [
+      "0-2"
+     ],
+     "fr": "Verse l'eau doucement sur sa main, son pied, son ventre, en nommant chaque partie du corps.",
+     "en": "Pour water gently over their hand, foot, tummy, naming each part of the body.",
+     "ja": "手、足、おなかと、やさしくお湯をかけながら、体の名前を言ってあげます。"
+    },
+    {
+     "ages": [
+      "0-2",
+      "3-5"
+     ],
+     "fr": "Coule ou flotte ? Avant de lâcher un objet dans l'eau (bouchon, cuillère, canard), demandez-vous s'il va couler.",
+     "en": "Sink or float? Before dropping a toy in the water (cork, spoon, duck), guess together whether it will sink.",
+     "ja": "しずむ？うく？おもちゃ（コルク、スプーン、アヒル）を入れる前に、どっちになるか予想します。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Le salon de coiffure : avec la mousse du shampoing, fais-lui des coiffures folles et montre-les dans un miroir.",
+     "en": "Hair salon: use shampoo foam to make crazy hairstyles and show them in a mirror.",
+     "ja": "美容院ごっこ：シャンプーのあわでおもしろい髪型をつくって、鏡で見せます。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Dessins sur le carrelage : avec un doigt mouillé ou de la mousse, dessinez chacun votre tour un soleil, une maison, une lettre.",
+     "en": "Tile drawings: with a wet finger or foam, take turns drawing a sun, a house, a letter on the tiles.",
+     "ja": "タイルにおえかき：ぬれた指やあわで、交代でお日さまや家、文字をかきます。"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Le jeu des bulles : souffle des bulles, il doit les attraper avant qu'elles touchent l'eau, ou les compter.",
+     "en": "Bubble catch: blow bubbles, they try to catch them before they touch the water, or count them.",
+     "ja": "シャボン玉キャッチ：大人がシャボン玉をふき、水につく前につかまえたり、数えたり。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Le bain des animaux : chaque jouet raconte sa journée avec une petite voix. Tu commences, il continue.",
+     "en": "Animal bath party: each toy tells about its day in a funny voice. You start, they carry on.",
+     "ja": "おもちゃのおしゃべり：おもちゃがおかしな声で今日のできごとを話します。大人が始めて、子どもが続けます。"
+    }
+   ]
+  },
+  {
+   "id": "meal",
+   "icon": "🍽️",
+   "label": {
+    "fr": "À table",
+    "en": "At mealtime",
+    "ja": "ごはんの時間"
+   },
+   "hint": {
+    "fr": "Une seule question par repas suffit. Réponds aussi : il a envie de te connaître.",
+    "en": "One question per meal is enough. Answer it too: they want to know you as well.",
+    "ja": "1回のごはんに質問ひとつで十分。大人も答えましょう。子どもも大人のことを知りたいのです。"
+   },
+   "items": [
+    {
+     "ages": [
+      "0-2",
+      "3-5"
+     ],
+     "fr": "Miam ou beurk ? Goûte chaque aliment en faisant une grimace exagérée de « miam » ou de « beurk ». Il t'imite.",
+     "en": "Yum or yuck? Taste each food with an over-the-top \"yum\" or \"yuck\" face. They copy you.",
+     "ja": "おいしい？まずい？食べるたびに大げさな顔をして見せると、子どもがまねします。"
+    },
+    {
+     "ages": [
+      "3-5"
+     ],
+     "fr": "Quelle couleur dans ton assiette ? Cherchez ensemble quelque chose de vert, de rouge, de jaune.",
+     "en": "What colours are on your plate? Look together for something green, red, yellow.",
+     "ja": "お皿の上に何色がある？緑、赤、黄色をいっしょに探します。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Qu'est-ce qui t'a fait rire aujourd'hui ?",
+     "en": "What made you laugh today?",
+     "ja": "今日いちばん笑ったことは？"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Le meilleur moment et le moins bien de ta journée ? Toi aussi tu racontes les deux.",
+     "en": "Best and not-so-good moment of your day? You share both too.",
+     "ja": "今日のいちばんよかったことと、いまいちだったことは？大人もふたつ話します。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Si tu avais un super-pouvoir pour une journée, ce serait lequel ?",
+     "en": "If you had a superpower for one day, what would it be?",
+     "ja": "1日だけ超能力が使えたら、何にする？"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Qu'est-ce que tu as appris aujourd'hui que je ne sais peut-être pas ?",
+     "en": "What did you learn today that I might not know?",
+     "ja": "今日知ったことで、お父さん・お母さんが知らなそうなことは？"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Si on partait tous en voyage demain, où irais-tu et pourquoi ?",
+     "en": "If we all went on a trip tomorrow, where would you go and why?",
+     "ja": "明日みんなで旅行に行けるなら、どこに行きたい？どうして？"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Qui a été gentil avec toi aujourd'hui ? Et toi, avec qui ?",
+     "en": "Who was kind to you today? And who were you kind to?",
+     "ja": "今日やさしくしてくれたのはだれ？あなたはだれにやさしくした？"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Qu'est-ce qui te stresse un peu en ce moment ? (Écoute, sans chercher à résoudre tout de suite.)",
+     "en": "What's stressing you out a bit at the moment? (Just listen, no need to fix it straight away.)",
+     "ja": "最近ちょっと気になっていることはある？（すぐに解決しようとせず、聞くだけでOK）"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Si tu pouvais changer une règle à la maison, laquelle ? On en discute vraiment.",
+     "en": "If you could change one house rule, which one? Discuss it for real.",
+     "ja": "家のルールをひとつ変えられるなら、どれ？本気で話し合ってみましょう。"
+    },
+    {
+     "ages": [
+      "13-16"
+     ],
+     "fr": "Qu'est-ce que tu aimerais que je comprenne mieux sur ta vie ?",
+     "en": "What would you like me to understand better about your life?",
+     "ja": "自分のことで、もっとわかってほしいことはある？"
+    },
+    {
+     "ages": [
+      "13-16"
+     ],
+     "fr": "Quelle est la chose que tu as faite récemment dont tu es fier ?",
+     "en": "What have you done lately that you're proud of?",
+     "ja": "最近、自分でがんばったなと思うことは？"
+    }
+   ]
+  },
+  {
+   "id": "bed",
+   "icon": "🌙",
+   "label": {
+    "fr": "Au coucher",
+    "en": "Bedtime",
+    "ja": "ねる前に"
+   },
+   "hint": {
+    "fr": "5 minutes, toujours le même petit rituel : c'est ce dont ils se souviennent.",
+    "en": "5 minutes, always the same little ritual: that's what they remember.",
+    "ja": "5分だけ、毎晩同じ小さな習慣を。それが心に残ります。"
+   },
+   "items": [
+    {
+     "ages": [
+      "0-2"
+     ],
+     "fr": "Le bonne nuit à tout : « Bonne nuit la lampe, bonne nuit le doudou, bonne nuit la fenêtre… » en chuchotant de plus en plus bas.",
+     "en": "Goodnight everything: \"Goodnight lamp, goodnight teddy, goodnight window…\", whispering quieter and quieter.",
+     "ja": "おやすみなさいの儀式：「電気さん、おやすみ。くまさん、おやすみ。窓さん、おやすみ」と、だんだん小さな声で。"
+    },
+    {
+     "ages": [
+      "0-2",
+      "3-5"
+     ],
+     "fr": "Les trois bisous : un sur le front pour les beaux rêves, un sur la joue pour le courage, un sur la main pour demain.",
+     "en": "Three kisses: one on the forehead for sweet dreams, one on the cheek for courage, one on the hand for tomorrow.",
+     "ja": "3つのキス：おでこに「いい夢」、ほっぺに「勇気」、手に「明日のぶん」。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Trois mercis : chacun dit trois petites choses chouettes de sa journée.",
+     "en": "Three thank-yous: each of you says three nice little things from your day.",
+     "ja": "3つのありがとう：今日よかった小さなことを、それぞれ3つずつ言います。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "L'histoire dont il est le héros : invente 3 minutes d'histoire où il sauve son doudou ou son école.",
+     "en": "A story where they are the hero: make up a 3-minute story in which they save their teddy or their school.",
+     "ja": "主人公はあなた：子どもがぬいぐるみや学校を助ける3分間のお話をつくって聞かせます。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "La respiration du ballon : posez un doudou sur son ventre, il le fait monter et descendre en respirant lentement.",
+     "en": "Balloon breathing: put a soft toy on their tummy, they make it rise and fall by breathing slowly.",
+     "ja": "風船の呼吸：おなかにぬいぐるみをのせて、ゆっくり息をしながら上下させます。"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Le souvenir du jour : « Si tu devais garder une seule image de ta journée dans une boîte, ce serait laquelle ? »",
+     "en": "Memory of the day: \"If you could keep one picture from today in a box, which one would it be?\"",
+     "ja": "今日の思い出：「今日のひとこまを箱にしまっておけるなら、どの場面？」"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Le dos-message : écris un mot avec ton doigt dans son dos (« je t'aime », « bravo »). Il devine.",
+     "en": "Back message: write a word with your finger on their back (\"love you\", \"well done\"). They guess.",
+     "ja": "背中メッセージ：指で背中に「だいすき」「がんばったね」と書いて、当ててもらいます。"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Assieds-toi 5 minutes au bord du lit, sans rien demander. Beaucoup d'enfants parlent le plus au moment où la lumière s'éteint.",
+     "en": "Sit on the edge of the bed for 5 minutes without asking anything. Many kids talk most just as the light goes out.",
+     "ja": "何も聞かずに、5分だけベッドのはしに座ります。電気を消すころに、いちばん話してくれる子も多いです。"
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "icon": "⏳",
+   "label": {
+    "fr": "En attendant",
+    "en": "While waiting",
+    "ja": "待ち時間に"
+   },
+   "hint": {
+    "fr": "Salle d'attente, file, restaurant : des jeux avec rien du tout.",
+    "en": "Waiting room, queue, restaurant: games with nothing at all.",
+    "ja": "病院の待合室、行列、レストランで。道具なしでできる遊び。"
+   },
+   "items": [
+    {
+     "ages": [
+      "0-2",
+      "3-5"
+     ],
+     "fr": "La petite bête qui monte : fais grimper tes doigts sur son bras jusqu'au cou… et chatouille !",
+     "en": "Creepy-crawly: walk your fingers up their arm towards their neck… and tickle!",
+     "ja": "いっぽんばしこちょこちょ：指で腕をのぼっていって、首のところでこちょこちょ！"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Le miroir : fais une grimace ou un geste lent, il doit l'imiter exactement. Puis on échange.",
+     "en": "Mirror: make a face or a slow gesture, they have to copy it exactly. Then swap.",
+     "ja": "かがみあそび：大人が変な顔やゆっくりした動きをして、子どもがそっくりまねします。次は交代。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Pierre-feuille-ciseaux, version animaux : le perdant fait le cri d'un animal.",
+     "en": "Rock-paper-scissors, animal version: the loser makes an animal noise.",
+     "ja": "動物じゃんけん：負けた人が動物の鳴きまねをします。"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Le pendu sur un ticket ou un bout de papier, ou au doigt sur la table.",
+     "en": "Hangman on a receipt or scrap of paper, or with a finger on the table.",
+     "ja": "ハングマン（単語当て）：レシートの裏や紙のはしで。テーブルに指でかいてもOK。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Raconte-moi quand j'étais petit : à lui de poser des questions sur ton enfance, tu réponds en vrai.",
+     "en": "Tell me about when you were little: they ask questions about your childhood, you answer for real.",
+     "ja": "子どものころの話：子どもが大人の子ども時代について質問し、大人は本当のことを答えます。"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Deux vérités, un mensonge : chacun dit trois choses sur lui, l'autre devine laquelle est fausse.",
+     "en": "Two truths and a lie: each of you says three things about yourself, the other guesses which one is false.",
+     "ja": "ふたつの本当とひとつのうそ：自分について3つ言い、どれがうそか当ててもらいます。"
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "icon": "🍳",
+   "label": {
+    "fr": "En cuisinant",
+    "en": "While cooking",
+    "ja": "料理しながら"
+   },
+   "hint": {
+    "fr": "Il ne t'aide pas « vraiment »… et c'est très bien. Donne-lui une vraie petite mission.",
+    "en": "They won't really \"help\"… and that's fine. Give them a real little job.",
+    "ja": "本当に役立つかは気にしなくてOK。小さな本物の仕事をまかせましょう。"
+   },
+   "items": [
+    {
+     "ages": [
+      "0-2"
+     ],
+     "fr": "Donne-lui une casserole et une cuillère en bois : il fait la musique, tu chantes par-dessus.",
+     "en": "Give them a saucepan and a wooden spoon: they play the drums, you sing along.",
+     "ja": "おなべと木のスプーンをわたして、子どもは太鼓、大人は歌でセッション。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Le goûteur officiel : il goûte, donne une note sur 5 et dit s'il faut « plus de quelque chose ».",
+     "en": "Official taster: they taste, give a score out of 5 and say if it needs \"more of something\".",
+     "ja": "味見係：味見をして5点満点で採点、「もっと〇〇がいる？」とアドバイス。"
+    },
+    {
+     "ages": [
+      "3-5",
+      "6-8"
+     ],
+     "fr": "Laver les légumes, déchirer la salade, mélanger : une vraie mission, et dis merci à voix haute.",
+     "en": "Washing vegetables, tearing lettuce, stirring: a real job, and say thank you out loud.",
+     "ja": "野菜を洗う、レタスをちぎる、まぜる。本物の仕事をまかせて、声に出して「ありがとう」。"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "fr": "Le chef du jour : il lit la recette à voix haute et te donne les ordres. Toi, tu obéis.",
+     "en": "Head chef: they read the recipe out loud and give you orders. You follow them.",
+     "ja": "今日のシェフ：子どもがレシピを読み上げて指示を出し、大人はそれに従います。"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "fr": "Il choisit et cuisine un plat une fois par semaine, tu es son commis. Laisse-le décider, même du dessert.",
+     "en": "Once a week they choose and cook a dish, and you're the kitchen assistant. Let them decide, even the dessert.",
+     "ja": "週に一度、子どもがメニューを決めて料理、大人はアシスタント。デザートも子どもにおまかせ。"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "fr": "Cette semaine : trois fois 10 minutes où c'est votre enfant qui décide du jeu. Vous suivez, sans corriger.",
+   "en": "This week: three times 10 minutes where your child decides the game. You follow, no correcting.",
+   "ja": "子どもが遊びを決める10分間を3回。大人はついていくだけ、口出しなし。"
+  },
+  {
+   "fr": "Cette semaine : un repas où chacun pose une question aux autres (vous en trouverez dans « À table »).",
+   "en": "This week: one meal where everyone asks the others a question (there are some under \"At mealtime\").",
+   "ja": "食事のとき、ひとりひとつずつ質問をしよう（「ごはんの時間」にヒントがあります）。"
+  },
+  {
+   "fr": "Cette semaine : un petit rituel du coucher, le même trois soirs de suite.",
+   "en": "This week: one small bedtime ritual, the same one three nights in a row.",
+   "ja": "寝る前の小さな習慣を、3晩続けて同じものを。"
+  },
+  {
+   "fr": "Cette semaine : dites une fois par jour à votre enfant une chose précise que vous avez aimée chez lui ou elle.",
+   "en": "This week: once a day, tell your child one specific thing you liked about them.",
+   "ja": "1日1回、子どもの「よかったところ」を具体的に伝えよう。"
+  },
+  {
+   "fr": "Cette semaine : un trajet (voiture, bus, à pied) sans téléphone, avec un jeu de « En voiture ou à pied ».",
+   "en": "This week: one trip (car, bus, walking) without phones, with a game from \"In the car or walking\".",
+   "ja": "移動のとき1回はスマホなしで、「車・おさんぽ中」の遊びをしよう。"
+  },
+  {
+   "fr": "Cette semaine : laissez votre enfant vous apprendre quelque chose (un jeu, un dessin, un mot…).",
+   "en": "This week: let your child teach you something (a game, a drawing, a word…).",
+   "ja": "子どもに何かを教えてもらおう（遊び、絵、言葉など）。"
+  },
+  {
+   "fr": "Cette semaine : cuisinez une fois ensemble, même quelque chose de tout simple.",
+   "en": "This week: cook together once, even something very simple.",
+   "ja": "簡単なものでいいので、1回いっしょに料理しよう。"
+  },
+  {
+   "fr": "Cette semaine : 10 minutes dehors ensemble, juste pour regarder (nuages, oiseaux, flaques, étoiles).",
+   "en": "This week: 10 minutes outside together, just looking (clouds, birds, puddles, stars).",
+   "ja": "外で10分、いっしょに眺めるだけ（雲、鳥、水たまり、星）。"
+  },
+  {
+   "fr": "Cette semaine : un fou rire. Grimaces, chatouilles, blagues : tous les moyens sont bons.",
+   "en": "This week: one big laugh together. Silly faces, tickles, jokes: anything goes.",
+   "ja": "いっしょに大笑いしよう。変顔、くすぐり、ダジャレ、なんでもOK。"
+  },
+  {
+   "fr": "Cette semaine : notez trois moments partagés dans « Nos moments ». Petits ou grands, ils comptent tous.",
+   "en": "This week: note three shared moments in \"Our moments\". Big or small, they all count.",
+   "ja": "「わたしたちの思い出」に、いっしょに過ごした時間を3つ記録しよう。小さなことでも大切です。"
+  }
+ ]
+}
