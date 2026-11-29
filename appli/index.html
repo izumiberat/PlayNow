@@ -83,8 +83,8 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 
 /* Bottom tabs */
 .tabs{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom);z-index:20}
-.tabs .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);height:var(--tabh)}
-.tab{border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.78rem;color:var(--muted);gap:2px}
+.tabs .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);height:var(--tabh)}
+.tab{border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.74rem;padding:0 2px;line-height:1.15;text-align:center;color:var(--muted);gap:2px}
 .tab .e{font-size:1.35rem;line-height:1;filter:grayscale(1);opacity:.7}
 .tab[aria-selected="true"]{color:var(--primary);font-weight:700}
 .tab[aria-selected="true"] .e{filter:none;opacity:1}
@@ -114,6 +114,33 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 .listen{display:inline-flex;align-items:center;gap:8px;margin-top:16px;text-decoration:none;background:#c4302b;color:#fff;border-radius:999px;padding:11px 18px;font-weight:600}
 .sibs ul{padding-left:18px}.sibs li{margin-bottom:4px}
 .cycle{background:var(--soft);border-radius:10px;padding:8px 12px;margin-bottom:8px;font-size:.92rem}
+.big2{width:100%;border:2px solid var(--accent);border-radius:18px;padding:13px;margin-top:10px;background:#fff;color:var(--accent-dark);font-size:1.05rem;font-weight:700;cursor:pointer}
+.pehint{background:var(--warm);border-radius:12px;padding:10px 12px;font-size:.92rem;margin:-6px 0 14px}
+.pehint button{margin-top:6px}
+.special{width:100%;border:0;border-radius:18px;padding:16px;text-align:left;cursor:pointer;display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#d64e8a,#f4a261);color:#fff;box-shadow:0 6px 14px rgba(214,78,138,.3);margin-bottom:6px}
+.special .e{font-size:2.2rem;line-height:1}.special b{display:block;font-size:1.15rem}.special small{opacity:.95}
+.moments{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.mbtn{border:1.5px solid var(--border);background:#fff;border-radius:14px;padding:12px 10px;cursor:pointer;display:flex;gap:8px;align-items:center;text-align:left;font-weight:600;font-size:.95rem;min-height:56px}
+.mbtn .e{font-size:1.5rem;flex-shrink:0}
+.mbtn.tired{grid-column:1/-1;background:var(--warm);border-color:#f4d3ae}
+.mtext{font-size:1.2rem;line-height:1.55;background:var(--soft);border-radius:14px;padding:16px;margin:12px 0}
+.timer{text-align:center;margin:16px 0 6px}
+.timer .t{font-size:3.4rem;font-weight:800;font-variant-numeric:tabular-nums;color:var(--primary-dark);letter-spacing:.02em}
+.timer .row{justify-content:center}
+.done{background:var(--warm);border-radius:14px;padding:14px;text-align:center;font-weight:600;margin:8px 0}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.pick{border:0;border-radius:16px;aspect-ratio:3/4;font-size:2.6rem;color:#fff;cursor:pointer;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+.pick:active{transform:scale(.95)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:12px;border-top:1px dashed var(--border)}
+.acts .btn{min-height:42px;padding:8px 14px;font-size:.95rem}
+.jform{display:grid;gap:8px;margin-top:10px}
+.jform textarea{width:100%;min-height:74px;border:1.5px solid var(--border);border-radius:12px;padding:10px;font:inherit;font-size:1rem;resize:vertical}
+.jentry{background:#fff;border:1px solid var(--border);border-radius:14px;padding:10px 12px;display:flex;gap:8px;align-items:flex-start}
+.jentry div{flex:1}.jentry small{color:var(--muted);display:block}.jentry b{display:block;font-size:.95rem}
+.jentry p{white-space:pre-line;font-size:.95rem}
+.jentry .x{background:none;border:0;color:var(--muted);font-size:1.2rem;cursor:pointer;padding:0 4px}
+.jcount{background:var(--warm);border-radius:12px;padding:10px 12px;margin:10px 0;font-weight:600}
+.toast{position:fixed;left:50%;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 18px);transform:translateX(-50%);background:#2b2d42;color:#fff;border-radius:999px;padding:10px 18px;font-size:.92rem;z-index:60;max-width:90vw;text-align:center}
 </style>
 </head>
 <body>
@@ -148,6 +175,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
       <button type="button" class="chip" data-pe="medium"></button>
       <button type="button" class="chip" data-pe="high"></button>
     </div>
+    <div class="pehint" id="pehint" hidden><span data-t="peHint"></span><br><button type="button" class="btn btn-f" id="pehint-go" data-t="peHintGo"></button></div>
     <p class="label" data-t="narrow">Précisez (facultatif)</p>
     <div class="chips" id="narrow">
       <button type="button" class="chip" data-where="indoor"></button>
@@ -157,6 +185,25 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     </div>
     <div class="tiles" id="tiles"></div>
     <button type="button" class="big" id="surprise"></button>
+    <button type="button" class="big2" id="kidpick" data-t="kidPick"></button>
+  </section>
+
+  <!-- Together -->
+  <section id="p-together" role="tabpanel" hidden>
+    <h2 data-t="togTitle"></h2>
+    <p class="note" data-t="togNote"></p>
+    <button type="button" class="special" id="special"><span class="e" aria-hidden="true">⏳</span><span><b data-t="spTitle"></b><small data-t="spSub"></small></span></button>
+    <p class="label" style="margin-top:16px" data-t="momLabel"></p>
+    <div class="moments" id="moments"></div>
+    <div class="hist-head"><h2 data-t="jTitle"></h2></div>
+    <p class="jcount" id="jcount" hidden></p>
+    <button type="button" class="btn btn-f" id="jadd" data-t="jAdd"></button>
+    <div class="jform" id="jform" hidden>
+      <textarea id="jtext" maxlength="500"></textarea>
+      <div class="row" style="margin-top:0"><button type="button" class="btn btn-p" id="jsave" data-t="jSave"></button><button type="button" class="btn btn-g" id="jcancel" data-t="jCancel"></button></div>
+    </div>
+    <div id="jlist" class="list" style="margin-top:12px"></div>
+    <p class="muted" style="font-size:.85rem;margin-top:8px" data-t="jPrivate"></p>
   </section>
 
   <!-- Plans -->
@@ -206,6 +253,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 <nav class="tabs" role="tablist">
   <div class="in">
     <button type="button" class="tab" role="tab" data-tab="ideas" aria-controls="p-ideas"><span class="e">💡</span><span data-t="tabIdeas"></span></button>
+    <button type="button" class="tab" role="tab" data-tab="together" aria-controls="p-together"><span class="e">💞</span><span data-t="tabTog"></span></button>
     <button type="button" class="tab" role="tab" data-tab="plans" aria-controls="p-plans"><span class="e">📋</span><span data-t="tabPlans"></span></button>
     <button type="button" class="tab" role="tab" data-tab="songs" aria-controls="p-songs"><span class="e">🎵</span><span data-t="tabSongs"></span></button>
     <button type="button" class="tab" role="tab" data-tab="favs" aria-controls="p-favs"><span class="e">⭐</span><span data-t="tabFavs"></span></button>
@@ -223,6 +271,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
   </div>
 </div>
 
+<div class="toast" id="toast" role="status" hidden></div>
 <script>
 (function(){
 'use strict';
@@ -268,6 +317,49 @@ var T={
   installAndroid:"ホーム画面に追加すると、アプリのように開けます（オフラインでも使えます）。",installBtn:"追加",
   installIOS:"アプリのように使うには：共有ボタン ⬆️ →「ホーム画面に追加」。",offline:"オフライン：読み込み済みのアイデアは使えます。"}
 };
+// Together tab, special time, journal, sharing (added Nov 2026)
+var X={
+ fr:{tabTog:"Ensemble",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
+  peHint:"Ces idées se font sans trop bouger. Et pour les soirs où vous êtes vraiment à plat :",peHintGo:"🛋️ Jeux pour parent épuisé",
+  kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
+  togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée.",
+  spTitle:"Le temps spécial · 10 min",spSub:"Il choisit, vous suivez. Rien à préparer.",momLabel:"Glisser un moment dans la journée",
+  jTitle:"Nos moments",jAdd:"✍️ Noter un moment",jSave:"Garder",jCancel:"Annuler",jPh:"Ce qu'on a fait, ce qui l'a fait rire, un mot qu'il a dit…",jPrivate:"Gardés sur ce téléphone uniquement. Personne d'autre ne les voit.",
+  jCount1:"1 moment noté. C'est un début, et ça compte 💛",jCountN:"{n} moments notés. Regardez tout ce que vous avez déjà fait 💛",jDel:"Effacer ce moment",
+  did:"✍️ On l'a fait"+N+"!",didOk:"Noté dans « Nos moments » 💛",share:"📤 Partager",copied:"Copié : collez-le dans un message.",shareIntro:"Une idée Play Now pour jouer avec les enfants :",
+  another:"Une autre idée",noMoment:"Pas d'idée de ce type pour cet âge : en voici une pour un autre âge.",
+  sp:{title:"⏳ Le temps spécial",intro:"10 minutes rien que pour ton enfant. C'est lui qui choisit le jeu, toi tu suis. C'est souvent le moment dont il parle le plus.",
+   steps:["Pose ton téléphone (ou laisse juste le minuteur ouvert).","Dis-lui : « J'ai 10 minutes rien que pour toi. À quoi on joue ? »","Laisse-le mener : pas de consignes, pas de leçon, pas de questions-tests.","Décris ce qu'il fait (« Tu mets le bloc rouge tout en haut ») et montre que tu t'amuses.","Quand ça sonne, préviens-le et remercie-le : « J'ai adoré jouer avec toi. »"],
+   teen:"Avec un ado : 10 minutes à faire ce qu'il aime, lui (un jeu, sa musique, une balade), sans parler des devoirs ni des écrans.",
+   start:"▶ Lancer les 10 minutes",pause:"⏸ Pause",resume:"▶ Reprendre",reset:"↺ Recommencer",done:"C'est fini. Bravo, ce moment compte 💛",note:"✍️ Noter ce moment",entry:"Temps spécial (10 min)"}},
+ en:{tabTog:"Together",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
+  peHint:"These ideas don't need much moving. And for the evenings when you're running on empty:",peHintGo:"🛋️ Games for exhausted parents",
+  kidPick:"🃏 Let them choose",kidTitle:"Your child chooses!",kidText:"Hand your child the phone: they tap a card, and that's what you play now.",
+  togTitle:"Time together, even when you're tired",togNote:"You don't need a whole afternoon: a few minutes of real attention count. Pick whatever fits into your day.",
+  spTitle:"Special time · 10 min",spSub:"They choose, you follow. Nothing to prepare.",momLabel:"Slip a moment into your day",
+  jTitle:"Our moments",jAdd:"✍️ Note a moment",jSave:"Save",jCancel:"Cancel",jPh:"What you did, what made them laugh, something they said…",jPrivate:"Kept on this phone only. Nobody else can see them.",
+  jCount1:"1 moment noted. It's a start, and it counts 💛",jCountN:"{n} moments noted. Look at everything you've already done 💛",jDel:"Delete this moment",
+  did:"✍️ We did it!",didOk:"Saved in \"Our moments\" 💛",share:"📤 Share",copied:"Copied: paste it into a message.",shareIntro:"A Play Now idea for playing with the kids:",
+  another:"Another idea",noMoment:"No idea of this kind for this age, so here's one for another age.",
+  sp:{title:"⏳ Special time",intro:"10 minutes just for your child. They choose the game, you follow. It's often the moment they talk about most.",
+   steps:["Put your phone down (or just leave the timer open).","Tell them: \"I've got 10 minutes just for you. What shall we play?\"","Let them lead: no instructions, no lessons, no quiz questions.","Describe what they're doing (\"You're putting the red block right on top\") and show you're having fun.","When it rings, let them know and thank them: \"I loved playing with you.\""],
+   teen:"With a teenager: 10 minutes doing what they like (a game, their music, a walk), without mentioning homework or screens.",
+   start:"▶ Start the 10 minutes",pause:"⏸ Pause",resume:"▶ Resume",reset:"↺ Start again",done:"Time's up. Well done, this moment counts 💛",note:"✍️ Note this moment",entry:"Special time (10 min)"}},
+ ja:{tabTog:"いっしょに",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
+  peHint:"あまり動かずにできる遊びです。本当にくたくたな夜は、こちらも：",peHintGo:"🛋️ くたくたな日の遊び",
+  kidPick:"🃏 子どもにえらんでもらう",kidTitle:"どれにする？",kidText:"スマホを子どもにわたして、カードを1枚えらんでもらいましょう。それが今の遊びです。",
+  togTitle:"疲れていても、いっしょの時間を",togNote:"まる一日はいりません。ほんの数分でも、しっかり向き合う時間には意味があります。今日の生活に合うものをえらんでください。",
+  spTitle:"とくべつタイム・10分",spSub:"子どもがえらび、大人はついていくだけ。準備なし。",momLabel:"毎日の中に、小さなひとときを",
+  jTitle:"わたしたちの思い出",jAdd:"✍️ 思い出をメモする",jSave:"保存",jCancel:"キャンセル",jPh:"したこと、笑ったこと、子どものひとこと…",jPrivate:"この端末にだけ保存されます。ほかの人には見えません。",
+  jCount1:"思い出が1つ。ここから始まりです 💛",jCountN:"思い出が{n}つ。もうこんなに過ごしてきました 💛",jDel:"この思い出を消す",
+  did:"✍️ やったよ！",didOk:"「わたしたちの思い出」に保存しました 💛",share:"📤 シェア",copied:"コピーしました。メッセージに貼りつけてください。",shareIntro:"子どもと遊ぶ Play Now のアイデア：",
+  another:"ほかのアイデア",noMoment:"この年齢向けのアイデアがないので、ほかの年齢のものを表示しています。",
+  sp:{title:"⏳ とくべつタイム",intro:"子どもだけのための10分間。遊びは子どもがえらび、大人はついていくだけ。あとでいちばん話題になる時間になることも。",
+   steps:["スマホを置きましょう（タイマーだけ開いたままでOK）。","「10分間、あなただけの時間だよ。何して遊ぶ？」と伝えます。","子どもにまかせます。指示や注意、クイズのような質問はなし。","子どものしていることを言葉にして（「赤いブロックを一番上にのせたね」）、大人も楽しんでいることを見せます。","タイマーが鳴ったら知らせて、「いっしょに遊べて楽しかった」とお礼を。"],
+   teen:"ティーンなら：10分間、本人の好きなこと（ゲーム、音楽、散歩）をいっしょに。勉強やスマホの話はなしで。",
+   start:"▶ 10分スタート",pause:"⏸ 一時停止",resume:"▶ 再開",reset:"↺ やり直す",done:"おしまい。この時間に意味があります 💛",note:"✍️ この思い出をメモする",entry:"とくべつタイム（10分）"}}
+};
+Object.keys(X).forEach(function(k){Object.keys(X[k]).forEach(function(n){T[k][n]=X[k][n];});});
 var FILE_LANG={fr:'fr',en:'en',ja:'jp'};
 var AGES=['0-2','3-5','6-8','9-12','13-16'];
 var ICON={bonding:'💖',sensory:'🌈',calm:'😌',quick:'🚀',energy:'🔥',pretend:'🎭',learning:'📚',family:'🎪',alone:'🧒',challenge:'🏆',friends:'👫'};
@@ -305,7 +397,7 @@ function pickLang(){var p=params.get('lang');if(T[p])return p;var s=store('play.
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
   if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';return 'en';}
 function initAges(){var a=getList('play.ages').filter(function(x){return AGES.indexOf(x)>=0;});if(a.length)return a;var o=store('play.age');return [AGES.indexOf(o)>=0?o:'3-5'];}
-var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,tab:['ideas','plans','songs','favs'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null};
+var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,tab:['ideas','together','plans','songs','favs'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null};
 S.sl=S.lang;
 var songs=null,songList=[],cache={},byAge={},current=null,mode=null,seen={},cycle=false,relaxed=false,plan=null;
 function L(){return T[S.lang];}
@@ -344,6 +436,7 @@ function applyLang(){
   $('plan-again').textContent=l.again;$('s-next').textContent=l.next;
   $('site-link').href='../?lang='+S.lang;
   document.querySelector('[data-sl="all"]').textContent=l.slAll;
+  $('jtext').placeholder=l.jPh;if(S.tab==='together')renderTogether();
   renderPlanBtns();showInstall();
 }
 function sync(){
@@ -351,11 +444,12 @@ function sync(){
   document.querySelectorAll('[data-pe]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.pe===S.pe);});
   document.querySelectorAll('[data-where]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.where===S.where);});
   document.querySelectorAll('[data-opt]').forEach(function(b){b.setAttribute('aria-pressed',!!S[b.dataset.opt]);});
-  document.querySelectorAll('[data-sl]').forEach(function(b){b.addEventListener('click',function(){S.sl=b.dataset.sl;sync();});});
-document.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab===S.tab);});
-  ['ideas','plans','songs','favs'].forEach(function(t){$('p-'+t).hidden=t!==S.tab;});
+  $('pehint').hidden=S.pe!=='low';
+  document.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab===S.tab);});
+  ['ideas','together','plans','songs','favs'].forEach(function(t){$('p-'+t).hidden=t!==S.tab;});
   document.querySelectorAll('[data-sl]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.sl===S.sl);});
   if(S.tab==='songs')renderSongs();
+  if(S.tab==='together')renderTogether();
 }
 function renderTiles(){
   var g=$('tiles');g.innerHTML='';
@@ -404,12 +498,13 @@ function open(a){
   if(x.parentTips)sec(b,l.tip,el('p','box tip',x.parentTips));
   if(x.safetyNotes)sec(b,l.safety,el('p','box safe',x.safetyNotes));
   if((x.variations||[]).length)sec(b,l.variations,listNode('ul',x.variations));
-  $('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
-  $('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();
+  actions(b,x.title,x.description,SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang);
+  stopTimer();$('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
+  showSheet();
 }
 // Android app back button: close what is open first, return false when there is nothing left to close
 window.pnBack=function(){if(!$('sheet').hidden){closeSheet();return true;}if(S.tab!=='ideas'){S.tab='ideas';sync();window.scrollTo(0,0);return true;}return false;};
-function closeSheet(){$('sheet').hidden=true;document.body.style.overflow='';if(S.tab==='favs')renderFavs();}
+function closeSheet(){stopTimer();$('sheet').hidden=true;document.body.style.overflow='';if(S.tab==='favs')renderFavs();}
 function fkey(a){return a.age+':'+a.f.id;}
 function syncFav(){var on=current&&getList('play.favs').indexOf(fkey(current))>=0,b=$('s-fav');b.setAttribute('aria-pressed',!!on);b.textContent=on?L().on:L().add;}
 function toggleFav(){var f=getList('play.favs'),k=fkey(current),i=f.indexOf(k);if(i>=0)f.splice(i,1);else f.unshift(k);store('play.favs',JSON.stringify(f));syncFav();renderFavs();}
@@ -493,10 +588,114 @@ function openSong(x){
   sec(b,l.about,el('p',null,x.about[S.lang]));
   var a=el('a','listen',l.listen);a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(x.listen);a.target='_blank';a.rel='noopener';b.appendChild(a);
   $('s-fav').hidden=true;$('s-next').hidden=songList.length<2;$('s-next').textContent=l.nextSong;
-  $('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();
+  showSheet();
   openSong.last=x;
 }
 function nextSong(){var o=songList.filter(function(x){return x!==openSong.last;});if(o.length)openSong(o[Math.floor(Math.random()*o.length)]);}
+
+
+// ---- Together: moments of the day, special time, child's choice, journal, sharing ----
+var SITE='https://play.izutech.fr/appli/';
+var moments=null,curMoment=null,lastMoment=null,timer=null;
+function bar(){var b=document.querySelector('#sheet .bar');b.hidden=$('s-fav').hidden&&$('s-next').hidden;}
+function showSheet(){bar();$('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();}
+function toast(m){var t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){t.hidden=true;},2600);}
+function copy(text){
+  function old(){var a=document.createElement('textarea');a.value=text;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(a);}
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).catch(old);}else old();}catch(e){old();}
+  toast(L().copied);
+}
+function share(title,text,url){
+  var full=L().shareIntro+'\n'+title+(text?'\n'+text:'')+'\n'+url;
+  if(navigator.share){navigator.share({title:title,text:L().shareIntro+'\n'+title+(text?'\n'+text:''),url:url}).catch(function(e){if(e&&e.name!=='AbortError')copy(full);});}
+  else copy(full);
+}
+function actions(b,title,text,url,noDid){
+  var r=el('div','acts');
+  var s=el('button','btn btn-g',L().share);s.type='button';s.addEventListener('click',function(){share(title,text,url);});r.appendChild(s);
+  if(noDid){b.appendChild(r);return;}
+  var d=el('button','btn btn-f',L().did);d.type='button';d.addEventListener('click',function(){addJournal(title,'');d.disabled=true;d.textContent='✓';toast(L().didOk);});r.appendChild(d);
+  b.appendChild(r);
+}
+function getMoments(){if(moments)return Promise.resolve(moments);return fetch('../assets/json/moments.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){moments=d.moments||[];return moments;});}
+function momentItems(m){return m.items.filter(function(i){return S.ages.some(function(a){return i.ages.indexOf(a)>=0;});});}
+function renderMoments(){
+  getMoments().then(function(all){
+    var g=$('moments');g.innerHTML='';
+    all.forEach(function(m){if(m.id!=='tired'&&!momentItems(m).length)return;
+      var b=el('button','mbtn'+(m.id==='tired'?' tired':''));b.type='button';
+      var e=el('span','e',m.icon);e.setAttribute('aria-hidden','true');b.appendChild(e);b.appendChild(el('span',null,m.label[S.lang]));
+      b.addEventListener('click',function(){openMoment(m);});g.appendChild(b);});
+  }).catch(function(){$('moments').innerHTML='';$('moments').appendChild(el('p','muted',L().error));});
+}
+function openMoment(m){
+  stopTimer();current=null;mode='moment';curMoment=m;var l=L(),b=$('s-body');b.innerHTML='';
+  var pool=momentItems(m),other=!pool.length;if(other)pool=m.items;
+  if(pool.length>1&&lastMoment)pool=pool.filter(function(i){return i!==lastMoment;});
+  var it=pool[Math.floor(Math.random()*pool.length)];lastMoment=it;
+  if(other)b.appendChild(el('p','cycle',l.noMoment));
+  var h=el('h2',null,m.icon+' '+m.label[S.lang]);h.id='s-title';b.appendChild(h);
+  b.appendChild(el('p','muted',m.hint[S.lang]));
+  b.appendChild(el('p','mtext',it[S.lang]));
+  actions(b,m.icon+' '+m.label[S.lang],it[S.lang],SITE+'?tab=together&lang='+S.lang);
+  $('s-fav').hidden=true;$('s-next').hidden=momentItems(m).length<2&&m.items.length<2;$('s-next').textContent=l.another;
+  showSheet();
+}
+function openTired(){getMoments().then(function(all){var m=all.filter(function(x){return x.id==='tired';})[0];if(m)openMoment(m);}).catch(function(){});}
+
+// Special time with a 10-minute timer
+function fmt(ms){var s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+function stopTimer(){if(timer){clearInterval(timer.iv);if(timer.lock)try{timer.lock.release();}catch(e){}timer=null;}}
+function chime(){try{var C=window.AudioContext||window.webkitAudioContext,c=new C();[0,.35,.7].forEach(function(t,i){var o=c.createOscillator(),g=c.createGain();o.frequency.value=[660,880,990][i];g.gain.setValueAtTime(.0001,c.currentTime+t);g.gain.exponentialRampToValueAtTime(.25,c.currentTime+t+.03);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+t+.6);o.connect(g);g.connect(c.destination);o.start(c.currentTime+t);o.stop(c.currentTime+t+.65);});}catch(e){}
+  try{if(navigator.vibrate)navigator.vibrate([200,100,200]);}catch(e){}}
+function openSpecial(){
+  stopTimer();current=null;mode=null;var l=L(),sp=l.sp,b=$('s-body');b.innerHTML='';
+  var h=el('h2',null,sp.title);h.id='s-title';b.appendChild(h);
+  b.appendChild(el('p','muted',sp.intro));
+  var ol=listNode('ol',sp.steps);ol.style.marginTop='10px';b.appendChild(ol);
+  if(S.ages.indexOf('13-16')>=0||S.ages.indexOf('9-12')>=0)b.appendChild(el('p','box tip',sp.teen)).style.marginTop='10px';
+  var tw=el('div','timer'),tt=el('div','t',fmt(600000)),row=el('div','row'),go=el('button','btn btn-p',sp.start),rs=el('button','btn btn-g',sp.reset),fin=el('div','done');
+  go.type=rs.type='button';rs.hidden=true;fin.hidden=true;
+  var left=600000;
+  function tick(){var r=timer.end-Date.now();tt.textContent=fmt(r);if(r<=0){stopTimer();left=0;tt.textContent='0:00';go.hidden=true;rs.hidden=false;fin.hidden=false;chime();}}
+  go.addEventListener('click',function(){
+    if(timer){left=timer.end-Date.now();stopTimer();go.textContent=sp.resume;return;}
+    timer={end:Date.now()+left};timer.iv=setInterval(tick,250);go.textContent=sp.pause;rs.hidden=false;
+    try{if(navigator.wakeLock)navigator.wakeLock.request('screen').then(function(w){if(timer)timer.lock=w;else w.release();}).catch(function(){});}catch(e){}
+  });
+  rs.addEventListener('click',function(){stopTimer();left=600000;tt.textContent=fmt(left);go.hidden=false;go.textContent=sp.start;rs.hidden=true;fin.hidden=true;});
+  row.appendChild(go);row.appendChild(rs);tw.appendChild(tt);tw.appendChild(row);b.appendChild(tw);
+  fin.appendChild(el('p',null,sp.done));var nb=el('button','btn btn-f',sp.note);nb.type='button';nb.style.marginTop='8px';
+  nb.addEventListener('click',function(){closeSheet();S.tab='together';sync();openJournal(sp.entry);});fin.appendChild(nb);b.appendChild(fin);
+  actions(b,sp.title,sp.intro,SITE+'?tab=together&lang='+S.lang,true);
+  $('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
+}
+
+// The child picks one of three face-down cards
+function openKidPick(){
+  var all=list();if(!all.length)return;
+  var pool=all.filter(function(a){return energyOk(a.f);});if(multi()){var g=pool.filter(function(a){return a.f.kidCount!=='1';});if(g.length>=3)pool=g;}
+  if(pool.length<3)pool=all;pool=shuffle(pool.slice()).slice(0,3);
+  stopTimer();current=null;mode=null;var l=L(),b=$('s-body');b.innerHTML='';
+  var h=el('h2',null,l.kidTitle);h.id='s-title';b.appendChild(h);b.appendChild(el('p','muted',l.kidText));
+  var g3=el('div','cards3');['🎁','⭐','🎈'].forEach(function(e,i){var c=el('button','pick c'+(i+1),e);c.type='button';c.setAttribute('aria-label',(i+1)+'/3');
+    c.addEventListener('click',function(){mode='surprise';open(pool[i]);});g3.appendChild(c);});
+  b.appendChild(g3);$('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
+}
+
+// Journal "Our moments" (kept on the phone)
+function addJournal(a,t){var j=getList('play.journal');j.unshift({d:new Date().toISOString(),a:a||'',t:t||''});store('play.journal',JSON.stringify(j.slice(0,300)));renderJournal();}
+function openJournal(a){$('jform').hidden=false;$('jadd').hidden=true;$('jtext').value='';$('jform').dataset.a=a||'';$('jtext').focus();}
+function renderJournal(){
+  var j=getList('play.journal'),l=L(),box=$('jlist');box.innerHTML='';
+  var c=$('jcount');c.hidden=!j.length;c.textContent=j.length===1?l.jCount1:l.jCountN.replace('{n}',j.length);
+  j.forEach(function(e,i){var r=el('div','jentry'),d=el('div'),dt='';
+    try{dt=new Date(e.d).toLocaleDateString(S.lang==='ja'?'ja-JP':S.lang,{day:'numeric',month:'long',year:'numeric'});}catch(x){}
+    d.appendChild(el('small',null,dt));if(e.a)d.appendChild(el('b',null,e.a));if(e.t)d.appendChild(el('p',null,e.t));r.appendChild(d);
+    var x=el('button','x','×');x.type='button';x.setAttribute('aria-label',l.jDel);
+    x.addEventListener('click',function(){var k=getList('play.journal');k.splice(i,1);store('play.journal',JSON.stringify(k));renderJournal();});r.appendChild(x);box.appendChild(r);});
+}
+function renderTogether(){renderMoments();renderJournal();}
 
 // Install to home screen
 var deferred=null;
@@ -517,7 +716,7 @@ function loadAge(){
   return Promise.all(S.ages.map(getAge)).then(function(){renderTiles();renderFavs();
     // warm the offline cache with the other ages for this language
     AGES.forEach(function(a){if(S.ages.indexOf(a)<0)getAge(a).catch(function(){});});
-    getSongs().catch(function(){});
+    getSongs().catch(function(){});getMoments().catch(function(){});
   }).catch(function(){$('tiles').innerHTML='';$('tiles').appendChild(el('p','muted',L().error));});
 }
 
@@ -532,7 +731,14 @@ document.querySelectorAll('[data-where]').forEach(function(b){b.addEventListener
 document.querySelectorAll('[data-opt]').forEach(function(b){b.addEventListener('click',function(){S[b.dataset.opt]=!S[b.dataset.opt];sync();});});
 document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){S.tab=b.dataset.tab;sync();window.scrollTo(0,0);if(S.tab==='favs')renderFavs();});});
 $('surprise').addEventListener('click',function(){idea('surprise');});
-$('s-next').addEventListener('click',function(){if(mode==='song')nextSong();else if(mode)idea(mode);});
+$('s-next').addEventListener('click',function(){if(mode==='song')nextSong();else if(mode==='moment')openMoment(curMoment);else if(mode)idea(mode);});
+document.querySelectorAll('[data-sl]').forEach(function(b){b.addEventListener('click',function(){S.sl=b.dataset.sl;sync();});});
+$('kidpick').addEventListener('click',openKidPick);
+$('pehint-go').addEventListener('click',openTired);
+$('special').addEventListener('click',openSpecial);
+$('jadd').addEventListener('click',function(){openJournal('');});
+$('jcancel').addEventListener('click',function(){$('jform').hidden=true;$('jadd').hidden=false;});
+$('jsave').addEventListener('click',function(){var t=$('jtext').value.trim(),a=$('jform').dataset.a||'';if(!t&&!a)return;addJournal(a,t);$('jform').hidden=true;$('jadd').hidden=false;});
 $('s-close').addEventListener('click',closeSheet);
 $('hist-clear').addEventListener('click',function(){store('play.hist','[]');renderFavs();});
 $('s-fav').addEventListener('click',function(){if(current)toggleFav();});
@@ -541,6 +747,8 @@ $('plan-again').addEventListener('click',function(){if(plan)showPlan(makePlan(pl
 $('plan-save').addEventListener('click',function(){if(plan)togglePlan();});
 
 applyLang();sync();loadAge();
+(function(){var a=String(params.get('a')||'').split(':');if(AGES.indexOf(a[0])<0||!a[1])return;
+  getAge(a[0]).then(function(l){var x=l.filter(function(y){return String(y.f.id)===a[1];})[0];if(x){mode=null;open(x);}}).catch(function(){});})();
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
 })();
 </script>
