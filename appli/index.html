@@ -121,6 +121,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 .tr{white-space:pre-line;line-height:1.6}
 .listen{display:inline-flex;align-items:center;gap:8px;margin-top:16px;text-decoration:none;background:#c4302b;color:#fff;border-radius:999px;padding:11px 18px;font-weight:600}
 .sibs ul{padding-left:18px}.sibs li{margin-bottom:4px}
+.settle{background:var(--warm);border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:.95rem}.settle .btn{margin-top:8px;width:100%}.settle p{margin-right:40px}.best{text-align:center;color:var(--muted,#666);font-style:italic;font-size:.9rem;margin:18px 0 4px}
 .cycle{background:var(--soft);border-radius:10px;padding:8px 12px;margin-bottom:8px;font-size:.92rem}
 .big2{width:100%;border:2px solid var(--accent);border-radius:18px;padding:13px;margin-top:10px;background:#fff;color:var(--accent-dark);font-size:1.05rem;font-weight:700;cursor:pointer}
 .pehint{background:var(--warm);border-radius:12px;padding:10px 12px;font-size:.92rem;margin:-6px 0 14px}
@@ -350,12 +351,12 @@ var X={
  fr:{homeBtn:"Mettre Play Now sur l'écran d'accueil",homeTitle:"📲 Mettre Play Now sur l'écran d'accueil",homeIntro:"En 3 gestes, Play Now aura son icône sur votre téléphone. Elle s'ouvrira en plein écran, comme une appli, même sans connexion.",homeIOS:["Touchez le bouton <b>Partager ⬆️</b> (en bas de l'écran dans Safari).","Faites glisser la liste vers le haut et touchez <b>« Sur l'écran d'accueil » ➕</b>.","Touchez <b>Ajouter</b> en haut à droite. C'est fait !"],homeIOSOther:["Touchez le bouton <b>Partager ⬆️</b>, en haut à droite dans la barre d'adresse.","Touchez <b>« Sur l'écran d'accueil »</b> (si vous ne le voyez pas : <b>Plus</b>, puis cette option).","Touchez <b>Ajouter</b>. C'est fait !"],homeIOSHelp:"Ça ne marche pas ? Ouvrez play.izutech.fr/appli dans Safari et suivez les mêmes étapes.",homeAndroid:["Touchez le menu <b>⋮</b> en haut à droite du navigateur.","Touchez <b>« Ajouter à l'écran d'accueil »</b> ou <b>« Installer l'application »</b>.","Confirmez avec <b>Ajouter</b> / <b>Installer</b>. C'est fait !"],homeDesktop:"Sur ordinateur, ouvrez plutôt play.izutech.fr/appli sur votre téléphone, puis touchez « 📲 Mettre Play Now sur l'écran d'accueil » en haut de la page.",homeAfter:"Ensuite, ouvrez Play Now depuis sa nouvelle icône 🎉",homeInstall:"📲 Installer Play Now",installIOS:"Pour ouvrir Play Now depuis une icône, comme une appli :",installHow:"Comment faire ?",calHint:"Choisissez l'heure, puis ajoutez le rappel à votre agenda : un petit événement de 10 minutes, chaque jour. Pour l'arrêter, supprimez-le simplement de votre agenda.",calIcs:"📅 Ajouter à mon agenda",calGoogle:"Google Agenda",calTitle:"Play Now : 10 minutes ensemble 💞",calDone:"Ouvrez le fichier téléchargé pour l'ajouter à votre agenda.",remLabel:"🔔 Un petit rappel chaque jour",remHint:"Une seule notification par jour, à l'heure de votre choix. Vous pouvez l'arrêter quand vous voulez.",remOn:"Activer le rappel",remOff:"Arrêter le rappel",remSave:"Changer l'heure",remIs:"✓ Rappel chaque jour à {t}.",remNone:"Pas de rappel pour l'instant.",remDenied:"Les notifications sont bloquées : autorisez-les pour Play Now dans les réglages du téléphone, puis réessayez.",remBody:"Une idée de 10 minutes pour un moment ensemble ? 💞",remChannel:"Rappel quotidien",tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
   peHint:"Ces idées se font sans trop bouger. Et pour les soirs où vous êtes vraiment à plat :",peHintGo:"🛋️ Jeux pour parent épuisé",
   kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidTitleBig:"Une carte, une idée",kidTextBig:"Tendez-lui le téléphone : il retourne une carte et décide si on la fait. Il a le droit de dire non et de proposer autre chose.",songsBig:"Ces chansons sont surtout pour les plus petits. Avec un préado ou un ado, faites plutôt un « échange de musique » : chacun fait écouter 3 chansons qu'il aime et dit pourquoi.",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
-  togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée.",
+  togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée. Inutile de chercher l'idée parfaite : la première qui vous tente fera très bien l'affaire.",
   duoTitle:"Un moment à deux",duoSub:"Pour les plus grands : côte à côte, à son rythme.",duo:{title:"🤝 Un moment à deux",intro:"Avec un préado ou un ado, être vraiment là compte autant qu'avec un petit, mais autrement. On ne « joue » plus forcément : on fait quelque chose ensemble, côte à côte, et c'est souvent là qu'il se met à parler.",steps:["Propose sans insister : « Tu as un moment ? J'ai envie de passer un peu de temps avec toi. »","Laisse-le choisir, et entre dans son monde : « Tu me montres ? »","Pose ton téléphone, vraiment.","Écoute plus que tu ne parles : pas de leçon, pas de questions sur l'école ou les notes.","S'il ne parle pas, ce n'est pas grave : être là suffit. Remercie-le à la fin."],ideasTitle:"Quelques idées",ideas:["Une balade ou un trajet à deux, à pied ou en voiture","Cuisiner le plat qu'il choisit","Jouer à son jeu vidéo et le laisser t'apprendre","Écouter sa musique, chacun fait découvrir un morceau","Quelques paniers de basket, un foot, une course","Regarder une vidéo qu'il aime, puis en parler"],note:"✍️ Noter ce moment",entry:"Un moment à deux"},spTitle:"Le temps spécial · 10 min",spSub:"Il choisit, vous suivez. Rien à préparer.",momLabel:"Glisser un moment dans la journée",
   jTitle:"Nos moments",jAdd:"✍️ Noter un moment",jSave:"Garder",jCancel:"Annuler",jPh:"Ce qu'on a fait, ce qui l'a fait rire, un mot qu'il a dit…",jPrivate:"Gardés sur ce téléphone uniquement. Personne d'autre ne les voit.",
   jCount1:"1 moment noté. C'est un début, et ça compte 💛",jCountN:"{n} moments notés. Regardez tout ce que vous avez déjà fait 💛",jDel:"Effacer ce moment",
   did:"✍️ On l'a fait"+N+"!",didOk:"Noté dans « Nos moments » 💛",share:"📤 Partager",copied:"Copié : collez-le dans un message.",shareIntro:"Une idée Play Now pour jouer avec les enfants :",
-  another:"Une autre idée",noMoment:"Pas d'idée de ce type pour cet âge : en voici une pour un autre âge.",
+  another:"Une autre idée",settle:"Pas besoin de l'idée parfaite : choisissez celle-ci et donnez-lui toute votre attention. C'est ça qui compte.",settleBtn:"✅ On fait celle-là !",settleOk:"Parfait. Téléphone de côté, et amusez-vous bien !",best:"La meilleure idée, c'est celle qu'on fait.",kidSettle:"Plus besoin de chercher : la carte choisie est la bonne.",duoGift:"Peu importe le jeu : votre attention, c'est le cadeau.",noMoment:"Pas d'idée de ce type pour cet âge : en voici une pour un autre âge.",
   sp:{title:"⏳ Le temps spécial",intro:"10 minutes rien que pour ton enfant. C'est lui qui choisit le jeu, toi tu suis. C'est souvent le moment dont il parle le plus.",
    steps:["Pose ton téléphone (ou laisse juste le minuteur ouvert).","Dis-lui : « J'ai 10 minutes rien que pour toi. À quoi on joue ? »","Laisse-le mener : pas de consignes, pas de leçon, pas de questions-tests.","Décris ce qu'il fait (« Tu mets le bloc rouge tout en haut ») et montre que tu t'amuses.","Quand ça sonne, préviens-le et remercie-le : « J'ai adoré jouer avec toi. »"],
    teen:"Avec un ado : 10 minutes à faire ce qu'il aime, lui (un jeu, sa musique, une balade), sans parler des devoirs ni des écrans.",
@@ -363,12 +364,12 @@ var X={
  en:{homeBtn:"Put Play Now on your home screen",homeTitle:"📲 Put Play Now on your home screen",homeIntro:"In 3 taps, Play Now gets its own icon on your phone. It opens full screen, like an app, even offline.",homeIOS:["Tap the <b>Share ⬆️</b> button (at the bottom of the screen in Safari).","Swipe the list up and tap <b>“Add to Home Screen” ➕</b>.","Tap <b>Add</b> at the top right. Done!"],homeIOSOther:["Tap the <b>Share ⬆️</b> button, at the top right in the address bar.","Tap <b>“Add to Home Screen”</b> (if you don't see it: <b>More</b>, then that option).","Tap <b>Add</b>. Done!"],homeIOSHelp:"Not working? Open play.izutech.fr/appli in Safari and follow the same steps.",homeAndroid:["Tap the <b>⋮</b> menu at the top right of the browser.","Tap <b>“Add to Home screen”</b> or <b>“Install app”</b>.","Confirm with <b>Add</b> / <b>Install</b>. Done!"],homeDesktop:"On a computer, open play.izutech.fr/appli on your phone instead, then tap “📲 Put Play Now on your home screen” at the top of the page.",homeAfter:"Then open Play Now from its new icon 🎉",homeInstall:"📲 Install Play Now",installIOS:"To open Play Now from an icon, like an app:",installHow:"How?",calHint:"Pick a time, then add the reminder to your calendar: a small 10-minute event, every day. To stop it, just delete it from your calendar.",calIcs:"📅 Add to my calendar",calGoogle:"Google Calendar",calTitle:"Play Now: 10 minutes together 💞",calDone:"Open the downloaded file to add it to your calendar.",remLabel:"🔔 A little reminder every day",remHint:"Just one notification a day, at the time you choose. You can stop it whenever you like.",remOn:"Turn on the reminder",remOff:"Stop the reminder",remSave:"Change the time",remIs:"✓ Reminder every day at {t}.",remNone:"No reminder for now.",remDenied:"Notifications are blocked: allow them for Play Now in your phone settings, then try again.",remBody:"A 10-minute idea for a moment together? 💞",remChannel:"Daily reminder",tabTog:"Together",chalLabel:"🌱 This week's small challenge",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
   peHint:"These ideas don't need much moving. And for the evenings when you're running on empty:",peHintGo:"🛋️ Games for exhausted parents",
   kidPick:"🃏 Let them choose",kidTitle:"Your child chooses!",kidTitleBig:"One card, one idea",kidTextBig:"Hand them the phone: they turn over a card and decide whether you do it. They're allowed to say no and suggest something else.",songsBig:"These songs are mainly for younger children. With a tween or teen, try a \"music swap\" instead: each of you plays 3 songs you love and says why.",kidText:"Hand your child the phone: they tap a card, and that's what you play now.",
-  togTitle:"Time together, even when you're tired",togNote:"You don't need a whole afternoon: a few minutes of real attention count. Pick whatever fits into your day.",
+  togTitle:"Time together, even when you're tired",togNote:"You don't need a whole afternoon: a few minutes of real attention count. Pick whatever fits into your day. No need to hunt for the perfect idea: the first one that appeals will do just fine.",
   duoTitle:"Just the two of you",duoSub:"For older kids: side by side, at their pace.",duo:{title:"🤝 Just the two of you",intro:"With a tween or teen, being really there matters as much as with a little one, just differently. It's not always about \"playing\" any more: you do something together, side by side, and that's often when they start to talk.",steps:["Offer without pushing: \"Got a moment? I'd like to spend a bit of time with you.\"","Let them choose, and step into their world: \"Will you show me?\"","Put your phone away, for real.","Listen more than you talk: no lectures, no questions about school or grades.","If they don't talk much, that's fine: being there is enough. Thank them at the end."],ideasTitle:"A few ideas",ideas:["A walk or a trip together, on foot or in the car","Cooking the dish they choose","Playing their video game and letting them teach you","Listening to their music, each of you shares a song","Shooting some hoops, a kickabout, a race","Watching a video they like, then talking about it"],note:"✍️ Note this moment",entry:"Just the two of us"},spTitle:"Special time · 10 min",spSub:"They choose, you follow. Nothing to prepare.",momLabel:"Slip a moment into your day",
   jTitle:"Our moments",jAdd:"✍️ Note a moment",jSave:"Save",jCancel:"Cancel",jPh:"What you did, what made them laugh, something they said…",jPrivate:"Kept on this phone only. Nobody else can see them.",
   jCount1:"1 moment noted. It's a start, and it counts 💛",jCountN:"{n} moments noted. Look at everything you've already done 💛",jDel:"Delete this moment",
   did:"✍️ We did it!",didOk:"Saved in \"Our moments\" 💛",share:"📤 Share",copied:"Copied: paste it into a message.",shareIntro:"A Play Now idea for playing with the kids:",
-  another:"Another idea",noMoment:"No idea of this kind for this age, so here's one for another age.",
+  another:"Another idea",settle:"No need for the perfect idea: pick this one and give it your full attention. That's what counts.",settleBtn:"✅ Let's do this one!",settleOk:"Great. Phone aside, and have fun!",best:"The best idea is the one you actually do.",kidSettle:"No more searching: the card they pick is the right one.",duoGift:"Whatever you do, your attention is the gift.",noMoment:"No idea of this kind for this age, so here's one for another age.",
   sp:{title:"⏳ Special time",intro:"10 minutes just for your child. They choose the game, you follow. It's often the moment they talk about most.",
    steps:["Put your phone down (or just leave the timer open).","Tell them: \"I've got 10 minutes just for you. What shall we play?\"","Let them lead: no instructions, no lessons, no quiz questions.","Describe what they're doing (\"You're putting the red block right on top\") and show you're having fun.","When it rings, let them know and thank them: \"I loved playing with you.\""],
    teen:"With a teenager: 10 minutes doing what they like (a game, their music, a walk), without mentioning homework or screens.",
@@ -376,12 +377,12 @@ var X={
  ja:{homeBtn:"Play Nowをホーム画面に追加",homeTitle:"📲 Play Nowをホーム画面に追加",homeIntro:"3ステップで、スマホにPlay Nowのアイコンができます。アプリのように全画面で開き、オフラインでも使えます。",homeIOS:["<b>共有ボタン ⬆️</b> をタップ（Safariでは画面の下）。","一覧を上にスクロールして <b>「ホーム画面に追加」➕</b> をタップ。","右上の <b>追加</b> をタップ。完了です！"],homeIOSOther:["アドレスバーの右上にある <b>共有ボタン ⬆️</b> をタップ。","<b>「ホーム画面に追加」</b> をタップ（見つからないときは <b>その他</b> から）。","<b>追加</b> をタップ。完了です！"],homeIOSHelp:"うまくいかないときは、Safariで play.izutech.fr/appli を開いて同じ手順をお試しください。",homeAndroid:["ブラウザ右上の <b>⋮</b> メニューをタップ。","<b>「ホーム画面に追加」</b> または <b>「アプリをインストール」</b> をタップ。","<b>追加</b> / <b>インストール</b> で確定。完了です！"],homeDesktop:"パソコンの場合は、スマホで play.izutech.fr/appli を開き、ページ上部の「📲 Play Nowをホーム画面に追加」をタップしてください。",homeAfter:"あとは新しいアイコンからPlay Nowを開くだけ 🎉",homeInstall:"📲 Play Nowをインストール",installIOS:"アイコンからアプリのように開くには：",installHow:"やり方を見る",calHint:"時間を選んで、カレンダーに追加しましょう。毎日10分の小さな予定になります。やめたいときは、カレンダーから削除するだけです。",calIcs:"📅 カレンダーに追加",calGoogle:"Googleカレンダー",calTitle:"Play Now：いっしょに10分 💞",calDone:"ダウンロードしたファイルを開いて、カレンダーに追加してください。",remLabel:"🔔 毎日の小さなリマインダー",remHint:"1日1回だけ、好きな時間にお知らせします。いつでも止められます。",remOn:"リマインダーをオンにする",remOff:"リマインダーを止める",remSave:"時間を変更",remIs:"✓ 毎日{t}にお知らせします。",remNone:"リマインダーは設定されていません。",remDenied:"通知がオフになっています。スマホの設定でPlay Nowの通知を許可してから、もう一度お試しください。",remBody:"いっしょに過ごす10分間のアイデアはいかが？💞",remChannel:"毎日のリマインダー",tabTog:"いっしょに",chalLabel:"🌱 今週の小さなチャレンジ",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
   peHint:"あまり動かずにできる遊びです。本当にくたくたな夜は、こちらも：",peHintGo:"🛋️ くたくたな日の遊び",
   kidPick:"🃏 子どもにえらんでもらう",kidTitle:"どれにする？",kidTitleBig:"カードを1枚",kidTextBig:"スマホをわたして、カードを1枚めくってもらいます。やるかどうかは本人が決めます。「やらない」「別のがいい」もOK。",songsBig:"ここの歌は小さい子向けが中心です。思春期の子とは「音楽の交換会」がおすすめ：好きな曲を3つずつ聞かせ合い、どこが好きかを話します。",kidText:"スマホを子どもにわたして、カードを1枚えらんでもらいましょう。それが今の遊びです。",
-  togTitle:"疲れていても、いっしょの時間を",togNote:"まる一日はいりません。ほんの数分でも、しっかり向き合う時間には意味があります。今日の生活に合うものをえらんでください。",
+  togTitle:"疲れていても、いっしょの時間を",togNote:"まる一日はいりません。ほんの数分でも、しっかり向き合う時間には意味があります。今日の生活に合うものをえらんでください。完璧なアイデアをさがす必要はありません。最初に「いいな」と思ったもので十分です。",
   duoTitle:"ふたりの時間",duoSub:"大きい子に：となりに並んで、本人のペースで。",duo:{title:"🤝 ふたりの時間",intro:"思春期の子にも、しっかり向き合う時間は小さい子と同じくらい大切です。ただし形はちがいます。「遊ぶ」よりも、となりに並んで何かをいっしょにすること。そんなときにこそ、話し始めてくれることが多いです。",steps:["押しつけずに誘います：「ちょっと時間ある？いっしょに過ごしたいな」","何をするかは子どもにまかせて、子どもの世界に入ります：「教えてくれる？」","スマホは本当に置きましょう。","話すより聞く：お説教や、学校・成績の質問はなし。","あまり話さなくても大丈夫。そばにいるだけで十分です。最後に「ありがとう」を。"],ideasTitle:"アイデア",ideas:["ふたりで散歩やドライブ","子どもがえらんだ料理をいっしょに作る","子どものゲームをして、やり方を教えてもらう","好きな音楽を聞かせ合う","バスケのシュート、サッカー、かけっこ","子どもが好きな動画をいっしょに見て、感想を話す"],note:"✍️ この思い出をメモする",entry:"ふたりの時間"},spTitle:"とくべつタイム・10分",spSub:"子どもがえらび、大人はついていくだけ。準備なし。",momLabel:"毎日の中に、小さなひとときを",
   jTitle:"わたしたちの思い出",jAdd:"✍️ 思い出をメモする",jSave:"保存",jCancel:"キャンセル",jPh:"したこと、笑ったこと、子どものひとこと…",jPrivate:"この端末にだけ保存されます。ほかの人には見えません。",
   jCount1:"思い出が1つ。ここから始まりです 💛",jCountN:"思い出が{n}つ。もうこんなに過ごしてきました 💛",jDel:"この思い出を消す",
   did:"✍️ やったよ！",didOk:"「わたしたちの思い出」に保存しました 💛",share:"📤 シェア",copied:"コピーしました。メッセージに貼りつけてください。",shareIntro:"子どもと遊ぶ Play Now のアイデア：",
-  another:"ほかのアイデア",noMoment:"この年齢向けのアイデアがないので、ほかの年齢のものを表示しています。",
+  another:"ほかのアイデア",settle:"完璧なアイデアでなくて大丈夫。これに決めて、しっかり向き合いましょう。それがいちばん大切です。",settleBtn:"✅ これにしよう！",settleOk:"いいですね。スマホは置いて、楽しんでください！",best:"いちばんいいアイデアは、実際にやるアイデアです。",kidSettle:"もうさがさなくてOK。えらんだカードが正解です。",duoGift:"何をするかより、あなたが向き合うことがいちばんの贈り物です。",noMoment:"この年齢向けのアイデアがないので、ほかの年齢のものを表示しています。",
   sp:{title:"⏳ とくべつタイム",intro:"子どもだけのための10分間。遊びは子どもがえらび、大人はついていくだけ。あとでいちばん話題になる時間になることも。",
    steps:["スマホを置きましょう（タイマーだけ開いたままでOK）。","「10分間、あなただけの時間だよ。何して遊ぶ？」と伝えます。","子どもにまかせます。指示や注意、クイズのような質問はなし。","子どものしていることを言葉にして（「赤いブロックを一番上にのせたね」）、大人も楽しんでいることを見せます。","タイマーが鳴ったら知らせて、「いっしょに遊べて楽しかった」とお礼を。"],
    teen:"ティーンなら：10分間、本人の好きなこと（ゲーム、音楽、散歩）をいっしょに。勉強やスマホの話はなしで。",
@@ -489,6 +490,9 @@ function renderTiles(){
     b.addEventListener('click',function(){idea(k);});g.appendChild(b);
   });
 }
+var nexts=0;
+function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
+function settleDue(){try{return localStorage.getItem('play.settle')!==today();}catch(e){return true;}}
 function idea(k){
   mode=k;var all=list();if(!all.length)return;
   var pool=all.filter(function(a){return TEST[k](a.f)&&energyOk(a.f);});
@@ -511,6 +515,9 @@ function open(a){
   current=a;addHist(a);var l=L(),x=a.x,b=$('s-body');b.innerHTML='';
   if(relaxed&&mode){b.appendChild(el('p','cycle',l.relaxed));relaxed=false;}
   if(cycle&&mode){b.appendChild(el('p','cycle',l.cycle));cycle=false;}
+  var nudge=mode&&nexts>=3&&settleDue();$('s-next').className='btn '+(nudge?'btn-f':'btn-p');
+  if(nudge){var sb=el('div','settle');sb.appendChild(el('p',null,l.settle));var ok=el('button','btn btn-p',l.settleBtn);ok.type='button';
+    ok.addEventListener('click',function(){sb.innerHTML='';sb.appendChild(el('p',null,l.settleOk));nexts=0;});sb.appendChild(ok);b.appendChild(sb);store('play.settle',today());}
   var h=el('h2',null,x.title);h.id='s-title';b.appendChild(h);
   b.appendChild(el('p','muted',x.description));
   var tg=el('div','tags');tg.appendChild(el('span','tag',l.ages[a.age]));tg.appendChild(el('span','tag',(a.f.duration||'?')+l.min));
@@ -526,13 +533,14 @@ function open(a){
   if(x.parentTips)sec(b,l.tip,el('p','box tip',x.parentTips));
   if(x.safetyNotes)sec(b,l.safety,el('p','box safe',x.safetyNotes));
   if((x.variations||[]).length)sec(b,l.variations,listNode('ul',x.variations));
+  if(mode)b.appendChild(el('p','best',l.best));
   actions(b,x.title,x.description,SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang);
   stopTimer();$('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
   showSheet();
 }
 // Android app back button: close what is open first, return false when there is nothing left to close
 window.pnBack=function(){if(!$('sheet').hidden){closeSheet();return true;}if(S.tab!=='ideas'){S.tab='ideas';sync();window.scrollTo(0,0);return true;}return false;};
-function closeSheet(){stopTimer();$('sheet').hidden=true;document.body.style.overflow='';if(S.tab==='favs')renderFavs();}
+function closeSheet(){nexts=0;$('s-next').className='btn btn-p';stopTimer();$('sheet').hidden=true;document.body.style.overflow='';if(S.tab==='favs')renderFavs();}
 function fkey(a){return a.age+':'+a.f.id;}
 function syncFav(){var on=current&&getList('play.favs').indexOf(fkey(current))>=0,b=$('s-fav');b.setAttribute('aria-pressed',!!on);b.textContent=on?L().on:L().add;}
 function toggleFav(){var f=getList('play.favs'),k=fkey(current),i=f.indexOf(k);if(i>=0)f.splice(i,1);else f.unshift(k);store('play.favs',JSON.stringify(f));syncFav();renderFavs();}
@@ -709,7 +717,7 @@ function openKidPick(){
   var h=el('h2',null,big?l.kidTitleBig:l.kidTitle);h.id='s-title';b.appendChild(h);b.appendChild(el('p','muted',big?l.kidTextBig:l.kidText));
   var g3=el('div','cards3');(big?['🎲','🎯','🃏']:['🎁','⭐','🎈']).forEach(function(e,i){var c=el('button','pick c'+(i+1),e);c.type='button';c.setAttribute('aria-label',(i+1)+'/3');
     c.addEventListener('click',function(){mode='surprise';open(pool[i]);});g3.appendChild(c);});
-  b.appendChild(g3);$('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
+  b.appendChild(g3);b.appendChild(el('p','best',l.kidSettle));$('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
 }
 
 // Journal "Our moments" (kept on the phone)
@@ -733,6 +741,7 @@ function openDuo(){
   b.appendChild(el('p','muted',d.intro));
   var ol=listNode('ol',d.steps);ol.style.marginTop='10px';b.appendChild(ol);
   sec(b,d.ideasTitle,listNode('ul',d.ideas));
+  b.appendChild(el('p','best',L().duoGift));
   var nb=el('button','btn btn-f',d.note);nb.type='button';nb.style.marginTop='16px';
   nb.addEventListener('click',function(){closeSheet();S.tab='together';sync();openJournal(d.entry);});b.appendChild(nb);
   actions(b,d.title,d.intro,SITE+'?tab=together&lang='+S.lang,true);
@@ -844,7 +853,7 @@ document.querySelectorAll('[data-where]').forEach(function(b){b.addEventListener
 document.querySelectorAll('[data-opt]').forEach(function(b){b.addEventListener('click',function(){S[b.dataset.opt]=!S[b.dataset.opt];sync();});});
 document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){S.tab=b.dataset.tab;sync();window.scrollTo(0,0);if(S.tab==='favs')renderFavs();});});
 $('surprise').addEventListener('click',function(){idea('surprise');});
-$('s-next').addEventListener('click',function(){if(mode==='song')nextSong();else if(mode==='moment')openMoment(curMoment);else if(mode)idea(mode);});
+$('s-next').addEventListener('click',function(){if(mode==='song')nextSong();else if(mode==='moment')openMoment(curMoment);else if(mode){nexts++;idea(mode);}});
 document.querySelectorAll('[data-sl]').forEach(function(b){b.addEventListener('click',function(){S.sl=b.dataset.sl;sync();});});
 $('kidpick').addEventListener('click',openKidPick);
 $('pehint-go').addEventListener('click',openTired);
