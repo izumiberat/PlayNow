@@ -524,7 +524,7 @@ var SITS = ['all','rainy-day','car-ride','waiting-room','restaurant','bedtime','
 var PAGE = 12;
 // Same quick categories as the Play Now app (QuickActions.tsx), applied to the English (canonical) fields.
 var CAT_ICON = {bonding:'💖',sensory:'🌈',calm:'😌',quick:'🚀',energy:'🔥',pretend:'🎭',learning:'📚',family:'🎪',alone:'🧒',challenge:'🏆',friends:'👫',surprise:'🎲'};
-var AGE_CATS = {'0-2':['bonding','sensory','calm','quick'],'3-5':['energy','pretend','learning','family','quick'],'6-8':['energy','alone','learning','family','quick'],'9-12':['challenge','friends','alone','energy','quick'],'13-16':['family','challenge','friends','learning','quick']};
+var AGE_CATS = {'0-2':['bonding','sensory','calm','quick'],'3-5':['energy','pretend','learning','family','quick'],'6-8':['energy','alone','learning','family','quick'],'9-12':['bonding','family','challenge','alone','energy','quick'],'13-16':['family','challenge','friends','learning','quick']};
 function has(arr,v){ return (arr||[]).indexOf(v)>=0; }
 var CAT_TEST = {
   bonding:function(f){ return (f.supervision==='active'||f.supervision==='constant') && (has(f.skills,'social')||has(f.skills,'emotional')); },

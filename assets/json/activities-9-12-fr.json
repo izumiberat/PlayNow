@@ -3756,6 +3756,307 @@
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "n9109",
+      "title": "Montre-moi ton jeu",
+      "description": "Ton enfant t'apprend le jeu vidéo qu'il adore. Tu es le débutant, lui le coach.",
+      "instructions": [
+        "1. Demande : « Tu me montres ton jeu ? Je suis vraiment nul. »",
+        "2. Laisse-le expliquer les règles et ce qu'il aime dedans",
+        "3. Joue une partie en essayant vraiment, et demande-lui des conseils",
+        "4. Ris de tes propres erreurs",
+        "5. Remercie-le et demande ce qu'il aimerait te montrer la prochaine fois"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "son jeu ou sa console"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Pas de remarque sur le temps d'écran pendant ce moment : tu entres dans son monde, tu ne le contrôles pas.",
+      "variations": [
+        "Demande-lui son top 3 de jeux, avec ses raisons",
+        "Échangez : tu lui apprends un jeu de ton enfance"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "social"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9110",
+      "title": "Balade à deux",
+      "description": "Une balade rien que vous deux, jusqu'à la boulangerie ou autour du pâté de maisons. Côte à côte, on se parle plus facilement.",
+      "instructions": [
+        "1. Propose une petite course ensemble (le pain, la poste, un goûter)",
+        "2. Laisse-le choisir le chemin",
+        "3. Marchez côte à côte, téléphone dans la poche",
+        "4. Pose une question ouverte, puis laisse le silence s'installer",
+        "5. Offrez-vous un petit quelque chose au retour"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "un téléphone pour la musique (facultatif)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Beaucoup d'enfants parlent plus quand ils n'ont pas à te regarder dans les yeux. La marche est parfaite pour ça.",
+      "variations": [
+        "Chacun fait écouter une chanson en route",
+        "Prenez en photo un détail rigolo du quartier"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9111",
+      "title": "Le jeu du H-O-R-S-E",
+      "description": "Un duel de tirs au basket (ou au foot) : si tu rates le tir de l'autre, tu prends une lettre.",
+      "instructions": [
+        "1. Le joueur 1 annonce un tir (« main gauche, depuis le banc ») et tire",
+        "2. S'il marque, le joueur 2 doit faire le même tir",
+        "3. Tir raté : une lettre, H, puis O…",
+        "4. Le premier qui forme HORSE a perdu",
+        "5. Revanche : le perdant choisit le premier tir"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "un ballon (basket, foot…)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Laisse-le inventer les tirs les plus fous : c'est son terrain, toi tu es le challenger.",
+      "variations": [
+        "Au foot : visez une cible sur un mur",
+        "Remplacez HORSE par votre nom de famille pour une partie plus longue"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9112",
+      "title": "Un projet à deux",
+      "description": "Réparer ou fabriquer quelque chose de vrai ensemble : une chaise bancale, un vélo, une étagère, un nichoir. Il décide, tu assistes.",
+      "instructions": [
+        "1. Choisissez ensemble un petit projet réel",
+        "2. Laisse-le prévoir les étapes et la liste du matériel",
+        "3. Donne-lui les outils et sois l'assistant",
+        "4. N'interviens que pour la sécurité",
+        "5. Admirez le résultat, et laisse-le le montrer à la famille"
+      ],
+      "ageGroup": "9-12",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "quelque chose à réparer ou fabriquer",
+        "quelques outils"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Reste à côté s'il utilise des outils coupants ou électriques.",
+      "parentTips": "Faire quelque chose de ses mains côte à côte, c'est souvent là que viennent les meilleures conversations.",
+      "variations": [
+        "Gardez une photo avant et après",
+        "Prévoyez ensemble le projet suivant"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "building"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9113",
+      "title": "Échange de musique",
+      "description": "Chacun fait écouter 3 chansons qu'il aime et dit pourquoi. Interdit de juger.",
+      "instructions": [
+        "1. Chacun choisit 3 chansons (lui d'abord)",
+        "2. Écoutez vraiment, sans rien faire d'autre",
+        "3. Après chaque chanson, celui qui l'a choisie dit ce qu'il aime dedans",
+        "4. L'autre dit une chose qui lui a plu, même petite",
+        "5. Faites une playlist commune avec vos préférées"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "un téléphone ou une enceinte"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Pose des questions plutôt que de donner ton avis sur sa musique : tu apprendras beaucoup sur ce qu'il vit.",
+      "variations": [
+        "Soirée à thème : chansons pour la voiture, pour le sport, pour quand on est triste",
+        "Devinez l'année des chansons de l'autre"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "music"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9114",
+      "title": "La revanche !",
+      "description": "Un jeu de cartes à deux qu'on rejoue chaque semaine : Speed, 8 américain, Rami. Le score qui continue fait la moitié du plaisir.",
+      "instructions": [
+        "1. Laisse-le choisir le jeu (ou t'apprendre le sien)",
+        "2. Jouez en deux manches gagnantes",
+        "3. Notez le score dans un petit carnet que vous gardez",
+        "4. Le gagnant choisit le goûter ou le jeu suivant",
+        "5. Fixez la date de la revanche"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "un jeu de cartes"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Un petit rituel qui revient chaque semaine devient un moment sur lequel il compte, même quand il dit qu'il est trop grand.",
+      "variations": [
+        "Inventez votre propre règle maison",
+        "Défiez un grand-parent en appel vidéo"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "social"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
     }
   ]
 }
