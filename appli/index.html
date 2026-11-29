@@ -92,7 +92,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 /* Bottom tabs */
 .tabs{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom);z-index:20}
 .tabs .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);height:var(--tabh)}
-.tab{border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.74rem;padding:0 2px;line-height:1.15;text-align:center;color:var(--muted);gap:2px}
+.tab{border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.82rem;padding:0 2px;line-height:1.15;text-align:center;color:var(--muted);gap:2px}
 .tab .e{font-size:1.35rem;line-height:1;filter:grayscale(1);opacity:.7}
 .tab[aria-selected="true"]{color:var(--primary);font-weight:700}
 .tab[aria-selected="true"] .e{filter:none;opacity:1}
@@ -103,7 +103,13 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 @media (prefers-reduced-motion:reduce){.sheet{animation:none}}
 .sheet .in{max-width:520px;width:100%;margin:0 auto;flex:1;overflow:auto;padding:calc(env(safe-area-inset-top) + 14px) 18px 16px}
 .sheet .bar{max-width:520px;width:100%;margin:0 auto;display:flex;gap:8px;padding:10px 16px calc(env(safe-area-inset-bottom) + 12px);border-top:1px solid var(--border);background:#fff}
-.sheet .bar .btn{flex:1}
+.sheet .bar .btn{flex:1}.sheet .bar .bclose{flex:0 0 auto;padding:11px 16px;min-width:52px}.sheet .bar .btn{white-space:nowrap}
+.quick2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 14px}.quick2 button{border:1.5px solid var(--border);background:#fff;border-radius:14px;padding:12px 8px;font-weight:700;font-size:.95rem;min-height:52px;cursor:pointer}
+.quick2 #q-tog{background:linear-gradient(135deg,#d64e8a,#f4a261);color:#fff;border:0}.quick2 #q-tired{background:var(--warm);border-color:#f4d3ae}
+details.refine{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:4px 12px;margin-top:14px}details.refine summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px;color:var(--primary-dark)}details.refine[open]{padding-bottom:10px}
+details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700;color:var(--primary-dark);padding:8px 0;min-height:44px}
+.mat{margin:6px 0 4px;font-size:.95rem}.toast button{background:none;border:0;color:#f4b860;font-weight:700;margin-left:10px;cursor:pointer;padding:4px}
+.copybox{width:100%;min-height:90px;margin-top:10px;border:1.5px solid var(--border);border-radius:12px;padding:10px;font:inherit;font-size:.95rem}
 .close{position:sticky;top:0;float:right;width:42px;height:42px;border-radius:50%;border:0;background:var(--soft);font-size:1.3rem;cursor:pointer}
 .sheet h2{font-size:1.4rem;color:var(--primary-dark);margin:4px 50px 6px 0}
 .sheet h3{font-size:1rem;margin:14px 0 6px;color:var(--primary-dark)}
@@ -184,6 +190,11 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 
   <!-- Ideas -->
   <section id="p-ideas" role="tabpanel">
+    <button type="button" class="big" id="surprise" style="margin-top:0"></button>
+    <div class="quick2"><button type="button" id="q-tog" data-t="togShort"></button><button type="button" id="q-tired" data-t="tiredShort"></button></div>
+    <div class="tiles" id="tiles"></div>
+    <button type="button" class="big2" id="kidpick" data-t="kidPick"></button>
+    <details class="refine" id="refine"><summary id="refine-s"></summary>
     <p class="label" data-t="energy">Votre énergie aujourd'hui</p>
     <div class="chips" id="energy">
       <button type="button" class="chip" data-pe="low"></button>
@@ -198,9 +209,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
       <button type="button" class="chip" data-opt="short"></button>
       <button type="button" class="chip" data-opt="nomat"></button>
     </div>
-    <div class="tiles" id="tiles"></div>
-    <button type="button" class="big" id="surprise"></button>
-    <button type="button" class="big2" id="kidpick" data-t="kidPick"></button>
+    </details>
   </section>
 
   <!-- Together -->
@@ -221,6 +230,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     </div>
     <div id="jlist" class="list" style="margin-top:12px"></div>
     <p class="muted" style="font-size:.85rem;margin-top:8px" data-t="jPrivate"></p>
+    <p class="note" id="ioswarn" hidden><span data-t="iosWarn"></span> <button type="button" class="linkbtn" id="ioswarn-go" data-t="iosWarnBtn"></button></p>
     <div class="remind" id="remind" hidden>
       <p class="label" data-t="remLabel" style="margin-bottom:4px"></p>
       <p class="muted" id="rem-hint" style="font-size:.9rem"></p>
@@ -297,6 +307,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     <div id="s-body"></div>
   </div>
   <div class="bar">
+    <button type="button" class="btn btn-g bclose" id="s-close2"></button>
     <button type="button" class="btn btn-f" id="s-fav" aria-pressed="false"></button>
     <button type="button" class="btn btn-p" id="s-next"></button>
   </div>
@@ -315,7 +326,7 @@ var T={
   plansTitle:"Un petit programme",plans:{morning:["🌅","Ma matinée","4 activités, des plus actives aux plus calmes"],afternoon:["🌞","Mon après-midi","3 activités pour l'après-midi"],rainy:["🌧️","Jour de pluie","4 activités dedans"],quiet:["🤫","Moment calme","3 activités tranquilles"]},
   total:"Environ {m} minutes en tout",again:"Un autre programme",psave:"☆ Garder",psaved:"★ Gardé",few:"Pas assez d'idées avec ces choix. Essayez sans le niveau d'énergie.",
   favTitle:"Mes favoris",favNote:"Gardés sur ce téléphone uniquement.",favEmpty:"Touchez ☆ sur une activité pour la retrouver ici.",histTitle:"Vues récemment",histClear:"Effacer",remove:"Retirer",
-  add:"☆ Favori",on:"★ Favori",next:"Une autre idée",close:"Fermer",min:" min",indoor:"Dedans",outdoor:"Dehors",nomat:"Sans matériel",
+  add:"☆ Favori",on:"★ Favori",next:"Une autre idée",close:"Fermer",nowBtn:"✨ Une idée pour maintenant",togShort:"💞 10 min ensemble",tiredShort:"🛋️ Je suis à plat",refine:"Préciser : énergie, lieu, durée",more:"Plus de détails",matLine:"Matériel : ",iosWarn:"Sur iPhone, Safari peut effacer vos moments et vos favoris après 7 jours sans visite. Mettez Play Now sur l'écran d'accueil pour les garder.",iosWarnBtn:"Comment faire ›",jDeleted:"Moment supprimé.",undo:"Annuler",timerClose:"Le minuteur tourne encore. Touchez encore une fois pour fermer.",copyFail:"Copie impossible ici. Sélectionnez le texte ci-dessous pour le copier :",min:" min",indoor:"Dedans",outdoor:"Dehors",nomat:"Sans matériel",
   materials:"Matériel",none:"Aucun matériel",steps:"Comment faire",tip:"Petit conseil",safety:"Attention",variations:"Pour varier",
   relaxed:"Pas d'idée avec tous ces choix pour cet âge, voici la plus proche.",cycle:"Vous avez vu toutes les idées de ce type pour cet âge. On recommence"+N+"!",loading:"Chargement…",error:"Impossible de charger les activités. Vérifiez votre connexion.",
   site:"Le site complet",idea:"Proposer une idée",
@@ -328,7 +339,7 @@ var T={
   plansTitle:"A little plan",plans:{morning:["🌅","My morning","4 activities, from lively to calm"],afternoon:["🌞","My afternoon","3 activities for the afternoon"],rainy:["🌧️","Rainy day","4 indoor activities"],quiet:["🤫","Quiet time","3 calm activities"]},
   total:"About {m} minutes in all",again:"Another plan",psave:"☆ Save",psaved:"★ Saved",few:"Not enough ideas with these choices. Try without the energy level.",
   favTitle:"My favourites",favNote:"Kept on this phone only.",favEmpty:"Tap ☆ on an activity to find it here.",histTitle:"Recently viewed",histClear:"Clear",remove:"Remove",
-  add:"☆ Favourite",on:"★ Favourite",next:"Another idea",close:"Close",min:" min",indoor:"Indoors",outdoor:"Outdoors",nomat:"Nothing needed",
+  add:"☆ Favourite",on:"★ Favourite",next:"Another idea",close:"Close",nowBtn:"✨ An idea for right now",togShort:"💞 10 min together",tiredShort:"🛋️ I'm exhausted",refine:"Refine: energy, place, time",more:"More details",matLine:"You need: ",iosWarn:"On iPhone, Safari may erase your moments and favourites after 7 days without a visit. Put Play Now on your home screen to keep them.",iosWarnBtn:"How ›",jDeleted:"Moment deleted.",undo:"Undo",timerClose:"The timer is still running. Tap once more to close.",copyFail:"Couldn't copy here. Select the text below to copy it:",min:" min",indoor:"Indoors",outdoor:"Outdoors",nomat:"Nothing needed",
   materials:"You'll need",none:"Nothing needed",steps:"How to play",tip:"Tip",safety:"Safety",variations:"Variations",
   relaxed:"No idea matches all these choices for this age, so here is the closest one.",cycle:"You've seen every idea of this kind for this age. Starting again!",loading:"Loading…",error:"Couldn't load the activities. Check your connection.",
   site:"Full website",idea:"Share an idea",
@@ -341,7 +352,7 @@ var T={
   plansTitle:"遊びのプラン",plans:{morning:["🌅","午前のプラン","活発な遊びから静かな遊びへ、4つ"],afternoon:["🌞","午後のプラン","午後に3つ"],rainy:["🌧️","雨の日","室内で4つ"],quiet:["🤫","静かな時間","落ち着いた遊びを3つ"]},
   total:"全部で約{m}分",again:"ほかのプラン",psave:"☆ 保存",psaved:"★ 保存済み",few:"この条件ではプランを作れません。元気度の選択を外してみてください。",
   favTitle:"お気に入り",favNote:"この端末にだけ保存されます。",favEmpty:"遊びの☆を押すと、ここに保存されます。",histTitle:"最近見た遊び",histClear:"消去",remove:"削除",
-  add:"☆ お気に入り",on:"★ お気に入り",next:"ほかのアイデア",close:"閉じる",min:"分",indoor:"室内",outdoor:"屋外",nomat:"道具なし",
+  add:"☆ お気に入り",on:"★ お気に入り",next:"ほかのアイデア",close:"閉じる",nowBtn:"✨ 今すぐできるアイデア",togShort:"💞 いっしょに10分",tiredShort:"🛋️ くたくたです",refine:"しぼりこむ：体力・場所・時間",more:"くわしく見る",matLine:"用意するもの：",iosWarn:"iPhoneのSafariでは、7日間ひらかないと「思い出」やお気に入りが消えることがあります。ホーム画面に追加すると残ります。",iosWarnBtn:"やり方 ›",jDeleted:"削除しました。",undo:"元に戻す",timerClose:"タイマーが動いています。もう一度タップすると閉じます。",copyFail:"ここではコピーできませんでした。下の文字を選んでコピーしてください：",min:"分",indoor:"室内",outdoor:"屋外",nomat:"道具なし",
   materials:"用意するもの",none:"なし",steps:"遊び方",tip:"ひとことアドバイス",safety:"注意",variations:"アレンジ",
   relaxed:"すべての条件に合う遊びがないので、近いものを表示しています。",cycle:"この年齢のこのタイプの遊びはすべて見ました。最初からもう一度！",loading:"読み込み中…",error:"読み込めませんでした。接続を確認してください。",
   site:"サイト版",idea:"アイデアを送る",
@@ -353,7 +364,7 @@ var X={
  fr:{homeBtn:"Mettre Play Now sur l'écran d'accueil",homeTitle:"📲 Mettre Play Now sur l'écran d'accueil",homeIntro:"En 3 gestes, Play Now aura son icône sur votre téléphone. Elle s'ouvrira en plein écran, comme une appli, même sans connexion.",homeIOS:["Touchez le bouton <b>Partager ⬆️</b> (en bas de l'écran dans Safari).","Faites glisser la liste vers le haut et touchez <b>« Sur l'écran d'accueil » ➕</b>.","Touchez <b>Ajouter</b> en haut à droite. C'est fait !"],homeIOSOther:["Touchez le bouton <b>Partager ⬆️</b>, en haut à droite dans la barre d'adresse.","Touchez <b>« Sur l'écran d'accueil »</b> (si vous ne le voyez pas : <b>Plus</b>, puis cette option).","Touchez <b>Ajouter</b>. C'est fait !"],homeIOSHelp:"Ça ne marche pas ? Ouvrez play.izutech.fr/appli dans Safari et suivez les mêmes étapes.",homeAndroid:["Touchez le menu <b>⋮</b> en haut à droite du navigateur.","Touchez <b>« Ajouter à l'écran d'accueil »</b> ou <b>« Installer l'application »</b>.","Confirmez avec <b>Ajouter</b> / <b>Installer</b>. C'est fait !"],homeDesktop:"Sur ordinateur, ouvrez plutôt play.izutech.fr/appli sur votre téléphone, puis touchez « 📲 Mettre Play Now sur l'écran d'accueil » en haut de la page.",homeAfter:"Ensuite, ouvrez Play Now depuis sa nouvelle icône 🎉",homeInstall:"📲 Installer Play Now",installIOS:"Pour ouvrir Play Now depuis une icône, comme une appli :",installHow:"Comment faire ?",calHint:"Choisissez l'heure, puis ajoutez le rappel à votre agenda : un petit événement de 10 minutes, chaque jour. Pour l'arrêter, supprimez-le simplement de votre agenda.",calIcs:"📅 Ajouter à mon agenda",calGoogle:"Google Agenda",calTitle:"Play Now : 10 minutes ensemble 💞",calDone:"Ouvrez le fichier téléchargé pour l'ajouter à votre agenda.",remLabel:"🔔 Un petit rappel chaque jour",remHint:"Une seule notification par jour, à l'heure de votre choix. Vous pouvez l'arrêter quand vous voulez.",remOn:"Activer le rappel",remOff:"Arrêter le rappel",remSave:"Changer l'heure",remIs:"✓ Rappel chaque jour à {t}.",remNone:"Pas de rappel pour l'instant.",remDenied:"Les notifications sont bloquées : autorisez-les pour Play Now dans les réglages du téléphone, puis réessayez.",remBody:"Une idée de 10 minutes pour un moment ensemble ? 💞",remChannel:"Rappel quotidien",tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
   peHint:"Ces idées se font sans trop bouger. Et pour les soirs où vous êtes vraiment à plat :",peHintGo:"🛋️ Jeux pour parent épuisé",
   kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidTitleBig:"Une carte, une idée",kidTextBig:"Tendez-lui le téléphone : il retourne une carte et décide si on la fait. Il a le droit de dire non et de proposer autre chose.",songsBig:"Ces chansons sont surtout pour les plus petits. Avec un préado ou un ado, faites plutôt un « échange de musique » : chacun fait écouter 3 chansons qu'il aime et dit pourquoi.",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
-  togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée. Inutile de chercher l'idée parfaite : la première qui vous tente fera très bien l'affaire.",
+  togTitle:"Du temps ensemble, même fatigué",togNote:"10分、準備なし。それだけで大切な時間です。",
   duoTitle:"Un moment à deux",duoSub:"Pour les plus grands : côte à côte, à son rythme.",duo:{title:"🤝 Un moment à deux",intro:"Avec un préado ou un ado, être vraiment là compte autant qu'avec un petit, mais autrement. On ne « joue » plus forcément : on fait quelque chose ensemble, côte à côte, et c'est souvent là qu'il se met à parler.",steps:["Propose sans insister : « Tu as un moment ? J'ai envie de passer un peu de temps avec toi. »","Laisse-le choisir, et entre dans son monde : « Tu me montres ? »","Pose ton téléphone, vraiment.","Écoute plus que tu ne parles : pas de leçon, pas de questions sur l'école ou les notes.","S'il ne parle pas, ce n'est pas grave : être là suffit. Remercie-le à la fin."],ideasTitle:"Quelques idées",ideas:["Une balade ou un trajet à deux, à pied ou en voiture","Cuisiner le plat qu'il choisit","Jouer à son jeu vidéo et le laisser t'apprendre","Écouter sa musique, chacun fait découvrir un morceau","Quelques paniers de basket, un foot, une course","Regarder une vidéo qu'il aime, puis en parler"],note:"✍️ Noter ce moment",entry:"Un moment à deux"},spTitle:"Le temps spécial · 10 min",spSub:"Il choisit, vous suivez. Rien à préparer.",momLabel:"Glisser un moment dans la journée",
   jTitle:"Nos moments",jAdd:"✍️ Noter un moment",jSave:"Garder",jCancel:"Annuler",jPh:"Ce qu'on a fait, ce qui l'a fait rire, un mot qu'il a dit…",jPrivate:"Gardés sur ce téléphone uniquement. Personne d'autre ne les voit.",
   jCount1:"1 moment noté. C'est un début, et ça compte 💛",jCountN:"{n} moments notés. Regardez tout ce que vous avez déjà fait 💛",jDel:"Effacer ce moment",
@@ -463,7 +474,7 @@ function applyLang(){
   document.querySelectorAll('[data-pe]').forEach(function(b){b.textContent=l.pe[b.dataset.pe];});
   document.querySelectorAll('[data-where]').forEach(function(b){b.textContent=l.nw[b.dataset.where];});
   document.querySelectorAll('[data-opt]').forEach(function(b){b.textContent=l.nw[b.dataset.opt];});
-  $('surprise').textContent=l.surprise;$('s-close').setAttribute('aria-label',l.close);
+  $('surprise').textContent=l.nowBtn;$('refine-s').textContent=refineLbl();$('s-close').setAttribute('aria-label',l.close);
   $('plan-again').textContent=l.again;$('s-next').textContent=l.next;
   $('site-link').href='../?lang='+S.lang;
   document.querySelector('[data-sl="all"]').textContent=l.slAll;
@@ -475,13 +486,14 @@ function sync(){
   document.querySelectorAll('[data-pe]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.pe===S.pe);});
   document.querySelectorAll('[data-where]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.where===S.where);});
   document.querySelectorAll('[data-opt]').forEach(function(b){b.setAttribute('aria-pressed',!!S[b.dataset.opt]);});
-  $('pehint').hidden=S.pe!=='low';
+  $('pehint').hidden=S.pe!=='low';$('refine-s').textContent=refineLbl();
   document.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab===S.tab);});
   ['ideas','together','plans','songs','favs'].forEach(function(t){$('p-'+t).hidden=t!==S.tab;});
   document.querySelectorAll('[data-sl]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.sl===S.sl);});
   if(S.tab==='songs')renderSongs();
   if(S.tab==='together')renderTogether();
 }
+function refineLbl(){var n=(S.pe?1:0)+(S.where?1:0)+(S.short?1:0)+(S.nomat?1:0);return '⚙️ '+L().refine+(n?' ('+n+')':'');}
 function renderTiles(){
   var g=$('tiles');g.innerHTML='';
   var cats=[];S.ages.forEach(function(a){(AGE_CATS[a]||[]).forEach(function(k){if(cats.indexOf(k)<0)cats.push(k);});});
@@ -531,18 +543,21 @@ function open(a){
      y==='0-2'&&(a.f.materials||[]).length?l.sib.small:null,a.f.kidCount==='1'?l.sib.solo:null]
      .filter(Boolean).forEach(function(t){ul.appendChild(el('li',null,t));});
     var bx=el('div','box tip sibs');bx.appendChild(ul);sec(b,'👧👦 '+l.sib.title,bx);}
-  var m=x.materials||[];sec(b,l.materials,m.length?listNode('ul',m):el('p',null,l.none));
+  var m=x.materials||[],ml=el('p','mat');ml.appendChild(el('b',null,l.matLine));ml.appendChild(document.createTextNode(m.length?m.join(', '):l.none));b.appendChild(ml);
   if((x.instructions||[]).length)sec(b,l.steps,listNode('ol',x.instructions));
-  if(x.parentTips)sec(b,l.tip,el('p','box tip',x.parentTips));
   if(x.safetyNotes)sec(b,l.safety,el('p','box safe',x.safetyNotes));
-  if((x.variations||[]).length)sec(b,l.variations,listNode('ul',x.variations));
+  if(x.parentTips||(x.variations||[]).length){var dm=el('details','more');dm.appendChild(el('summary',null,l.more));
+    if(x.parentTips)sec(dm,l.tip,el('p','box tip',x.parentTips));
+    if((x.variations||[]).length)sec(dm,l.variations,listNode('ul',x.variations));b.appendChild(dm);}
   if(mode)b.appendChild(el('p','best',l.best));
   actions(b,x.title,x.description,SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang);
   stopTimer();$('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
   showSheet();
 }
 // Android app back button: close what is open first, return false when there is nothing left to close
-window.pnBack=function(){if(!$('sheet').hidden){closeSheet();return true;}if(S.tab!=='ideas'){S.tab='ideas';sync();window.scrollTo(0,0);return true;}return false;};
+window.pnBack=function(){if(!$('sheet').hidden){askClose();return true;}if(S.tab!=='ideas'){S.tab='ideas';sync();window.scrollTo(0,0);return true;}return false;};
+var closeArmed=false;
+function askClose(){if(timer&&!closeArmed){closeArmed=true;toast(L().timerClose);setTimeout(function(){closeArmed=false;},4000);return;}closeArmed=false;closeSheet();}
 function closeSheet(){nexts=0;$('s-next').className='btn btn-p';stopTimer();$('sheet').hidden=true;document.body.style.overflow='';if(S.tab==='favs')renderFavs();}
 function fkey(a){return a.age+':'+a.f.id;}
 function syncFav(){var on=current&&getList('play.favs').indexOf(fkey(current))>=0,b=$('s-fav');b.setAttribute('aria-pressed',!!on);b.textContent=on?L().on:L().add;}
@@ -637,13 +652,13 @@ function nextSong(){var o=songList.filter(function(x){return x!==openSong.last;}
 // ---- Together: moments of the day, special time, child's choice, journal, sharing ----
 var SITE='https://play.izutech.fr/appli/';
 var challenges=[],moments=null,curMoment=null,lastMoment=null,timer=null;
-function bar(){var b=document.querySelector('#sheet .bar');b.hidden=$('s-fav').hidden&&$('s-next').hidden;}
+function bar(){document.querySelector('#sheet .bar').hidden=false;var solo=$('s-fav').hidden&&$('s-next').hidden,c=$('s-close2');c.style.flex=solo?'1':'';c.textContent=solo?L().close:'✕';c.setAttribute('aria-label',L().close);}
 function showSheet(){bar();$('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();}
-function toast(m){var t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){t.hidden=true;},2600);}
+function toast(m,act,fn){var t=$('toast');t.textContent=m;if(act){var u=el('button',null,act);u.type='button';u.addEventListener('click',function(){t.hidden=true;fn();});t.appendChild(u);}t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){t.hidden=true;},act?6000:2600);}
 function copy(text){
-  function old(){var a=document.createElement('textarea');a.value=text;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(a);}
-  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).catch(old);}else old();}catch(e){old();}
-  toast(L().copied);
+  function fail(){var l=L(),b=$('s-body');if($('sheet').hidden){toast(l.copyFail);return;}var p=el('p','cycle',l.copyFail),t=el('textarea','copybox');t.value=text;t.readOnly=true;b.appendChild(p);b.appendChild(t);t.focus();t.select();}
+  function old(){var a=document.createElement('textarea'),ok=false;a.value=text;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(a);if(ok)toast(L().copied);else fail();}
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){toast(L().copied);},old);}else old();}catch(e){old();}
 }
 function share(title,text,url){
   var full=L().shareIntro+'\n'+title+(text?'\n'+text:'')+'\n'+url;
@@ -734,7 +749,8 @@ function renderJournal(){
     try{dt=new Date(e.d).toLocaleDateString(S.lang==='ja'?'ja-JP':S.lang,{day:'numeric',month:'long',year:'numeric'});}catch(x){}
     d.appendChild(el('small',null,dt));if(e.a)d.appendChild(el('b',null,e.a));if(e.t)d.appendChild(el('p',null,e.t));r.appendChild(d);
     var x=el('button','x','×');x.type='button';x.setAttribute('aria-label',l.jDel);
-    x.addEventListener('click',function(){var k=getList('play.journal');k.splice(i,1);store('play.journal',JSON.stringify(k));renderJournal();});r.appendChild(x);box.appendChild(r);});
+    x.addEventListener('click',function(){var k=getList('play.journal'),at=-1;k.forEach(function(q,n){if(at<0&&q.d===e.d&&q.t===e.t&&q.a===e.a)at=n;});if(at<0)return;var gone=k.splice(at,1)[0];store('play.journal',JSON.stringify(k));renderJournal();
+      toast(L().jDeleted,L().undo,function(){var z=getList('play.journal');z.splice(Math.min(at,z.length),0,gone);store('play.journal',JSON.stringify(z));renderJournal();});});r.appendChild(x);box.appendChild(r);});
 }
 // One small challenge per week (changes on Monday)
 function weekNo(){var d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000+3)/7);}
@@ -754,7 +770,7 @@ function openDuo(){
 // Special time for younger children, "just the two of you" for 9+ (both when ages are mixed)
 function syncSpecial(){var big=S.ages.some(function(a){return a==='9-12'||a==='13-16';}),small=S.ages.some(function(a){return a!=='9-12'&&a!=='13-16';});
   $('special').hidden=!small;$('duo').hidden=!big;}
-function renderTogether(){syncSpecial();renderMoments();renderChallenge();renderJournal();renderRem();}
+function renderTogether(){$('ioswarn').hidden=!(isIOS()&&!standalone());syncSpecial();renderMoments();renderChallenge();renderJournal();renderRem();}
 
 // Daily reminder: only inside the Android app 2.1+, which schedules it (see App.tsx in playideas-app)
 var rem={on:false,h:18,m:30,denied:false,known:false};
@@ -766,7 +782,7 @@ function remSend(on){var t=remTime(),l=L();$('rem-btn').disabled=true;
   remPost({reminder:on?{on:true,h:t.h,m:t.m,title:'Play Now',body:l.remBody,channel:l.remChannel}:{on:false}});}
 function renderRem(){
   var l0=L();$('remind').hidden=false;
-  if(!hasRem()){$('rem-hint').textContent=l0.calHint;$('rem-btn').hidden=true;$('rem-state').textContent='';$('rem-cal').hidden=false;
+  if(!hasRem()){$('rem-hint').textContent=l0.calHint;$('rem-btn').hidden=true;$('rem-state').textContent='';$('rem-cal').hidden=false;$('cal-ics').hidden=/PlayNowAndroid/.test(navigator.userAgent);
     $('cal-ics').textContent=l0.calIcs;$('cal-google').textContent=l0.calGoogle;return;}
   $('rem-hint').textContent=l0.remHint;$('rem-cal').hidden=true;$('rem-btn').hidden=false;
   var l=L(),t=remTime(),changed=rem.on&&(t.h!==rem.h||t.m!==rem.m);$('remind').hidden=false;$('rem-btn').disabled=false;
@@ -861,15 +877,18 @@ $('s-next').addEventListener('click',function(){if(mode==='song')nextSong();else
 document.querySelectorAll('[data-sl]').forEach(function(b){b.addEventListener('click',function(){S.sl=b.dataset.sl;sync();});});
 $('kidpick').addEventListener('click',openKidPick);
 $('pehint-go').addEventListener('click',openTired);
+$('q-tired').addEventListener('click',openTired);
+$('q-tog').addEventListener('click',function(){var big=S.ages.every(function(a){return a==='9-12'||a==='13-16';});if(big)openDuo();else openSpecial();});
+$('ioswarn-go').addEventListener('click',openHowto);
 $('special').addEventListener('click',openSpecial);
 $('duo').addEventListener('click',openDuo);
 $('jadd').addEventListener('click',function(){openJournal('');});
 $('jcancel').addEventListener('click',function(){$('jform').hidden=true;$('jadd').hidden=false;});
 $('jsave').addEventListener('click',function(){var t=$('jtext').value.trim(),a=$('jform').dataset.a||'';if(!t&&!a)return;addJournal(a,t);$('jform').hidden=true;$('jadd').hidden=false;});
-$('s-close').addEventListener('click',closeSheet);
+$('s-close').addEventListener('click',askClose);$('s-close2').addEventListener('click',askClose);
 $('hist-clear').addEventListener('click',function(){store('play.hist','[]');renderFavs();});
 $('s-fav').addEventListener('click',function(){if(current)toggleFav();});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('sheet').hidden)closeSheet();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('sheet').hidden)askClose();});
 $('plan-again').addEventListener('click',function(){if(plan)showPlan(makePlan(plan.type));});
 $('plan-save').addEventListener('click',function(){if(plan)togglePlan();});
 
