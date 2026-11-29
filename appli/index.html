@@ -139,6 +139,8 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 .jentry div{flex:1}.jentry small{color:var(--muted);display:block}.jentry b{display:block;font-size:.95rem}
 .jentry p{white-space:pre-line;font-size:.95rem}
 .jentry .x{background:none;border:0;color:var(--muted);font-size:1.2rem;cursor:pointer;padding:0 4px}
+.chal{border:1.5px dashed #f4b860;border-radius:14px;padding:12px 14px;margin:14px 0 4px;background:#fff}
+.chal p{font-size:1rem}
 .jcount{background:var(--warm);border-radius:12px;padding:10px 12px;margin:10px 0;font-weight:600}
 .toast{position:fixed;left:50%;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 18px);transform:translateX(-50%);background:#2b2d42;color:#fff;border-radius:999px;padding:10px 18px;font-size:.92rem;z-index:60;max-width:90vw;text-align:center}
 </style>
@@ -193,6 +195,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     <h2 data-t="togTitle"></h2>
     <p class="note" data-t="togNote"></p>
     <button type="button" class="special" id="special"><span class="e" aria-hidden="true">⏳</span><span><b data-t="spTitle"></b><small data-t="spSub"></small></span></button>
+    <div class="chal" id="chal" hidden><p class="label" data-t="chalLabel"></p><p id="chal-text"></p></div>
     <p class="label" style="margin-top:16px" data-t="momLabel"></p>
     <div class="moments" id="moments"></div>
     <div class="hist-head"><h2 data-t="jTitle"></h2></div>
@@ -319,7 +322,7 @@ var T={
 };
 // Together tab, special time, journal, sharing (added Nov 2026)
 var X={
- fr:{tabTog:"Ensemble",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
+ fr:{tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
   peHint:"Ces idées se font sans trop bouger. Et pour les soirs où vous êtes vraiment à plat :",peHintGo:"🛋️ Jeux pour parent épuisé",
   kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
   togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée.",
@@ -332,7 +335,7 @@ var X={
    steps:["Pose ton téléphone (ou laisse juste le minuteur ouvert).","Dis-lui : « J'ai 10 minutes rien que pour toi. À quoi on joue ? »","Laisse-le mener : pas de consignes, pas de leçon, pas de questions-tests.","Décris ce qu'il fait (« Tu mets le bloc rouge tout en haut ») et montre que tu t'amuses.","Quand ça sonne, préviens-le et remercie-le : « J'ai adoré jouer avec toi. »"],
    teen:"Avec un ado : 10 minutes à faire ce qu'il aime, lui (un jeu, sa musique, une balade), sans parler des devoirs ni des écrans.",
    start:"▶ Lancer les 10 minutes",pause:"⏸ Pause",resume:"▶ Reprendre",reset:"↺ Recommencer",done:"C'est fini. Bravo, ce moment compte 💛",note:"✍️ Noter ce moment",entry:"Temps spécial (10 min)"}},
- en:{tabTog:"Together",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
+ en:{tabTog:"Together",chalLabel:"🌱 This week's small challenge",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
   peHint:"These ideas don't need much moving. And for the evenings when you're running on empty:",peHintGo:"🛋️ Games for exhausted parents",
   kidPick:"🃏 Let them choose",kidTitle:"Your child chooses!",kidText:"Hand your child the phone: they tap a card, and that's what you play now.",
   togTitle:"Time together, even when you're tired",togNote:"You don't need a whole afternoon: a few minutes of real attention count. Pick whatever fits into your day.",
@@ -345,7 +348,7 @@ var X={
    steps:["Put your phone down (or just leave the timer open).","Tell them: \"I've got 10 minutes just for you. What shall we play?\"","Let them lead: no instructions, no lessons, no quiz questions.","Describe what they're doing (\"You're putting the red block right on top\") and show you're having fun.","When it rings, let them know and thank them: \"I loved playing with you.\""],
    teen:"With a teenager: 10 minutes doing what they like (a game, their music, a walk), without mentioning homework or screens.",
    start:"▶ Start the 10 minutes",pause:"⏸ Pause",resume:"▶ Resume",reset:"↺ Start again",done:"Time's up. Well done, this moment counts 💛",note:"✍️ Note this moment",entry:"Special time (10 min)"}},
- ja:{tabTog:"いっしょに",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
+ ja:{tabTog:"いっしょに",chalLabel:"🌱 今週の小さなチャレンジ",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
   peHint:"あまり動かずにできる遊びです。本当にくたくたな夜は、こちらも：",peHintGo:"🛋️ くたくたな日の遊び",
   kidPick:"🃏 子どもにえらんでもらう",kidTitle:"どれにする？",kidText:"スマホを子どもにわたして、カードを1枚えらんでもらいましょう。それが今の遊びです。",
   togTitle:"疲れていても、いっしょの時間を",togNote:"まる一日はいりません。ほんの数分でも、しっかり向き合う時間には意味があります。今日の生活に合うものをえらんでください。",
@@ -596,7 +599,7 @@ function nextSong(){var o=songList.filter(function(x){return x!==openSong.last;}
 
 // ---- Together: moments of the day, special time, child's choice, journal, sharing ----
 var SITE='https://play.izutech.fr/appli/';
-var moments=null,curMoment=null,lastMoment=null,timer=null;
+var challenges=[],moments=null,curMoment=null,lastMoment=null,timer=null;
 function bar(){var b=document.querySelector('#sheet .bar');b.hidden=$('s-fav').hidden&&$('s-next').hidden;}
 function showSheet(){bar();$('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();}
 function toast(m){var t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){t.hidden=true;},2600);}
@@ -617,7 +620,7 @@ function actions(b,title,text,url,noDid){
   var d=el('button','btn btn-f',L().did);d.type='button';d.addEventListener('click',function(){addJournal(title,'');d.disabled=true;d.textContent='✓';toast(L().didOk);});r.appendChild(d);
   b.appendChild(r);
 }
-function getMoments(){if(moments)return Promise.resolve(moments);return fetch('../assets/json/moments.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){moments=d.moments||[];return moments;});}
+function getMoments(){if(moments)return Promise.resolve(moments);return fetch('../assets/json/moments.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){moments=d.moments||[];challenges=d.challenges||[];return moments;});}
 function momentItems(m){return m.items.filter(function(i){return S.ages.some(function(a){return i.ages.indexOf(a)>=0;});});}
 function renderMoments(){
   getMoments().then(function(all){
@@ -695,7 +698,10 @@ function renderJournal(){
     var x=el('button','x','×');x.type='button';x.setAttribute('aria-label',l.jDel);
     x.addEventListener('click',function(){var k=getList('play.journal');k.splice(i,1);store('play.journal',JSON.stringify(k));renderJournal();});r.appendChild(x);box.appendChild(r);});
 }
-function renderTogether(){renderMoments();renderJournal();}
+// One small challenge per week (changes on Monday)
+function weekNo(){var d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000+3)/7);}
+function renderChallenge(){getMoments().then(function(){if(!challenges.length)return;$('chal-text').textContent=challenges[weekNo()%challenges.length][S.lang];$('chal').hidden=false;}).catch(function(){});}
+function renderTogether(){renderMoments();renderChallenge();renderJournal();}
 
 // Install to home screen
 var deferred=null;
