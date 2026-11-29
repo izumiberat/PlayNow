@@ -157,7 +157,11 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .jentry .x{background:none;border:0;color:var(--muted);font-size:1.2rem;cursor:pointer;padding:0 4px}
 .chal{border:1.5px dashed #f4b860;border-radius:14px;padding:12px 14px;margin:14px 0 4px;background:#fff}
 .chal p{font-size:1rem}
-.jcount{background:var(--warm);border-radius:12px;padding:10px 12px;margin:10px 0;font-weight:600}
+.jcount{display:block;width:100%;text-align:left;border:0;cursor:pointer;background:var(--warm);border-radius:12px;padding:12px 14px;margin:10px 0;font-weight:600;font-size:1rem;min-height:48px}
+.tally{background:#fff;border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin:-4px 0 12px}.tally h3{font-size:1rem;margin:0 0 8px;color:var(--primary-dark)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:.8rem}.cal span{height:30px;display:flex;align-items:center;justify-content:center;border-radius:8px;color:var(--muted)}.cal .wd{height:auto;font-weight:600}.cal .on{background:var(--warm);font-size:1rem}.cal .td{outline:2px solid #f4b860}
+.yr{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;height:70px;margin-top:6px}.yr div{background:#f4b860;border-radius:4px 4px 0 0;min-height:3px}.yr div.z{background:var(--border)}.yrl{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;text-align:center;font-size:.7rem;color:var(--muted);margin-top:2px}
+.tally .muted{font-size:.9rem;margin-top:8px}
 .toast{position:fixed;left:50%;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 18px);transform:translateX(-50%);background:#2b2d42;color:#fff;border-radius:999px;padding:10px 18px;font-size:.92rem;z-index:60;max-width:90vw;text-align:center}
 </style>
 <!-- Anonymous visit count (GoatCounter: no cookies, no personal data). Not loaded inside the Android app, which Google Play already counts. -->
@@ -222,7 +226,8 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
     <p class="label" style="margin-top:16px" data-t="momLabel"></p>
     <div class="moments" id="moments"></div>
     <div class="hist-head"><h2 data-t="jTitle"></h2></div>
-    <p class="jcount" id="jcount" hidden></p>
+    <button type="button" class="jcount" id="jcount" aria-expanded="false" hidden></button>
+    <div class="tally" id="tally" hidden></div>
     <button type="button" class="btn btn-f" id="jadd" data-t="jAdd"></button>
     <div class="jform" id="jform" hidden>
       <textarea id="jtext" maxlength="500"></textarea>
@@ -326,7 +331,7 @@ var T={
   plansTitle:"Un petit programme",plans:{morning:["🌅","Ma matinée","4 activités, des plus actives aux plus calmes"],afternoon:["🌞","Mon après-midi","3 activités pour l'après-midi"],rainy:["🌧️","Jour de pluie","4 activités dedans"],quiet:["🤫","Moment calme","3 activités tranquilles"]},
   total:"Environ {m} minutes en tout",again:"Un autre programme",psave:"☆ Garder",psaved:"★ Gardé",few:"Pas assez d'idées avec ces choix. Essayez sans le niveau d'énergie.",
   favTitle:"Mes favoris",favNote:"Gardés sur ce téléphone uniquement.",favEmpty:"Touchez ☆ sur une activité pour la retrouver ici.",histTitle:"Vues récemment",histClear:"Effacer",remove:"Retirer",
-  add:"☆ Favori",on:"★ Favori",next:"Une autre idée",close:"Fermer",nowBtn:"✨ Une idée pour maintenant",togShort:"💞 10 min ensemble",tiredShort:"🛋️ Je suis à plat",refine:"Préciser : énergie, lieu, durée",more:"Plus de détails",matLine:"Matériel : ",iosWarn:"Sur iPhone, Safari peut effacer vos moments et vos favoris après 7 jours sans visite. Mettez Play Now sur l'écran d'accueil pour les garder.",iosWarnBtn:"Comment faire ›",jDeleted:"Moment supprimé.",undo:"Annuler",timerClose:"Le minuteur tourne encore. Touchez encore une fois pour fermer.",copyFail:"Copie impossible ici. Sélectionnez le texte ci-dessous pour le copier :",min:" min",indoor:"Dedans",outdoor:"Dehors",nomat:"Sans matériel",
+  add:"☆ Favori",on:"★ Favori",next:"Une autre idée",close:"Fermer",tW1:"💞 Cette semaine : 1 moment ensemble",tWN:"💞 Cette semaine : {n} moments ensemble",tW0:"🌱 Une nouvelle semaine commence. Un petit moment aujourd'hui ?",tMonth:"{n} moments en {m}",tMonth1:"1 moment en {m}",tYear:"Votre année en moments",tYearN:"{n} moments en {y}",tEvery:"Chaque moment compte, même les tout petits.",nowBtn:"✨ Une idée pour maintenant",togShort:"💞 10 min ensemble",tiredShort:"🛋️ Je suis à plat",refine:"Préciser : énergie, lieu, durée",more:"Plus de détails",matLine:"Matériel : ",iosWarn:"Sur iPhone, Safari peut effacer vos moments et vos favoris après 7 jours sans visite. Mettez Play Now sur l'écran d'accueil pour les garder.",iosWarnBtn:"Comment faire ›",jDeleted:"Moment supprimé.",undo:"Annuler",timerClose:"Le minuteur tourne encore. Touchez encore une fois pour fermer.",copyFail:"Copie impossible ici. Sélectionnez le texte ci-dessous pour le copier :",min:" min",indoor:"Dedans",outdoor:"Dehors",nomat:"Sans matériel",
   materials:"Matériel",none:"Aucun matériel",steps:"Comment faire",tip:"Petit conseil",safety:"Attention",variations:"Pour varier",
   relaxed:"Pas d'idée avec tous ces choix pour cet âge, voici la plus proche.",cycle:"Vous avez vu toutes les idées de ce type pour cet âge. On recommence"+N+"!",loading:"Chargement…",error:"Impossible de charger les activités. Vérifiez votre connexion.",
   site:"Le site complet",idea:"Proposer une idée",
@@ -339,7 +344,7 @@ var T={
   plansTitle:"A little plan",plans:{morning:["🌅","My morning","4 activities, from lively to calm"],afternoon:["🌞","My afternoon","3 activities for the afternoon"],rainy:["🌧️","Rainy day","4 indoor activities"],quiet:["🤫","Quiet time","3 calm activities"]},
   total:"About {m} minutes in all",again:"Another plan",psave:"☆ Save",psaved:"★ Saved",few:"Not enough ideas with these choices. Try without the energy level.",
   favTitle:"My favourites",favNote:"Kept on this phone only.",favEmpty:"Tap ☆ on an activity to find it here.",histTitle:"Recently viewed",histClear:"Clear",remove:"Remove",
-  add:"☆ Favourite",on:"★ Favourite",next:"Another idea",close:"Close",nowBtn:"✨ An idea for right now",togShort:"💞 10 min together",tiredShort:"🛋️ I'm exhausted",refine:"Refine: energy, place, time",more:"More details",matLine:"You need: ",iosWarn:"On iPhone, Safari may erase your moments and favourites after 7 days without a visit. Put Play Now on your home screen to keep them.",iosWarnBtn:"How ›",jDeleted:"Moment deleted.",undo:"Undo",timerClose:"The timer is still running. Tap once more to close.",copyFail:"Couldn't copy here. Select the text below to copy it:",min:" min",indoor:"Indoors",outdoor:"Outdoors",nomat:"Nothing needed",
+  add:"☆ Favourite",on:"★ Favourite",next:"Another idea",close:"Close",tW1:"💞 This week: 1 moment together",tWN:"💞 This week: {n} moments together",tW0:"🌱 A new week begins. A small moment today?",tMonth:"{n} moments in {m}",tMonth1:"1 moment in {m}",tYear:"Your year in moments",tYearN:"{n} moments in {y}",tEvery:"Every moment counts, even the tiny ones.",nowBtn:"✨ An idea for right now",togShort:"💞 10 min together",tiredShort:"🛋️ I'm exhausted",refine:"Refine: energy, place, time",more:"More details",matLine:"You need: ",iosWarn:"On iPhone, Safari may erase your moments and favourites after 7 days without a visit. Put Play Now on your home screen to keep them.",iosWarnBtn:"How ›",jDeleted:"Moment deleted.",undo:"Undo",timerClose:"The timer is still running. Tap once more to close.",copyFail:"Couldn't copy here. Select the text below to copy it:",min:" min",indoor:"Indoors",outdoor:"Outdoors",nomat:"Nothing needed",
   materials:"You'll need",none:"Nothing needed",steps:"How to play",tip:"Tip",safety:"Safety",variations:"Variations",
   relaxed:"No idea matches all these choices for this age, so here is the closest one.",cycle:"You've seen every idea of this kind for this age. Starting again!",loading:"Loading…",error:"Couldn't load the activities. Check your connection.",
   site:"Full website",idea:"Share an idea",
@@ -352,7 +357,7 @@ var T={
   plansTitle:"遊びのプラン",plans:{morning:["🌅","午前のプラン","活発な遊びから静かな遊びへ、4つ"],afternoon:["🌞","午後のプラン","午後に3つ"],rainy:["🌧️","雨の日","室内で4つ"],quiet:["🤫","静かな時間","落ち着いた遊びを3つ"]},
   total:"全部で約{m}分",again:"ほかのプラン",psave:"☆ 保存",psaved:"★ 保存済み",few:"この条件ではプランを作れません。元気度の選択を外してみてください。",
   favTitle:"お気に入り",favNote:"この端末にだけ保存されます。",favEmpty:"遊びの☆を押すと、ここに保存されます。",histTitle:"最近見た遊び",histClear:"消去",remove:"削除",
-  add:"☆ お気に入り",on:"★ お気に入り",next:"ほかのアイデア",close:"閉じる",nowBtn:"✨ 今すぐできるアイデア",togShort:"💞 いっしょに10分",tiredShort:"🛋️ くたくたです",refine:"しぼりこむ：体力・場所・時間",more:"くわしく見る",matLine:"用意するもの：",iosWarn:"iPhoneのSafariでは、7日間ひらかないと「思い出」やお気に入りが消えることがあります。ホーム画面に追加すると残ります。",iosWarnBtn:"やり方 ›",jDeleted:"削除しました。",undo:"元に戻す",timerClose:"タイマーが動いています。もう一度タップすると閉じます。",copyFail:"ここではコピーできませんでした。下の文字を選んでコピーしてください：",min:"分",indoor:"室内",outdoor:"屋外",nomat:"道具なし",
+  add:"☆ お気に入り",on:"★ お気に入り",next:"ほかのアイデア",close:"閉じる",tW1:"💞 今週：いっしょの時間 1回",tWN:"💞 今週：いっしょの時間 {n}回",tW0:"🌱 新しい一週間のはじまり。今日、ちょっとだけいっしょに？",tMonth:"{m}：{n}回",tMonth1:"{m}：1回",tYear:"この一年のいっしょの時間",tYearN:"{y}年：{n}回",tEvery:"どんなに短い時間でも、ひとつひとつが大切です。",nowBtn:"✨ 今すぐできるアイデア",togShort:"💞 いっしょに10分",tiredShort:"🛋️ くたくたです",refine:"しぼりこむ：体力・場所・時間",more:"くわしく見る",matLine:"用意するもの：",iosWarn:"iPhoneのSafariでは、7日間ひらかないと「思い出」やお気に入りが消えることがあります。ホーム画面に追加すると残ります。",iosWarnBtn:"やり方 ›",jDeleted:"削除しました。",undo:"元に戻す",timerClose:"タイマーが動いています。もう一度タップすると閉じます。",copyFail:"ここではコピーできませんでした。下の文字を選んでコピーしてください：",min:"分",indoor:"室内",outdoor:"屋外",nomat:"道具なし",
   materials:"用意するもの",none:"なし",steps:"遊び方",tip:"ひとことアドバイス",safety:"注意",variations:"アレンジ",
   relaxed:"すべての条件に合う遊びがないので、近いものを表示しています。",cycle:"この年齢のこのタイプの遊びはすべて見ました。最初からもう一度！",loading:"読み込み中…",error:"読み込めませんでした。接続を確認してください。",
   site:"サイト版",idea:"アイデアを送る",
@@ -742,9 +747,31 @@ function openKidPick(){
 // Journal "Our moments" (kept on the phone)
 function addJournal(a,t){var j=getList('play.journal');j.unshift({d:new Date().toISOString(),a:a||'',t:t||''});store('play.journal',JSON.stringify(j.slice(0,300)));renderJournal();}
 function openJournal(a){$('jform').hidden=false;$('jadd').hidden=true;$('jtext').value='';$('jform').dataset.a=a||'';$('jtext').focus();}
+function dayKey(d){return d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate();}
+function tallyDays(j){var m={};j.forEach(function(e){var d=new Date(e.d);if(!isNaN(d))m[dayKey(d)]=(m[dayKey(d)]||0)+1;});return m;}
+function tallyWeek(j){var n=new Date(),st=new Date(n.getFullYear(),n.getMonth(),n.getDate()-((n.getDay()+6)%7));return j.filter(function(e){var d=new Date(e.d);return d>=st;}).length;}
+function renderTally(){
+  var l=L(),j=getList('play.journal'),days=tallyDays(j),box=$('tally'),n=new Date(),y=n.getFullYear(),mo=n.getMonth(),loc=S.lang==='ja'?'ja-JP':S.lang;box.innerHTML='';
+  var mName='';try{mName=n.toLocaleDateString(loc,{month:'long'});}catch(e){}
+  var inMonth=j.filter(function(e){var d=new Date(e.d);return d.getFullYear()===y&&d.getMonth()===mo;}).length;
+  box.appendChild(el('h3',null,(inMonth===1?l.tMonth1:l.tMonth.replace('{n}',inMonth)).replace('{m}',mName)));
+  var cal=el('div','cal');
+  for(var i=0;i<7;i++){var wd=new Date(2024,0,1+i),t='';try{t=wd.toLocaleDateString(loc,{weekday:'narrow'});}catch(e){}cal.appendChild(el('span','wd',t));}
+  var first=(new Date(y,mo,1).getDay()+6)%7,last=new Date(y,mo+1,0).getDate();
+  for(i=0;i<first;i++)cal.appendChild(el('span'));
+  for(var d=1;d<=last;d++){var on=days[y+'-'+mo+'-'+d],c=el('span',(on?'on':'')+(d===n.getDate()?' td':''),on?'💛':String(d));c.setAttribute('aria-label',d+(on?' 💛':''));cal.appendChild(c);}
+  box.appendChild(cal);
+  var per=[],tot=0;for(i=0;i<12;i++)per.push(0);j.forEach(function(e){var x=new Date(e.d);if(x.getFullYear()===y){per[x.getMonth()]++;tot++;}});
+  var mx=Math.max.apply(null,per.concat([1]));
+  var h=el('h3',null,l.tYear);h.style.marginTop='16px';box.appendChild(h);
+  var yr=el('div','yr'),lb=el('div','yrl');per.forEach(function(v,k){var b=el('div',v?'':'z');b.style.height=Math.max(3,Math.round(v/mx*66))+'px';b.title=v;yr.appendChild(b);
+    var t='';try{t=new Date(y,k,1).toLocaleDateString(loc,{month:'narrow'});}catch(e){}lb.appendChild(el('span',null,t));});
+  box.appendChild(yr);box.appendChild(lb);
+  box.appendChild(el('p','muted',l.tYearN.replace('{n}',tot).replace('{y}',y)+' · '+l.tEvery));
+}
 function renderJournal(){
   var j=getList('play.journal'),l=L(),box=$('jlist');box.innerHTML='';
-  var c=$('jcount');c.hidden=!j.length;c.textContent=j.length===1?l.jCount1:l.jCountN.replace('{n}',j.length);
+  var c=$('jcount');c.hidden=!j.length;if(j.length){var w=tallyWeek(j);c.textContent=(w?(w===1?l.tW1:l.tWN.replace('{n}',w)):l.tW0)+'  ›';}if(!$('tally').hidden)renderTally();
   j.forEach(function(e,i){var r=el('div','jentry'),d=el('div'),dt='';
     try{dt=new Date(e.d).toLocaleDateString(S.lang==='ja'?'ja-JP':S.lang,{day:'numeric',month:'long',year:'numeric'});}catch(x){}
     d.appendChild(el('small',null,dt));if(e.a)d.appendChild(el('b',null,e.a));if(e.t)d.appendChild(el('p',null,e.t));r.appendChild(d);
@@ -883,6 +910,7 @@ $('ioswarn-go').addEventListener('click',openHowto);
 $('special').addEventListener('click',openSpecial);
 $('duo').addEventListener('click',openDuo);
 $('jadd').addEventListener('click',function(){openJournal('');});
+$('jcount').addEventListener('click',function(){var t=$('tally'),o=t.hidden;t.hidden=!o;this.setAttribute('aria-expanded',o);if(o)renderTally();});
 $('jcancel').addEventListener('click',function(){$('jform').hidden=true;$('jadd').hidden=false;});
 $('jsave').addEventListener('click',function(){var t=$('jtext').value.trim(),a=$('jform').dataset.a||'';if(!t&&!a)return;addJournal(a,t);$('jform').hidden=true;$('jadd').hidden=false;});
 $('s-close').addEventListener('click',askClose);$('s-close2').addEventListener('click',askClose);
