@@ -212,10 +212,14 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     <p class="muted" style="font-size:.85rem;margin-top:8px" data-t="jPrivate"></p>
     <div class="remind" id="remind" hidden>
       <p class="label" data-t="remLabel" style="margin-bottom:4px"></p>
-      <p class="muted" data-t="remHint" style="font-size:.9rem"></p>
+      <p class="muted" id="rem-hint" style="font-size:.9rem"></p>
       <div class="row" style="align-items:center">
         <input type="time" id="rem-time" value="18:30" aria-label="⏰">
         <button type="button" class="btn btn-p" id="rem-btn"></button>
+      </div>
+      <div class="row" id="rem-cal" hidden>
+        <button type="button" class="btn btn-p" id="cal-ics"></button>
+        <button type="button" class="btn btn-g" id="cal-google"></button>
       </div>
       <p class="muted" id="rem-state" style="margin-top:8px" aria-live="polite"></p>
     </div>
@@ -334,7 +338,7 @@ var T={
 };
 // Together tab, special time, journal, sharing (added Nov 2026)
 var X={
- fr:{remLabel:"🔔 Un petit rappel chaque jour",remHint:"Une seule notification par jour, à l'heure de votre choix. Vous pouvez l'arrêter quand vous voulez.",remOn:"Activer le rappel",remOff:"Arrêter le rappel",remSave:"Changer l'heure",remIs:"✓ Rappel chaque jour à {t}.",remNone:"Pas de rappel pour l'instant.",remDenied:"Les notifications sont bloquées : autorisez-les pour Play Now dans les réglages du téléphone, puis réessayez.",remBody:"Une idée de 10 minutes pour un moment ensemble ? 💞",remChannel:"Rappel quotidien",tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
+ fr:{calHint:"Choisissez l'heure, puis ajoutez le rappel à votre agenda : un petit événement de 10 minutes, chaque jour. Pour l'arrêter, supprimez-le simplement de votre agenda.",calIcs:"📅 Ajouter à mon agenda",calGoogle:"Google Agenda",calTitle:"Play Now : 10 minutes ensemble 💞",calDone:"Ouvrez le fichier téléchargé pour l'ajouter à votre agenda.",remLabel:"🔔 Un petit rappel chaque jour",remHint:"Une seule notification par jour, à l'heure de votre choix. Vous pouvez l'arrêter quand vous voulez.",remOn:"Activer le rappel",remOff:"Arrêter le rappel",remSave:"Changer l'heure",remIs:"✓ Rappel chaque jour à {t}.",remNone:"Pas de rappel pour l'instant.",remDenied:"Les notifications sont bloquées : autorisez-les pour Play Now dans les réglages du téléphone, puis réessayez.",remBody:"Une idée de 10 minutes pour un moment ensemble ? 💞",remChannel:"Rappel quotidien",tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
   peHint:"Ces idées se font sans trop bouger. Et pour les soirs où vous êtes vraiment à plat :",peHintGo:"🛋️ Jeux pour parent épuisé",
   kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
   togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée.",
@@ -347,7 +351,7 @@ var X={
    steps:["Pose ton téléphone (ou laisse juste le minuteur ouvert).","Dis-lui : « J'ai 10 minutes rien que pour toi. À quoi on joue ? »","Laisse-le mener : pas de consignes, pas de leçon, pas de questions-tests.","Décris ce qu'il fait (« Tu mets le bloc rouge tout en haut ») et montre que tu t'amuses.","Quand ça sonne, préviens-le et remercie-le : « J'ai adoré jouer avec toi. »"],
    teen:"Avec un ado : 10 minutes à faire ce qu'il aime, lui (un jeu, sa musique, une balade), sans parler des devoirs ni des écrans.",
    start:"▶ Lancer les 10 minutes",pause:"⏸ Pause",resume:"▶ Reprendre",reset:"↺ Recommencer",done:"C'est fini. Bravo, ce moment compte 💛",note:"✍️ Noter ce moment",entry:"Temps spécial (10 min)"}},
- en:{remLabel:"🔔 A little reminder every day",remHint:"Just one notification a day, at the time you choose. You can stop it whenever you like.",remOn:"Turn on the reminder",remOff:"Stop the reminder",remSave:"Change the time",remIs:"✓ Reminder every day at {t}.",remNone:"No reminder for now.",remDenied:"Notifications are blocked: allow them for Play Now in your phone settings, then try again.",remBody:"A 10-minute idea for a moment together? 💞",remChannel:"Daily reminder",tabTog:"Together",chalLabel:"🌱 This week's small challenge",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
+ en:{calHint:"Pick a time, then add the reminder to your calendar: a small 10-minute event, every day. To stop it, just delete it from your calendar.",calIcs:"📅 Add to my calendar",calGoogle:"Google Calendar",calTitle:"Play Now: 10 minutes together 💞",calDone:"Open the downloaded file to add it to your calendar.",remLabel:"🔔 A little reminder every day",remHint:"Just one notification a day, at the time you choose. You can stop it whenever you like.",remOn:"Turn on the reminder",remOff:"Stop the reminder",remSave:"Change the time",remIs:"✓ Reminder every day at {t}.",remNone:"No reminder for now.",remDenied:"Notifications are blocked: allow them for Play Now in your phone settings, then try again.",remBody:"A 10-minute idea for a moment together? 💞",remChannel:"Daily reminder",tabTog:"Together",chalLabel:"🌱 This week's small challenge",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
   peHint:"These ideas don't need much moving. And for the evenings when you're running on empty:",peHintGo:"🛋️ Games for exhausted parents",
   kidPick:"🃏 Let them choose",kidTitle:"Your child chooses!",kidText:"Hand your child the phone: they tap a card, and that's what you play now.",
   togTitle:"Time together, even when you're tired",togNote:"You don't need a whole afternoon: a few minutes of real attention count. Pick whatever fits into your day.",
@@ -360,7 +364,7 @@ var X={
    steps:["Put your phone down (or just leave the timer open).","Tell them: \"I've got 10 minutes just for you. What shall we play?\"","Let them lead: no instructions, no lessons, no quiz questions.","Describe what they're doing (\"You're putting the red block right on top\") and show you're having fun.","When it rings, let them know and thank them: \"I loved playing with you.\""],
    teen:"With a teenager: 10 minutes doing what they like (a game, their music, a walk), without mentioning homework or screens.",
    start:"▶ Start the 10 minutes",pause:"⏸ Pause",resume:"▶ Resume",reset:"↺ Start again",done:"Time's up. Well done, this moment counts 💛",note:"✍️ Note this moment",entry:"Special time (10 min)"}},
- ja:{remLabel:"🔔 毎日の小さなリマインダー",remHint:"1日1回だけ、好きな時間にお知らせします。いつでも止められます。",remOn:"リマインダーをオンにする",remOff:"リマインダーを止める",remSave:"時間を変更",remIs:"✓ 毎日{t}にお知らせします。",remNone:"リマインダーは設定されていません。",remDenied:"通知がオフになっています。スマホの設定でPlay Nowの通知を許可してから、もう一度お試しください。",remBody:"いっしょに過ごす10分間のアイデアはいかが？💞",remChannel:"毎日のリマインダー",tabTog:"いっしょに",chalLabel:"🌱 今週の小さなチャレンジ",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
+ ja:{calHint:"時間を選んで、カレンダーに追加しましょう。毎日10分の小さな予定になります。やめたいときは、カレンダーから削除するだけです。",calIcs:"📅 カレンダーに追加",calGoogle:"Googleカレンダー",calTitle:"Play Now：いっしょに10分 💞",calDone:"ダウンロードしたファイルを開いて、カレンダーに追加してください。",remLabel:"🔔 毎日の小さなリマインダー",remHint:"1日1回だけ、好きな時間にお知らせします。いつでも止められます。",remOn:"リマインダーをオンにする",remOff:"リマインダーを止める",remSave:"時間を変更",remIs:"✓ 毎日{t}にお知らせします。",remNone:"リマインダーは設定されていません。",remDenied:"通知がオフになっています。スマホの設定でPlay Nowの通知を許可してから、もう一度お試しください。",remBody:"いっしょに過ごす10分間のアイデアはいかが？💞",remChannel:"毎日のリマインダー",tabTog:"いっしょに",chalLabel:"🌱 今週の小さなチャレンジ",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
   peHint:"あまり動かずにできる遊びです。本当にくたくたな夜は、こちらも：",peHintGo:"🛋️ くたくたな日の遊び",
   kidPick:"🃏 子どもにえらんでもらう",kidTitle:"どれにする？",kidText:"スマホを子どもにわたして、カードを1枚えらんでもらいましょう。それが今の遊びです。",
   togTitle:"疲れていても、いっしょの時間を",togNote:"まる一日はいりません。ほんの数分でも、しっかり向き合う時間には意味があります。今日の生活に合うものをえらんでください。",
@@ -724,7 +728,10 @@ function remTime(){var v=($('rem-time').value||'18:30').split(':');return {h:Num
 function remSend(on){var t=remTime(),l=L();$('rem-btn').disabled=true;
   remPost({reminder:on?{on:true,h:t.h,m:t.m,title:'Play Now',body:l.remBody,channel:l.remChannel}:{on:false}});}
 function renderRem(){
-  if(!hasRem()){$('remind').hidden=true;return;}
+  var l0=L();$('remind').hidden=false;
+  if(!hasRem()){$('rem-hint').textContent=l0.calHint;$('rem-btn').hidden=true;$('rem-state').textContent='';$('rem-cal').hidden=false;
+    $('cal-ics').textContent=l0.calIcs;$('cal-google').textContent=l0.calGoogle;return;}
+  $('rem-hint').textContent=l0.remHint;$('rem-cal').hidden=true;$('rem-btn').hidden=false;
   var l=L(),t=remTime(),changed=rem.on&&(t.h!==rem.h||t.m!==rem.m);$('remind').hidden=false;$('rem-btn').disabled=false;
   $('rem-btn').textContent=!rem.on?l.remOn:(changed?l.remSave:l.remOff);
   $('rem-btn').className='btn '+(rem.on&&!changed?'btn-g':'btn-p');
@@ -737,6 +744,32 @@ if(hasRem()){
   $('rem-time').addEventListener('input',renderRem);
   remPost({reminderGet:true});
 }
+
+// Calendar reminder for the web version (iPhone, browsers): a daily 10-minute event with an alert
+function calStart(){var t=remTime(),d=new Date();d.setHours(t.h,t.m,0,0);if(d<new Date())d.setDate(d.getDate()+1);return d;}
+function calStamp(d){return d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'T'+pad(d.getHours())+pad(d.getMinutes())+'00';}
+function calLink(){return 'https://play.izutech.fr/appli/?tab=together&lang='+S.lang;}
+function calIcs(){
+  var l=L(),a=calStart(),b=new Date(a.getTime()+10*60000),now=new Date();
+  var esc=function(x){return String(x).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');};
+  var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Play Now//play.izutech.fr//FR','CALSCALE:GREGORIAN','BEGIN:VEVENT',
+    'UID:playnow-daily-'+now.getTime()+'@play.izutech.fr','DTSTAMP:'+now.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,''),
+    'DTSTART:'+calStamp(a),'DTEND:'+calStamp(b),'RRULE:FREQ=DAILY','SUMMARY:'+esc(l.calTitle),
+    'DESCRIPTION:'+esc(l.remBody+'\n'+calLink()),'URL:'+calLink(),
+    'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+esc(l.calTitle),'TRIGGER:PT0M','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  var u=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'})),x=el('a');x.href=u;x.download='play-now-rappel.ics';
+  document.body.appendChild(x);x.click();x.remove();setTimeout(function(){URL.revokeObjectURL(u);},5000);
+  $('rem-state').textContent=l.calDone;
+}
+function calGoogle(){
+  var l=L(),a=calStart(),b=new Date(a.getTime()+10*60000),tz='';
+  try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  var q='action=TEMPLATE&text='+encodeURIComponent(l.calTitle)+'&details='+encodeURIComponent(l.remBody+'\n'+calLink())+
+    '&dates='+calStamp(a)+'/'+calStamp(b)+'&recur='+encodeURIComponent('RRULE:FREQ=DAILY')+(tz?'&ctz='+encodeURIComponent(tz):'');
+  window.open('https://calendar.google.com/calendar/render?'+q,'_blank','noopener');
+}
+$('cal-ics').addEventListener('click',calIcs);
+$('cal-google').addEventListener('click',calGoogle);
 
 // Install to home screen
 var deferred=null;
