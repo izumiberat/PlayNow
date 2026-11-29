@@ -81,6 +81,9 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 .foot{text-align:center;font-size:.85rem;color:var(--muted);margin-top:22px}
 .foot a{color:var(--primary)}
 
+.remind{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:12px 14px;margin-top:16px}
+.remind input[type=time]{font:inherit;font-size:1.1rem;border:1.5px solid var(--border);border-radius:12px;padding:9px 10px;min-height:46px;background:#fff}
+.remind .btn{flex:1}
 /* Bottom tabs */
 .tabs{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom);z-index:20}
 .tabs .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);height:var(--tabh)}
@@ -207,6 +210,15 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     </div>
     <div id="jlist" class="list" style="margin-top:12px"></div>
     <p class="muted" style="font-size:.85rem;margin-top:8px" data-t="jPrivate"></p>
+    <div class="remind" id="remind" hidden>
+      <p class="label" data-t="remLabel" style="margin-bottom:4px"></p>
+      <p class="muted" data-t="remHint" style="font-size:.9rem"></p>
+      <div class="row" style="align-items:center">
+        <input type="time" id="rem-time" value="18:30" aria-label="⏰">
+        <button type="button" class="btn btn-p" id="rem-btn"></button>
+      </div>
+      <p class="muted" id="rem-state" style="margin-top:8px" aria-live="polite"></p>
+    </div>
   </section>
 
   <!-- Plans -->
@@ -322,7 +334,7 @@ var T={
 };
 // Together tab, special time, journal, sharing (added Nov 2026)
 var X={
- fr:{tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
+ fr:{remLabel:"🔔 Un petit rappel chaque jour",remHint:"Une seule notification par jour, à l'heure de votre choix. Vous pouvez l'arrêter quand vous voulez.",remOn:"Activer le rappel",remOff:"Arrêter le rappel",remSave:"Changer l'heure",remIs:"✓ Rappel chaque jour à {t}.",remNone:"Pas de rappel pour l'instant.",remDenied:"Les notifications sont bloquées : autorisez-les pour Play Now dans les réglages du téléphone, puis réessayez.",remBody:"Une idée de 10 minutes pour un moment ensemble ? 💞",remChannel:"Rappel quotidien",tabTog:"Ensemble",chalLabel:"🌱 Le petit défi de la semaine",pe:{low:"🛋️ Fatigué(e)",medium:"🙂 Moyenne",high:"⚡ En forme"},
   peHint:"Ces idées se font sans trop bouger. Et pour les soirs où vous êtes vraiment à plat :",peHintGo:"🛋️ Jeux pour parent épuisé",
   kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
   togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée.",
@@ -335,7 +347,7 @@ var X={
    steps:["Pose ton téléphone (ou laisse juste le minuteur ouvert).","Dis-lui : « J'ai 10 minutes rien que pour toi. À quoi on joue ? »","Laisse-le mener : pas de consignes, pas de leçon, pas de questions-tests.","Décris ce qu'il fait (« Tu mets le bloc rouge tout en haut ») et montre que tu t'amuses.","Quand ça sonne, préviens-le et remercie-le : « J'ai adoré jouer avec toi. »"],
    teen:"Avec un ado : 10 minutes à faire ce qu'il aime, lui (un jeu, sa musique, une balade), sans parler des devoirs ni des écrans.",
    start:"▶ Lancer les 10 minutes",pause:"⏸ Pause",resume:"▶ Reprendre",reset:"↺ Recommencer",done:"C'est fini. Bravo, ce moment compte 💛",note:"✍️ Noter ce moment",entry:"Temps spécial (10 min)"}},
- en:{tabTog:"Together",chalLabel:"🌱 This week's small challenge",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
+ en:{remLabel:"🔔 A little reminder every day",remHint:"Just one notification a day, at the time you choose. You can stop it whenever you like.",remOn:"Turn on the reminder",remOff:"Stop the reminder",remSave:"Change the time",remIs:"✓ Reminder every day at {t}.",remNone:"No reminder for now.",remDenied:"Notifications are blocked: allow them for Play Now in your phone settings, then try again.",remBody:"A 10-minute idea for a moment together? 💞",remChannel:"Daily reminder",tabTog:"Together",chalLabel:"🌱 This week's small challenge",pe:{low:"🛋️ Tired",medium:"🙂 So-so",high:"⚡ Full of beans"},
   peHint:"These ideas don't need much moving. And for the evenings when you're running on empty:",peHintGo:"🛋️ Games for exhausted parents",
   kidPick:"🃏 Let them choose",kidTitle:"Your child chooses!",kidText:"Hand your child the phone: they tap a card, and that's what you play now.",
   togTitle:"Time together, even when you're tired",togNote:"You don't need a whole afternoon: a few minutes of real attention count. Pick whatever fits into your day.",
@@ -348,7 +360,7 @@ var X={
    steps:["Put your phone down (or just leave the timer open).","Tell them: \"I've got 10 minutes just for you. What shall we play?\"","Let them lead: no instructions, no lessons, no quiz questions.","Describe what they're doing (\"You're putting the red block right on top\") and show you're having fun.","When it rings, let them know and thank them: \"I loved playing with you.\""],
    teen:"With a teenager: 10 minutes doing what they like (a game, their music, a walk), without mentioning homework or screens.",
    start:"▶ Start the 10 minutes",pause:"⏸ Pause",resume:"▶ Resume",reset:"↺ Start again",done:"Time's up. Well done, this moment counts 💛",note:"✍️ Note this moment",entry:"Special time (10 min)"}},
- ja:{tabTog:"いっしょに",chalLabel:"🌱 今週の小さなチャレンジ",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
+ ja:{remLabel:"🔔 毎日の小さなリマインダー",remHint:"1日1回だけ、好きな時間にお知らせします。いつでも止められます。",remOn:"リマインダーをオンにする",remOff:"リマインダーを止める",remSave:"時間を変更",remIs:"✓ 毎日{t}にお知らせします。",remNone:"リマインダーは設定されていません。",remDenied:"通知がオフになっています。スマホの設定でPlay Nowの通知を許可してから、もう一度お試しください。",remBody:"いっしょに過ごす10分間のアイデアはいかが？💞",remChannel:"毎日のリマインダー",tabTog:"いっしょに",chalLabel:"🌱 今週の小さなチャレンジ",pe:{low:"🛋️ 疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
   peHint:"あまり動かずにできる遊びです。本当にくたくたな夜は、こちらも：",peHintGo:"🛋️ くたくたな日の遊び",
   kidPick:"🃏 子どもにえらんでもらう",kidTitle:"どれにする？",kidText:"スマホを子どもにわたして、カードを1枚えらんでもらいましょう。それが今の遊びです。",
   togTitle:"疲れていても、いっしょの時間を",togNote:"まる一日はいりません。ほんの数分でも、しっかり向き合う時間には意味があります。今日の生活に合うものをえらんでください。",
@@ -701,7 +713,30 @@ function renderJournal(){
 // One small challenge per week (changes on Monday)
 function weekNo(){var d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000+3)/7);}
 function renderChallenge(){getMoments().then(function(){if(!challenges.length)return;$('chal-text').textContent=challenges[weekNo()%challenges.length][S.lang];$('chal').hidden=false;}).catch(function(){});}
-function renderTogether(){renderMoments();renderChallenge();renderJournal();}
+function renderTogether(){renderMoments();renderChallenge();renderJournal();renderRem();}
+
+// Daily reminder: only inside the Android app 2.1+, which schedules it (see App.tsx in playideas-app)
+var rem={on:false,h:18,m:30,denied:false,known:false};
+function hasRem(){return !!(window.pnApp&&window.pnApp.reminders&&window.ReactNativeWebView);}
+function remPost(o){try{window.ReactNativeWebView.postMessage(JSON.stringify(o));}catch(e){}}
+function pad(n){return (n<10?'0':'')+n;}
+function remTime(){var v=($('rem-time').value||'18:30').split(':');return {h:Number(v[0])||0,m:Number(v[1])||0};}
+function remSend(on){var t=remTime(),l=L();$('rem-btn').disabled=true;
+  remPost({reminder:on?{on:true,h:t.h,m:t.m,title:'Play Now',body:l.remBody,channel:l.remChannel}:{on:false}});}
+function renderRem(){
+  if(!hasRem()){$('remind').hidden=true;return;}
+  var l=L(),t=remTime(),changed=rem.on&&(t.h!==rem.h||t.m!==rem.m);$('remind').hidden=false;$('rem-btn').disabled=false;
+  $('rem-btn').textContent=!rem.on?l.remOn:(changed?l.remSave:l.remOff);
+  $('rem-btn').className='btn '+(rem.on&&!changed?'btn-g':'btn-p');
+  $('rem-state').textContent=rem.denied?l.remDenied:(rem.on?l.remIs.replace('{t}',pad(rem.h)+':'+pad(rem.m)):l.remNone);
+}
+window.pnReminder=function(st){if(!st)return;rem.on=!!st.on;rem.denied=!!st.denied;rem.known=true;
+  if(st.on){rem.h=Number(st.h)||0;rem.m=Number(st.m)||0;$('rem-time').value=pad(rem.h)+':'+pad(rem.m);}renderRem();};
+if(hasRem()){
+  $('rem-btn').addEventListener('click',function(){var t=remTime();if(rem.on&&(t.h!==rem.h||t.m!==rem.m))remSend(true);else remSend(!rem.on);});
+  $('rem-time').addEventListener('input',renderRem);
+  remPost({reminderGet:true});
+}
 
 // Install to home screen
 var deferred=null;
@@ -727,7 +762,7 @@ function loadAge(){
 }
 
 // Events
-$('lang').addEventListener('change',function(){S.lang=this.value;store('play.lang',S.lang);byAge={};plan=null;$('plan').hidden=true;applyLang();loadAge();});
+$('lang').addEventListener('change',function(){if(hasRem()&&rem.on)setTimeout(function(){remSend(true);},0);S.lang=this.value;store('play.lang',S.lang);byAge={};plan=null;$('plan').hidden=true;applyLang();loadAge();});
 document.querySelectorAll('.age').forEach(function(b){b.addEventListener('click',function(){
   var a=b.dataset.age,i=S.ages.indexOf(a);
   if(i>=0){if(S.ages.length===1)return;S.ages.splice(i,1);}else{S.ages.push(a);S.ages.sort(function(x,y){return AGES.indexOf(x)-AGES.indexOf(y);});}
