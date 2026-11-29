@@ -126,6 +126,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 .pehint{background:var(--warm);border-radius:12px;padding:10px 12px;font-size:.92rem;margin:-6px 0 14px}
 .pehint button{margin-top:6px}
 .special{width:100%;border:0;border-radius:18px;padding:16px;text-align:left;cursor:pointer;display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,#d64e8a,#f4a261);color:#fff;box-shadow:0 6px 14px rgba(214,78,138,.3);margin-bottom:6px}
+.special.duo{background:linear-gradient(135deg,#3a6ea5,#2a9d8f);box-shadow:0 6px 14px rgba(58,110,165,.3)}
 .special .e{font-size:2.2rem;line-height:1}.special b{display:block;font-size:1.15rem}.special small{opacity:.95}
 .moments{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
 .mbtn{border:1.5px solid var(--border);background:#fff;border-radius:14px;padding:12px 10px;cursor:pointer;display:flex;gap:8px;align-items:center;text-align:left;font-weight:600;font-size:.95rem;min-height:56px}
@@ -204,6 +205,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
     <h2 data-t="togTitle"></h2>
     <p class="note" data-t="togNote"></p>
     <button type="button" class="special" id="special"><span class="e" aria-hidden="true">⏳</span><span><b data-t="spTitle"></b><small data-t="spSub"></small></span></button>
+    <button type="button" class="special duo" id="duo" hidden><span class="e" aria-hidden="true">🤝</span><span><b data-t="duoTitle"></b><small data-t="duoSub"></small></span></button>
     <div class="chal" id="chal" hidden><p class="label" data-t="chalLabel"></p><p id="chal-text"></p></div>
     <p class="label" style="margin-top:16px" data-t="momLabel"></p>
     <div class="moments" id="moments"></div>
@@ -348,7 +350,7 @@ var X={
   peHint:"Ces idées se font sans trop bouger. Et pour les soirs où vous êtes vraiment à plat :",peHintGo:"🛋️ Jeux pour parent épuisé",
   kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
   togTitle:"Du temps ensemble, même fatigué",togNote:"Pas besoin d'un après-midi entier : quelques minutes d'attention vraie, ça compte. Choisissez ce qui tient dans votre journée.",
-  spTitle:"Le temps spécial · 10 min",spSub:"Il choisit, vous suivez. Rien à préparer.",momLabel:"Glisser un moment dans la journée",
+  duoTitle:"Un moment à deux",duoSub:"Pour les plus grands : côte à côte, à son rythme.",duo:{title:"🤝 Un moment à deux",intro:"Avec un préado ou un ado, être vraiment là compte autant qu'avec un petit, mais autrement. On ne « joue » plus forcément : on fait quelque chose ensemble, côte à côte, et c'est souvent là qu'il se met à parler.",steps:["Propose sans insister : « Tu as un moment ? J'ai envie de passer un peu de temps avec toi. »","Laisse-le choisir, et entre dans son monde : « Tu me montres ? »","Pose ton téléphone, vraiment.","Écoute plus que tu ne parles : pas de leçon, pas de questions sur l'école ou les notes.","S'il ne parle pas, ce n'est pas grave : être là suffit. Remercie-le à la fin."],ideasTitle:"Quelques idées",ideas:["Une balade ou un trajet à deux, à pied ou en voiture","Cuisiner le plat qu'il choisit","Jouer à son jeu vidéo et le laisser t'apprendre","Écouter sa musique, chacun fait découvrir un morceau","Quelques paniers de basket, un foot, une course","Regarder une vidéo qu'il aime, puis en parler"],note:"✍️ Noter ce moment",entry:"Un moment à deux"},spTitle:"Le temps spécial · 10 min",spSub:"Il choisit, vous suivez. Rien à préparer.",momLabel:"Glisser un moment dans la journée",
   jTitle:"Nos moments",jAdd:"✍️ Noter un moment",jSave:"Garder",jCancel:"Annuler",jPh:"Ce qu'on a fait, ce qui l'a fait rire, un mot qu'il a dit…",jPrivate:"Gardés sur ce téléphone uniquement. Personne d'autre ne les voit.",
   jCount1:"1 moment noté. C'est un début, et ça compte 💛",jCountN:"{n} moments notés. Regardez tout ce que vous avez déjà fait 💛",jDel:"Effacer ce moment",
   did:"✍️ On l'a fait"+N+"!",didOk:"Noté dans « Nos moments » 💛",share:"📤 Partager",copied:"Copié : collez-le dans un message.",shareIntro:"Une idée Play Now pour jouer avec les enfants :",
@@ -361,7 +363,7 @@ var X={
   peHint:"These ideas don't need much moving. And for the evenings when you're running on empty:",peHintGo:"🛋️ Games for exhausted parents",
   kidPick:"🃏 Let them choose",kidTitle:"Your child chooses!",kidText:"Hand your child the phone: they tap a card, and that's what you play now.",
   togTitle:"Time together, even when you're tired",togNote:"You don't need a whole afternoon: a few minutes of real attention count. Pick whatever fits into your day.",
-  spTitle:"Special time · 10 min",spSub:"They choose, you follow. Nothing to prepare.",momLabel:"Slip a moment into your day",
+  duoTitle:"Just the two of you",duoSub:"For older kids: side by side, at their pace.",duo:{title:"🤝 Just the two of you",intro:"With a tween or teen, being really there matters as much as with a little one, just differently. It's not always about \"playing\" any more: you do something together, side by side, and that's often when they start to talk.",steps:["Offer without pushing: \"Got a moment? I'd like to spend a bit of time with you.\"","Let them choose, and step into their world: \"Will you show me?\"","Put your phone away, for real.","Listen more than you talk: no lectures, no questions about school or grades.","If they don't talk much, that's fine: being there is enough. Thank them at the end."],ideasTitle:"A few ideas",ideas:["A walk or a trip together, on foot or in the car","Cooking the dish they choose","Playing their video game and letting them teach you","Listening to their music, each of you shares a song","Shooting some hoops, a kickabout, a race","Watching a video they like, then talking about it"],note:"✍️ Note this moment",entry:"Just the two of us"},spTitle:"Special time · 10 min",spSub:"They choose, you follow. Nothing to prepare.",momLabel:"Slip a moment into your day",
   jTitle:"Our moments",jAdd:"✍️ Note a moment",jSave:"Save",jCancel:"Cancel",jPh:"What you did, what made them laugh, something they said…",jPrivate:"Kept on this phone only. Nobody else can see them.",
   jCount1:"1 moment noted. It's a start, and it counts 💛",jCountN:"{n} moments noted. Look at everything you've already done 💛",jDel:"Delete this moment",
   did:"✍️ We did it!",didOk:"Saved in \"Our moments\" 💛",share:"📤 Share",copied:"Copied: paste it into a message.",shareIntro:"A Play Now idea for playing with the kids:",
@@ -374,7 +376,7 @@ var X={
   peHint:"あまり動かずにできる遊びです。本当にくたくたな夜は、こちらも：",peHintGo:"🛋️ くたくたな日の遊び",
   kidPick:"🃏 子どもにえらんでもらう",kidTitle:"どれにする？",kidText:"スマホを子どもにわたして、カードを1枚えらんでもらいましょう。それが今の遊びです。",
   togTitle:"疲れていても、いっしょの時間を",togNote:"まる一日はいりません。ほんの数分でも、しっかり向き合う時間には意味があります。今日の生活に合うものをえらんでください。",
-  spTitle:"とくべつタイム・10分",spSub:"子どもがえらび、大人はついていくだけ。準備なし。",momLabel:"毎日の中に、小さなひとときを",
+  duoTitle:"ふたりの時間",duoSub:"大きい子に：となりに並んで、本人のペースで。",duo:{title:"🤝 ふたりの時間",intro:"思春期の子にも、しっかり向き合う時間は小さい子と同じくらい大切です。ただし形はちがいます。「遊ぶ」よりも、となりに並んで何かをいっしょにすること。そんなときにこそ、話し始めてくれることが多いです。",steps:["押しつけずに誘います：「ちょっと時間ある？いっしょに過ごしたいな」","何をするかは子どもにまかせて、子どもの世界に入ります：「教えてくれる？」","スマホは本当に置きましょう。","話すより聞く：お説教や、学校・成績の質問はなし。","あまり話さなくても大丈夫。そばにいるだけで十分です。最後に「ありがとう」を。"],ideasTitle:"アイデア",ideas:["ふたりで散歩やドライブ","子どもがえらんだ料理をいっしょに作る","子どものゲームをして、やり方を教えてもらう","好きな音楽を聞かせ合う","バスケのシュート、サッカー、かけっこ","子どもが好きな動画をいっしょに見て、感想を話す"],note:"✍️ この思い出をメモする",entry:"ふたりの時間"},spTitle:"とくべつタイム・10分",spSub:"子どもがえらび、大人はついていくだけ。準備なし。",momLabel:"毎日の中に、小さなひとときを",
   jTitle:"わたしたちの思い出",jAdd:"✍️ 思い出をメモする",jSave:"保存",jCancel:"キャンセル",jPh:"したこと、笑ったこと、子どものひとこと…",jPrivate:"この端末にだけ保存されます。ほかの人には見えません。",
   jCount1:"思い出が1つ。ここから始まりです 💛",jCountN:"思い出が{n}つ。もうこんなに過ごしてきました 💛",jDel:"この思い出を消す",
   did:"✍️ やったよ！",didOk:"「わたしたちの思い出」に保存しました 💛",share:"📤 シェア",copied:"コピーしました。メッセージに貼りつけてください。",shareIntro:"子どもと遊ぶ Play Now のアイデア：",
@@ -678,7 +680,6 @@ function openSpecial(){
   var h=el('h2',null,sp.title);h.id='s-title';b.appendChild(h);
   b.appendChild(el('p','muted',sp.intro));
   var ol=listNode('ol',sp.steps);ol.style.marginTop='10px';b.appendChild(ol);
-  if(S.ages.indexOf('13-16')>=0||S.ages.indexOf('9-12')>=0)b.appendChild(el('p','box tip',sp.teen)).style.marginTop='10px';
   var tw=el('div','timer'),tt=el('div','t',fmt(600000)),row=el('div','row'),go=el('button','btn btn-p',sp.start),rs=el('button','btn btn-g',sp.reset),fin=el('div','done');
   go.type=rs.type='button';rs.hidden=true;fin.hidden=true;
   var left=600000;
@@ -723,7 +724,21 @@ function renderJournal(){
 // One small challenge per week (changes on Monday)
 function weekNo(){var d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000+3)/7);}
 function renderChallenge(){getMoments().then(function(){if(!challenges.length)return;$('chal-text').textContent=challenges[weekNo()%challenges.length][S.lang];$('chal').hidden=false;}).catch(function(){});}
-function renderTogether(){renderMoments();renderChallenge();renderJournal();renderRem();}
+function openDuo(){
+  stopTimer();current=null;mode=null;var d=L().duo,b=$('s-body');b.innerHTML='';
+  var h=el('h2',null,d.title);h.id='s-title';b.appendChild(h);
+  b.appendChild(el('p','muted',d.intro));
+  var ol=listNode('ol',d.steps);ol.style.marginTop='10px';b.appendChild(ol);
+  sec(b,d.ideasTitle,listNode('ul',d.ideas));
+  var nb=el('button','btn btn-f',d.note);nb.type='button';nb.style.marginTop='16px';
+  nb.addEventListener('click',function(){closeSheet();S.tab='together';sync();openJournal(d.entry);});b.appendChild(nb);
+  actions(b,d.title,d.intro,SITE+'?tab=together&lang='+S.lang,true);
+  $('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
+}
+// Special time for younger children, "just the two of you" for 9+ (both when ages are mixed)
+function syncSpecial(){var big=S.ages.some(function(a){return a==='9-12'||a==='13-16';}),small=S.ages.some(function(a){return a!=='9-12'&&a!=='13-16';});
+  $('special').hidden=!small;$('duo').hidden=!big;}
+function renderTogether(){syncSpecial();renderMoments();renderChallenge();renderJournal();renderRem();}
 
 // Daily reminder: only inside the Android app 2.1+, which schedules it (see App.tsx in playideas-app)
 var rem={on:false,h:18,m:30,denied:false,known:false};
@@ -831,6 +846,7 @@ document.querySelectorAll('[data-sl]').forEach(function(b){b.addEventListener('c
 $('kidpick').addEventListener('click',openKidPick);
 $('pehint-go').addEventListener('click',openTired);
 $('special').addEventListener('click',openSpecial);
+$('duo').addEventListener('click',openDuo);
 $('jadd').addEventListener('click',function(){openJournal('');});
 $('jcancel').addEventListener('click',function(){$('jform').hidden=true;$('jadd').hidden=false;});
 $('jsave').addEventListener('click',function(){var t=$('jtext').value.trim(),a=$('jform').dataset.a||'';if(!t&&!a)return;addJournal(a,t);$('jform').hidden=true;$('jadd').hidden=false;});
