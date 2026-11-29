@@ -142,6 +142,10 @@ section.gp{background:linear-gradient(180deg,#fff9f2,#fff);border:1px solid #f6d
 .store small{display:block;font-size:.7rem;opacity:.85;line-height:1}
 .store strong{display:block;font-size:1.05rem;line-height:1.2}
 .store svg{width:24px;height:24px;fill:#fff}
+.web-how{font-size:.92rem;color:var(--muted);margin-top:10px}
+.storebox{display:grid;gap:4px;max-width:260px}
+.storebox p{font-size:.85rem;color:var(--muted);line-height:1.35}
+.also{font-size:.85rem;font-weight:600;color:var(--muted);margin-bottom:6px}
 
 /* Modal */
 dialog{margin:auto;border:0;border-radius:18px;padding:0;max-width:640px;width:calc(100% - 24px);max-height:calc(100vh - 32px);box-shadow:0 20px 60px rgba(0,0,0,.25)}
@@ -317,17 +321,28 @@ footer li{margin-bottom:6px}
     <div class="app">
       <div>
         <h2 id="app-title" data-i18n="app.title">L'appli Play Now</h2>
-        <p data-i18n="app.text">Les mêmes idées dans votre poche, même sans connexion, avec vos activités favorites à portée de main. Elle est en français, anglais et japonais, avec un onglet « Ensemble » pour glisser de petits moments partagés dans la journée.</p>
+        <p data-i18n="app.text"></p>
+        <a class="btn btn-accent" id="web-link" href="appli/" data-i18n="app.web" style="margin-top:12px">Ouvrir l'appli</a>
+        <p class="web-how" data-i18n="app.how"></p>
       </div>
-      <div class="stores">
-        <a class="store" href="https://apps.apple.com/fr/app/play-now-app/id6748948929" rel="noopener" target="_blank">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.2zM13.9 5.3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
-          <span><small data-i18n="app.dlApple">Télécharger dans</small><strong>App Store</strong></span>
-        </a>
-        <a class="store" href="https://play.google.com/store/apps/details?id=org.playideasapp" rel="noopener" target="_blank">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l10-10.2-10-10.2zm11 11.2 2.9 3-11.8 6.7 8.9-9.7zm0-2L5.7 1.3l11.8 6.7-2.9 3zm3.9-2.4 3.2 1.8c.9.5.9 1.4 0 1.9l-3.2 1.8-3.2-3.2 3.2-2.3z"/></svg>
-          <span><small data-i18n="app.dlGoogle">Disponible sur</small><strong>Google Play</strong></span>
-        </a>
+      <div>
+        <p class="also" data-i18n="app.also">Aussi dans les stores</p>
+        <div class="stores">
+          <div class="storebox">
+            <a class="store" href="https://play.google.com/store/apps/details?id=org.playideasapp" rel="noopener" target="_blank">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l10-10.2-10-10.2zm11 11.2 2.9 3-11.8 6.7 8.9-9.7zm0-2L5.7 1.3l11.8 6.7-2.9 3zm3.9-2.4 3.2 1.8c.9.5.9 1.4 0 1.9l-3.2 1.8-3.2-3.2 3.2-2.3z"/></svg>
+              <span><small data-i18n="app.dlGoogle">Disponible sur</small><strong>Google Play</strong></span>
+            </a>
+            <p data-i18n="app.android"></p>
+          </div>
+          <div class="storebox">
+            <a class="store" href="https://apps.apple.com/fr/app/play-now-app/id6748948929" rel="noopener" target="_blank">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.2zM13.9 5.3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+              <span><small data-i18n="app.dlApple">Télécharger dans</small><strong>App Store</strong></span>
+            </a>
+            <p data-i18n="app.ios"></p>
+          </div>
+        </div>
       </div>
     </div>
     <p class="aside"><span data-i18n="idea.text">Vous avez un jeu que vos enfants adorent ?</span> <a href="submit-activity.html" data-i18n="idea.link">Proposez votre idée</a></p>
@@ -410,7 +425,7 @@ var T = {
   'gp.go':"Voir les idées pour grands-parents",
   'gp.aside':"La tablette ou les appels vidéo vous compliquent la vie ? À Pau, je viens vous aider chez vous, à votre rythme.",
   'gp.asideLink':"Aide numérique à domicile →",
-  'app.title':"L'appli Play Now", 'app.text':"Les mêmes idées dans votre poche, même sans connexion, avec vos activités favorites à portée de main. Elle est en français, anglais et japonais, avec un onglet « Ensemble » pour glisser de petits moments partagés dans la journée.",
+  'app.title':"L'appli Play Now", 'app.text':"Les mêmes idées dans votre poche, même sans connexion. Le plus simple : la version web, à ajouter sur l'écran d'accueil de votre téléphone. Elle s'ouvre comme une appli, en français, anglais et japonais, et a toujours les dernières nouveautés, comme l'onglet « Ensemble ».", 'app.web':"Ouvrir l'appli", 'app.how':"Pour l'ajouter : sur iPhone, touchez Partager ⬆️ puis « Sur l'écran d'accueil ». Sur Android, menu ⋮ puis « Ajouter à l'écran d'accueil ».", 'app.also':"Aussi dans les stores", 'app.android':"Presque pareille que la version web. Quelques petits ajouts arrivent bientôt.", 'app.ios':"Ancienne version, en anglais seulement, sans les nouveautés. Sur iPhone, préférez la version web.",
   'app.dlApple':"Télécharger dans", 'app.dlGoogle':"Disponible sur",
   'idea.text':"Vous avez un jeu que vos enfants adorent ?", 'idea.link':"Proposez votre idée",
   'm.another':"Une autre idée", 'm.close':"Fermer", 'm.materials':"Matériel", 'm.none':"Aucun matériel",
@@ -451,7 +466,7 @@ var T = {
   'gp.go':"See ideas for grandparents",
   'gp.aside':"Tablets or video calls giving you trouble? In Pau, I come to your home and help, at your pace.",
   'gp.asideLink':"Home tech help →",
-  'app.title':"The Play Now app", 'app.text':"The same ideas in your pocket, even offline, with your favourite activities close at hand. It's in French, English and Japanese, with a “Together” tab for slipping small shared moments into your day.",
+  'app.title':"The Play Now app", 'app.text':"The same ideas in your pocket, even offline. The easiest way: the web version, added to your phone's home screen. It opens like an app, in French, English and Japanese, and always has the latest features, like the “Together” tab.", 'app.web':"Open the app", 'app.how':"To add it: on iPhone, tap Share ⬆️ then “Add to Home Screen”. On Android, menu ⋮ then “Add to Home screen”.", 'app.also':"Also in the stores", 'app.android':"Almost the same as the web version. A few small additions are coming soon.", 'app.ios':"Older version, English only, without the new features. On iPhone, use the web version instead.",
   'app.dlApple':"Download on the", 'app.dlGoogle':"Get it on",
   'idea.text':"Got a game your kids love?", 'idea.link':"Share your idea",
   'm.another':"Another idea", 'm.close':"Close", 'm.materials':"You'll need", 'm.none':"Nothing needed",
@@ -492,7 +507,7 @@ var T = {
   'gp.go':"祖父母におすすめの遊びを見る",
   'gp.aside':"タブレットやビデオ通話でお困りですか？ポー（フランス）でご自宅に伺ってサポートしています。",
   'gp.asideLink':"シニア向けデジタルサポート →",
-  'app.title':"Play Now アプリ", 'app.text':"同じアイデアをスマホに。オフラインでも使え、お気に入りも保存できます。フランス語・英語・日本語に対応。「いっしょに」タブで、毎日の中に小さなふれあいの時間を。",
+  'app.title':"Play Now アプリ", 'app.text':"同じアイデアをスマホに。オフラインでも使えます。いちばん簡単なのは、ウェブ版をホーム画面に追加する方法です。アプリのように開けて、フランス語・英語・日本語に対応。「いっしょに」タブなど、最新の機能がいつでも使えます。", 'app.web':"アプリを開く", 'app.how':"追加のしかた：iPhoneは共有ボタン ⬆️ →「ホーム画面に追加」。Androidはメニュー ⋮ →「ホーム画面に追加」。", 'app.also':"ストア版もあります", 'app.android':"ウェブ版とほぼ同じです。小さな追加機能をまもなく公開します。", 'app.ios':"旧バージョン（英語のみ・新機能なし）。iPhoneではウェブ版をおすすめします。",
   'app.dlApple':"ダウンロード", 'app.dlGoogle':"ダウンロード",
   'idea.text':"お子さんのお気に入りの遊びはありますか？", 'idea.link':"アイデアを送る",
   'm.another':"ほかのアイデア", 'm.close':"閉じる", 'm.materials':"用意するもの", 'm.none':"なし",
@@ -575,6 +590,7 @@ function applyLang(){
   $('m-close').setAttribute('aria-label', L['m.close']);
   $('applink').href = 'appli/?lang='+state.lang;
   $('songs-link').href = 'appli/?tab=songs&lang='+state.lang;
+  $('web-link').href = 'appli/?lang='+state.lang;
   // Seniors link per language
   var sl = state.lang==='fr' ? 'https://seniors.izutech.fr/' : 'https://seniors.izutech.fr/'+state.lang+'/';
   document.querySelectorAll('a[href^="https://seniors.izutech.fr"]').forEach(function(a){ a.href = sl; });
