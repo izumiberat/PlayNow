@@ -1,10 +1,30 @@
 // Play Now (web app) — keeps the app and the activities available offline.
 // Bump VERSION whenever appli/ files or activity files change.
-var VERSION = 'playnow-appli-v23';
+var VERSION = 'playnow-appli-v24';
 var SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png'];
+// Activities, moments and songs in every language, so the app works fully offline once installed.
+var DATA = [
+  '../assets/json/activities-0-2-en.json',
+  '../assets/json/activities-0-2-fr.json',
+  '../assets/json/activities-0-2-jp.json',
+  '../assets/json/activities-13-16-en.json',
+  '../assets/json/activities-13-16-fr.json',
+  '../assets/json/activities-13-16-jp.json',
+  '../assets/json/activities-3-5-en.json',
+  '../assets/json/activities-3-5-fr.json',
+  '../assets/json/activities-3-5-jp.json',
+  '../assets/json/activities-6-8-en.json',
+  '../assets/json/activities-6-8-fr.json',
+  '../assets/json/activities-6-8-jp.json',
+  '../assets/json/activities-9-12-en.json',
+  '../assets/json/activities-9-12-fr.json',
+  '../assets/json/activities-9-12-jp.json',
+  '../assets/json/moments.json',
+  '../assets/json/songs.json'
+];
 
 self.addEventListener('install', function (e) {
-  e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
+  e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(SHELL).then(function () { return Promise.all(DATA.map(function (u) { return c.add(u).catch(function () {}); })); }); }).then(function () { return self.skipWaiting(); }));
 });
 
 self.addEventListener('activate', function (e) {

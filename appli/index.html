@@ -516,9 +516,10 @@ function settleNudge(b){var l=L(),nudge=nexts>=3&&settleDue();$('s-next').classN
   var sb=el('div','settle');sb.appendChild(el('p',null,l.settle));var ok=el('button','btn btn-p',l.settleBtn);ok.type='button';
   ok.addEventListener('click',function(){sb.innerHTML='';sb.appendChild(el('p',null,l.settleOk));nexts=0;$('s-next').className='btn btn-p';});sb.appendChild(ok);b.appendChild(sb);store('play.settle',today());}
 function idea(k){
-  mode=k;var all=list();if(!all.length)return;
+  var all=list();if(!all.length){whenReady(function(){idea(k);});return;}mode=k;
   var pool=all.filter(function(a){return TEST[k](a.f)&&energyOk(a.f);});
   if(multi()){var g=pool.filter(function(a){return a.f.kidCount!=='1';});if(g.length)pool=g;}
+  if(multi()&&S.ages.indexOf('0-2')>=0){var sf=pool.filter(function(a){return !/scissor|knife|cutter|needle|blade/i.test((a.f.materials||[]).join(' '));});if(sf.length)pool=sf;}
   relaxed=false;
   if(!pool.length){pool=all.filter(function(a){return energyOk(a.f);});relaxed=k!=='surprise'&&pool.length>0;}
   if(!pool.length){pool=all.filter(function(a){return TEST[k](a.f)&&(!S.where||a.f.location===S.where||a.f.location==='any');});relaxed=true;}
@@ -575,7 +576,7 @@ function renderPlanBtns(){
   Object.keys(PLAN).forEach(function(k){var p=L().plans[k],b=el('button','planbtn');b.type='button';
     var e=el('span','e',p[0]);e.setAttribute('aria-hidden','true');b.appendChild(e);
     var d=el('span');d.appendChild(el('b',null,p[1]));d.appendChild(el('small',null,p[2]));b.appendChild(d);
-    b.addEventListener('click',function(){showPlan(makePlan(k));});g.appendChild(b);});
+    b.addEventListener('click',function(){whenReady(function(){showPlan(makePlan(k));});});g.appendChild(b);});
 }
 function makePlan(type){
   var P=PLAN[type],pool=shuffle(list().filter(function(a){return P.ok(a.f)&&energyOk(a.f);}));
@@ -732,7 +733,7 @@ function openSpecial(){
 
 // The child picks one of three face-down cards
 function openKidPick(){
-  var all=list();if(!all.length)return;
+  var all=list();if(!all.length){whenReady(openKidPick);return;}
   var pool=all.filter(function(a){return energyOk(a.f);});if(multi()){var g=pool.filter(function(a){return a.f.kidCount!=='1';});if(g.length>=3)pool=g;}
   if(pool.length<3)pool=all;pool=shuffle(pool.slice()).slice(0,3);
   stopTimer();current=null;mode=null;var l=L(),b=$('s-body');b.innerHTML='';
@@ -879,9 +880,14 @@ function openHowto(){
 $('addhome').addEventListener('click',openHowto);
 $('install-x').addEventListener('click',function(){store('play.installHide','1');$('install').hidden=true;});
 
+var ready=null;
+// Run an action once the activities for the chosen ages are loaded (a tap during loading used to do nothing)
+function whenReady(fn){if(list().length){fn();return;}toast(L().loading);
+  (ready||loadAge()).then(function(){return ready;}).then(function(){if(list().length)fn();else toast(L().error);},function(){toast(L().error);});}
 function loadAge(){
   $('tiles').innerHTML='';$('tiles').appendChild(el('p','muted',L().loading));
-  return Promise.all(S.ages.map(getAge)).then(function(){renderTiles();renderFavs();
+  ready=Promise.all(S.ages.map(getAge));
+  return ready.then(function(){renderTiles();renderFavs();
     // warm the offline cache with the other ages for this language
     AGES.forEach(function(a){if(S.ages.indexOf(a)<0)getAge(a).catch(function(){});});
     getSongs().catch(function(){});getMoments().catch(function(){});
@@ -916,7 +922,7 @@ $('s-close').addEventListener('click',askClose);$('s-close2').addEventListener('
 $('hist-clear').addEventListener('click',function(){store('play.hist','[]');renderFavs();});
 $('s-fav').addEventListener('click',function(){if(current)toggleFav();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('sheet').hidden)askClose();});
-$('plan-again').addEventListener('click',function(){if(plan)showPlan(makePlan(plan.type));});
+$('plan-again').addEventListener('click',function(){if(plan)whenReady(function(){showPlan(makePlan(plan.type));});});
 $('plan-save').addEventListener('click',function(){if(plan)togglePlan();});
 
 applyLang();sync();loadAge();
