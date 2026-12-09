@@ -1,0 +1,10 @@
+name = "playnow-counter"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Created once with: npx.cmd wrangler d1 create playnow-counter
+# then paste the database_id it prints below.
+[[d1_databases]]
+binding = "DB"
+database_name = "playnow-counter"
+database_id = "7dee62ad-6890-4f38-803e-66f91406c03c"

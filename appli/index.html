@@ -556,7 +556,7 @@ function open(a){
     if(x.parentTips)sec(dm,l.tip,el('p','box tip',x.parentTips));
     if((x.variations||[]).length)sec(dm,l.variations,listNode('ul',x.variations));b.appendChild(dm);}
   if(mode)b.appendChild(el('p','best',l.best));
-  actions(b,x.title,x.description,SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang);
+  actions(b,x.title,x.description,SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang,false,fkey(a));
   stopTimer();$('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
   showSheet();
 }
@@ -670,11 +670,14 @@ function share(title,text,url){
   if(navigator.share){navigator.share({title:title,text:L().shareIntro+'\n'+title+(text?'\n'+text:''),url:url}).catch(function(e){if(e&&e.name!=='AbortError')copy(full);});}
   else copy(full);
 }
-function actions(b,title,text,url,noDid){
+// Anonymous play counter (web only, never in the Android app): sends only the idea key; nothing is shown or awaited.
+var COUNTER='https://playnow-counter.izutech-pau.workers.dev';
+function countPlay(k){try{if(!k||/PlayNowAndroid/.test(navigator.userAgent)||!navigator.sendBeacon||location.hostname!=='play.izutech.fr')return;navigator.sendBeacon(COUNTER+'/p',k);}catch(e){}}
+function actions(b,title,text,url,noDid,key){
   var r=el('div','acts');
   var s=el('button','btn btn-g',L().share);s.type='button';s.addEventListener('click',function(){share(title,text,url);});r.appendChild(s);
   if(noDid){b.appendChild(r);return;}
-  var d=el('button','btn btn-f',L().did);d.type='button';d.addEventListener('click',function(){addJournal(title,'');d.disabled=true;d.textContent='✓';toast(L().didOk);});r.appendChild(d);
+  var d=el('button','btn btn-f',L().did);d.type='button';d.addEventListener('click',function(){addJournal(title,'');countPlay(key);d.disabled=true;d.textContent='✓';toast(L().didOk);});r.appendChild(d);
   b.appendChild(r);
 }
 function getMoments(){if(moments)return Promise.resolve(moments);return fetch('../assets/json/moments.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){moments=d.moments||[];challenges=d.challenges||[];return moments;});}
@@ -698,7 +701,7 @@ function openMoment(m){
   var h=el('h2',null,m.icon+' '+m.label[S.lang]);h.id='s-title';b.appendChild(h);
   b.appendChild(el('p','muted',m.hint[S.lang]));
   b.appendChild(el('p','mtext',it[S.lang]));
-  actions(b,m.icon+' '+m.label[S.lang],it[S.lang],SITE+'?tab=together&lang='+S.lang);
+  actions(b,m.icon+' '+m.label[S.lang],it[S.lang],SITE+'?tab=together&lang='+S.lang,false,'m:'+m.id);
   $('s-fav').hidden=true;$('s-next').hidden=momentItems(m).length<2&&m.items.length<2;$('s-next').textContent=l.another;
   showSheet();
 }
