@@ -672,9 +672,9 @@ function share(title,text,url){
   if(navigator.share){navigator.share({title:title,text:L().shareIntro+'\n'+title+(text?'\n'+text:''),url:url}).catch(function(e){if(e&&e.name!=='AbortError')copy(full);});}
   else copy(full);
 }
-// Anonymous play counter (web only, never in the Android app): sends only the idea key; nothing is shown or awaited.
+// Anonymous play counter (website and Android/iPhone apps): sends only the idea key; nothing is shown or awaited.
 var COUNTER='https://playnow-counter.izutech-pau.workers.dev';
-function countPlay(k){try{if(!k||/PlayNow(Android|iOS)/.test(navigator.userAgent)||!navigator.sendBeacon||location.hostname!=='play.izutech.fr')return;navigator.sendBeacon(COUNTER+'/p',k);}catch(e){}}
+function countPlay(k){try{if(!k||!navigator.sendBeacon||location.hostname!=='play.izutech.fr')return;navigator.sendBeacon(COUNTER+'/p',k);}catch(e){}}
 function actions(b,title,text,url,noDid,key){
   var r=el('div','acts');
   var s=el('button','btn btn-g',L().share);s.type='button';s.addEventListener('click',function(){share(title,text,url);});r.appendChild(s);
