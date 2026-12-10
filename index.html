@@ -131,6 +131,9 @@ section.block,.finder{scroll-margin-top:70px}
 section.block{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 22px;margin:26px 0}
 section.block h2{font-size:1.45rem;margin-bottom:10px}
 section.gp{background:linear-gradient(180deg,#fff9f2,#fff);border:1px solid #f6dcc0}
+.world-row{margin:8px 0;line-height:1.5}
+.linkish{background:none;border:0;padding:0;font:inherit;color:var(--primary);text-decoration:underline;cursor:pointer;text-align:left}
+.world-since{font-size:.88rem;opacity:.75;margin-top:10px}
 .tips{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:16px 0}
 .tips li{background:#fff;border:1px solid #f1e2d0;border-radius:12px;padding:14px;font-size:.97rem}
 .tips li b{display:block;margin-bottom:4px}
@@ -319,6 +322,13 @@ footer li{margin-bottom:6px}
     <a class="btn btn-accent" id="songs-link" href="appli/?tab=songs" data-i18n="songs.go" style="margin-top:12px">Voir les chansons</a>
   </section>
 
+  <section class="block" id="monde" aria-labelledby="world-title" hidden>
+    <h2 id="world-title" data-i18n="world.title">🌍 Joué ailleurs dans le monde</h2>
+    <p data-i18n="world.text">Les idées que des familles ont marquées « On l'a fait » le plus souvent, continent par continent. Anonyme : on ne compte que l'idée et le pays.</p>
+    <div id="world-list"></div>
+    <p class="world-since" id="world-since"></p>
+  </section>
+
   <section class="block" id="appli" aria-labelledby="app-title">
     <div class="app">
       <div>
@@ -436,6 +446,7 @@ var T = {
   'foot.why':"J'ai créé Play Now pour passer moins de temps à chercher quoi faire, et plus de temps à jouer ensemble.",
   'foot.contact':"Une question ?", 'foot.also':"Mes autres services",
   'foot.seniors':"Aide numérique à domicile pour seniors (Pau)", 'foot.izutech':"IzuTech : automatisation IA pour les PME",
+  'world.title':"🌍 Joué ailleurs dans le monde", 'world.text':"Les idées que des familles ont marquées « On l'a fait » le plus souvent, continent par continent. Anonyme : on ne compte que l'idée et le pays.", 'world.since':"{n} moments partagés depuis le {d}.", cont:{EU:"Europe",NA:"Amérique du Nord",SA:"Amérique du Sud",AS:"Asie",AF:"Afrique",OC:"Océanie",AN:"Antarctique"},
   'foot.privacy':"Confidentialité", 'foot.support':"Aide sur l'appli"
  },
  en:{
@@ -477,6 +488,7 @@ var T = {
   'foot.why':"I made Play Now to spend less time looking for something to do, and more time playing together.",
   'foot.contact':"Questions?", 'foot.also':"My other services",
   'foot.seniors':"Home tech help for seniors (Pau)", 'foot.izutech':"IzuTech: AI automation for small businesses",
+  'world.title':"🌍 Played around the world", 'world.text':"The ideas families marked \"We did it\" most often, continent by continent. Anonymous: we only count the idea and the country.", 'world.since':"{n} moments shared since {d}.", cont:{EU:"Europe",NA:"North America",SA:"South America",AS:"Asia",AF:"Africa",OC:"Oceania",AN:"Antarctica"},
   'foot.privacy':"Privacy", 'foot.support':"App support"
  },
  ja:{
@@ -518,6 +530,7 @@ var T = {
   'foot.why':"何をしようか探す時間を減らして、一緒に遊ぶ時間を増やしたくて作りました。",
   'foot.contact':"お問い合わせ：", 'foot.also':"ほかのサービス",
   'foot.seniors':"シニア向けデジタルサポート（ポー）", 'foot.izutech':"IzuTech：中小企業向けAI自動化",
+  'world.title':"🌍 世界のどこかで遊ばれています", 'world.text':"「やったよ！」が多かった遊びを、大陸ごとに紹介します。匿名で、数えているのは遊びと国だけです。", 'world.since':"{d}から{n}回の「やったよ！」", cont:{EU:"ヨーロッパ",NA:"北アメリカ",SA:"南アメリカ",AS:"アジア",AF:"アフリカ",OC:"オセアニア",AN:"南極"},
   'foot.privacy':"プライバシー", 'foot.support':"アプリのサポート"
  }
 };
@@ -762,6 +775,52 @@ function getAge(age){
       return l;
     });
 }
+// "Played around the world": all-time anonymous totals from the counter (ideas with 3+ "On l'a fait").
+// Shown only when at least 2 continents have such an idea; hidden on any error.
+var worldData = null, momentsData = null;
+function renderWorld(){
+  var box = $('monde');
+  (worldData || (worldData = fetch('https://playnow-counter.izutech-pau.workers.dev/top').then(function(r){ if(!r.ok) throw 0; return r.json(); }).catch(function(){ worldData = null; return null; })))
+  .then(function(d){
+    if (!d || !d.regions) return null;
+    var L = T[state.lang], lang = state.lang;
+    var conts = Object.keys(d.regions).filter(function(c){ return L.cont[c] && d.regions[c].length; });
+    conts.sort(function(a,b){ return d.regions[b][0].n - d.regions[a][0].n; });
+    return Promise.all(conts.map(function(c){
+      return Promise.all(d.regions[c].slice(0,3).map(function(r){ return worldIdea(r.k).catch(function(){ return null; }); }))
+        .then(function(items){ return {c:c, items:items.filter(Boolean)}; });
+    })).then(function(rows){ return {d:d, rows:rows.filter(function(r){ return r.items.length; }), lang:lang}; });
+  }).then(function(res){
+    if (!res || res.lang !== state.lang || res.rows.length < 2) { box.hidden = true; return; }
+    var L = T[state.lang], list = $('world-list'); list.innerHTML = '';
+    res.rows.forEach(function(r){
+      var p = document.createElement('p'); p.className = 'world-row';
+      var b = document.createElement('b'); b.textContent = L.cont[r.c] + (state.lang==='fr' ? ' : ' : state.lang==='ja' ? '：' : ': '); p.appendChild(b);
+      r.items.forEach(function(it, i){
+        if (i) p.appendChild(document.createTextNode(' · '));
+        var a = document.createElement(it.href ? 'a' : 'button');
+        a.className = 'linkish'; a.textContent = it.t;
+        if (it.href) a.href = it.href; else { a.type = 'button'; a.addEventListener('click', it.go); }
+        p.appendChild(a);
+      });
+      list.appendChild(p);
+    });
+    var dt = new Date(res.d.since + 'T12:00:00');
+    $('world-since').textContent = L['world.since'].replace('{n}', res.d.plays).replace('{d}', dt.toLocaleDateString(state.lang==='ja'?'ja-JP':state.lang, {day:'numeric', month:'long', year:'numeric'}));
+    box.hidden = false;
+  }).catch(function(){ box.hidden = true; });
+}
+function worldIdea(k){
+  var p = String(k).split(':');
+  if (p[0] === 'm') {
+    return (momentsData || (momentsData = fetch('assets/json/moments.json').then(function(r){ return r.json(); }).then(function(d){ return d.moments || []; })))
+      .then(function(all){ var m = all.filter(function(q){ return q.id === p[1]; })[0];
+        return m ? {t: m.icon + ' ' + (m.label[state.lang] || m.label.fr), href: 'appli/?tab=together&lang=' + state.lang} : null; });
+  }
+  if (!/^\d{1,2}-\d{1,2}$/.test(p[0])) return Promise.resolve(null);
+  return getAge(p[0]).then(function(l){ var x = l.filter(function(y){ return String(y.f.id) === p[1]; })[0];
+    return x ? {t: x.x.title, go: function(){ openModal(x); }} : null; });
+}
 function load(){
   $('grid').innerHTML = '<div class="loading"></div>';
   $('grid').firstChild.textContent = t('loading');
@@ -866,7 +925,7 @@ document.querySelectorAll('.langs button').forEach(function(b){
   b.addEventListener('click', function(){
     state.lang=b.dataset.lang; store('play.lang',state.lang);
     var u = new URL(location.href); u.searchParams.set('lang',state.lang); history.replaceState(null,'',u);
-    applyLang(); load();
+    applyLang(); load(); renderWorld();
   });
 });
 document.querySelectorAll('.age-chips .chip').forEach(function(b){
@@ -902,7 +961,7 @@ $('gp-go').addEventListener('click', function(){
   $('trouver').scrollIntoView();
 });
 
-applyLang(); syncChips(); load();
+applyLang(); syncChips(); load(); renderWorld();
 })();
 </script>
 </body>
