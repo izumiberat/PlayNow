@@ -79,6 +79,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 .empty .e{font-size:2.2rem;display:block;margin-bottom:6px}
 .hist-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:22px}
 .linkbtn{background:none;border:0;color:var(--primary);text-decoration:underline;font:inherit;font-size:.9rem;cursor:pointer;padding:6px}
+.world .linkbtn{padding:2px;text-align:left}
 .note{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:.92rem;margin:10px 0}
 .install{background:#fff;border:1.5px solid var(--accent);border-radius:16px;padding:12px 14px;margin-bottom:14px;display:flex;gap:10px;align-items:flex-start}
 .install p{flex:1;font-size:.93rem}
@@ -225,6 +226,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
     <div class="chal" id="chal" hidden><p class="label" data-t="chalLabel"></p><p id="chal-text"></p></div>
     <p class="label" style="margin-top:16px" data-t="momLabel"></p>
     <div class="moments" id="moments"></div>
+    <p class="note world" id="world" hidden></p>
     <div class="hist-head"><h2 data-t="jTitle"></h2></div>
     <button type="button" class="jcount" id="jcount" aria-expanded="false" hidden></button>
     <div class="tally" id="tally" hidden></div>
@@ -371,7 +373,7 @@ var X={
   kidPick:"🃏 Laissez-le choisir",kidTitle:"À lui de choisir"+N+"!",kidTitleBig:"Une carte, une idée",kidTextBig:"Tendez-lui le téléphone : il retourne une carte et décide si on la fait. Il a le droit de dire non et de proposer autre chose.",songsBig:"Pour les plus grands : des chansons d'artistes à écouter et chanter ensemble. Les paroles sont protégées, le lien YouTube permet de les apprendre. Essayez aussi un « échange de musique » : chacun fait écouter 3 chansons qu'il aime et dit pourquoi.",kidText:"Donnez le téléphone à votre enfant : il touche une carte, et c'est le jeu de maintenant.",
   togTitle:"Du temps ensemble, même fatigué",togNote:"10 minutes, rien à préparer : ça compte vraiment.",
   duoTitle:"Un moment à deux",duoSub:"Pour les plus grands : côte à côte, à son rythme.",duo:{title:"🤝 Un moment à deux",intro:"Avec un préado ou un ado, être vraiment là compte autant qu'avec un petit, mais autrement. On ne « joue » plus forcément : on fait quelque chose ensemble, côte à côte, et c'est souvent là qu'il se met à parler.",steps:["Propose sans insister : « Tu as un moment ? J'ai envie de passer un peu de temps avec toi. »","Laisse-le choisir, et entre dans son monde : « Tu me montres ? »","Pose ton téléphone, vraiment.","Écoute plus que tu ne parles : pas de leçon, pas de questions sur l'école ou les notes.","S'il ne parle pas, ce n'est pas grave : être là suffit. Remercie-le à la fin."],ideasTitle:"Quelques idées",ideas:["Une balade ou un trajet à deux, à pied ou en voiture","Cuisiner le plat qu'il choisit","Jouer à son jeu vidéo et le laisser t'apprendre","Écouter sa musique, chacun fait découvrir un morceau","Quelques paniers de basket, un foot, une course","Regarder une vidéo qu'il aime, puis en parler"],note:"✍️ Noter ce moment",entry:"Un moment à deux"},spTitle:"Le temps spécial · 10 min",spSub:"Il choisit, vous suivez. Rien à préparer.",momLabel:"Glisser un moment dans la journée",
-  jTitle:"Nos moments",jAdd:"✍️ Noter un moment",jSave:"Garder",jCancel:"Annuler",jPh:"Ce qu'on a fait, ce qui l'a fait rire, un mot qu'il a dit…",jPrivate:"Gardés sur ce téléphone uniquement. Personne d'autre ne les voit.",
+  worldIntro:"🌍 Ailleurs aussi, des familles ont aimé :",cont:{EU:"Europe",NA:"Amérique du Nord",SA:"Amérique du Sud",AS:"Asie",AF:"Afrique",OC:"Océanie",AN:"Antarctique"},jTitle:"Nos moments",jAdd:"✍️ Noter un moment",jSave:"Garder",jCancel:"Annuler",jPh:"Ce qu'on a fait, ce qui l'a fait rire, un mot qu'il a dit…",jPrivate:"Gardés sur ce téléphone uniquement. Personne d'autre ne les voit.",
   jCount1:"1 moment noté. C'est un début, et ça compte 💛",jCountN:"{n} moments notés. Regardez tout ce que vous avez déjà fait 💛",jDel:"Effacer ce moment",
   did:"✍️ On l'a fait"+N+"!",didOk:"Noté dans « Nos moments » 💛",share:"📤 Partager",copied:"Copié : collez-le dans un message.",shareIntro:"Une idée Play Now pour jouer avec les enfants :",
   another:"Une autre idée",settle:"Pas besoin de l'idée parfaite : choisissez celle-ci et donnez-lui toute votre attention. C'est ça qui compte.",settleBtn:"✅ On fait celle-là !",settleOk:"Parfait. Téléphone de côté, et amusez-vous bien !",best:"La meilleure idée, c'est celle qu'on fait.",kidSettle:"Plus besoin de chercher : la carte choisie est la bonne.",duoGift:"Peu importe le jeu : votre attention, c'est le cadeau.",noMoment:"Pas d'idée de ce type pour cet âge : en voici une pour un autre âge.",
@@ -384,7 +386,7 @@ var X={
   kidPick:"🃏 Let them choose",kidTitle:"Your child chooses!",kidTitleBig:"One card, one idea",kidTextBig:"Hand them the phone: they turn over a card and decide whether you do it. They're allowed to say no and suggest something else.",songsBig:"For older kids: songs by real artists to listen to and sing together. The lyrics are protected, so use the YouTube link to learn them. Try a \"music swap\" too: each of you plays 3 songs you love and says why.",kidText:"Hand your child the phone: they tap a card, and that's what you play now.",
   togTitle:"Time together, even when you're tired",togNote:"10 minutes, nothing to prepare: it really counts.",
   duoTitle:"Just the two of you",duoSub:"For older kids: side by side, at their pace.",duo:{title:"🤝 Just the two of you",intro:"With a tween or teen, being really there matters as much as with a little one, just differently. It's not always about \"playing\" any more: you do something together, side by side, and that's often when they start to talk.",steps:["Offer without pushing: \"Got a moment? I'd like to spend a bit of time with you.\"","Let them choose, and step into their world: \"Will you show me?\"","Put your phone away, for real.","Listen more than you talk: no lectures, no questions about school or grades.","If they don't talk much, that's fine: being there is enough. Thank them at the end."],ideasTitle:"A few ideas",ideas:["A walk or a trip together, on foot or in the car","Cooking the dish they choose","Playing their video game and letting them teach you","Listening to their music, each of you shares a song","Shooting some hoops, a kickabout, a race","Watching a video they like, then talking about it"],note:"✍️ Note this moment",entry:"Just the two of us"},spTitle:"Special time · 10 min",spSub:"They choose, you follow. Nothing to prepare.",momLabel:"Slip a moment into your day",
-  jTitle:"Our moments",jAdd:"✍️ Note a moment",jSave:"Save",jCancel:"Cancel",jPh:"What you did, what made them laugh, something they said…",jPrivate:"Kept on this phone only. Nobody else can see them.",
+  worldIntro:"🌍 Elsewhere too, families enjoyed:",cont:{EU:"Europe",NA:"North America",SA:"South America",AS:"Asia",AF:"Africa",OC:"Oceania",AN:"Antarctica"},jTitle:"Our moments",jAdd:"✍️ Note a moment",jSave:"Save",jCancel:"Cancel",jPh:"What you did, what made them laugh, something they said…",jPrivate:"Kept on this phone only. Nobody else can see them.",
   jCount1:"1 moment noted. It's a start, and it counts 💛",jCountN:"{n} moments noted. Look at everything you've already done 💛",jDel:"Delete this moment",
   did:"✍️ We did it!",didOk:"Saved in \"Our moments\" 💛",share:"📤 Share",copied:"Copied: paste it into a message.",shareIntro:"A Play Now idea for playing with the kids:",
   another:"Another idea",settle:"No need for the perfect idea: pick this one and give it your full attention. That's what counts.",settleBtn:"✅ Let's do this one!",settleOk:"Great. Phone aside, and have fun!",best:"The best idea is the one you actually do.",kidSettle:"No more searching: the card they pick is the right one.",duoGift:"Whatever you do, your attention is the gift.",noMoment:"No idea of this kind for this age, so here's one for another age.",
@@ -397,7 +399,7 @@ var X={
   kidPick:"🃏 子どもにえらんでもらう",kidTitle:"どれにする？",kidTitleBig:"カードを1枚",kidTextBig:"スマホをわたして、カードを1枚めくってもらいます。やるかどうかは本人が決めます。「やらない」「別のがいい」もOK。",songsBig:"大きい子には、アーティストの歌をいっしょに聞いて歌いましょう。歌詞は著作権で守られているので、YouTubeのリンクで覚えてください。「音楽の交換会」もおすすめ：好きな曲を3つずつ聞かせ合い、どこが好きかを話します。",kidText:"スマホを子どもにわたして、カードを1枚えらんでもらいましょう。それが今の遊びです。",
   togTitle:"疲れていても、いっしょの時間を",togNote:"10分、準備なし。それだけで大切な時間です。",
   duoTitle:"ふたりの時間",duoSub:"大きい子に：となりに並んで、本人のペースで。",duo:{title:"🤝 ふたりの時間",intro:"思春期の子にも、しっかり向き合う時間は小さい子と同じくらい大切です。ただし形はちがいます。「遊ぶ」よりも、となりに並んで何かをいっしょにすること。そんなときにこそ、話し始めてくれることが多いです。",steps:["押しつけずに誘います：「ちょっと時間ある？いっしょに過ごしたいな」","何をするかは子どもにまかせて、子どもの世界に入ります：「教えてくれる？」","スマホは本当に置きましょう。","話すより聞く：お説教や、学校・成績の質問はなし。","あまり話さなくても大丈夫。そばにいるだけで十分です。最後に「ありがとう」を。"],ideasTitle:"アイデア",ideas:["ふたりで散歩やドライブ","子どもがえらんだ料理をいっしょに作る","子どものゲームをして、やり方を教えてもらう","好きな音楽を聞かせ合う","バスケのシュート、サッカー、かけっこ","子どもが好きな動画をいっしょに見て、感想を話す"],note:"✍️ この思い出をメモする",entry:"ふたりの時間"},spTitle:"とくべつタイム・10分",spSub:"子どもがえらび、大人はついていくだけ。準備なし。",momLabel:"毎日の中に、小さなひとときを",
-  jTitle:"わたしたちの思い出",jAdd:"✍️ 思い出をメモする",jSave:"保存",jCancel:"キャンセル",jPh:"したこと、笑ったこと、子どものひとこと…",jPrivate:"この端末にだけ保存されます。ほかの人には見えません。",
+  worldIntro:"🌍 世界のどこかで、こんな遊びが楽しまれています：",cont:{EU:"ヨーロッパ",NA:"北アメリカ",SA:"南アメリカ",AS:"アジア",AF:"アフリカ",OC:"オセアニア",AN:"南極"},jTitle:"わたしたちの思い出",jAdd:"✍️ 思い出をメモする",jSave:"保存",jCancel:"キャンセル",jPh:"したこと、笑ったこと、子どものひとこと…",jPrivate:"この端末にだけ保存されます。ほかの人には見えません。",
   jCount1:"思い出が1つ。ここから始まりです 💛",jCountN:"思い出が{n}つ。もうこんなに過ごしてきました 💛",jDel:"この思い出を消す",
   did:"✍️ やったよ！",didOk:"「わたしたちの思い出」に保存しました 💛",share:"📤 シェア",copied:"コピーしました。メッセージに貼りつけてください。",shareIntro:"子どもと遊ぶ Play Now のアイデア：",
   another:"ほかのアイデア",settle:"完璧なアイデアでなくて大丈夫。これに決めて、しっかり向き合いましょう。それがいちばん大切です。",settleBtn:"✅ これにしよう！",settleOk:"いいですね。スマホは置いて、楽しんでください！",best:"いちばんいいアイデアは、実際にやるアイデアです。",kidSettle:"もうさがさなくてOK。えらんだカードが正解です。",duoGift:"何をするかより、あなたが向き合うことがいちばんの贈り物です。",noMoment:"この年齢向けのアイデアがないので、ほかの年齢のものを表示しています。",
@@ -682,6 +684,29 @@ function actions(b,title,text,url,noDid,key){
 }
 function getMoments(){if(moments)return Promise.resolve(moments);return fetch('../assets/json/moments.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){moments=d.moments||[];challenges=d.challenges||[];return moments;});}
 function momentItems(m){return m.items.filter(function(i){return S.ages.some(function(a){return i.ages.indexOf(a)>=0;});});}
+// "Elsewhere too": ideas most enjoyed per continent, from the anonymous counter (all-time totals).
+// Quiet line, shown only when at least 2 continents each have an idea marked done 3+ times; silent on any error.
+var world=null;
+function getWorld(){if(world)return world;world=fetch('https://playnow-counter.izutech-pau.workers.dev/top').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){world=null;return null;});return world;}
+function worldTitle(k){var p=String(k).split(':');
+  if(p[0]==='m')return getMoments().then(function(all){var m=all.filter(function(q){return q.id===p[1];})[0];return m?{t:m.icon+' '+m.label[S.lang],go:function(){openMoment(m);}}:null;});
+  if(AGES.indexOf(p[0])<0)return Promise.resolve(null);
+  return getAge(p[0]).then(function(l){var x=l.filter(function(y){return String(y.f.id)===p[1];})[0];return x?{t:x.x.title,go:function(){mode=null;open(x);}}:null;});}
+function renderWorld(){var box=$('world');
+  getWorld().then(function(d){
+    if(!d||!d.regions)return null;var l=L(),picks=[];
+    Object.keys(d.regions).forEach(function(c){if(!l.cont[c])return;var top=d.regions[c][0];if(top)picks.push({c:c,k:top.k,n:top.n});});
+    picks.sort(function(a,b){return b.n-a.n;});
+    return Promise.all(picks.map(function(p){return worldTitle(p.k).catch(function(){return null;}).then(function(t){return t&&{c:p.c,t:t};});}));
+  }).then(function(items){
+    items=(items||[]).filter(Boolean).slice(0,3);box.innerHTML='';
+    if(items.length<2){box.hidden=true;return;}
+    var l=L();box.appendChild(document.createTextNode(l.worldIntro+' '));
+    items.forEach(function(it,i){if(i)box.appendChild(document.createTextNode(' · '));
+      var b=el('button','linkbtn',it.t.t+' ('+l.cont[it.c]+')');b.type='button';b.addEventListener('click',it.t.go);box.appendChild(b);});
+    box.hidden=false;
+  }).catch(function(){box.hidden=true;});
+}
 function renderMoments(){
   getMoments().then(function(all){
     var g=$('moments');g.innerHTML='';
@@ -800,7 +825,7 @@ function openDuo(){
 // Special time for younger children, "just the two of you" for 9+ (both when ages are mixed)
 function syncSpecial(){var big=S.ages.some(function(a){return a==='9-12'||a==='13-16';}),small=S.ages.some(function(a){return a!=='9-12'&&a!=='13-16';});
   $('special').hidden=!small;$('duo').hidden=!big;}
-function renderTogether(){$('ioswarn').hidden=!(isIOS()&&!standalone());syncSpecial();renderMoments();renderChallenge();renderJournal();renderRem();}
+function renderTogether(){$('ioswarn').hidden=!(isIOS()&&!standalone());syncSpecial();renderMoments();renderWorld();renderChallenge();renderJournal();renderRem();}
 
 // Daily reminder: only inside the Android app 2.1+, which schedules it (see App.tsx in playideas-app)
 var rem={on:false,h:18,m:30,denied:false,known:false};
