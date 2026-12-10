@@ -165,7 +165,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .toast{position:fixed;left:50%;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 18px);transform:translateX(-50%);background:#2b2d42;color:#fff;border-radius:999px;padding:10px 18px;font-size:.92rem;z-index:60;max-width:90vw;text-align:center}
 </style>
 <!-- Anonymous visit count (GoatCounter: no cookies, no personal data). Not loaded inside the Android app, which Google Play already counts. -->
-<script>(function(){if(/PlayNowAndroid/.test(navigator.userAgent))return;var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://playnow-izutech.goatcounter.com/count');document.head.appendChild(g);})();</script>
+<script>(function(){if(/PlayNow(Android|iOS)/.test(navigator.userAgent))return;var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://playnow-izutech.goatcounter.com/count');document.head.appendChild(g);})();</script>
 </head>
 <body>
 <div class="app">
@@ -293,7 +293,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
     <div id="song-list" class="list"></div>
     <p class="muted" id="song-other" style="margin-top:12px" hidden></p>
   </section>
-  <p class="foot"><a href="../" id="site-link" data-t="site"></a> · <a href="../submit-activity.html" data-t="idea"></a></p>
+  <p class="foot" id="foot"><a href="../" id="site-link" data-t="site"></a> · <a href="../submit-activity.html" data-t="idea"></a></p>
 </div>
 
 <nav class="tabs" role="tablist">
@@ -672,7 +672,7 @@ function share(title,text,url){
 }
 // Anonymous play counter (web only, never in the Android app): sends only the idea key; nothing is shown or awaited.
 var COUNTER='https://playnow-counter.izutech-pau.workers.dev';
-function countPlay(k){try{if(!k||/PlayNowAndroid/.test(navigator.userAgent)||!navigator.sendBeacon||location.hostname!=='play.izutech.fr')return;navigator.sendBeacon(COUNTER+'/p',k);}catch(e){}}
+function countPlay(k){try{if(!k||/PlayNow(Android|iOS)/.test(navigator.userAgent)||!navigator.sendBeacon||location.hostname!=='play.izutech.fr')return;navigator.sendBeacon(COUNTER+'/p',k);}catch(e){}}
 function actions(b,title,text,url,noDid,key){
   var r=el('div','acts');
   var s=el('button','btn btn-g',L().share);s.type='button';s.addEventListener('click',function(){share(title,text,url);});r.appendChild(s);
@@ -812,7 +812,7 @@ function remSend(on){var t=remTime(),l=L();$('rem-btn').disabled=true;
   remPost({reminder:on?{on:true,h:t.h,m:t.m,title:'Play Now',body:l.remBody,channel:l.remChannel}:{on:false}});}
 function renderRem(){
   var l0=L();$('remind').hidden=false;
-  if(!hasRem()){$('rem-hint').textContent=l0.calHint;$('rem-btn').hidden=true;$('rem-state').textContent='';$('rem-cal').hidden=false;$('cal-ics').hidden=/PlayNowAndroid/.test(navigator.userAgent);
+  if(!hasRem()){$('rem-hint').textContent=l0.calHint;$('rem-btn').hidden=true;$('rem-state').textContent='';$('rem-cal').hidden=false;$('cal-ics').hidden=/PlayNow(Android|iOS)/.test(navigator.userAgent);
     $('cal-ics').textContent=l0.calIcs;$('cal-google').textContent=l0.calGoogle;return;}
   $('rem-hint').textContent=l0.remHint;$('rem-cal').hidden=true;$('rem-btn').hidden=false;
   var l=L(),t=remTime(),changed=rem.on&&(t.h!==rem.h||t.m!==rem.m);$('remind').hidden=false;$('rem-btn').disabled=false;
@@ -852,11 +852,12 @@ function calGoogle(){
   window.open('https://calendar.google.com/calendar/render?'+q,'_blank','noopener');
 }
 $('cal-ics').addEventListener('click',calIcs);
+if(/PlayNow(Android|iOS)/.test(navigator.userAgent))$('foot').hidden=true;
 $('cal-google').addEventListener('click',calGoogle);
 
 // Install to home screen
 var deferred=null;
-function standalone(){return /PlayNowAndroid/.test(navigator.userAgent)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;}
+function standalone(){return /PlayNow(Android|iOS)/.test(navigator.userAgent)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;}
 function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);}
 function showInstall(){
   showAddHome();$('install').hidden=true;return;
