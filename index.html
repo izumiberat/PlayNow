@@ -48,6 +48,8 @@ header{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.05);position:sticky;top:
 .al-txt b{font-size:1.05rem}
 .al-txt small{font-size:.9rem;opacity:.92;line-height:1.4}
 .al-go{font-size:2rem;line-height:1;opacity:.85}
+.al-web{display:block;margin:-14px 0 22px;text-align:center;font-size:.92rem}
+.web-alt{display:inline-block;margin-top:10px;font-size:.95rem}
 @media (max-width:560px){.head-link:not(#nav-fav){display:none}.nav-long{display:none}}
 
 /* Hero */
@@ -210,6 +212,7 @@ footer li{margin-bottom:6px}
     <span class="al-txt"><b data-i18n="al.title">Sur téléphone ? Essayez la version appli</b><small data-i18n="al.text">Une idée en un geste, des petits programmes et vos favoris. Elle marche même sans connexion et s'ajoute à l'écran d'accueil comme une vraie appli.</small></span>
     <span class="al-go" aria-hidden="true">›</span>
   </a>
+  <a class="al-web" id="al-web" href="appli/" data-i18n="app.inBrowser" hidden>ou jouer directement dans le navigateur</a>
 
   <section class="quick" id="vite" aria-labelledby="quick-title">
     <h2 id="quick-title" data-i18n="q.title">Une envie ? On vous trouve une idée</h2>
@@ -337,19 +340,21 @@ footer li{margin-bottom:6px}
         <h2 id="app-title" data-i18n="app.title">L'appli Play Now</h2>
         <p data-i18n="app.text"></p>
         <a class="btn btn-accent" id="web-link" href="appli/" data-i18n="app.web" style="margin-top:12px">Ouvrir l'appli</a>
-        <p class="web-how" data-i18n="app.how"></p>
+        <a class="store" id="store-main" href="#" rel="noopener" style="margin-top:12px" hidden></a>
+        <br><a class="web-alt" id="web-alt" href="appli/" data-i18n="app.inBrowser" hidden>ou jouer directement dans le navigateur</a>
+        <p class="web-how" id="web-how" data-i18n="app.how"></p>
       </div>
-      <div>
+      <div id="stores-col">
         <p class="also" data-i18n="app.also">Dans les stores</p>
         <div class="stores">
-          <div class="storebox">
+          <div class="storebox" id="box-android">
             <a class="store" href="https://play.google.com/store/apps/details?id=org.playideasapp" rel="noopener" target="_blank">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l10-10.2-10-10.2zm11 11.2 2.9 3-11.8 6.7 8.9-9.7zm0-2L5.7 1.3l11.8 6.7-2.9 3zm3.9-2.4 3.2 1.8c.9.5.9 1.4 0 1.9l-3.2 1.8-3.2-3.2 3.2-2.3z"/></svg>
               <span><small data-i18n="app.dlGoogle">Disponible sur</small><strong>Google Play</strong></span>
             </a>
             <p data-i18n="app.android"></p>
           </div>
-          <div class="storebox">
+          <div class="storebox" id="box-ios">
             <a class="store" href="https://apps.apple.com/fr/app/play-now-app/id6748948929" rel="noopener" target="_blank">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.2zM13.9 5.3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
               <span><small data-i18n="app.dlApple">Télécharger dans</small><strong>App Store</strong></span>
@@ -440,7 +445,7 @@ var T = {
   'gp.go':"Voir les idées pour grands-parents",
   'gp.aside':"La tablette ou les appels vidéo vous compliquent la vie ? À Pau, je viens vous aider chez vous, à votre rythme.",
   'gp.asideLink':"Aide numérique à domicile →",
-  'app.title':"L'appli Play Now", 'app.text':"Les mêmes idées dans votre poche, même sans connexion, en français, anglais et japonais. Installez l'appli depuis l'App Store ou Google Play, ou ajoutez la version web sur l'écran d'accueil de votre téléphone : elle s'ouvre comme une appli. Partout, les dernières nouveautés, comme l'onglet « Ensemble ».", 'app.web':"Ouvrir l'appli", 'app.how':"Pour l'ajouter : sur iPhone, touchez Partager ⬆️ puis « Sur l'écran d'accueil ». Sur Android, menu ⋮ puis « Ajouter à l'écran d'accueil ».", 'app.also':"Dans les stores", 'app.android':"Tout le contenu de la version web, avec en plus un rappel quotidien si vous le souhaitez.", 'app.ios':"Nouvelle version pour iPhone et iPad : tout le contenu de la version web, avec en plus un rappel quotidien si vous le souhaitez.",
+  'app.title':"L'appli Play Now", 'app.text':"Les mêmes idées dans votre poche, même sans connexion, en français, anglais et japonais. Sur téléphone, le plus simple est d'installer l'appli depuis l'App Store ou Google Play : elle reste sur l'écran d'accueil et peut vous envoyer un petit rappel chaque jour. Sans rien installer, la version web marche aussi directement dans le navigateur. Partout, les dernières nouveautés, comme l'onglet « Ensemble ».", 'app.textMobile':"Les mêmes idées dans votre poche, même sans connexion, en français, anglais et japonais. L'appli reste sur l'écran d'accueil et peut vous envoyer un petit rappel chaque jour, si vous le souhaitez. Pas envie d'installer quoi que ce soit ? La version web marche directement dans le navigateur.", 'app.inBrowser':"ou jouer directement dans le navigateur", 'al.titleIOS':"Sur iPhone ? Installez l'appli Play Now", 'al.titleAndroid':"Sur Android ? Installez l'appli Play Now", 'al.textStore':"Gratuite. Une idée en un geste, vos favoris, et un petit rappel chaque jour si vous le souhaitez. Elle marche même sans connexion.", 'app.web':"Ouvrir l'appli", 'app.how':"Pour l'ajouter : sur iPhone, touchez Partager ⬆️ puis « Sur l'écran d'accueil ». Sur Android, menu ⋮ puis « Ajouter à l'écran d'accueil ».", 'app.also':"Dans les stores", 'app.android':"Tout le contenu de la version web, avec en plus un rappel quotidien si vous le souhaitez.", 'app.ios':"Pour iPhone et iPad : tout le contenu de la version web, avec en plus un rappel quotidien si vous le souhaitez.",
   'app.dlApple':"Télécharger dans", 'app.dlGoogle':"Disponible sur",
   'idea.text':"Vous avez un jeu que vos enfants adorent ?", 'idea.link':"Proposez votre idée",
   'm.another':"Une autre idée", 'm.close':"Fermer", 'm.materials':"Matériel", 'm.none':"Aucun matériel",
@@ -483,7 +488,7 @@ var T = {
   'gp.go':"See ideas for grandparents",
   'gp.aside':"Tablets or video calls giving you trouble? In Pau, I come to your home and help, at your pace.",
   'gp.asideLink':"Home tech help →",
-  'app.title':"The Play Now app", 'app.text':"The same ideas in your pocket, even offline, in French, English and Japanese. Get the app from the App Store or Google Play, or add the web version to your phone's home screen: it opens like an app. Everywhere, you get the latest features, like the “Together” tab.", 'app.web':"Open the app", 'app.how':"To add it: on iPhone, tap Share ⬆️ then “Add to Home Screen”. On Android, menu ⋮ then “Add to Home screen”.", 'app.also':"In the stores", 'app.android':"Everything in the web version, plus an optional daily reminder.", 'app.ios':"New version for iPhone and iPad: everything in the web version, plus an optional daily reminder.",
+  'app.title':"The Play Now app", 'app.text':"The same ideas in your pocket, even offline, in French, English and Japanese. On a phone, the easiest is to install the app from the App Store or Google Play: it stays on your home screen and can send you a small daily reminder. If you'd rather not install anything, the web version works right in your browser. Everywhere, you get the latest features, like the “Together” tab.", 'app.textMobile':"The same ideas in your pocket, even offline, in French, English and Japanese. The app stays on your home screen and can send you a small daily reminder, if you like. Rather not install anything? The web version works right in your browser.", 'app.inBrowser':"or play right in your browser", 'al.titleIOS':"On an iPhone? Get the Play Now app", 'al.titleAndroid':"On Android? Get the Play Now app", 'al.textStore':"Free. An idea in one tap, your favourites, and a small daily reminder if you like. It even works offline.", 'app.web':"Open the app", 'app.how':"To add it: on iPhone, tap Share ⬆️ then “Add to Home Screen”. On Android, menu ⋮ then “Add to Home screen”.", 'app.also':"In the stores", 'app.android':"Everything in the web version, plus an optional daily reminder.", 'app.ios':"For iPhone and iPad: everything in the web version, plus an optional daily reminder.",
   'app.dlApple':"Download on the", 'app.dlGoogle':"Get it on",
   'idea.text':"Got a game your kids love?", 'idea.link':"Share your idea",
   'm.another':"Another idea", 'm.close':"Close", 'm.materials':"You'll need", 'm.none':"Nothing needed",
@@ -526,7 +531,7 @@ var T = {
   'gp.go':"祖父母におすすめの遊びを見る",
   'gp.aside':"タブレットやビデオ通話でお困りですか？ポー（フランス）でご自宅に伺ってサポートしています。",
   'gp.asideLink':"シニア向けデジタルサポート →",
-  'app.title':"Play Now アプリ", 'app.text':"同じアイデアをスマホに。オフラインでも使えて、フランス語・英語・日本語に対応しています。App Store または Google Play からアプリをインストールするか、ウェブ版をホーム画面に追加してください（アプリのように開けます）。どれでも「いっしょに」タブなど最新の機能が使えます。", 'app.web':"アプリを開く", 'app.how':"追加のしかた：iPhoneは共有ボタン ⬆️ →「ホーム画面に追加」。Androidはメニュー ⋮ →「ホーム画面に追加」。", 'app.also':"ストア版", 'app.android':"ウェブ版の内容すべてに加えて、お好みで毎日のリマインダーも使えます。", 'app.ios':"iPhone・iPad 向けの新しいバージョン。ウェブ版の内容すべてに加えて、お好みで毎日のリマインダーも使えます。",
+  'app.title':"Play Now アプリ", 'app.text':"同じアイデアをスマホに。オフラインでも使えて、フランス語・英語・日本語に対応しています。スマホなら、App Store または Google Play からアプリを入れるのがいちばん簡単です。ホーム画面にずっと置けて、毎日の小さなリマインダーも受け取れます。インストールしたくないときは、ウェブ版がそのままブラウザで使えます。どれでも「いっしょに」タブなど最新の機能が使えます。", 'app.textMobile':"同じアイデアをスマホに。オフラインでも使えて、フランス語・英語・日本語に対応しています。アプリはホーム画面にずっと置けて、お好みで毎日の小さなリマインダーも受け取れます。インストールしたくないときは、ウェブ版がそのままブラウザで使えます。", 'app.inBrowser':"またはブラウザでそのまま遊ぶ", 'al.titleIOS':"iPhoneならPlay Nowアプリをどうぞ", 'al.titleAndroid':"AndroidならPlay Nowアプリをどうぞ", 'al.textStore':"無料。ワンタップでアイデア、お気に入り、お好みで毎日のリマインダーも。オフラインでも使えます。", 'app.web':"アプリを開く", 'app.how':"追加のしかた：iPhoneは共有ボタン ⬆️ →「ホーム画面に追加」。Androidはメニュー ⋮ →「ホーム画面に追加」。", 'app.also':"ストア版", 'app.android':"ウェブ版の内容すべてに加えて、お好みで毎日のリマインダーも使えます。", 'app.ios':"iPhone・iPad 向け。ウェブ版の内容すべてに加えて、お好みで毎日のリマインダーも使えます。",
   'app.dlApple':"ダウンロード", 'app.dlGoogle':"ダウンロード",
   'idea.text':"お子さんのお気に入りの遊びはありますか？", 'idea.link':"アイデアを送る",
   'm.another':"ほかのアイデア", 'm.close':"閉じる", 'm.materials':"用意するもの", 'm.none':"なし",
@@ -595,6 +600,33 @@ var $ = function(id){return document.getElementById(id);};
 
 function t(k){ return T[state.lang][k]; }
 
+// Phone detection: on iPhone/iPad or Android, the matching store is the main call to action,
+// with a small link to the web version. Inside our own apps (PlayNowAndroid / PlayNowiOS), no store buttons.
+var UA = navigator.userAgent;
+var IN_APP = /PlayNow(Android|iOS)/.test(UA);
+var PLAT = IN_APP ? null : (/iphone|ipad|ipod/i.test(UA) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1)) ? 'ios' : (/android/i.test(UA) ? 'android' : null);
+var STORE = {
+  ios: 'https://apps.apple.com/fr/app/play-now-app/id6748948929',
+  android: 'https://play.google.com/store/apps/details?id=org.playideasapp'
+};
+function applyPlatform(webUrl){
+  var L = T[state.lang];
+  if (IN_APP) { $('applink').hidden = true; $('stores-col').hidden = true; $('web-how').hidden = true; return; }
+  if (!PLAT) return;
+  // Hero banner -> store
+  $('applink').href = STORE[PLAT];
+  $('applink').querySelector('b').textContent = L[PLAT==='ios' ? 'al.titleIOS' : 'al.titleAndroid'];
+  $('applink').querySelector('small').textContent = L['al.textStore'];
+  $('al-web').href = webUrl; $('al-web').hidden = false;
+  // App section: one store button first, browser link below
+  $('appli').querySelector('[data-i18n="app.text"]').textContent = L['app.textMobile'];
+  var src = $('box-'+PLAT).querySelector('a.store');
+  var main = $('store-main'); main.href = src.href; main.innerHTML = src.innerHTML; main.hidden = false;
+  $('web-link').hidden = true; $('web-how').hidden = true;
+  $('web-alt').href = webUrl; $('web-alt').hidden = false;
+  $('stores-col').hidden = true;
+}
+
 function applyLang(){
   var L = T[state.lang];
   document.documentElement.lang = state.lang;
@@ -608,10 +640,12 @@ function applyLang(){
   SITS.forEach(function(s){ var o=document.createElement('option'); o.value=s; o.textContent=L.sit[s]; sel.appendChild(o); });
   sel.value = state.situation;
   $('m-close').setAttribute('aria-label', L['m.close']);
-  var inst = (window.matchMedia && matchMedia('(pointer:coarse)').matches) ? 'install=1&' : '';
-  $('applink').href = 'appli/?'+inst+'lang='+state.lang;
+  var inst = (!PLAT && window.matchMedia && matchMedia('(pointer:coarse)').matches) ? 'install=1&' : '';
+  var webUrl = 'appli/?'+inst+'lang='+state.lang;
+  $('applink').href = webUrl;
   $('songs-link').href = 'appli/?tab=songs&lang='+state.lang;
-  $('web-link').href = 'appli/?'+inst+'lang='+state.lang;
+  $('web-link').href = webUrl;
+  applyPlatform(webUrl);
   // Seniors link per language
   var sl = state.lang==='fr' ? 'https://seniors.izutech.fr/' : 'https://seniors.izutech.fr/'+state.lang+'/';
   document.querySelectorAll('a[href^="https://seniors.izutech.fr"]').forEach(function(a){ a.href = sl; });
