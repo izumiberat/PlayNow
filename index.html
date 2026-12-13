@@ -65,8 +65,13 @@ html{scroll-padding-top:70px}
 .menu-panel a:last-child{border-bottom:0;color:var(--accent-dark)}
 @media (max-width:400px){.head{padding:8px 12px}.langs button{padding:6px 8px}.logo{font-size:1.05rem}}
 .logo,.langs button{white-space:nowrap}
+header{transition:transform .25s ease}
+header.is-hidden{transform:translateY(-110%)}
+@media (prefers-reduced-motion:reduce){header{transition:none}}
+@media (max-width:560px){#nav-fav{display:none}}
 @media (max-width:560px){.head-right{flex-wrap:nowrap}}
-@media (max-width:370px){.head{gap:8px}.head-right{gap:6px}.logo{font-size:1rem;gap:6px}.logo svg{width:26px;height:26px}.langs button{padding:6px 7px}.menu-btn{padding:6px 10px;min-width:40px;justify-content:center}.menu-btn span[data-i18n]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+@media (max-width:370px){.head{gap:8px}.head-right{gap:6px}.logo{font-size:1rem;gap:6px}.logo svg{width:26px;height:26px}.langs button{padding:6px 7px}}
+@media (max-width:440px){.menu-btn{padding:6px 10px;min-width:40px;min-height:40px;justify-content:center}.menu-btn span[data-i18n]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 
 /* Hero */
 .hero{text-align:center;padding:36px 0 18px}
@@ -1037,6 +1042,20 @@ applyLang(); syncChips(); load(); renderWorld();
   panel.addEventListener('click', function(e){ if(e.target.closest('a')) set(false); });
   document.addEventListener('keydown', function(e){ if(e.key==='Escape' && !panel.hidden){ set(false); btn.focus(); } });
   document.addEventListener('click', function(e){ if(!panel.hidden && !head.contains(e.target)) set(false); });
+  // Phones: header slides away when scrolling down, comes back when scrolling up.
+  var lastY=window.scrollY, ticking=false;
+  window.addEventListener('scroll', function(){
+    if (ticking) return; ticking=true;
+    requestAnimationFrame(function(){
+      var y=window.scrollY, dy=y-lastY, small=window.matchMedia('(max-width:860px)').matches;
+      if (!small || !panel.hidden || y<80) head.classList.remove('is-hidden');
+      else if (dy>6) head.classList.add('is-hidden');
+      else if (dy<-6) head.classList.remove('is-hidden');
+      if (Math.abs(dy)>6 || y<80) lastY=y;
+      ticking=false;
+    });
+  }, {passive:true});
+  head.addEventListener('focusin', function(){ head.classList.remove('is-hidden'); });
 })();
 </script>
 </body>
