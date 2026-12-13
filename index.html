@@ -51,6 +51,22 @@ header{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.05);position:sticky;top:
 .al-web{display:block;margin:-14px 0 22px;text-align:center;font-size:.92rem}
 .web-alt{display:inline-block;margin-top:10px;font-size:.95rem}
 @media (max-width:560px){.head-link:not(#nav-fav){display:none}.nav-long{display:none}}
+html{scroll-padding-top:70px}
+.menu-btn{display:inline-flex;align-items:center;gap:7px;min-height:36px;background:none;border:1px solid var(--border);border-radius:999px;padding:6px 12px;font:inherit;font-size:.88rem;font-weight:600;color:var(--text);cursor:pointer;white-space:nowrap}
+.menu-bars,.menu-bars::before,.menu-bars::after{display:block;width:15px;height:2px;background:currentColor;border-radius:1px;position:relative}
+.menu-bars::before,.menu-bars::after{content:"";position:absolute;left:0}
+.menu-bars::before{top:-5px}.menu-bars::after{top:5px}
+.menu-btn[aria-expanded="true"] .menu-bars{background:transparent}
+.menu-btn[aria-expanded="true"] .menu-bars::before{top:0;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] .menu-bars::after{top:0;transform:rotate(-45deg)}
+.menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 12px 24px rgba(0,0,0,.12);padding:4px 16px 12px;max-height:calc(100vh - 60px);overflow-y:auto}
+.menu-panel[hidden]{display:none}
+.menu-panel a{display:block;max-width:1100px;margin:0 auto;padding:13px 0;border-bottom:1px solid var(--border);color:var(--text);text-decoration:none;font-weight:600}
+.menu-panel a:last-child{border-bottom:0;color:var(--accent-dark)}
+@media (max-width:400px){.head{padding:8px 12px}.langs button{padding:6px 8px}.logo{font-size:1.05rem}}
+.logo,.langs button{white-space:nowrap}
+@media (max-width:560px){.head-right{flex-wrap:nowrap}}
+@media (max-width:370px){.head{gap:8px}.head-right{gap:6px}.logo{font-size:1rem;gap:6px}.logo svg{width:26px;height:26px}.langs button{padding:6px 7px}.menu-btn{padding:6px 10px;min-width:40px;justify-content:center}.menu-btn span[data-i18n]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 
 /* Hero */
 .hero{text-align:center;padding:36px 0 18px}
@@ -196,8 +212,18 @@ footer li{margin-bottom:6px}
         <button type="button" data-lang="en" lang="en">EN</button>
         <button type="button" data-lang="ja" lang="ja">日本語</button>
       </div>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-panel"><span class="menu-bars" aria-hidden="true"></span><span data-i18n="nav.menu">Menu</span></button>
     </div>
   </div>
+  <nav class="menu-panel" id="menu-panel" aria-label="Menu" hidden>
+    <a href="#vite" data-i18n="nav.quick">Une idée tout de suite</a>
+    <a href="#trouver" data-i18n="nav.find">Chercher une activité</a>
+    <a href="#favoris" id="menu-fav" data-i18n="nav.favs" hidden>Mes favoris</a>
+    <a href="#chansons" data-i18n="nav.songs">Chansons</a>
+    <a href="#appli" data-i18n="nav.app">L'appli</a>
+    <a href="#grands-parents" data-i18n="nav.gp">Avec les grands-parents</a>
+    <a href="submit-activity.html" data-i18n="nav.submit">Proposer une idée</a>
+  </nav>
 </header>
 
 <main class="wrap">
@@ -418,7 +444,7 @@ var T = {
   'doc.title':"Play Now · Idées de jeux sans écran pour les 0–16 ans",
   'al.title':"Sur téléphone ? Essayez la version appli", 'al.text':"Une idée en un geste, des petits programmes et vos favoris. Elle marche même sans connexion et s'ajoute à l'écran d'accueil comme une vraie appli.",
   'songs.title':"🎵 Des chansons à chanter ensemble", 'songs.text':"Des comptines en français, en anglais et en japonais, avec les paroles, les gestes et, pour celles d'ailleurs, la prononciation et la traduction. Pas besoin de savoir chanter : les enfants adorent votre voix.", 'songs.go':"Voir les chansons",
-  skip:"Aller aux activités", 'nav.app':"L'appli",
+  skip:"Aller aux activités", 'nav.app':"L'appli", 'nav.menu':"Menu", 'nav.quick':"Une idée tout de suite", 'nav.find':"Chercher une activité", 'nav.favs':"Mes favoris", 'nav.songs':"Chansons", 'nav.gp':"Avec les grands-parents", 'nav.submit':"Proposer une idée",
   'hero.title':"Une idée de jeu, tout de suite",
   'hero.text':"Plus de 300 activités sans écran pour jouer avec votre enfant de 0 à 16 ans. Choisissez son âge, l'endroit et le temps que vous avez : une idée en quelques secondes. C'est gratuit et sans inscription.",
   'hero.aim':"Le but : que ce petit moment de jeu ensemble devienne une habitude. Le jour où vous n'aurez plus besoin de l'appli pour y penser, elle aura bien fait son travail.",
@@ -461,7 +487,7 @@ var T = {
   'doc.title':"Play Now · Screen-free play ideas for ages 0–16",
   'al.title':"On your phone? Try the app version", 'al.text':"An idea in one tap, small plans and your favourites. It even works offline and goes on your home screen like a real app.",
   'songs.title':"🎵 Songs to sing together", 'songs.text':"Nursery rhymes in French, English and Japanese, with lyrics, actions and, for songs from other countries, pronunciation and translation. No need to sing well: children love your voice.", 'songs.go':"See the songs",
-  skip:"Skip to activities", 'nav.app':"The app",
+  skip:"Skip to activities", 'nav.app':"The app", 'nav.menu':"Menu", 'nav.quick':"An idea right now", 'nav.find':"Search activities", 'nav.favs':"My favourites", 'nav.songs':"Songs", 'nav.gp':"With grandparents", 'nav.submit':"Suggest an idea",
   'hero.title':"A play idea, right now",
   'hero.text':"Over 300 screen-free activities to play with your child aged 0 to 16. Pick their age, the place and the time you have: an idea in seconds. Free, no sign-up.",
   'hero.aim':"The aim: to make a little time to play together part of your days. The day you no longer need the app to think of it, it will have done its job.",
@@ -504,7 +530,7 @@ var T = {
   'doc.title':"Play Now · 0〜16歳 画面を使わない遊びのアイデア",
   'al.title':"スマホならアプリ版がおすすめ", 'al.text':"ワンタップでアイデア、ミニプラン、お気に入り。オフラインでも使え、ホーム画面に追加すればアプリのように使えます。",
   'songs.title':"🎵 いっしょに歌おう", 'songs.text':"フランス語・英語・日本語の童謡を、歌詞と手あそび、外国の歌は読み方と意味つきで紹介しています。上手に歌えなくても大丈夫。子どもはあなたの声が大好きです。", 'songs.go':"歌を見る",
-  skip:"遊びの一覧へ", 'nav.app':"アプリ",
+  skip:"遊びの一覧へ", 'nav.app':"アプリ", 'nav.menu':"メニュー", 'nav.quick':"すぐに遊びを探す", 'nav.find':"遊びをさがす", 'nav.favs':"お気に入り", 'nav.songs':"うた", 'nav.gp':"祖父母と遊ぶ", 'nav.submit':"アイデアを送る",
   'hero.title':"今すぐ遊べるアイデア",
   'hero.text':"0〜16歳のお子さんと一緒に楽しめる、画面を使わない遊びを300以上。年齢・場所・時間を選ぶだけで、すぐにアイデアが見つかります。無料・登録不要です。",
   'hero.aim':"目標は、いっしょに遊ぶ小さな時間を習慣にすること。アプリがなくても自然にできるようになったら、このアプリの役目はおしまいです。",
@@ -709,7 +735,7 @@ function hist(){ try{ return JSON.parse(store('play.hist')||'[]'); }catch(e){ re
 function addHist(a){ if (!a.age) return; var h = hist(), k = favKey(a), i = h.indexOf(k); if (i>=0) h.splice(i,1); h.unshift(k); store('play.hist', JSON.stringify(h.slice(0,20))); }
 function renderFavs(){
   var f = favs(), pl = plans(), hs = hist(), nav = $('nav-fav'), n = f.length + pl.length;
-  nav.hidden = !n; nav.textContent = '★ '; var sp = el('span','nav-long',t('fav.nav')+' '); nav.appendChild(sp); nav.appendChild(document.createTextNode('('+n+')')); nav.setAttribute('aria-label', t('fav.nav')+' ('+n+')');
+  nav.hidden = !n; $('menu-fav').hidden = !n; nav.textContent = '★ '; var sp = el('span','nav-long',t('fav.nav')+' '); nav.appendChild(sp); nav.appendChild(document.createTextNode('('+n+')')); nav.setAttribute('aria-label', t('fav.nav')+' ('+n+')');
   if (!n && !hs.length){ $('favoris').hidden = true; return; }
   var ages = {}; f.concat(hs).forEach(function(k){ ages[k.split(':')[0]] = true; }); pl.forEach(function(k){ String(k.split('|')[1]).split('+').forEach(function(a){ ages[a] = true; }); });
   Promise.all(Object.keys(ages).map(function(age){ return getAge(age); })).then(function(){
@@ -1001,6 +1027,16 @@ $('gp-go').addEventListener('click', function(){
 });
 
 applyLang(); syncChips(); load(); renderWorld();
+})();
+</script>
+<script>
+(function(){
+  var btn=document.getElementById('menu-btn'), panel=document.getElementById('menu-panel'), head=document.querySelector('header');
+  function set(open){ panel.hidden=!open; btn.setAttribute('aria-expanded', String(open)); }
+  btn.addEventListener('click', function(){ var o=panel.hidden; set(o); if(o){ var a=panel.querySelector('a:not([hidden])'); if(a) a.focus(); } });
+  panel.addEventListener('click', function(e){ if(e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape' && !panel.hidden){ set(false); btn.focus(); } });
+  document.addEventListener('click', function(e){ if(!panel.hidden && !head.contains(e.target)) set(false); });
 })();
 </script>
 </body>
