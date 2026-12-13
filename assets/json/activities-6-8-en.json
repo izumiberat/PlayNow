@@ -140,7 +140,8 @@
       "situations": [
         "rainy-day",
         "restaurant",
-        "travel"
+        "travel",
+        "video-call"
       ],
       "skills": [
         "social",
@@ -465,7 +466,8 @@
       "situations": [
         "bedtime",
         "car-ride",
-        "restaurant"
+        "restaurant",
+        "video-call"
       ],
       "skills": [
         "creative",
@@ -1388,7 +1390,8 @@
       "noiseLevel": "loud",
       "situations": [
         "birthday-party",
-        "playdate"
+        "playdate",
+        "video-call"
       ],
       "skills": [
         "social",
@@ -2400,7 +2403,8 @@
       "noiseLevel": "moderate",
       "situations": [
         "rainy-day",
-        "sick-day"
+        "sick-day",
+        "video-call"
       ],
       "skills": [
         "emotional",
@@ -2719,7 +2723,8 @@
       "noiseLevel": "quiet",
       "situations": [
         "car-ride",
-        "waiting-room"
+        "waiting-room",
+        "video-call"
       ],
       "skills": [
         "cognitive",
@@ -3276,7 +3281,8 @@
       "noiseLevel": "quiet",
       "situations": [
         "waiting-room",
-        "playdate"
+        "playdate",
+        "video-call"
       ],
       "skills": [
         "motor",
@@ -4325,7 +4331,8 @@
       "noiseLevel": "loud",
       "situations": [
         "birthday-party",
-        "playdate"
+        "playdate",
+        "video-call"
       ],
       "skills": [
         "cognitive",
@@ -4395,6 +4402,56 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "gp6001",
+      "title": "Show me your treasure",
+      "description": "Your child shows a favourite object to the camera and talks about it. Then it is the grandparent's turn.",
+      "instructions": [
+        "1. Your child picks something they love: a drawing, a toy, a book, a pebble…",
+        "2. They show it to the camera and say where it comes from and why they like it",
+        "3. The grandparent asks three questions, no more",
+        "4. Then the grandparent shows an object from their home and tells its story"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "family",
+        "video-call"
+      ],
+      "skills": [
+        "language",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Old things from grandparents fascinate children: an old photo, a watch, a tool.",
+      "variations": [
+        "Theme of the day: something red, something soft, something very old…",
+        "Guess the object by asking questions before seeing it"
+      ],
+      "source": "original",
+      "tags": [
+        "social",
+        "storytelling",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
     }
   ]
 }

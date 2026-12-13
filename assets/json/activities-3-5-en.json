@@ -475,7 +475,8 @@
       "messLevel": "low",
       "noiseLevel": "moderate",
       "situations": [
-        "rainy-day"
+        "rainy-day",
+        "video-call"
       ],
       "skills": [
         "cognitive"
@@ -675,7 +676,8 @@
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
-        "rainy-day"
+        "rainy-day",
+        "video-call"
       ],
       "skills": [
         "cognitive",
@@ -823,7 +825,8 @@
       "noiseLevel": "moderate",
       "situations": [
         "normal",
-        "rainy-day"
+        "rainy-day",
+        "video-call"
       ],
       "skills": [
         "emotional",
@@ -1072,7 +1075,8 @@
       "messLevel": "low",
       "noiseLevel": "moderate",
       "situations": [
-        "rainy-day"
+        "rainy-day",
+        "video-call"
       ],
       "skills": [
         "academic",
@@ -1428,7 +1432,8 @@
       "noiseLevel": "quiet",
       "situations": [
         "normal",
-        "tired"
+        "tired",
+        "video-call"
       ],
       "skills": [
         "social",
@@ -2620,7 +2625,8 @@
       "noiseLevel": "moderate",
       "situations": [
         "car-ride",
-        "waiting-room"
+        "waiting-room",
+        "video-call"
       ],
       "skills": [
         "cognitive"
@@ -2813,7 +2819,8 @@
       "noiseLevel": "quiet",
       "situations": [
         "car-ride",
-        "waiting-room"
+        "waiting-room",
+        "video-call"
       ],
       "skills": [
         "emotional",
@@ -2910,7 +2917,8 @@
       "noiseLevel": "quiet",
       "situations": [
         "bedtime",
-        "car-ride"
+        "car-ride",
+        "video-call"
       ],
       "skills": [
         "creative"
@@ -3005,7 +3013,8 @@
       "noiseLevel": "moderate",
       "situations": [
         "waiting-room",
-        "travel"
+        "travel",
+        "video-call"
       ],
       "skills": [
         "creative"
@@ -3823,6 +3832,58 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "gp3001",
+      "title": "Bedtime story by video call",
+      "description": "Grandma or grandpa reads a story and shows the pictures to the camera.",
+      "instructions": [
+        "1. Prop the phone up so your child can see the screen without holding it",
+        "2. The grandparent holds the book close to the camera and reads slowly",
+        "3. On each page, they ask: \"What can you see? What happens next, do you think?\"",
+        "4. Your child can show their cuddly toy or pyjamas before saying goodnight"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "a picture book (at the grandparent's home)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "video-call"
+      ],
+      "skills": [
+        "language",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "The same book read every week becomes a little ritual. Children love repetition.",
+      "variations": [
+        "Your child tells the story back in their own words",
+        "The grandparent tells a true story from their childhood"
+      ],
+      "source": "original",
+      "tags": [
+        "storytelling",
+        "bonding",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
     }
   ]
 }

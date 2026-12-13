@@ -79,7 +79,8 @@
       "situations": [
         "jour de pluie",
         "jour de maladie",
-        "trajet en voiture"
+        "trajet en voiture",
+        "video-call"
       ],
       "skills": [
         "cognitif",
@@ -129,7 +130,8 @@
       "situations": [
         "trajet en voiture",
         "salle d'attente",
-        "au coucher"
+        "au coucher",
+        "video-call"
       ],
       "skills": [
         "créatif",
@@ -1545,7 +1547,8 @@
       "situations": [
         "en marchant",
         "trajet en voiture",
-        "salle d'attente"
+        "salle d'attente",
+        "video-call"
       ],
       "skills": [
         "cognitif"
@@ -1793,7 +1796,8 @@
       "noiseLevel": "calme",
       "situations": [
         "trajet en voiture",
-        "salle d'attente"
+        "salle d'attente",
+        "video-call"
       ],
       "skills": [
         "cognitif",
@@ -2145,7 +2149,8 @@
       "noiseLevel": "modéré",
       "situations": [
         "trajet en voiture",
-        "au coucher"
+        "au coucher",
+        "video-call"
       ],
       "skills": [
         "cognitif",
@@ -3138,7 +3143,8 @@
         "anniversaire",
         "playdate",
         "trajet en voiture",
-        "salle d'attente"
+        "salle d'attente",
+        "video-call"
       ],
       "skills": [
         "cognitif",
@@ -3342,7 +3348,8 @@
       "situations": [
         "jour de pluie",
         "voyage",
-        "salle d'attente"
+        "salle d'attente",
+        "video-call"
       ],
       "skills": [
         "cognitif",
@@ -4057,6 +4064,58 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "gp9001",
+      "title": "Le dessin dicté",
+      "description": "L'un décrit un dessin simple, l'autre le reproduit sans le voir. Puis on compare à la caméra.",
+      "instructions": [
+        "1. Chacun prend une feuille et un crayon",
+        "2. L'enfant fait en cachette un dessin simple avec quelques formes (une maison, un soleil, un bonhomme)",
+        "3. Il le décrit sans dire ce que c'est : « Dessine un carré au milieu, puis un triangle dessus… »",
+        "4. Le grand-parent dessine en suivant les consignes, puis chacun montre sa feuille à la caméra. On rit des différences et on échange les rôles"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "du papier",
+        "des crayons"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "family",
+        "video-call"
+      ],
+      "skills": [
+        "cognitive",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "On ne regarde pas l'écran pendant qu'on dessine : tout le plaisir est dans la surprise à la fin.",
+      "variations": [
+        "Seulement des formes et des directions (gauche, droite, dessus, dessous)",
+        "2 minutes maximum par dessin"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "social"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
     }
   ]
 }

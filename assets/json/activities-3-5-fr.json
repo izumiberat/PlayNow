@@ -474,7 +474,8 @@
       "messLevel": "faible",
       "noiseLevel": "modéré",
       "situations": [
-        "jour de pluie"
+        "jour de pluie",
+        "video-call"
       ],
       "skills": [
         "cognitif"
@@ -674,7 +675,8 @@
       "messLevel": "aucun",
       "noiseLevel": "bruyant",
       "situations": [
-        "jour de pluie"
+        "jour de pluie",
+        "video-call"
       ],
       "skills": [
         "cognitif",
@@ -822,7 +824,8 @@
       "noiseLevel": "modéré",
       "situations": [
         "normal",
-        "jour de pluie"
+        "jour de pluie",
+        "video-call"
       ],
       "skills": [
         "émotionnel",
@@ -1070,7 +1073,8 @@
       "messLevel": "faible",
       "noiseLevel": "modéré",
       "situations": [
-        "jour de pluie"
+        "jour de pluie",
+        "video-call"
       ],
       "skills": [
         "académique",
@@ -1426,7 +1430,8 @@
       "noiseLevel": "calme",
       "situations": [
         "normal",
-        "tired"
+        "tired",
+        "video-call"
       ],
       "skills": [
         "social",
@@ -2618,7 +2623,8 @@
       "noiseLevel": "modéré",
       "situations": [
         "trajet-voiture",
-        "salle d'attente"
+        "salle d'attente",
+        "video-call"
       ],
       "skills": [
         "cognitif"
@@ -2811,7 +2817,8 @@
       "noiseLevel": "calme",
       "situations": [
         "trajet-voiture",
-        "salle d'attente"
+        "salle d'attente",
+        "video-call"
       ],
       "skills": [
         "émotionnel",
@@ -2908,7 +2915,8 @@
       "noiseLevel": "calme",
       "situations": [
         "heure-du-coucher",
-        "trajet-voiture"
+        "trajet-voiture",
+        "video-call"
       ],
       "skills": [
         "créativité"
@@ -3003,7 +3011,8 @@
       "noiseLevel": "modéré",
       "situations": [
         "salle d'attente",
-        "voyage"
+        "voyage",
+        "video-call"
       ],
       "skills": [
         "créativité"
@@ -3821,6 +3830,58 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "gp3001",
+      "title": "Histoire du soir en visio",
+      "description": "Papi ou mamie lit une histoire et montre les images à la caméra.",
+      "instructions": [
+        "1. Calez le téléphone pour que l'enfant voie bien l'écran sans le tenir",
+        "2. Le grand-parent tient le livre près de la caméra et lit lentement",
+        "3. À chaque page, il demande : « Qu'est-ce que tu vois ? Et après, à ton avis ? »",
+        "4. L'enfant peut montrer son doudou ou son pyjama avant de dire bonne nuit"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "un livre d'images (chez le grand-parent)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "video-call"
+      ],
+      "skills": [
+        "language",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Le même livre lu chaque semaine devient un petit rituel. Les enfants adorent les répétitions.",
+      "variations": [
+        "L'enfant raconte l'histoire à son tour, avec ses mots",
+        "Le grand-parent raconte une histoire vraie de son enfance"
+      ],
+      "source": "original",
+      "tags": [
+        "storytelling",
+        "bonding",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
     }
   ]
 }

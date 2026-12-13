@@ -79,7 +79,8 @@
       "situations": [
         "雨の日",
         "病児の日",
-        "車移動"
+        "車移動",
+        "ビデオ通話"
       ],
       "skills": [
         "認知",
@@ -129,7 +130,8 @@
       "situations": [
         "車移動",
         "待合室",
-        "就寝前"
+        "就寝前",
+        "ビデオ通話"
       ],
       "skills": [
         "創造性",
@@ -1545,7 +1547,8 @@
       "situations": [
         "お散歩",
         "車移動",
-        "待合室"
+        "待合室",
+        "ビデオ通話"
       ],
       "skills": [
         "認知"
@@ -1793,7 +1796,8 @@
       "noiseLevel": "静か",
       "situations": [
         "車移動",
-        "待合室"
+        "待合室",
+        "ビデオ通話"
       ],
       "skills": [
         "認知",
@@ -2145,7 +2149,8 @@
       "noiseLevel": "普通",
       "situations": [
         "車移動",
-        "就寝前"
+        "就寝前",
+        "ビデオ通話"
       ],
       "skills": [
         "認知",
@@ -3138,7 +3143,8 @@
         "誕生日会",
         "プレイデート",
         "車移動",
-        "待合室"
+        "待合室",
+        "ビデオ通話"
       ],
       "skills": [
         "認知",
@@ -3342,7 +3348,8 @@
       "situations": [
         "雨の日",
         "旅行中",
-        "待合室"
+        "待合室",
+        "ビデオ通話"
       ],
       "skills": [
         "認知",
@@ -4057,6 +4064,58 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "gp9001",
+      "title": "ことばで伝えるお絵かき",
+      "description": "ひとりが簡単な絵をことばで説明し、もうひとりは見ないでかきます。最後にカメラで見せ合います。",
+      "instructions": [
+        "1. それぞれ紙とえんぴつを用意する",
+        "2. 子どもが、いくつかの形でできた簡単な絵（家、太陽、人など）をこっそりかく",
+        "3. 何の絵かは言わずに説明する：「まん中に四角をかいて、その上に三角をかいて…」",
+        "4. 祖父母は説明どおりにかく。できたらカメラに紙を見せ合い、ちがいを笑って、役を交代する"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "紙",
+        "えんぴつ"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "family",
+        "ビデオ通話"
+      ],
+      "skills": [
+        "cognitive",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "かいている間は画面を見ないのがコツ。最後のおどろきが楽しいです。",
+      "variations": [
+        "形と方向（右、左、上、下）だけで説明する",
+        "1枚2分までにする"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "social"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
     }
   ]
 }
