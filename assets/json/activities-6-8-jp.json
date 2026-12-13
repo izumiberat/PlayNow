@@ -140,7 +140,8 @@
       "situations": [
         "雨の日",
         "レストラン",
-        "旅行"
+        "旅行",
+        "ビデオ通話"
       ],
       "skills": [
         "社会性",
@@ -465,7 +466,8 @@
       "situations": [
         "寝る前",
         "車移動",
-        "レストラン"
+        "レストラン",
+        "ビデオ通話"
       ],
       "skills": [
         "創造性",
@@ -1388,7 +1390,8 @@
       "noiseLevel": "大きい",
       "situations": [
         "誕生日会",
-        "プレイデート"
+        "プレイデート",
+        "ビデオ通話"
       ],
       "skills": [
         "社会性",
@@ -2400,7 +2403,8 @@
       "noiseLevel": "普通",
       "situations": [
         "雨の日",
-        "病児の日"
+        "病児の日",
+        "ビデオ通話"
       ],
       "skills": [
         "感情",
@@ -2719,7 +2723,8 @@
       "noiseLevel": "静か",
       "situations": [
         "車移動",
-        "待合室"
+        "待合室",
+        "ビデオ通話"
       ],
       "skills": [
         "認知",
@@ -3276,7 +3281,8 @@
       "noiseLevel": "静か",
       "situations": [
         "待合室",
-        "プレイデート"
+        "プレイデート",
+        "ビデオ通話"
       ],
       "skills": [
         "運動",
@@ -4325,7 +4331,8 @@
       "noiseLevel": "大きい",
       "situations": [
         "誕生日会",
-        "プレイデート"
+        "プレイデート",
+        "ビデオ通話"
       ],
       "skills": [
         "認知",
@@ -4395,6 +4402,56 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "gp6001",
+      "title": "わたしの宝物を見せて",
+      "description": "子どもが好きな物をカメラに見せて紹介します。次は祖父母の番です。",
+      "instructions": [
+        "1. 子どもが好きな物をひとつ選ぶ：絵、おもちゃ、本、石など",
+        "2. カメラに見せて、どこで手に入れたか、なぜ好きかを話す",
+        "3. 祖父母が質問を3つだけする",
+        "4. 次は祖父母が家にある物を見せて、その思い出を話す"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "family",
+        "ビデオ通話"
+      ],
+      "skills": [
+        "language",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "祖父母の古い物（昔の写真、時計、道具など）に、子どもは夢中になります。",
+      "variations": [
+        "今日のテーマ：赤い物、やわらかい物、とても古い物など",
+        "見る前に質問して、何の物か当てる"
+      ],
+      "source": "original",
+      "tags": [
+        "social",
+        "storytelling",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
     }
   ]
 }

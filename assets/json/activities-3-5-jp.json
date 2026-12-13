@@ -475,7 +475,8 @@
       "messLevel": "少なめ",
       "noiseLevel": "普通",
       "situations": [
-        "雨の日"
+        "雨の日",
+        "ビデオ通話"
       ],
       "skills": [
         "認知"
@@ -675,7 +676,8 @@
       "messLevel": "なし",
       "noiseLevel": "大きい",
       "situations": [
-        "雨の日"
+        "雨の日",
+        "ビデオ通話"
       ],
       "skills": [
         "認知",
@@ -823,7 +825,8 @@
       "noiseLevel": "普通",
       "situations": [
         "普段",
-        "雨の日"
+        "雨の日",
+        "ビデオ通話"
       ],
       "skills": [
         "感情",
@@ -1072,7 +1075,8 @@
       "messLevel": "少なめ",
       "noiseLevel": "普通",
       "situations": [
-        "雨の日"
+        "雨の日",
+        "ビデオ通話"
       ],
       "skills": [
         "学力",
@@ -1428,7 +1432,8 @@
       "noiseLevel": "静か",
       "situations": [
         "普段",
-        "疲れた時"
+        "疲れた時",
+        "ビデオ通話"
       ],
       "skills": [
         "社会性",
@@ -2620,7 +2625,8 @@
       "noiseLevel": "普通",
       "situations": [
         "車での移動中",
-        "待合室"
+        "待合室",
+        "ビデオ通話"
       ],
       "skills": [
         "認知"
@@ -2813,7 +2819,8 @@
       "noiseLevel": "静か",
       "situations": [
         "車での移動中",
-        "待合室"
+        "待合室",
+        "ビデオ通話"
       ],
       "skills": [
         "情緒",
@@ -2910,7 +2917,8 @@
       "noiseLevel": "静か",
       "situations": [
         "寝る前",
-        "車での移動中"
+        "車での移動中",
+        "ビデオ通話"
       ],
       "skills": [
         "創造性"
@@ -3005,7 +3013,8 @@
       "noiseLevel": "普通",
       "situations": [
         "待合室",
-        "旅行"
+        "旅行",
+        "ビデオ通話"
       ],
       "skills": [
         "創造性"
@@ -3823,6 +3832,58 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "gp3001",
+      "title": "ビデオ通話でおやすみ絵本",
+      "description": "おじいちゃん・おばあちゃんが、絵をカメラに見せながら絵本を読みます。",
+      "instructions": [
+        "1. 子どもが持たなくても画面が見えるように、スマホを立てておく",
+        "2. 祖父母は絵本をカメラの近くに持って、ゆっくり読む",
+        "3. ページごとに「何が見える？次はどうなると思う？」と聞く",
+        "4. おやすみの前に、子どもがぬいぐるみやパジャマを見せる"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "絵本（祖父母の家にあるもの）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "ビデオ通話"
+      ],
+      "skills": [
+        "language",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "毎週同じ本を読むと、小さな習慣になります。子どもはくり返しが大好きです。",
+      "variations": [
+        "子どもが自分のことばでお話をしてみる",
+        "祖父母が子どものころの本当の話をする"
+      ],
+      "source": "original",
+      "tags": [
+        "storytelling",
+        "bonding",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
     }
   ]
 }

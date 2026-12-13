@@ -140,7 +140,8 @@
       "situations": [
         "jour de pluie",
         "restaurant",
-        "travel"
+        "travel",
+        "video-call"
       ],
       "skills": [
         "social",
@@ -465,7 +466,8 @@
       "situations": [
         "au coucher",
         "trajet en voiture",
-        "restaurant"
+        "restaurant",
+        "video-call"
       ],
       "skills": [
         "créatif",
@@ -1388,7 +1390,8 @@
       "noiseLevel": "bruyant",
       "situations": [
         "birthday-party",
-        "playdate"
+        "playdate",
+        "video-call"
       ],
       "skills": [
         "social",
@@ -2400,7 +2403,8 @@
       "noiseLevel": "modéré",
       "situations": [
         "jour de pluie",
-        "jour de maladie"
+        "jour de maladie",
+        "video-call"
       ],
       "skills": [
         "émotionnel",
@@ -2719,7 +2723,8 @@
       "noiseLevel": "calme",
       "situations": [
         "trajet en voiture",
-        "salle d'attente"
+        "salle d'attente",
+        "video-call"
       ],
       "skills": [
         "cognitif",
@@ -3276,7 +3281,8 @@
       "noiseLevel": "calme",
       "situations": [
         "salle d'attente",
-        "playdate"
+        "playdate",
+        "video-call"
       ],
       "skills": [
         "moteur",
@@ -4325,7 +4331,8 @@
       "noiseLevel": "bruyant",
       "situations": [
         "anniversaire",
-        "rendez-vous jeu"
+        "rendez-vous jeu",
+        "video-call"
       ],
       "skills": [
         "cognitif",
@@ -4395,6 +4402,56 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "gp6001",
+      "title": "Montre-moi ton trésor",
+      "description": "L'enfant montre à la caméra un objet qu'il aime et le présente. Puis c'est au tour du grand-parent.",
+      "instructions": [
+        "1. L'enfant choisit un objet qu'il aime : un dessin, un jouet, un livre, un caillou…",
+        "2. Il le montre à la caméra et raconte d'où il vient et pourquoi il l'aime",
+        "3. Le grand-parent pose trois questions, pas plus",
+        "4. Puis le grand-parent montre un objet de chez lui et raconte son histoire"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "family",
+        "video-call"
+      ],
+      "skills": [
+        "language",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Les vieux objets des grands-parents fascinent les enfants : une ancienne photo, une montre, un outil.",
+      "variations": [
+        "Thème du jour : quelque chose de rouge, de tout doux, de très vieux…",
+        "Deviner l'objet en posant des questions avant de le voir"
+      ],
+      "source": "original",
+      "tags": [
+        "social",
+        "storytelling",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
     }
   ]
 }

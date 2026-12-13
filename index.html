@@ -405,7 +405,7 @@ footer li{margin-bottom:6px}
       <li><b data-i18n="gp.t1h">Laissez-le choisir</b><span data-i18n="gp.t1">Proposez deux ou trois idées et laissez l'enfant choisir. Il s'y mettra plus volontiers.</span></li>
       <li><b data-i18n="gp.t2h">C'est lui le prof</b><span data-i18n="gp.t2">Demandez-lui de vous expliquer les règles. Les enfants adorent montrer qu'ils savent.</span></li>
       <li><b data-i18n="gp.t3h">Racontez votre enfance</b><span data-i18n="gp.t3">« À ton âge, moi je jouais à… » : c'est souvent ce moment-là qu'il retiendra.</span></li>
-      <li><b data-i18n="gp.t4h">Loin les uns des autres ?</b><span data-i18n="gp.t4">Les devinettes ou une histoire inventée à deux marchent aussi en appel vidéo.</span></li>
+      <li><b data-i18n="gp.t4h">Loin les uns des autres ?</b><span data-i18n="gp.t4">Devinettes, histoire inventée à deux, « montre-moi ton trésor » : choisissez la situation « En visio avec les grands-parents ».</span></li>
     </ul>
     <button type="button" class="btn btn-accent" id="gp-go" data-i18n="gp.go">Voir les idées pour grands-parents</button>
     <p class="aside"><span data-i18n="gp.aside">La tablette ou les appels vidéo vous compliquent la vie ? À Pau, je viens vous aider chez vous, à votre rythme.</span> <a href="https://seniors.izutech.fr/" data-i18n="gp.asideLink">Aide numérique à domicile →</a></p>
@@ -462,7 +462,7 @@ var T = {
   'f.gp':"Idéal grands-parents", 'f.quiet':"Calme", 'f.clean':"Sans rien salir", 'f.nomat':"Sans matériel",
   'f.random':"Une idée au hasard", 'f.reset':"Tout réinitialiser",
   ages:{'0-2':"0–2 ans",'3-5':"3–5 ans",'6-8':"6–8 ans",'9-12':"9–12 ans",'13-16':"13–16 ans"},
-  sit:{all:"Toutes les situations",'rainy-day':"Jour de pluie",'car-ride':"En voiture",'waiting-room':"Salle d'attente",restaurant:"Au restaurant",bedtime:"Avant de dormir",'sick-day':"Enfant malade",playdate:"Avec des copains",'birthday-party':"Anniversaire",travel:"En voyage"},
+  sit:{all:"Toutes les situations",'rainy-day':"Jour de pluie",'car-ride':"En voiture",'waiting-room':"Salle d'attente",restaurant:"Au restaurant",bedtime:"Avant de dormir",'sick-day':"Enfant malade",playdate:"Avec des copains",'birthday-party':"Anniversaire",travel:"En voyage",'video-call':"En visio avec les grands-parents"},
   count:function(n){return n===0?"Aucune activité ne correspond. Essayez d'enlever un filtre.":(n===1?"1 activité":n+" activités");},
   loading:"Chargement des activités…", error:"Impossible de charger les activités. Vérifiez votre connexion et rechargez la page.",
   more:"Afficher plus d'idées", min:" min",
@@ -472,7 +472,7 @@ var T = {
   'gp.t1h':"Laissez-le choisir", 'gp.t1':"Proposez deux ou trois idées et laissez l'enfant choisir. Il s'y mettra plus volontiers.",
   'gp.t2h':"C'est lui le prof", 'gp.t2':"Demandez-lui de vous expliquer les règles. Les enfants adorent montrer qu'ils savent.",
   'gp.t3h':"Racontez votre enfance", 'gp.t3':"« À ton âge, moi je jouais à… » : c'est souvent ce moment-là qu'il retiendra.",
-  'gp.t4h':"Loin les uns des autres ?", 'gp.t4':"Les devinettes ou une histoire inventée à deux marchent aussi en appel vidéo.",
+  'gp.t4h':"Loin les uns des autres ?", 'gp.t4':"Devinettes, histoire inventée à deux, « montre-moi ton trésor » : choisissez la situation « En visio avec les grands-parents ».",
   'gp.go':"Voir les idées pour grands-parents",
   'gp.aside':"La tablette ou les appels vidéo vous compliquent la vie ? À Pau, je viens vous aider chez vous, à votre rythme.",
   'gp.asideLink':"Aide numérique à domicile →",
@@ -505,7 +505,7 @@ var T = {
   'f.gp':"Great for grandparents", 'f.quiet':"Quiet", 'f.clean':"No mess", 'f.nomat':"Nothing needed",
   'f.random':"Surprise me", 'f.reset':"Reset all",
   ages:{'0-2':"0–2 yrs",'3-5':"3–5 yrs",'6-8':"6–8 yrs",'9-12':"9–12 yrs",'13-16':"13–16 yrs"},
-  sit:{all:"Any situation",'rainy-day':"Rainy day",'car-ride':"Car ride",'waiting-room':"Waiting room",restaurant:"Restaurant",bedtime:"Bedtime",'sick-day':"Sick day",playdate:"Playdate",'birthday-party':"Birthday party",travel:"Travel"},
+  sit:{all:"Any situation",'rainy-day':"Rainy day",'car-ride':"Car ride",'waiting-room':"Waiting room",restaurant:"Restaurant",bedtime:"Bedtime",'sick-day':"Sick day",playdate:"Playdate",'birthday-party':"Birthday party",travel:"Travel",'video-call':"Video call with grandparents"},
   count:function(n){return n===0?"No activity matches. Try removing a filter.":(n===1?"1 activity":n+" activities");},
   loading:"Loading activities…", error:"Couldn't load the activities. Check your connection and reload the page.",
   more:"Show more ideas", min:" min",
@@ -515,7 +515,7 @@ var T = {
   'gp.t1h':"Let them choose", 'gp.t1':"Suggest two or three ideas and let the child pick. They'll join in more happily.",
   'gp.t2h':"They're the teacher", 'gp.t2':"Ask them to explain the rules. Children love showing what they know.",
   'gp.t3h':"Share your childhood", 'gp.t3':"\"When I was your age, I used to play…\": that's often the part they remember.",
-  'gp.t4h':"Living far apart?", 'gp.t4':"Riddles or a story you make up together work on a video call too.",
+  'gp.t4h':"Living far apart?", 'gp.t4':"Riddles, a story made up together, \"show me your treasure\": pick the \"Video call with grandparents\" situation.",
   'gp.go':"See ideas for grandparents",
   'gp.aside':"Tablets or video calls giving you trouble? In Pau, I come to your home and help, at your pace.",
   'gp.asideLink':"Home tech help →",
@@ -548,7 +548,7 @@ var T = {
   'f.gp':"祖父母におすすめ", 'f.quiet':"静か", 'f.clean':"汚れない", 'f.nomat':"道具なし",
   'f.random':"おまかせで1つ", 'f.reset':"すべてリセット",
   ages:{'0-2':"0〜2歳",'3-5':"3〜5歳",'6-8':"6〜8歳",'9-12':"9〜12歳",'13-16':"13〜16歳"},
-  sit:{all:"すべてのシーン",'rainy-day':"雨の日",'car-ride':"車の中",'waiting-room':"待合室",restaurant:"レストラン",bedtime:"寝る前",'sick-day':"体調が悪い日",playdate:"友だちと",'birthday-party':"誕生日会",travel:"旅行中"},
+  sit:{all:"すべてのシーン",'rainy-day':"雨の日",'car-ride':"車の中",'waiting-room':"待合室",restaurant:"レストラン",bedtime:"寝る前",'sick-day':"体調が悪い日",playdate:"友だちと",'birthday-party':"誕生日会",travel:"旅行中",'video-call':"祖父母とビデオ通話"},
   count:function(n){return n===0?"条件に合う遊びがありません。条件を1つ外してみてください。":n+"件の遊び";},
   loading:"読み込み中…", error:"読み込めませんでした。接続を確認して、ページを再読み込みしてください。",
   more:"もっと見る", min:"分",
@@ -558,7 +558,7 @@ var T = {
   'gp.t1h':"子どもに選ばせる", 'gp.t1':"2〜3個のアイデアから子どもに選んでもらうと、楽しく始められます。",
   'gp.t2h':"先生は子ども", 'gp.t2':"ルールを説明してもらいましょう。子どもは教えるのが大好きです。",
   'gp.t3h':"昔の話をする", 'gp.t3':"「昔はね、こんな遊びをしたんだよ」そんな話が一番の思い出になることも。",
-  'gp.t4h':"離れて暮らしていても", 'gp.t4':"なぞなぞや一緒にお話を作る遊びは、ビデオ通話でもできます。",
+  'gp.t4h':"離れて暮らしていても", 'gp.t4':"なぞなぞ、いっしょにお話づくり、「宝物を見せて」など。シーンで「祖父母とビデオ通話」を選んでください。",
   'gp.go':"祖父母におすすめの遊びを見る",
   'gp.aside':"タブレットやビデオ通話でお困りですか？ポー（フランス）でご自宅に伺ってサポートしています。",
   'gp.asideLink':"シニア向けデジタルサポート →",
@@ -576,7 +576,7 @@ var T = {
  }
 };
 var FILE_LANG = {fr:'fr', en:'en', ja:'jp'};
-var SITS = ['all','rainy-day','car-ride','waiting-room','restaurant','bedtime','sick-day','playdate','birthday-party','travel'];
+var SITS = ['all','rainy-day','car-ride','waiting-room','restaurant','bedtime','sick-day','playdate','birthday-party','travel','video-call'];
 var PAGE = 12;
 // Same quick categories as the Play Now app (QuickActions.tsx), applied to the English (canonical) fields.
 var CAT_ICON = {bonding:'💖',sensory:'🌈',calm:'😌',quick:'🚀',energy:'🔥',pretend:'🎭',learning:'📚',family:'🎪',alone:'🧒',challenge:'🏆',friends:'👫',surprise:'🎲'};
