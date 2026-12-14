@@ -645,7 +645,7 @@ function renderFavs(){
 }
 
 // Songs (traditional, public domain)
-var FLAG={fr:'🇫🇷',en:'🇬🇧',ja:'🇯🇵'};
+var FLAG={fr:'🇫🇷',en:'🇬🇧',ja:'🇯🇵',de:'🇩🇪',es:'🇪🇸'};
 function getSongs(){if(songs)return Promise.resolve(songs);return fetch('../assets/json/songs.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){songs=d.songs||[];return songs;});}
 function renderSongs(){
   var box=$('song-list');
