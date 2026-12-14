@@ -154,6 +154,8 @@ select{font:inherit;font-size:.95rem;padding:8px 12px;border-radius:10px;border:
 section.block,.finder{scroll-margin-top:70px}
 section.block{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 22px;margin:26px 0}
 section.block h2{font-size:1.45rem;margin-bottom:10px}
+section.story p+p{margin-top:10px}
+.story-sign{font-style:italic;text-align:right}
 section.gp{background:linear-gradient(180deg,#fff9f2,#fff);border:1px solid #f6dcc0}
 .world-row{margin:8px 0;line-height:1.5}
 .linkish{background:none;border:0;padding:0;font:inherit;color:var(--primary);text-decoration:underline;cursor:pointer;text-align:left}
@@ -226,6 +228,7 @@ footer li{margin-bottom:6px}
     <a href="#favoris" id="menu-fav" data-i18n="nav.favs" hidden>Mes favoris</a>
     <a href="#chansons" data-i18n="nav.songs">Chansons</a>
     <a href="#appli" data-i18n="nav.app">L'appli</a>
+    <a href="#histoire" data-i18n="nav.story">D'où vient Play Now</a>
     <a href="#grands-parents" data-i18n="nav.gp">Avec les grands-parents</a>
     <a href="submit-activity.html" data-i18n="nav.submit">Proposer une idée</a>
   </nav>
@@ -398,6 +401,14 @@ footer li{margin-bottom:6px}
     <p class="aside"><span data-i18n="idea.text">Vous avez un jeu que vos enfants adorent ?</span> <a href="submit-activity.html" data-i18n="idea.link">Proposez votre idée</a></p>
   </section>
 
+  <section class="block story" id="histoire" aria-labelledby="story-title">
+    <h2 id="story-title" data-i18n="story.title">D'où vient Play Now</h2>
+    <p data-i18n="story.p1">L'idée m'est venue en 2018, en Allemagne. Mes trois garçons étaient encore petits et j'étais papa au foyer.</p>
+    <p data-i18n="story.p2">J'ai eu beaucoup de chance de pouvoir passer toutes ces années avec eux. Mais même quand on est là, ce n'est pas toujours facile d'être vraiment présent pour ses enfants.</p>
+    <p data-i18n="story.p3">J'espère que Play Now aidera d'autres parents à créer de vrais moments de complicité avec leurs enfants.</p>
+    <p class="story-sign" data-i18n="story.sign">Izumi</p>
+  </section>
+
   <section class="block gp" id="grands-parents" aria-labelledby="gp-title">
     <h2 id="gp-title" data-i18n="gp.title">Jouer avec ses petits-enfants</h2>
     <p data-i18n="gp.text">Un moment ensemble, sans écran et sans rien acheter. Le filtre « Idéal grands-parents » garde les activités calmes, qui salissent peu et ne demandent pas de courir partout.</p>
@@ -449,7 +460,8 @@ var T = {
   'doc.title':"Play Now · Idées de jeux sans écran pour les 0–16 ans",
   'al.title':"Sur téléphone ? Essayez la version appli", 'al.text':"Une idée en un geste, des petits programmes et vos favoris. Elle marche même sans connexion et s'ajoute à l'écran d'accueil comme une vraie appli.",
   'songs.title':"🎵 Des chansons à chanter ensemble", 'songs.text':"Des comptines en français, en anglais et en japonais, avec les paroles, les gestes et, pour celles d'ailleurs, la prononciation et la traduction. Pas besoin de savoir chanter : les enfants adorent votre voix.", 'songs.go':"Voir les chansons",
-  skip:"Aller aux activités", 'nav.app':"L'appli", 'nav.menu':"Menu", 'nav.quick':"Une idée tout de suite", 'nav.find':"Chercher une activité", 'nav.favs':"Mes favoris", 'nav.songs':"Chansons", 'nav.gp':"Avec les grands-parents", 'nav.submit':"Proposer une idée",
+  skip:"Aller aux activités", 'nav.app':"L'appli", 'nav.menu':"Menu", 'nav.quick':"Une idée tout de suite", 'nav.find':"Chercher une activité", 'nav.favs':"Mes favoris", 'nav.songs':"Chansons", 'nav.gp':"Avec les grands-parents", 'nav.story':"D'où vient Play Now",
+  'story.title':"D'où vient Play Now", 'story.p1':"L'idée m'est venue en 2018, en Allemagne. Mes trois garçons étaient encore petits et j'étais papa au foyer.", 'story.p2':"J'ai eu beaucoup de chance de pouvoir passer toutes ces années avec eux. Mais même quand on est là, ce n'est pas toujours facile d'être vraiment présent pour ses enfants.", 'story.p3':"J'espère que Play Now aidera d'autres parents à créer de vrais moments de complicité avec leurs enfants.", 'story.sign':"Izumi", 'nav.submit':"Proposer une idée",
   'hero.title':"Une idée de jeu, tout de suite",
   'hero.text':"Plus de 300 activités sans écran pour jouer avec votre enfant de 0 à 16 ans. Choisissez son âge, l'endroit et le temps que vous avez : une idée en quelques secondes. C'est gratuit et sans inscription.",
   'hero.aim':"Le but : que ce petit moment de jeu ensemble devienne une habitude. Le jour où vous n'aurez plus besoin de l'appli pour y penser, elle aura bien fait son travail.",
@@ -492,7 +504,8 @@ var T = {
   'doc.title':"Play Now · Screen-free play ideas for ages 0–16",
   'al.title':"On your phone? Try the app version", 'al.text':"An idea in one tap, small plans and your favourites. It even works offline and goes on your home screen like a real app.",
   'songs.title':"🎵 Songs to sing together", 'songs.text':"Nursery rhymes in French, English and Japanese, with lyrics, actions and, for songs from other countries, pronunciation and translation. No need to sing well: children love your voice.", 'songs.go':"See the songs",
-  skip:"Skip to activities", 'nav.app':"The app", 'nav.menu':"Menu", 'nav.quick':"An idea right now", 'nav.find':"Search activities", 'nav.favs':"My favourites", 'nav.songs':"Songs", 'nav.gp':"With grandparents", 'nav.submit':"Suggest an idea",
+  skip:"Skip to activities", 'nav.app':"The app", 'nav.menu':"Menu", 'nav.quick':"An idea right now", 'nav.find':"Search activities", 'nav.favs':"My favourites", 'nav.songs':"Songs", 'nav.gp':"With grandparents", 'nav.story':"How Play Now started",
+  'story.title':"How Play Now started", 'story.p1':"The idea came to me in 2018, in Germany. My three boys were much younger then, and I was a stay-at-home dad.", 'story.p2':"I was very lucky to spend many years with them. But even when you are there, it is not always easy to be truly present for your kids.", 'story.p3':"I hope Play Now helps other parents build meaningful connections with their children.", 'story.sign':"Izumi", 'nav.submit':"Suggest an idea",
   'hero.title':"A play idea, right now",
   'hero.text':"Over 300 screen-free activities to play with your child aged 0 to 16. Pick their age, the place and the time you have: an idea in seconds. Free, no sign-up.",
   'hero.aim':"The aim: to make a little time to play together part of your days. The day you no longer need the app to think of it, it will have done its job.",
@@ -535,7 +548,8 @@ var T = {
   'doc.title':"Play Now · 0〜16歳 画面を使わない遊びのアイデア",
   'al.title':"スマホならアプリ版がおすすめ", 'al.text':"ワンタップでアイデア、ミニプラン、お気に入り。オフラインでも使え、ホーム画面に追加すればアプリのように使えます。",
   'songs.title':"🎵 いっしょに歌おう", 'songs.text':"フランス語・英語・日本語の童謡を、歌詞と手あそび、外国の歌は読み方と意味つきで紹介しています。上手に歌えなくても大丈夫。子どもはあなたの声が大好きです。", 'songs.go':"歌を見る",
-  skip:"遊びの一覧へ", 'nav.app':"アプリ", 'nav.menu':"メニュー", 'nav.quick':"すぐに遊びを探す", 'nav.find':"遊びをさがす", 'nav.favs':"お気に入り", 'nav.songs':"うた", 'nav.gp':"祖父母と遊ぶ", 'nav.submit':"アイデアを送る",
+  skip:"遊びの一覧へ", 'nav.app':"アプリ", 'nav.menu':"メニュー", 'nav.quick':"すぐに遊びを探す", 'nav.find':"遊びをさがす", 'nav.favs':"お気に入り", 'nav.songs':"うた", 'nav.gp':"祖父母と遊ぶ", 'nav.story':"Play Now が生まれたきっかけ",
+  'story.title':"Play Now が生まれたきっかけ", 'story.p1':"このアイデアが生まれたのは2018年、ドイツにいたころです。3人の息子たちはまだ小さく、私は専業主夫でした。", 'story.p2':"何年も息子たちと一緒に過ごせたのは、本当に幸運でした。でも、そばにいても、心から子どもと向き合うのはいつも簡単ではありません。", 'story.p3':"このアプリが、ほかの親御さんたちにとって、子どもとの大切なつながりを育むきっかけになればうれしいです。", 'story.sign':"Izumi", 'nav.submit':"アイデアを送る",
   'hero.title':"今すぐ遊べるアイデア",
   'hero.text':"0〜16歳のお子さんと一緒に楽しめる、画面を使わない遊びを300以上。年齢・場所・時間を選ぶだけで、すぐにアイデアが見つかります。無料・登録不要です。",
   'hero.aim':"目標は、いっしょに遊ぶ小さな時間を習慣にすること。アプリがなくても自然にできるようになったら、このアプリの役目はおしまいです。",
