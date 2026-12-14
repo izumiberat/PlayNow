@@ -73,6 +73,8 @@ footer a{color:#fff}
       <button type="button" data-lang="fr" lang="fr">FR</button>
       <button type="button" data-lang="en" lang="en">EN</button>
       <button type="button" data-lang="ja" lang="ja">日本語</button>
+      <button type="button" data-lang="de" lang="de" class="lang-more" hidden>DE</button>
+      <button type="button" data-lang="es" lang="es" class="lang-more" hidden>ES</button>
     </div>
   </div>
 </header>
@@ -221,13 +223,15 @@ var T={
   again:"ほかのアイデアを送る",backBtn:"遊びのアイデアにもどる",footHome:"遊びのアイデア",
   errRequired:"遊びの名前と遊び方を入力してください。",errEmail:"メールアドレスが正しくないようです。",
   errSend:"送信できませんでした。接続を確認してもう一度お試しいただくか、contact@izutech.fr までご連絡ください。",
-  subject:"Play Now：新しい遊びのアイデア"}
+  subject:"Play Now：新しい遊びのアイデア"},
+ de:{"doc":"Eine Spielidee vorschlagen · Play Now","h1":"Eine Spielidee vorschlagen","intro":"Habt ihr ein Spiel, das deine Kinder lieben? Beschreib es einfach mit deinen eigenen Worten. Das dauert zwei Minuten, und vielleicht nehme ich es für andere Familien in Play Now auf.","back":"← Zurück zu den Spielideen","title":"Name des Spiels","titlePh":"Zum Beispiel: die Farbenjagd","age":"Für welches Alter?","ageHint":"(mehrere Antworten möglich)","ages":{"0-2":"0–2 J.","3-5":"3–5 J.","6-8":"6–8 J.","9-12":"9–12 J.","13-16":"13–16 J."},"how":"Wie spielt man es?","howPh":"Erklär es wie einem Freund: wie es anfängt, was man macht, wie es endet.","materials":"Was man braucht","materialsPh":"Zum Beispiel: eine Decke, Papier, Stifte","optional":"(optional)","where":"Wo?","indoor":"Drinnen","outdoor":"Draußen","any":"Beides","duration":"Wie lange?","durNone":"Weiß ich nicht","dur5":"Etwa 5 Minuten","dur15":"Etwa 15 Minuten","dur30":"Etwa 30 Minuten","dur60":"Eine Stunde oder mehr","name":"Dein Vorname","nameHint":"Damit ich mich bedanken kann, wenn die Idee aufgenommen wird.","email":"Deine E-Mail","emailHint":"Nur, um dir zu antworten, für nichts anderes.","send":"Meine Idee senden","sending":"Wird gesendet…","privacy":"Datenschutz","doneTitle":"Danke für deine Idee!","doneText":"Ich lese sie und nehme sie, wenn sie passt, auf die Website und in die App auf.","again":"Noch eine Idee vorschlagen","backBtn":"Zurück zu den Spielideen","footHome":"Spielideen","errRequired":"Es fehlen der Name des Spiels oder die Spielweise.","errEmail":"Die E-Mail-Adresse scheint unvollständig zu sein.","errSend":"Das Senden hat nicht geklappt. Prüfe deine Verbindung und versuch es noch einmal, oder schreib an contact@izutech.fr.","subject":"Play Now: neue Spielidee (DE)"},
+ es:{"doc":"Proponer una idea de juego · Play Now","h1":"Proponer una idea de juego","intro":"¿Tienes un juego que a tus hijos les encanta? Cuéntalo con tus propias palabras. Son dos minutos, y quizá lo añada a Play Now para otras familias.","back":"← Volver a las ideas de juegos","title":"El nombre del juego","titlePh":"Por ejemplo: la caza de colores","age":"¿Para qué edad?","ageHint":"(puedes elegir varias)","ages":{"0-2":"0–2 años","3-5":"3–5 años","6-8":"6–8 años","9-12":"9–12 años","13-16":"13–16 años"},"how":"¿Cómo se juega?","howPh":"Explícalo como a un amigo: cómo empieza, qué se hace, cómo termina.","materials":"Qué hace falta","materialsPh":"Por ejemplo: una manta, folios, lápices","optional":"(opcional)","where":"¿Dónde?","indoor":"Dentro","outdoor":"Fuera","any":"Los dos","duration":"¿Cuánto tiempo?","durNone":"No lo sé","dur5":"Unos 5 minutos","dur15":"Unos 15 minutos","dur30":"Unos 30 minutos","dur60":"Una hora o más","name":"Tu nombre","nameHint":"Para darte las gracias si añado la idea.","email":"Tu correo","emailHint":"Solo para contestarte, nunca para nada más.","send":"Enviar mi idea","sending":"Enviando…","privacy":"Privacidad","doneTitle":"¡Gracias por tu idea!","doneText":"La leeré y, si encaja, la añadiré a la web y a la app.","again":"Proponer otra idea","backBtn":"Volver a las ideas de juegos","footHome":"Ideas de juegos","errRequired":"Falta el nombre del juego o cómo se juega.","errEmail":"La dirección de correo no parece completa.","errSend":"No se ha podido enviar. Comprueba tu conexión y vuelve a intentarlo, o escribe a contact@izutech.fr.","subject":"Play Now: nueva idea de juego (ES)"}
 };
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
 var params=new URLSearchParams(location.search);
 function pick(){var p=params.get('lang');if(T[p])return p;var s=store('play.lang');if(T[s])return s;
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
-  if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';return 'en';}
+  if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';if(n.indexOf('de')===0)return 'de';if(n.indexOf('es')===0)return 'es';return 'en';}
 var lang=pick(), $=function(id){return document.getElementById(id);};
 function apply(){
   var L=T[lang];document.documentElement.lang=lang;document.title=L.doc;
@@ -235,6 +239,7 @@ function apply(){
   document.querySelectorAll('[data-ph]').forEach(function(e){e.placeholder=L[e.getAttribute('data-ph')];});
   document.querySelectorAll('[data-age]').forEach(function(e){e.textContent=L.ages[e.getAttribute('data-age')];});
   document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang);});
+  document.querySelectorAll('.langs .lang-more').forEach(function(b){b.hidden=b.dataset.lang!==lang;});
   $('lang-field').value=lang;document.querySelector('[name=_subject]').value=L.subject;
   document.querySelectorAll('a[href="./"]').forEach(function(a){a.href='./?lang='+lang;});
 }
