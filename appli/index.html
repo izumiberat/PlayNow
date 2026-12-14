@@ -299,6 +299,8 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
       <button type="button" class="chip" data-sl="fr">🇫🇷 Français</button>
       <button type="button" class="chip" data-sl="en">🇬🇧 English</button>
       <button type="button" class="chip" data-sl="ja">🇯🇵 日本語</button>
+      <button type="button" class="chip" data-sl="de">🇩🇪 Deutsch</button>
+      <button type="button" class="chip" data-sl="es">🇪🇸 Español</button>
     </div>
     <div id="song-list" class="list"></div>
     <p class="muted" id="song-other" style="margin-top:12px" hidden></p>
@@ -463,7 +465,7 @@ function pickLang(){var p=params.get('lang');if(T[p])return p;var s=store('play.
 function initAges(){var a=getList('play.ages').filter(function(x){return AGES.indexOf(x)>=0;});if(a.length)return a;var o=store('play.age');return [AGES.indexOf(o)>=0?o:'3-5'];}
 var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,gp:params.get('gp')==='home'||params.get('gp')==='video'?params.get('gp'):(params.get('pour')==='grands-parents'||params.get('for')==='grandparents'?'home':null),tab:['ideas','together','plans','songs','favs'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null};
 // Songs exist in French, English and Japanese: German and Spanish speakers see them all.
-function songLang(l){return ['fr','en','ja'].indexOf(l)>=0?l:'all';}
+function songLang(l){return ['fr','en','ja','de','es'].indexOf(l)>=0?l:'all';}
 S.sl=songLang(S.lang);
 var songs=null,songList=[],cache={},byAge={},current=null,mode=null,seen={},cycle=false,relaxed=false,plan=null;
 function L(){return T[S.lang];}
