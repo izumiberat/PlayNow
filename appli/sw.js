@@ -2,7 +2,7 @@
 // Bump VERSION whenever appli/ files or activity files change.
 var VERSION = 'playnow-appli-v34';
 var SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png'];
-// Moments and songs (all languages). Activity files are cached as they are used: the page warms the other ages for the chosen language.
+// Activities in the main languages (FR/EN/JA), moments and songs. German and Spanish activity files are cached the first time they are used.
 var DATA = [
   '../assets/json/activities-0-2-en.json',
   '../assets/json/activities-0-2-fr.json',
