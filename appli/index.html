@@ -184,6 +184,10 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .morelist{display:grid;gap:10px}
 .morelist .planbtn{width:100%}
 .morelist select{margin-left:auto;font-size:1rem;padding:8px 12px}
+.send3{list-style:none;display:grid;gap:8px;margin-top:12px;counter-reset:n}
+.send3 li{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:12px;padding:10px 12px;font-weight:600}
+.send3 li::before{counter-increment:n;content:counter(n);flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center}
+.send3 li span{flex:1}.send3 .swap{border:0;background:#fff;border-radius:10px;width:44px;height:44px;font-size:1.2rem;cursor:pointer;flex-shrink:0}
 .speak{display:flex;align-items:center;gap:12px;width:100%;border:0;border-radius:16px;padding:12px 14px;margin:10px 0 4px;background:var(--primary);color:#fff;cursor:pointer;text-align:left;min-height:56px}
 .speak .e{font-size:1.4rem}.speak b{display:block;font-size:1.02rem}.speak small{display:block;opacity:.9;font-size:.85rem}
 .speak[aria-pressed="true"]{background:var(--primary-dark)}
@@ -474,11 +478,11 @@ var X={
 };
 Object.keys(X).forEach(function(k){Object.keys(X[k]).forEach(function(n){T[k][n]=X[k][n];});});
 var Y={
- fr:{helloT:"Bonjour 👋 Pour quel âge ?",helloHint:"Plusieurs choix possibles.",go:"C'est parti",forLbl:"Pour : ",edit:"modifier",ok:"✓ OK",timeQ:"Combien de temps avez-vous ?",t5:"5–10 min",t5s:"tout de suite",t15:"15 minutes",t15s:"un vrai jeu",t30:"30 min et +",t30s:"on a le temps",kidShort:"🃏 Ils choisissent",types:"Choisir un type de jeu ›",typesOpen:"Masquer les types de jeu",tabMore:"Plus",moreTitle:"Plus",morePlans:"Une matinée, un jour de pluie…",moreSongs:"À chanter ensemble",langLbl:"Langue",speak:"Écouter",speakSub:"lit l'idée à voix haute, étape par étape",speakStop:"Arrêter la lecture",speakingSub:"en cours…"},
- en:{helloT:"Hello 👋 Which ages?",helloHint:"You can pick several.",go:"Let's go",forLbl:"For: ",edit:"change",ok:"✓ OK",timeQ:"How much time do you have?",t5:"5–10 min",t5s:"right now",t15:"15 minutes",t15s:"a proper game",t30:"30 min or more",t30s:"we have time",kidShort:"🃏 They choose",types:"Choose a type of game ›",typesOpen:"Hide game types",tabMore:"More",moreTitle:"More",morePlans:"A morning, a rainy day…",moreSongs:"To sing together",langLbl:"Language",speak:"Listen",speakSub:"reads the idea aloud, step by step",speakStop:"Stop reading",speakingSub:"reading…"},
- ja:{helloT:"こんにちは 👋 何歳の子と？",helloHint:"複数えらべます。",go:"はじめる",forLbl:"対象：",edit:"変更",ok:"✓ OK",timeQ:"どのくらい時間がありますか？",t5:"5〜10分",t5s:"今すぐ",t15:"15分",t15s:"しっかり遊ぶ",t30:"30分以上",t30s:"時間がある",kidShort:"🃏 子どもがえらぶ",types:"遊びの種類からえらぶ ›",typesOpen:"遊びの種類を閉じる",tabMore:"その他",moreTitle:"その他",morePlans:"午前中、雨の日…",moreSongs:"いっしょに歌う",langLbl:"言語",speak:"読み上げ",speakSub:"遊び方を声で読み上げます",speakStop:"読み上げを止める",speakingSub:"読み上げ中…"},
- de:{helloT:"Hallo 👋 Für welches Alter?",helloHint:"Mehrere möglich.",go:"Los geht's",forLbl:"Für: ",edit:"ändern",ok:"✓ OK",timeQ:"Wie viel Zeit hast du?",t5:"5–10 Min.",t5s:"sofort",t15:"15 Minuten",t15s:"ein richtiges Spiel",t30:"30 Min. und mehr",t30s:"wir haben Zeit",kidShort:"🃏 Sie wählen",types:"Eine Spielart wählen ›",typesOpen:"Spielarten ausblenden",tabMore:"Mehr",moreTitle:"Mehr",morePlans:"Ein Vormittag, ein Regentag…",moreSongs:"Zum gemeinsamen Singen",langLbl:"Sprache",speak:"Vorlesen",speakSub:"liest die Idee Schritt für Schritt vor",speakStop:"Vorlesen stoppen",speakingSub:"liest vor…"},
- es:{helloT:"Hola 👋 ¿Para qué edad?",helloHint:"Puedes elegir varias.",go:"¡Vamos!",forLbl:"Para: ",edit:"cambiar",ok:"✓ OK",timeQ:"¿Cuánto tiempo tienes?",t5:"5–10 min",t5s:"ahora mismo",t15:"15 minutos",t15s:"un juego de verdad",t30:"30 min o más",t30s:"hay tiempo",kidShort:"🃏 Eligen ellos",types:"Elegir un tipo de juego ›",typesOpen:"Ocultar los tipos de juego",tabMore:"Más",moreTitle:"Más",morePlans:"Una mañana, un día de lluvia…",moreSongs:"Para cantar juntos",langLbl:"Idioma",speak:"Escuchar",speakSub:"lee la idea en voz alta, paso a paso",speakStop:"Dejar de leer",speakingSub:"leyendo…"}
+ fr:{sendBtn:"📤 Lui envoyer 3 idées",sendTitle:"3 idées à lui envoyer",sendHint:"Touchez 🔄 pour changer une idée. Il ou elle répond 1, 2 ou 3.",sendGo:"📤 Envoyer",sendMsg:"Ce soir on fait quoi ? Réponds 1, 2 ou 3 😉",sendSwap:"Changer cette idée",sendNote:"Les 3 idées restent dans Favoris > Vues récemment.",helloT:"Bonjour 👋 Pour quel âge ?",helloHint:"Plusieurs choix possibles.",go:"C'est parti",forLbl:"Pour : ",edit:"modifier",ok:"✓ OK",timeQ:"Combien de temps avez-vous ?",t5:"5–10 min",t5s:"tout de suite",t15:"15 minutes",t15s:"un vrai jeu",t30:"30 min et +",t30s:"on a le temps",kidShort:"🃏 Ils choisissent",types:"Choisir un type de jeu ›",typesOpen:"Masquer les types de jeu",tabMore:"Plus",moreTitle:"Plus",morePlans:"Une matinée, un jour de pluie…",moreSongs:"À chanter ensemble",langLbl:"Langue",speak:"Écouter",speakSub:"lit l'idée à voix haute, étape par étape",speakStop:"Arrêter la lecture",speakingSub:"en cours…"},
+ en:{sendBtn:"📤 Send them 3 ideas",sendTitle:"3 ideas to send",sendHint:"Tap 🔄 to swap an idea. They reply 1, 2 or 3.",sendGo:"📤 Send",sendMsg:"What shall we do tonight? Reply 1, 2 or 3 😉",sendSwap:"Swap this idea",sendNote:"The 3 ideas stay in Favourites > Recently viewed.",helloT:"Hello 👋 Which ages?",helloHint:"You can pick several.",go:"Let's go",forLbl:"For: ",edit:"change",ok:"✓ OK",timeQ:"How much time do you have?",t5:"5–10 min",t5s:"right now",t15:"15 minutes",t15s:"a proper game",t30:"30 min or more",t30s:"we have time",kidShort:"🃏 They choose",types:"Choose a type of game ›",typesOpen:"Hide game types",tabMore:"More",moreTitle:"More",morePlans:"A morning, a rainy day…",moreSongs:"To sing together",langLbl:"Language",speak:"Listen",speakSub:"reads the idea aloud, step by step",speakStop:"Stop reading",speakingSub:"reading…"},
+ ja:{sendBtn:"📤 3つのアイデアを送る",sendTitle:"送る3つのアイデア",sendHint:"🔄 でアイデアを変えられます。返事は1、2、3のどれかで。",sendGo:"📤 送る",sendMsg:"今夜は何する？1、2、3で返事してね 😉",sendSwap:"このアイデアを変える",sendNote:"3つのアイデアは「お気に入り」の「最近見たもの」に残ります。",helloT:"こんにちは 👋 何歳の子と？",helloHint:"複数えらべます。",go:"はじめる",forLbl:"対象：",edit:"変更",ok:"✓ OK",timeQ:"どのくらい時間がありますか？",t5:"5〜10分",t5s:"今すぐ",t15:"15分",t15s:"しっかり遊ぶ",t30:"30分以上",t30s:"時間がある",kidShort:"🃏 子どもがえらぶ",types:"遊びの種類からえらぶ ›",typesOpen:"遊びの種類を閉じる",tabMore:"その他",moreTitle:"その他",morePlans:"午前中、雨の日…",moreSongs:"いっしょに歌う",langLbl:"言語",speak:"読み上げ",speakSub:"遊び方を声で読み上げます",speakStop:"読み上げを止める",speakingSub:"読み上げ中…"},
+ de:{sendBtn:"📤 3 Ideen schicken",sendTitle:"3 Ideen zum Verschicken",sendHint:"Tippe auf 🔄, um eine Idee zu tauschen. Die Antwort: 1, 2 oder 3.",sendGo:"📤 Senden",sendMsg:"Was machen wir heute Abend? Antworte 1, 2 oder 3 😉",sendSwap:"Diese Idee tauschen",sendNote:"Die 3 Ideen findest du unter Favoriten > Zuletzt angesehen.",helloT:"Hallo 👋 Für welches Alter?",helloHint:"Mehrere möglich.",go:"Los geht's",forLbl:"Für: ",edit:"ändern",ok:"✓ OK",timeQ:"Wie viel Zeit hast du?",t5:"5–10 Min.",t5s:"sofort",t15:"15 Minuten",t15s:"ein richtiges Spiel",t30:"30 Min. und mehr",t30s:"wir haben Zeit",kidShort:"🃏 Sie wählen",types:"Eine Spielart wählen ›",typesOpen:"Spielarten ausblenden",tabMore:"Mehr",moreTitle:"Mehr",morePlans:"Ein Vormittag, ein Regentag…",moreSongs:"Zum gemeinsamen Singen",langLbl:"Sprache",speak:"Vorlesen",speakSub:"liest die Idee Schritt für Schritt vor",speakStop:"Vorlesen stoppen",speakingSub:"liest vor…"},
+ es:{sendBtn:"📤 Enviarle 3 ideas",sendTitle:"3 ideas para enviar",sendHint:"Toca 🔄 para cambiar una idea. Responde 1, 2 o 3.",sendGo:"📤 Enviar",sendMsg:"¿Qué hacemos esta noche? Responde 1, 2 o 3 😉",sendSwap:"Cambiar esta idea",sendNote:"Las 3 ideas quedan en Favoritos > Vistos recientemente.",helloT:"Hola 👋 ¿Para qué edad?",helloHint:"Puedes elegir varias.",go:"¡Vamos!",forLbl:"Para: ",edit:"cambiar",ok:"✓ OK",timeQ:"¿Cuánto tiempo tienes?",t5:"5–10 min",t5s:"ahora mismo",t15:"15 minutos",t15s:"un juego de verdad",t30:"30 min o más",t30s:"hay tiempo",kidShort:"🃏 Eligen ellos",types:"Elegir un tipo de juego ›",typesOpen:"Ocultar los tipos de juego",tabMore:"Más",moreTitle:"Más",morePlans:"Una mañana, un día de lluvia…",moreSongs:"Para cantar juntos",langLbl:"Idioma",speak:"Escuchar",speakSub:"lee la idea en voz alta, paso a paso",speakStop:"Dejar de leer",speakingSub:"leyendo…"}
 };
 Object.keys(Y).forEach(function(k){Object.keys(Y[k]).forEach(function(n){T[k][n]=Y[k][n];});});
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -926,7 +930,39 @@ function openKidPick(){
   var h=el('h2',null,big?l.kidTitleBig:l.kidTitle);h.id='s-title';b.appendChild(h);b.appendChild(el('p','muted',big?l.kidTextBig:l.kidText));
   var g3=el('div','cards3');(big?['🎲','🎯','🃏']:['🎁','⭐','🎈']).forEach(function(e,i){var c=el('button','pick c'+(i+1),e);c.type='button';c.setAttribute('aria-label',(i+1)+'/3');
     c.addEventListener('click',function(){mode='surprise';open(pool[i]);});g3.appendChild(c);});
-  b.appendChild(g3);b.appendChild(el('p','best',l.kidSettle));$('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
+  b.appendChild(g3);b.appendChild(el('p','best',l.kidSettle));
+  // 9+: they may not be in the room. Send them 3 ideas by message; they answer 1, 2 or 3.
+  if(S.ages.some(function(a){return a==='9-12'||a==='13-16';})){var sb=el('button','btn btn-g',l.sendBtn);sb.type='button';sb.style.width='100%';sb.style.marginTop='14px';
+    sb.addEventListener('click',openSend3);b.appendChild(sb);}
+  $('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
+}
+// Pool for "send 3 ideas": Préciser choices, the last time button used (if enough ideas), group games for several children
+function send3Pool(){var all=list(),pool=all.filter(function(a){return energyOk(a.f);});
+  if(S.lastTime){var t=pool.filter(function(a){return TEST[S.lastTime](a.f);});if(t.length>=4)pool=t;}
+  if(multi()){var g=pool.filter(function(a){return a.f.kidCount!=='1';});if(g.length>=4)pool=g;}
+  if(pool.length<4)pool=all.filter(function(a){return gpOnlyOk(a.f);});return pool;}
+var send3=[];
+function openSend3(){
+  var all=list();if(!all.length){whenReady(openSend3);return;}
+  var pool=shuffle(send3Pool().slice());send3=pool.slice(0,3);renderSend3();
+}
+function renderSend3(){
+  stopSpeak();stopTimer();current=null;mode=null;var l=L(),b=$('s-body');b.innerHTML='';
+  var h=el('h2',null,l.sendTitle);h.id='s-title';b.appendChild(h);b.appendChild(el('p','muted',l.sendHint));
+  var ol=el('ol','send3');
+  send3.forEach(function(a,i){var li=el('li'),t=el('span',null,a.x.title+' ('+(a.f.duration||'?')+l.min+')'),sw=el('button','swap','🔄');sw.type='button';sw.setAttribute('aria-label',l.sendSwap);
+    sw.addEventListener('click',function(){var used=send3.map(function(x){return fkey(x);}),pool=send3Pool().filter(function(x){return used.indexOf(fkey(x))<0;});
+      if(pool.length){send3[i]=pool[Math.floor(Math.random()*pool.length)];renderSend3();}});
+    li.appendChild(t);li.appendChild(sw);ol.appendChild(li);});
+  b.appendChild(ol);
+  var go=el('button','btn btn-p',l.sendGo);go.type='button';go.style.width='100%';go.style.marginTop='14px';
+  go.addEventListener('click',function(){
+    var msg=l.sendMsg+'\n'+send3.map(function(a,i){return (i+1)+'. '+a.x.title+' ('+(a.f.duration||'?')+l.min+')';}).join('\n');
+    send3.slice().reverse().forEach(addHist);
+    if(navigator.share){navigator.share({text:msg}).catch(function(e){if(e&&e.name!=='AbortError')copy(msg);});}else copy(msg);
+  });
+  b.appendChild(go);b.appendChild(el('p','muted',l.sendNote));
+  $('s-fav').hidden=true;$('s-next').hidden=true;showSheet();
 }
 
 // Journal "Our moments" (kept on the phone)
@@ -1097,7 +1133,7 @@ document.querySelectorAll('.age').forEach(function(b){b.addEventListener('click'
 $('welcome-go').addEventListener('click',function(){if(!S.ages.length)return;store('play.ages',JSON.stringify(S.ages));store('play.age',S.ages[0]);S.first=false;S.tab='ideas';sync();loadAge();window.scrollTo(0,0);});
 $('forline').addEventListener('click',function(){S.agesOpen=!S.agesOpen;sync();});
 $('types-btn').addEventListener('click',function(){$('types').hidden=!$('types').hidden;sync();});
-document.querySelectorAll('[data-time]').forEach(function(b){b.addEventListener('click',function(){timeIdea(b.dataset.time);});});
+document.querySelectorAll('[data-time]').forEach(function(b){b.addEventListener('click',function(){S.lastTime=b.dataset.time;timeIdea(b.dataset.time);});});
 document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){S.tab=b.dataset.go;sync();window.scrollTo(0,0);});});
 document.querySelectorAll('[data-pe]').forEach(function(b){b.addEventListener('click',function(){S.pe=S.pe===b.dataset.pe?null:b.dataset.pe;sync();});});
 document.querySelectorAll('[data-where]').forEach(function(b){b.addEventListener('click',function(){S.where=S.where===b.dataset.where?null:b.dataset.where;sync();});});
