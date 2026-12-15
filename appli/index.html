@@ -308,7 +308,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
           <option value="fr">Français</option><option value="en">English</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="es">Español</option>
         </select></label>
       <a class="planbtn" id="more-site" href="../" style="text-decoration:none;color:inherit"><span class="e" aria-hidden="true">🔗</span><span><b data-t="site"></b></span></a>
-      <a class="planbtn" href="../submit-activity.html" style="text-decoration:none;color:inherit"><span class="e" aria-hidden="true">✍️</span><span><b data-t="idea"></b></span></a>
+      <a class="planbtn" id="more-idea" href="../submit-activity.html?from=app" style="text-decoration:none;color:inherit"><span class="e" aria-hidden="true">✍️</span><span><b data-t="idea"></b></span></a>
     </div>
   </section>
 
@@ -356,7 +356,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
     <div id="song-list" class="list"></div>
     <p class="muted" id="song-other" style="margin-top:12px" hidden></p>
   </section>
-  <p class="foot" id="foot"><a href="../" id="site-link" data-t="site"></a> · <a href="../submit-activity.html" data-t="idea"></a></p>
+  <p class="foot" id="foot"><a href="../" id="site-link" data-t="site"></a> · <a href="../submit-activity.html?from=app" id="foot-idea" data-t="idea"></a></p>
 </div>
 
 <nav class="tabs" role="tablist">
@@ -572,7 +572,7 @@ function applyLang(){
   document.querySelectorAll('[data-gp]').forEach(function(b){b.textContent=l.gp[b.dataset.gp];});$('gpcard-x').setAttribute('aria-label',l.gpHide);
   $('lang0').value=S.lang;$('refine-s').textContent=refineLbl();$('s-close').setAttribute('aria-label',l.close);
   $('plan-again').textContent=l.again;$('s-next').textContent=l.next;
-  $('site-link').href='../?lang='+S.lang;$('more-site').href='../?lang='+S.lang;
+  $('site-link').href='../?lang='+S.lang;$('more-site').href='../?lang='+S.lang;$('more-idea').href=$('foot-idea').href='../submit-activity.html?from=app&lang='+S.lang;
   document.querySelector('[data-sl="all"]').textContent=l.slAll;
   $('jtext').placeholder=l.jPh;if(S.tab==='together')renderTogether();
   renderPlanBtns();showInstall();
@@ -594,7 +594,7 @@ function sync(){
 }
 function syncFirst(){var l=L(),f=S.first;
   document.body.classList.toggle('first',f);$('welcome').hidden=!f;$('welcome-go').hidden=!f;$('welcome-go').disabled=!S.ages.length;
-  $('lang0').hidden=!f;document.querySelector('.tabs').hidden=f;$('foot').hidden=f||S.tab==='more'||/PlayNow(Android|iOS)/.test(navigator.userAgent);
+  $('lang0').hidden=!f;document.querySelector('.tabs').hidden=f;$('foot').hidden=f||S.tab==='more'||/PlayNow(Android|iOS)/.test(navigator.userAgent);$('more-site').hidden=/PlayNow(Android|iOS)/.test(navigator.userAgent);
   $('ages-hint').hidden=f;$('forline').hidden=f||S.tab!=='ideas';$('agebox').hidden=!f&&!S.agesOpen;
   $('forline-t').innerHTML='';$('forline-t').appendChild(document.createTextNode(l.forLbl));$('forline-t').appendChild(el('b',null,S.ages.map(function(a){return l.ages[a];}).join(' + ')));
   $('forline-e').textContent=S.agesOpen?l.ok:l.edit;$('forline').setAttribute('aria-expanded',S.agesOpen);

@@ -65,7 +65,7 @@ footer a{color:#fff}
 <body>
 <header>
   <div class="head">
-    <a class="logo" href="./" aria-label="Play Now">
+    <a class="logo" href="./" data-home aria-label="Play Now">
       <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#4a6fa5"/><path d="M40 30 L72 50 L40 70 Z" fill="#fff"/></svg>
       Play Now
     </a>
@@ -83,7 +83,7 @@ footer a{color:#fff}
   <section class="hero">
     <h1 data-i18n="h1">Proposer une idée de jeu</h1>
     <p data-i18n="intro">Un jeu que vos enfants adorent ? Racontez-le simplement, avec vos mots. Ça prend deux minutes, et je l'ajouterai peut-être à Play Now pour les autres familles.</p>
-    <a class="back" href="./" data-i18n="back">← Retour aux idées de jeux</a>
+    <a class="back" href="./" data-home data-i18n="back">← Retour aux idées de jeux</a>
   </section>
 
   <form id="form" action="https://formspree.io/f/xvgaqgwv" method="POST" novalidate>
@@ -165,13 +165,13 @@ footer a{color:#fff}
     <p data-i18n="doneText">Je la lis et, si elle convient, je l'ajoute au site et à l'appli.</p>
     <div class="actions">
       <button type="button" class="btn btn-ghost" id="again" data-i18n="again">Proposer une autre idée</button>
-      <a class="btn btn-accent" href="./" data-i18n="backBtn">Retour aux idées de jeux</a>
+      <a class="btn btn-accent" href="./" data-home data-i18n="backBtn">Retour aux idées de jeux</a>
     </div>
   </section>
 </main>
 
 <footer>
-  <p>Play Now · <a href="./" data-i18n="footHome">Idées de jeux</a> · <a href="mailto:contact@izutech.fr">contact@izutech.fr</a></p>
+  <p>Play Now · <a href="./" data-home data-i18n="footHome">Idées de jeux</a> · <a href="mailto:contact@izutech.fr">contact@izutech.fr</a></p>
 </footer>
 
 <script>
@@ -232,6 +232,8 @@ var params=new URLSearchParams(location.search);
 function pick(){var p=params.get('lang');if(T[p])return p;var s=store('play.lang');if(T[s])return s;
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
   if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';if(n.indexOf('de')===0)return 'de';if(n.indexOf('es')===0)return 'es';return 'en';}
+var fromApp=params.get('from')==='app'||/PlayNow(Android|iOS)/.test(navigator.userAgent);
+var APPBACK={fr:"Retour à l'appli",en:"Back to the app",ja:"アプリにもどる",de:"Zurück zur App",es:"Volver a la app"};
 var lang=pick(), $=function(id){return document.getElementById(id);};
 function apply(){
   var L=T[lang];document.documentElement.lang=lang;document.title=L.doc;
@@ -241,7 +243,9 @@ function apply(){
   document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang);});
   document.querySelectorAll('.langs .lang-more').forEach(function(b){b.hidden=b.dataset.lang!==lang;});
   $('lang-field').value=lang;document.querySelector('[name=_subject]').value=L.subject;
-  document.querySelectorAll('a[href="./"]').forEach(function(a){a.href='./?lang='+lang;});
+  // Opened from the app (Plus > Proposer une idée, or inside the Android/iPhone app): every "back" link returns to the app
+  document.querySelectorAll('a[data-home]').forEach(function(a){a.href=(fromApp?'appli/':'./')+'?lang='+lang;});
+  if(fromApp){var ab=APPBACK[lang]||APPBACK.en;document.querySelectorAll('[data-i18n="back"]').forEach(function(e){e.textContent='← '+ab;});document.querySelectorAll('[data-i18n="backBtn"]').forEach(function(e){e.textContent=ab;});}
 }
 document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.lang;store('play.lang',lang);apply();});});
 function showErr(msg,focus){var e=$('err');e.textContent=msg;e.hidden=false;if(focus)focus.focus();}
