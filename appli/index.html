@@ -643,14 +643,27 @@ function timeIdea(k){
     else idea('t5');
   }).catch(function(){idea('t5');});
 }
-// Read aloud (browser voices; the button is hidden where the browser has none)
-var speaking=false;
-function canSpeak(){return 'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';}
+// Read aloud: the browser's voice, or the phone's own voice inside the Android/iPhone app
+// (Android's WebView has no voice; the app 2.2+ says so with pnApp.speech). Hidden where neither exists.
+var speaking=false,speakId=0,speakParts=[];
+function nativeSpeech(){return !!(window.pnApp&&window.pnApp.speech&&window.ReactNativeWebView);}
+function canSpeak(){return nativeSpeech()||('speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined');}
 var VOICE_LANG={fr:'fr-FR',en:'en-GB',ja:'ja-JP',de:'de-DE',es:'es-ES'};
+// Most natural voice first: installed "enhanced/premium" voices, then the phone's default for the language.
 function pickVoice(){try{var vs=speechSynthesis.getVoices()||[],want=VOICE_LANG[S.lang],base=want.slice(0,2);
-  return vs.filter(function(v){return v.lang&&v.lang.replace('_','-')===want;})[0]||vs.filter(function(v){return v.lang&&v.lang.slice(0,2)===base;})[0]||null;}catch(e){return null;}}
-function stopSpeak(){if(!speaking&&!(canSpeak()&&speechSynthesis.speaking))return;speaking=false;try{speechSynthesis.cancel();}catch(e){}
-  document.querySelectorAll('#s-body .now').forEach(function(n){n.classList.remove('now');});var b=$('speak');if(b)syncSpeak(b);}
+  var same=vs.filter(function(v){return v.lang&&v.lang.replace('_','-').slice(0,2).toLowerCase()===base;});if(!same.length)return null;
+  function score(v){var n=v.name||'',sc=0;if(/premium|enhanced|améliorée|natural|neural|siri/i.test(n))sc+=4;if(v.localService)sc+=2;if(v.default)sc+=1;
+    if(v.lang.replace('_','-')===want)sc+=1;if(/compact|eloquence|grandpa|grandma|bahh|bells|boing|bubbles|cellos|wobble|zarvox|trinoids|whisper|organ|albert|bad news|good news|jester|superstar/i.test(n))sc-=10;return sc;}
+  return same.slice().sort(function(a,b){return score(b)-score(a);})[0];}catch(e){return null;}}
+function clearNow(){document.querySelectorAll('#s-body .now').forEach(function(n){n.classList.remove('now');});}
+function speakEnd(){speaking=false;clearNow();var b=$('speak');if(b)syncSpeak(b);}
+function stopSpeak(){var on=speaking;speaking=false;
+  if(nativeSpeech()){if(on)try{window.ReactNativeWebView.postMessage(JSON.stringify({speakStop:true}));}catch(e){}}
+  else if(on||('speechSynthesis' in window&&speechSynthesis.speaking)){try{speechSynthesis.cancel();}catch(e){}}
+  clearNow();var b=$('speak');if(b)syncSpeak(b);}
+function showNow(p){clearNow();if(p&&p[1]){p[1].classList.add('now');try{p[1].scrollIntoView({block:'nearest',behavior:'smooth'});}catch(x){}}}
+// Called by the app: {id, i, ev:'start'|'end'}
+window.pnSpeech=function(m){if(!m||m.id!==speakId||!speaking)return;if(m.ev==='start')showNow(speakParts[m.i]);else speakEnd();};
 function syncSpeak(b){var l=L();b.setAttribute('aria-pressed',speaking);b.querySelector('.e').textContent=speaking?'⏹':'🔊';b.querySelector('b').textContent=speaking?l.speakStop:l.speak;b.querySelector('small').textContent=speaking?l.speakingSub:l.speakSub;}
 // parts: [text, element to highlight or null]
 function speakBtn(b,parts){
@@ -659,10 +672,13 @@ function speakBtn(b,parts){
   syncSpeak(btn);
   btn.addEventListener('click',function(){
     if(speaking){stopSpeak();return;}
-    try{speechSynthesis.cancel();}catch(x){}speaking=true;syncSpeak(btn);var v=pickVoice(),list=parts().filter(function(p){return p[0];});
-    list.forEach(function(p,i){var u=new SpeechSynthesisUtterance(p[0]);u.lang=VOICE_LANG[S.lang];if(v)u.voice=v;u.rate=S.lang==='ja'?1:.95;
-      u.onstart=function(){document.querySelectorAll('#s-body .now').forEach(function(n){n.classList.remove('now');});if(p[1]){p[1].classList.add('now');try{p[1].scrollIntoView({block:'nearest',behavior:'smooth'});}catch(x){}}};
-      if(i===list.length-1)u.onend=u.onerror=function(){speaking=false;document.querySelectorAll('#s-body .now').forEach(function(n){n.classList.remove('now');});syncSpeak(btn);};
+    var list=parts().filter(function(p){return p[0];});if(!list.length)return;
+    speaking=true;syncSpeak(btn);speakId++;speakParts=list;
+    if(nativeSpeech()){try{window.ReactNativeWebView.postMessage(JSON.stringify({speak:{id:speakId,lang:VOICE_LANG[S.lang],rate:1,parts:list.map(function(p){return p[0];})}}));}catch(x){speakEnd();}return;}
+    try{speechSynthesis.cancel();}catch(x){}var v=pickVoice();
+    list.forEach(function(p,i){var u=new SpeechSynthesisUtterance(p[0]);u.lang=v?v.lang:VOICE_LANG[S.lang];if(v)u.voice=v;u.rate=1;
+      u.onstart=function(){if(speaking)showNow(p);};
+      if(i===list.length-1)u.onend=u.onerror=speakEnd;
       speechSynthesis.speak(u);});
   });
   b.appendChild(btn);
@@ -1113,6 +1129,7 @@ applyLang();sync();if(!S.first)loadAge();if(S.gp){$('types').hidden=false;$('ref
 if(params.get('install')==='1'&&!standalone())setTimeout(openHowto,300);
 (function(){var a=String(params.get('a')||'').split(':');if(AGES.indexOf(a[0])<0||!a[1])return;
   getAge(a[0]).then(function(l){var x=l.filter(function(y){return String(y.f.id)===a[1];})[0];if(x){mode=null;open(x);}}).catch(function(){});})();
+try{if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=function(){speechSynthesis.getVoices();};}}catch(e){}
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
 })();
 </script>
