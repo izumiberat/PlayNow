@@ -892,8 +892,8 @@ function renderWorld(){
     var conts = Object.keys(d.regions).filter(function(c){ return L.cont[c] && d.regions[c].length; });
     conts.sort(function(a,b){ return d.regions[b][0].n - d.regions[a][0].n; });
     return Promise.all(conts.map(function(c){
-      return Promise.all(d.regions[c].slice(0,3).map(function(r){ return worldIdea(r.k).catch(function(){ return null; }); }))
-        .then(function(items){ return {c:c, items:items.filter(Boolean)}; });
+      return Promise.all(d.regions[c].map(function(r){ return worldIdea(r.k).catch(function(){ return null; }); }))
+        .then(function(items){ return {c:c, items:items.filter(Boolean).slice(0,3)}; });
     })).then(function(rows){ return {d:d, rows:rows.filter(function(r){ return r.items.length; }), lang:lang}; });
   }).then(function(res){
     if (!res || res.lang !== state.lang || res.rows.length < 2) { box.hidden = true; return; }
@@ -915,12 +915,17 @@ function renderWorld(){
     box.hidden = false;
   }).catch(function(){ box.hidden = true; });
 }
+// Short title of a moment item: text before " : " if near the start, else the first sentence (trimmed).
+function shortIdea(t){ t = String(t || ''); var c = t.search(/\s?[:：]/); if (c > 0 && c <= 45) return t.slice(0, c).trim();
+  var s = t.match(/^.+?(?:[.!?…](?=\s|$)|。|[！？](?!」))/); s = (s ? s[0] : t).trim(); return s.length > 70 ? s.slice(0, 67).replace(/\s+\S*$/, '') + '…' : s; }
+// Keys: "age:id" or "m:<moment>-<n>" (one moment item). Old "m:<moment>" keys (whole category) are skipped.
 function worldIdea(k){
   var p = String(k).split(':');
   if (p[0] === 'm') {
+    var q = /^(.+)-(\d+)$/.exec(p[1] || ''); if (!q) return Promise.resolve(null);
     return (momentsData || (momentsData = fetch('assets/json/moments.json').then(function(r){ return r.json(); }).then(function(d){ return d.moments || []; })))
-      .then(function(all){ var m = all.filter(function(q){ return q.id === p[1]; })[0];
-        return m ? {t: m.icon + ' ' + (m.label[state.lang] || m.label.fr), href: 'appli/?tab=together&lang=' + state.lang} : null; });
+      .then(function(all){ var m = all.filter(function(x){ return x.id === q[1]; })[0], it = m && m.items[+q[2]];
+        return it ? {t: m.icon + ' ' + shortIdea(it[state.lang] || it.fr), href: 'appli/?tab=together&lang=' + state.lang + '&m=' + q[1] + '-' + q[2]} : null; });
   }
   if (!/^\d{1,2}-\d{1,2}$/.test(p[0])) return Promise.resolve(null);
   return getAge(p[0]).then(function(l){ var x = l.filter(function(y){ return String(y.f.id) === p[1]; })[0];
