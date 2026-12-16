@@ -890,7 +890,8 @@ function renderWorld(){var box=$('world');
 function renderMoments(){
   getMoments().then(function(all){
     var g=$('moments');g.innerHTML='';
-    all.forEach(function(m){if(m.id!=='tired'&&!momentItems(m).length)return;
+    // A situation shows only when it has at least 3 ideas for the chosen ages (e.g. no bath time for 9+)
+    all.forEach(function(m){if(m.id!=='tired'&&momentItems(m).length<3)return;
       var b=el('button','mbtn'+(m.id==='tired'?' tired':''));b.type='button';
       var e=el('span','e',m.icon);e.setAttribute('aria-hidden','true');b.appendChild(e);b.appendChild(el('span',null,m.label[S.lang]));
       b.addEventListener('click',function(){openMoment(m);});g.appendChild(b);});
