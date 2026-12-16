@@ -550,58 +550,6 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3011",
-      "title": "Memory Tray Challenge",
-      "description": "Object recall memory game",
-      "instructions": [
-        "1. Gather 5 small objects",
-        "2. Display on tray for 1 minute",
-        "3. Cover with cloth",
-        "4. Recall items together",
-        "5. Increase items for difficulty"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "tray",
-        "cloth",
-        "small objects"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "rainy-day"
-      ],
-      "skills": [
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Use objects larger than 1.5 inches",
-      "parentTips": "Start with distinctive items",
-      "variations": [
-        "Themed categories",
-        "Add/remove item challenge"
-      ],
-      "source": "montessori",
-      "tags": [
-        "cognitive"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3012",
       "title": "Cozy Blanket Fort",
       "description": "Building indoor hideouts with blankets",
@@ -662,7 +610,7 @@
         "2. 'Simon says touch nose!'",
         "3. 'Simon says jump 3 times!'",
         "4. Mix in non-Simon commands",
-        "5. Last player standing wins"
+        "5. Nobody is out: laugh at the mistakes and swap Simon"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -802,108 +750,6 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3016",
-      "title": "Emotion Charades Express",
-      "description": "Acting out emotions through facial expressions and body language",
-      "instructions": [
-        "1. Take turns being the actor",
-        "2. Silently act out an emotion (happy, sad, angry)",
-        "3. Others guess the emotion",
-        "4. Discuss when we feel that way",
-        "5. Rotate roles frequently"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "medium",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "normal",
-        "rainy-day",
-        "video-call"
-      ],
-      "skills": [
-        "emotional",
-        "social"
-      ],
-      "specialNeeds": [
-        "autism-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure emotional safety during expressions",
-      "parentTips": "Model positive emotional vocabulary",
-      "variations": [
-        "Use emotion cards",
-        "Combine emotions (excited + nervous)"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "social"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3017",
-      "title": "Sock Basketball Bonanza",
-      "description": "Target throwing game with rolled socks",
-      "instructions": [
-        "1. Roll socks into balls",
-        "2. Place baskets at different distances",
-        "3. Assign point values to baskets",
-        "4. Take turns throwing socks",
-        "5. Tally scores after 5 throws each"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "socks",
-        "baskets"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "moderate",
-      "situations": [
-        "rainy-day"
-      ],
-      "skills": [
-        "motor"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Clear breakables from throwing area",
-      "parentTips": "Adjust distances based on skill level",
-      "variations": [
-        "Moving targets",
-        "Different sized containers"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3018",
       "title": "Follow-the-Leader Safari",
       "description": "Movement imitation game with animal themes",
@@ -943,104 +789,6 @@
       "variations": [
         "Habitat themes",
         "Slow-motion animals"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3019",
-      "title": "Pillow Balance Path",
-      "description": "Balance challenge using cushions",
-      "instructions": [
-        "1. Arrange pillows in path formation",
-        "2. Demonstrate walking techniques",
-        "3. 'Balance across the river!'",
-        "4. Try different movements (tiptoe, crawl)",
-        "5. Rearrange for new challenges"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "pillows",
-        "cushions"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "moderate",
-      "situations": [
-        "rainy-day"
-      ],
-      "skills": [
-        "motor"
-      ],
-      "specialNeeds": [],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Place on carpeted surface only",
-      "parentTips": "Add stuffed animals as balance weights",
-      "variations": [
-        "Increasing distance",
-        "Obstacle combinations"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3020",
-      "title": "Silly Moves Follow-the-Leader",
-      "description": "Creative movement imitation game",
-      "instructions": [
-        "1. Choose first leader",
-        "2. Leader creates silly movement",
-        "3. Followers imitate exactly",
-        "4. Rotate leaders frequently",
-        "5. Combine movements into sequences"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "high",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "loud",
-      "situations": [
-        "rainy-day"
-      ],
-      "skills": [
-        "motor",
-        "creative"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Maintain clear movement space",
-      "parentTips": "Encourage non-competitive participation",
-      "variations": [
-        "Freeze-frame poses",
-        "Emotion-based movements"
       ],
       "source": "original",
       "tags": [
@@ -1507,56 +1255,6 @@
         "emotional"
       ],
       "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3030",
-      "title": "Musical Statues Story",
-      "description": "Freeze game with character poses",
-      "instructions": [
-        "1. Play upbeat music",
-        "2. Dance freely",
-        "3. Pause music and call character",
-        "4. Freeze in character pose",
-        "5. Resume dancing when music starts"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "music player"
-      ],
-      "prep": "none",
-      "parentEnergy": "medium",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "loud",
-      "situations": [
-        "rainy-day"
-      ],
-      "skills": [
-        "creative",
-        "motor"
-      ],
-      "specialNeeds": [],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure adequate freezing space",
-      "parentTips": "Use familiar storybook characters",
-      "variations": [
-        "Emotion statues",
-        "Animal poses"
-      ],
-      "source": "traditional",
-      "tags": [
-        "music",
-        "pretend-play"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -2060,54 +1758,6 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3041",
-      "title": "Sock Skating Rink",
-      "description": "Sliding on smooth floors with socks",
-      "instructions": [
-        "1. Clear smooth floor area",
-        "2. Remove area rugs",
-        "3. Slide in socks",
-        "4. Practice spins and stops",
-        "5. Create sliding challenges"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "rainy-day"
-      ],
-      "skills": [
-        "motor"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Supervise on hard flooring",
-      "parentTips": "Use knee pads for beginners",
-      "variations": [
-        "Target sliding",
-        "Dance sliding routines"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3042",
       "title": "Spoon Balance Relay",
       "description": "Balance and coordination challenge",
@@ -2460,54 +2110,6 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "sos3003",
-      "title": "Statue Challenge",
-      "description": "Freeze in funny poses when music stops",
-      "instructions": [
-        "1. Explain freezing when music pauses",
-        "2. Play any background music (optional)",
-        "3. Call 'Freeze!' randomly every 20-30 seconds",
-        "4. Make increasingly silly poses each round"
-      ],
-      "ageGroup": "3-5",
-      "duration": 7,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "waiting-room",
-        "rainy-day"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Clear space for movement",
-      "parentTips": "Use phone timer if no music available",
-      "variations": [
-        "Theme poses (animals, superheroes)"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
       "id": "sos3004",
       "title": "Breathing Buddies",
       "description": "Teach calming breathing techniques",
@@ -2552,53 +2154,6 @@
         "quiet-time"
       ],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
-      "id": "sos3005",
-      "title": "Shadow Puppets",
-      "description": "Create stories with hand shadows",
-      "instructions": [
-        "1. Find blank wall with light source",
-        "2. Demonstrate basic animal shapes",
-        "3. Take turns making shadow creatures",
-        "4. Invent mini stories together"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "bedtime",
-        "rainy-day"
-      ],
-      "skills": [
-        "creative"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Avoid bright lights in eyes",
-      "parentTips": "Start with simple bunny shape",
-      "variations": [
-        "Use flashlight for dramatic effect"
-      ],
-      "source": "traditional",
-      "tags": [
-        "pretend-play"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
@@ -2648,103 +2203,6 @@
         "cognitive"
       ],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
-      "id": "sos3007",
-      "title": "Mirror Me",
-      "description": "Movement copying game",
-      "instructions": [
-        "1. Sit facing each other",
-        "2. Take turns being leader/follower",
-        "3. Make slow exaggerated movements",
-        "4. Switch roles frequently"
-      ],
-      "ageGroup": "3-5",
-      "duration": 7,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "waiting-room",
-        "normal"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Avoid sharp objects nearby",
-      "parentTips": "Start with facial expressions",
-      "variations": [
-        "Add sound effects",
-        "Slow-motion mode"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
-      "id": "sos3008",
-      "title": "Animal Yoga",
-      "description": "Simple animal-themed stretches",
-      "instructions": [
-        "1. Call out animal names one by one",
-        "2. Pose like each animal (cat stretch, frog jump)",
-        "3. Hold poses for 5-10 seconds",
-        "4. Transition smoothly between animals"
-      ],
-      "ageGroup": "3-5",
-      "duration": 8,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "normal",
-        "rainy-day"
-      ],
-      "skills": [
-        "motor"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Use soft surface",
-      "parentTips": "Demonstrate with enthusiasm",
-      "variations": [
-        "Add animal sounds",
-        "Partner poses"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
@@ -3088,59 +2546,6 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "bday3001",
-      "title": "Bubble Wrap Stomp Race",
-      "description": "Toddlers race across bubble wrap without popping bubbles",
-      "instructions": [
-        "1. Unroll bubble wrap on flat surface (3-4 feet long)",
-        "2. Demonstrate tiptoeing across slowly without popping",
-        "3. Have children take turns crossing carefully",
-        "4. Celebrate with a collective stomp session at the end"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "bubble wrap roll",
-        "painter's tape"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Secure bubble wrap to prevent slipping. Supervise to prevent mouthing of plastic",
-      "parentTips": "Use larger bubble wrap for easier success. Bring extra for inevitable popping frenzy",
-      "variations": [
-        "Blindfolded challenge",
-        "Team relay version"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement",
-        "sensory"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "bday3002",
       "title": "Teddy Bear Picnic",
       "description": "Social pretend play with stuffed animals and simple foods",
@@ -3193,110 +2598,6 @@
         "pretend-play"
       ],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3003",
-      "title": "Pin the Tail on the Donkey",
-      "description": "Classic party game with a blindfold and cooperative twist",
-      "instructions": [
-        "1. Hang poster at toddler height",
-        "2. Use soft Velcro tails instead of pins",
-        "3. Spin each child gently (or skip spinning)",
-        "4. Cheer for every attempt regardless of accuracy"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "Pin the Tail game set",
-        "Velcro or sticky tack"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Ensure clear path to poster. Avoid dizzying spins",
-      "parentTips": "Skip blindfolds if children are uncomfortable. Use themed versions matching party",
-      "variations": [
-        "Pin the horn on the unicorn",
-        "Pin the tail on the dragon"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3004",
-      "title": "DIY Pizza Creation Station",
-      "description": "Children build personal pizzas with pre-prepared ingredients",
-      "instructions": [
-        "1. Set out pre-made pizza crusts or English muffins",
-        "2. Provide small bowls of sauce, cheese, and toppings",
-        "3. Let children assemble their personal pizzas",
-        "4. Bake and return to children for eating"
-      ],
-      "ageGroup": "3-5",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "pre-made crusts",
-        "pizza sauce",
-        "shredded cheese",
-        "toppings",
-        "baking sheets"
-      ],
-      "prep": "extended",
-      "parentEnergy": "medium",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "medium",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "cognitive"
-      ],
-      "specialNeeds": [],
-      "cost": "medium",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Supervise near oven. Check for food allergies",
-      "parentTips": "Pre-assemble stations before guests arrive. Include allergen-free options",
-      "variations": [
-        "Cookie decorating alternative",
-        "Fruit pizza sweet version"
-      ],
-      "source": "original",
-      "tags": [
-        "baking"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
@@ -3407,60 +2708,6 @@
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
-      "id": "play3002",
-      "title": "Obstacle Course Challenge",
-      "description": "Simple movement course using household items",
-      "instructions": [
-        "1. Create course using cushions, tunnels, and toys",
-        "2. Demonstrate each movement station",
-        "3. Let children navigate course repeatedly",
-        "4. Focus on participation rather than competition"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "any",
-      "materials": [
-        "cushions",
-        "blankets",
-        "hula hoops",
-        "tunnels"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "low",
-      "noiseLevel": "loud",
-      "situations": [
-        "playdate",
-        "birthday-party"
-      ],
-      "skills": [
-        "motor",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure soft landing zones. Remove sharp edges from course",
-      "parentTips": "Use visual markers for course path. Keep it simple with 3-4 stations",
-      "variations": [
-        "Themed courses (pirate adventure, jungle)",
-        "Time challenge"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "play3003",
       "title": "Playdough Creation Station",
       "description": "Open-ended creative play with homemade playdough",
@@ -3510,56 +2757,6 @@
       "tags": [
         "crafts",
         "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "play3004",
-      "title": "Bubble Machine Festival",
-      "description": "Continuous bubble play with minimal adult effort",
-      "instructions": [
-        "1. Set up bubble machine in open area",
-        "2. Fill with bubble solution and turn on",
-        "3. Let children chase and pop bubbles",
-        "4. Refill solution as needed"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "outdoor",
-      "materials": [
-        "bubble machine",
-        "bubble solution"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "loud",
-      "situations": [
-        "playdate",
-        "birthday-party"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "spring,summer,fall",
-      "safetyNotes": "Ensure non-slip surface as solution may make surfaces slippery",
-      "parentTips": "Place machine on elevated surface for better bubble dispersion",
-      "variations": [
-        "Bubble catch contest",
-        "Giant bubble wands"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -3668,59 +2865,6 @@
         "pretend-play"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3007",
-      "title": "Musical Statues Freeze Dance",
-      "description": "Movement and listening game with music",
-      "instructions": [
-        "1. Play upbeat, child-friendly music",
-        "2. When music stops, everyone freezes",
-        "3. Start music again after few seconds",
-        "4. Continue until children lose interest"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "music player",
-        "playlist"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "loud",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure clear space for dancing without collisions",
-      "parentTips": "Vary music tempo for different movement speeds. No elimination - all stay in",
-      "variations": [
-        "Themed movements (animal dances, emotions)",
-        "Slow motion dancing"
-      ],
-      "source": "traditional",
-      "tags": [
-        "music",
-        "movement"
-      ],
-      "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },

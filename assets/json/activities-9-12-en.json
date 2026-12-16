@@ -317,60 +317,6 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "9006",
-      "title": "Topographic Map Challenge",
-      "description": "Create detailed 3D maps of imaginary worlds! Include elevation and landmarks.",
-      "instructions": [
-        "1. Crumple paper to create mountain shapes",
-        "2. Trace contour lines around elevations",
-        "3. Label key features (rivers, cities)",
-        "4. Create legend with symbols",
-        "5. Present world backstory"
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "paper",
-        "pencils",
-        "markers"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "quiet",
-      "situations": [
-        "car-ride",
-        "waiting-room",
-        "rainy-day"
-      ],
-      "skills": [
-        "academic",
-        "creative",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Show real topographic maps first. Use shading for elevation effects",
-      "variations": [
-        "Clay relief maps",
-        "Treasure hunt with coordinate grid"
-      ],
-      "source": "original",
-      "tags": [],
-      "difficulty": 4,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "9007",
       "title": "Family Rhythm Orchestra",
       "description": "Compose percussion pieces using household items! Layer rhythms and dynamics.",
@@ -837,131 +783,24 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "9016",
-      "title": "Zoetrope Animation Studio",
-      "description": "Create 12-frame motion stories! Test persistence of vision.",
-      "instructions": [
-        "1. Divide paper plate into 12 sections",
-        "2. Draw progressive motion sequence",
-        "3. Cut viewing slits between frames",
-        "4. Spin while looking through slits",
-        "5. Adjust drawings for smoother motion"
-      ],
-      "ageGroup": "9-12",
-      "duration": 60,
-      "location": "indoor",
-      "materials": [
-        "paper plates",
-        "markers",
-        "pencils"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "quiet",
-      "situations": [
-        "rainy-day",
-        "sick-day"
-      ],
-      "skills": [
-        "creative",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Start with simple motions (bouncing ball). Use online examples",
-      "variations": [
-        "Thaumatrope two-image spinner",
-        "Flipbook alternative"
-      ],
-      "source": "original",
-      "tags": [
-        "art"
-      ],
-      "difficulty": 5,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "9017",
-      "title": "Impossible Balancers",
-      "description": "Design objects that defy gravity! Test stability on unusual surfaces.",
-      "instructions": [
-        "1. Attach coins to cardstock with tape",
-        "2. Experiment with counterweight positions",
-        "3. Balance objects on fingertip/edge",
-        "4. Sketch successful designs",
-        "5. Challenge: Balance on curved surface"
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "cardstock",
-        "coins",
-        "tape"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "quiet",
-      "situations": [
-        "waiting-room",
-        "rainy-day"
-      ],
-      "skills": [
-        "cognitive",
-        "motor"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Discuss center of gravity. Use smartphone slow-mo for analysis",
-      "variations": [
-        "Natural material balancers",
-        "Mobile sculptures"
-      ],
-      "source": "original",
-      "tags": [
-        "science"
-      ],
-      "difficulty": 4,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "9018",
       "title": "Hovercraft Engineers",
       "description": "Build air-cushion vehicles! Measure glide distance.",
       "instructions": [
-        "1. Attach balloon to old CD hole",
-        "2. Seal edges with tape (leave small gap)",
-        "3. Inflate balloon through gap",
-        "4. Release on smooth surface",
-        "5. Measure glide distance/time"
+        "1. An adult makes a small hole in a bottle cap (or use a sports-bottle cap)",
+        "2. Glue the cap over the hole of an old CD and seal the edges with tape",
+        "3. Blow up a balloon, pinch the neck and stretch it over the cap",
+        "4. Put the CD flat on a smooth table and let go of the balloon",
+        "5. Measure how far and how long it glides"
       ],
       "ageGroup": "9-12",
       "duration": 30,
       "location": "outdoor",
       "materials": [
-        "old CD",
-        "balloon",
-        "bottle cap"
+        "an old CD",
+        "a balloon",
+        "a bottle cap",
+        "glue or strong tape"
       ],
       "prep": "quick",
       "parentEnergy": "low",
@@ -1325,7 +1164,7 @@
       "duration": 30,
       "location": "indoor",
       "materials": [
-        "LEGO bricks"
+        "building bricks"
       ],
       "prep": "none",
       "parentEnergy": "low",
@@ -1464,61 +1303,6 @@
         "building"
       ],
       "difficulty": 5,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "9028",
-      "title": "Collaborative Doodle Stories",
-      "description": "Co-create comic panels! Pass drawings and add to narratives.",
-      "instructions": [
-        "1. Fold paper into 4 panels",
-        "2. First player draws Panel 1",
-        "3. Pass paper: Next player continues story",
-        "4. No talking during drawing phase",
-        "5. Share completed stories"
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "paper",
-        "pens"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "quiet",
-      "situations": [
-        "car-ride",
-        "waiting-room",
-        "rainy-day"
-      ],
-      "skills": [
-        "creative",
-        "social"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Set theme constraints. Use timers for focus",
-      "variations": [
-        "Exquisite corpse variant",
-        "Digital version on shared tablet"
-      ],
-      "source": "original",
-      "tags": [
-        "art",
-        "storytelling"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -1876,56 +1660,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos9007",
-      "title": "Tabletop Story Cubes",
-      "description": "Impromptu storytelling with dice",
-      "instructions": [
-        "1. Draw 9 simple shapes on paper squares",
-        "2. Roll 3-4 'dice' at once",
-        "3. Create story connecting images",
-        "4. Pass story to next player"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "paper",
-        "pencil"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "moderate",
-      "situations": [
-        "travel",
-        "restaurant"
-      ],
-      "skills": [
-        "creative",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Use torn paper if scissors unavailable",
-      "variations": [
-        "Theme-based symbols",
-        "Add story constraints"
-      ],
-      "source": "original",
-      "tags": [
-        "storytelling"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9008",
       "title": "Breathing Color Exercise",
       "description": "Guided relaxation technique",
@@ -2175,58 +1909,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos9014",
-      "title": "Secret Message Coding",
-      "description": "Create encrypted communications",
-      "instructions": [
-        "1. Develop simple substitution code",
-        "2. Write encoded messages",
-        "3. Exchange and decode",
-        "4. Increase complexity each round"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "paper",
-        "pencil"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2",
-      "supervision": "independent",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "car-ride",
-        "restaurant"
-      ],
-      "skills": [
-        "cognitive",
-        "academic"
-      ],
-      "specialNeeds": [
-        "autism-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Start with number-for-letter codes",
-      "variations": [
-        "Invisible ink",
-        "Cipher wheels"
-      ],
-      "source": "original",
-      "tags": [
-        "quiet-time"
-      ],
-      "difficulty": 4,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9015",
       "title": "Quiet Ball Toss",
       "description": "Non-verbal coordination game",
@@ -2276,54 +1958,6 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
-      "id": "bday9001",
-      "title": "Minute to Win It: Cookie Face",
-      "description": "A hilarious and quick challenge where players race to move a cookie from their forehead to their mouth using only facial muscles.",
-      "instructions": [
-        "1. Each player lies on their back and places a cookie on their forehead.",
-        "2. On 'Go!', players wiggle their faces to slide the cookie down to their mouth.",
-        "3. No hands allowed! First one to eat their cookie wins the round."
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "Oreos or other sandwich cookies"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "loud",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure a clear space to prevent rolling off a surface. Supervise for choking with laughter.",
-      "parentTips": "Have a camera ready! This is pure comedy gold. Use a kitchen timer for the 'minute' theme.",
-      "variations": [
-        "Use small crackers or pretzels for a less messy version.",
-        "Play in teams and tally points."
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
     },
     {
       "id": "bday9002",
@@ -2380,58 +2014,6 @@
         "building"
       ],
       "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday9003",
-      "title": "Silent Artist, Crazy Canvas",
-      "description": "A twist on Pictionary where the artist is silent, and the team guesses while the artist draws bizarre combinations on their head.",
-      "instructions": [
-        "1. One player is the Artist. They put on the headphones and get a word card.",
-        "2. The Artist must draw the word on the paper taped to the clipboard on their own head, WITHOUT looking.",
-        "3. Their team has one minute to guess the word from the abstract drawing."
-      ],
-      "ageGroup": "9-12",
-      "duration": 20,
-      "location": "indoor",
-      "materials": [
-        "Clipboards",
-        "paper",
-        "markers",
-        "headphones/earmuffs",
-        "pre-written word cards"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "4+",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "loud",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "creative",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure the clipboard is secure but not too tight.",
-      "parentTips": "Use popular movie titles, song names, or simple objects for word cards. The worse the drawing, the funnier it is.",
-      "variations": [
-        "Play in teams for competition.",
-        "Theme the words around the party (e.g., all superheroes or animals)."
-      ],
-      "source": "traditional",
-      "tags": [
-        "art"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
@@ -2545,7 +2127,7 @@
       "instructions": [
         "1. Declare that the 'floor is lava'! It is now toxic and cannot be touched.",
         "2. Players must move from one side of the room to the other using only furniture and designated 'safe spots' (pillows, paper plates).",
-        "3. Anyone who touches the floor is 'out' for that round."
+        "3. Touched the floor? Back to the start. Can you all cross together in under a minute?"
       ],
       "ageGroup": "9-12",
       "duration": 15,
@@ -2589,119 +2171,6 @@
         "pretend-play"
       ],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday9007",
-      "title": "Paper Airplane Contest",
-      "description": "A test of design, engineering, and skill. Who can build the plane that flies the farthest or does the best tricks?",
-      "instructions": [
-        "1. Provide each player with a few sheets of paper.",
-        "2. Let everyone design and fold their own paper airplane.",
-        "3. Establish contest categories: Longest Distance, Best Trick, Longest Air Time.",
-        "4. Take turns flying planes and declare winners for each category."
-      ],
-      "ageGroup": "9-12",
-      "duration": 20,
-      "location": "indoor",
-      "materials": [
-        "Paper",
-        "tape measure (optional)"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "creative",
-        "cognitive",
-        "motor"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure a long, clear flight path away from ceiling fans or light fixtures.",
-      "parentTips": "Have a laptop or tablet handy with a few simple tutorial videos for different designs (e.g., 'dart', 'glider').",
-      "variations": [
-        "Decorate planes with markers before flying.",
-        "Create a target to land on for points."
-      ],
-      "source": "traditional",
-      "tags": [
-        "science"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday9008",
-      "title": "DIY Slime Lab",
-      "description": "A sensory and science-focused activity that is a huge hit with this age group. They get to create and take home their creation.",
-      "instructions": [
-        "1. Set up a station for each child with a bowl and spoon.",
-        "2. In each bowl, mix 1/2 cup glue and 1/2 cup water with food coloring.",
-        "3. In a separate cup, mix 1/2 tsp baking soda into 1 cup of saline solution.",
-        "4. Slowly add the saline mixture to the glue mixture, stirring continuously until it forms and pulls away from the bowl.",
-        "5. Knead with hands until smooth."
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "White or clear PVA glue",
-        "water",
-        "baking soda",
-        "saline solution (must contain boric acid)",
-        "food coloring",
-        "mixing bowls",
-        "spoons",
-        "ziploc bags"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "high",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "sensory",
-        "science",
-        "motor"
-      ],
-      "specialNeeds": [],
-      "cost": "low",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Non-toxic but not edible. Supervise mixing. Can stain surfaces; cover table with newspaper or a vinyl cloth. Have wet cloths ready for sticky hands.",
-      "parentTips": "Pre-measure ingredients into small cups to streamline the process. Ziploc bags are essential for easy take-home.",
-      "variations": [
-        "Add glitter, foam beads, or essential oils for texture and scent.",
-        "Use thermochromic pigment for color-changing slime."
-      ],
-      "source": "traditional",
-      "tags": [
-        "sensory",
-        "science",
-        "crafts"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
@@ -2757,54 +2226,6 @@
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
     {
-      "id": "bday9010",
-      "title": "Balloon Pop Challenge",
-      "description": "A series of silly and active challenges centered around popping balloons in creative ways.",
-      "instructions": [
-        "1. Inflate several balloons.",
-        "2. Call out challenges one at a time: 'Pop it by sitting on it!', 'Pop it between your backs with a partner!', 'Pop it without using your hands or feet!'",
-        "3. First team or player to pop their balloon wins a point for that round."
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "Balloons"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "high",
-      "kidCount": "4+",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "loud",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Monitor for anyone with a balloon phobia. Sweep up popped balloon pieces immediately as they are a choking hazard for young siblings/pets.",
-      "parentTips": "This is a great high-energy game to play before a quieter activity like cake. Have a trash bag handy.",
-      "variations": [
-        "Write challenges inside balloons before inflating them.",
-        "Play team relay races."
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "bday9011",
       "title": "Comic Book Jam",
       "description": "A collaborative drawing game where each player contributes a panel to a spontaneous, often hilarious, comic strip.",
@@ -2856,114 +2277,6 @@
         "storytelling"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday9012",
-      "title": "Board Game Tournament",
-      "description": "A low-effort, high-engagement activity using games you already own. Structure it to feel like a special event.",
-      "instructions": [
-        "1. Select 2-3 favorite board games that work for the group size.",
-        "2. Set up stations around the room.",
-        "3. Let the kids choose a game and play for a set amount of time (20-30 mins).",
-        "4. Winners from each game get a small prize (e.g., extra cupcake, pick the next movie)."
-      ],
-      "ageGroup": "9-12",
-      "duration": 60,
-      "location": "indoor",
-      "materials": [
-        "Board games (e.g., Codenames, Sushi Go!, Ticket to Ride)"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "4+",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate",
-        "rainy-day"
-      ],
-      "skills": [
-        "cognitive",
-        "social"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly",
-        "autism-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Choose games with clear rules that you don't have to teach. This is your chance to sip coffee while they play.",
-      "variations": [
-        "Play collaborative games like Forbidden Island instead of competitive ones.",
-        "Create a tournament bracket for a game like Connect Four or Jenga."
-      ],
-      "source": "traditional",
-      "tags": [],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday9013",
-      "title": "Fort Building Bonanza",
-      "description": "Taps into classic childhood creativity. Kids work together to build an epic blanket fort headquarters.",
-      "instructions": [
-        "1. Gather all available blankets, sheets, pillows, and chairs.",
-        "2. Let the kids collaborate on designing and building their fort.",
-        "3. Drape sheets over furniture and use heavy books or clips to secure.",
-        "4. Once built, they can use it as a base for the rest of the party (eating cake, telling stories, playing games inside)."
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "Blankets",
-        "sheets",
-        "pillows",
-        "chairs",
-        "sofa",
-        "clothespins or binder clips"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "high",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate",
-        "rainy-day"
-      ],
-      "skills": [
-        "creative",
-        "social",
-        "motor"
-      ],
-      "specialNeeds": [],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure the structure is stable and won't collapse. Avoid blocking vents or pathways.",
-      "parentTips": "Embrace the mess! This activity buys you a long period of engaged, cooperative play. Provide a flashlight for added fun.",
-      "variations": [
-        "Give them a string of Christmas lights to hang inside.",
-        "Make it a themed fort (spaceship, castle, secret lab)."
-      ],
-      "source": "traditional",
-      "tags": [
-        "building",
-        "pretend-play"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
@@ -3068,56 +2381,6 @@
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
     {
-      "id": "bday9016",
-      "title": "Balloon Volleyball",
-      "description": "A fun, low-mess indoor game that gets kids moving and laughing. Perfect for burning off energy.",
-      "instructions": [
-        "1. Set up a 'net' using a string or rope across the room.",
-        "2. Divide into two teams. Each team stands on either side of the net.",
-        "3. Use a balloon as the volleyball. Players must hit it over the net without letting it touch the ground.",
-        "4. Play until one team reaches a set number of points (e.g., 10)."
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "Balloon",
-        "string/rope for net"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "high",
-      "kidCount": "4+",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "loud",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Use a soft balloon to prevent any accidents. Clear space to avoid hitting fragile items.",
-      "variations": [
-        "Add a rule that players can only use one hand.",
-        "Play with teams of 2-3 for smaller spaces."
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "bday9017",
       "title": "Category Dash",
       "description": "A fast-paced word game that requires quick thinking. Perfect for filling a few minutes while waiting for pizza.",
@@ -3125,8 +2388,8 @@
         "1. One player picks a category (e.g., 'Pizza Toppings', 'Video Games', 'Countries').",
         "2. Going around the circle, each player must name something in that category.",
         "3. You cannot repeat an answer.",
-        "4. If a player hesitates too long or can't think of one, they are out.",
-        "5. The last player remaining wins and picks the next category."
+        "4. Count your answers together: can you reach 20 before anyone gets stuck?",
+        "5. Then the next player picks a category and you try to beat your record"
       ],
       "ageGroup": "9-12",
       "duration": 10,
@@ -3165,109 +2428,6 @@
       "source": "traditional",
       "tags": [],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday9018",
-      "title": "DIY Pizza Bar",
-      "description": "More of an edible activity than a game. Kids love customizing their own food, and it doubles as lunch/dinner.",
-      "instructions": [
-        "1. Set out pre-made pizza crusts (english muffins, pita, pre-rolled dough).",
-        "2. Provide bowls of toppings: sauce, cheese, pepperoni, veggies, etc.",
-        "3. Let each kid create their own personal pizza masterpiece.",
-        "4. Bake according to dough instructions and enjoy!"
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "Pre-made pizza bases",
-        "pizza sauce",
-        "shredded cheese",
-        "assorted toppings",
-        "baking sheets"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "medium",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor"
-      ],
-      "specialNeeds": [],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Supervise use of the oven. Check for food allergies beforehand.",
-      "parentTips": "This is a huge crowd-pleaser and solves the meal problem. Use parchment paper on baking sheets for easy cleanup.",
-      "variations": [
-        "Make it a 'crazy ingredient' challenge.",
-        "Use cookie cutters to make fun shapes from the dough."
-      ],
-      "source": "traditional",
-      "tags": [
-        "baking"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday9019",
-      "title": "Marshmallow Engineering",
-      "description": "A simple STEM challenge using just toothpicks and marshmallows to build structures.",
-      "instructions": [
-        "1. Give each player or team a pile of mini marshmallows and toothpicks.",
-        "2. Issue a challenge: 'Build the tallest tower', 'Build a bridge that can hold a book', 'Build a cube'.",
-        "3. Set a time limit. Test the structures and declare winners."
-      ],
-      "ageGroup": "9-12",
-      "duration": 20,
-      "location": "indoor",
-      "materials": [
-        "Mini marshmallows",
-        "toothpicks"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "cognitive",
-        "motor",
-        "science"
-      ],
-      "specialNeeds": [],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Be mindful of toothpick points. Supervise if younger siblings are present.",
-      "parentTips": "The marshmallows can get sticky, but it's a fun, edible building material. They can eat their creations afterwards!",
-      "variations": [
-        "Use jelly beans or gumdrops instead of marshmallows.",
-        "Challenge them to build a specific animal or object."
-      ],
-      "source": "traditional",
-      "tags": [
-        "science",
-        "building"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },

@@ -903,7 +903,7 @@
     },
     {
       "id": "19",
-      "title": "Pat-a-cake (Jeu de mains)",
+      "title": "Tape, tape, petites mains",
       "description": "Comptine interactive avec des tapes mains",
       "instructions": [
         "1. Tiens les mains de ton bébé",
@@ -1294,7 +1294,7 @@
     },
     {
       "id": "27",
-      "title": "Tour des couleurs",
+      "title": "Promenade des couleurs",
       "description": "Pratique de la discrimination visuelle",
       "instructions": [
         "1. Porte bébé et promène-toi dans la pièce",
@@ -1489,58 +1489,6 @@
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
     {
-      "id": "31",
-      "title": "Boum dansante pour bébé",
-      "description": "Exploration musicale par le mouvement",
-      "instructions": [
-        "1. Tiens bébé en sécurité",
-        "2. Joue différents styles de musique",
-        "3. Change de mouvement à chaque chanson",
-        "4. Observe ses signes d'intérêt"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "lecteur de musique"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "constante",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "normal",
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur",
-        "créatif"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Garde un volume modéré",
-      "parentTips": "Remarque les rythmes que bébé préfère",
-      "variations": [
-        "Utilise des foulards pour le suivi visuel",
-        "Essaie des musiques de différentes cultures"
-      ],
-      "source": "traditional",
-      "tags": [
-        "music",
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "32",
       "title": "Où est bébé ?",
       "description": "Développement de la permanence de l'objet",
@@ -1590,56 +1538,8 @@
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
     {
-      "id": "33",
-      "title": "Exercices doux pour bébé",
-      "description": "Activités d'amplitude de mouvement",
-      "instructions": [
-        "1. Allonge bébé sur le dos",
-        "2. Fais doucement pédaler ses jambes",
-        "3. Croise ses bras sur sa poitrine",
-        "4. Commente les mouvements ('Plie ! Étire !')"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "normal",
-        "playtime"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Arrête si bébé résiste au mouvement",
-      "parentTips": "Parfait pour les transitions lors du changement de couche",
-      "variations": [
-        "Ajoute des comptines",
-        "Incorpore du massage"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "34",
-      "title": "Roulement de tambour pour bébé",
+      "title": "Roulement de tambour sur le ventre",
       "description": "Jeu d'anticipation tactile",
       "instructions": [
         "1. Tapote doucement son ventre avec tes doigts",
@@ -1686,7 +1586,7 @@
     },
     {
       "id": "35",
-      "title": "Observation sur un banc public",
+      "title": "Regarder les passants",
       "description": "Activité d'observation sociale",
       "instructions": [
         "1. Assieds-toi sur un banc avec bébé",
@@ -1734,7 +1634,7 @@
     },
     {
       "id": "36",
-      "title": "Jeu de contenants",
+      "title": "Remplir et vider",
       "description": "Exploration des relations spatiales",
       "instructions": [
         "1. Propose divers contenants",
@@ -1786,7 +1686,7 @@
     },
     {
       "id": "37",
-      "title": "Promenade sensorielle",
+      "title": "Promenade pieds nus",
       "description": "Exploration sensorielle tactile",
       "instructions": [
         "1. Crée un chemin sûr avec différentes surfaces",
@@ -1829,56 +1729,6 @@
         "Inclus des textures extérieures"
       ],
       "source": "reggio-emilia",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "38",
-      "title": "Jeu d'ombres à la lampe torche",
-      "description": "Suivi visuel dans une lumière tamisée",
-      "instructions": [
-        "1. Tamise légèrement la pièce",
-        "2. Dirige la lampe torche vers le mur",
-        "3. Déplace la lumière lentement",
-        "4. Encourage bébé à suivre le mouvement"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "lampe torche"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "bedtime",
-        "jour de pluie"
-      ],
-      "skills": [
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ne jamais diriger la lumière directement dans les yeux",
-      "parentTips": "Utilise une lumière blanche chaude pour réduire l'éblouissement",
-      "variations": [
-        "Ajoute des filtres de couleur",
-        "Crée des formes d'ombres simples"
-      ],
-      "source": "original",
       "tags": [
         "sensory"
       ],
@@ -1938,7 +1788,7 @@
     },
     {
       "id": "40",
-      "title": "Escalade de la montagne de coussins",
+      "title": "La montagne de coussins",
       "description": "Développement de la motricité globale sur surfaces molles",
       "instructions": [
         "1. Dispose des coussins sur le sol",
@@ -1987,7 +1837,7 @@
     },
     {
       "id": "41",
-      "title": "Ramper dans un tunnel de tissu",
+      "title": "Le tunnel en tissu",
       "description": "Exploration du mouvement proprioceptif",
       "instructions": [
         "1. Drape des couvertures entre les meubles",
@@ -2088,7 +1938,7 @@
     },
     {
       "id": "43",
-      "title": "Lancer de balles-chaussettes",
+      "title": "Balles-chaussettes",
       "description": "Pratique de la coordination avec des objets mous",
       "instructions": [
         "1. Roule des chaussettes en boules serrées",
@@ -2131,108 +1981,6 @@
       "source": "original",
       "tags": [
         "motor"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "44",
-      "title": "Spectacle de marionnettes d'ombres",
-      "description": "Jeu de lumière imaginaire",
-      "instructions": [
-        "1. Éclaire le mur avec une lampe torche",
-        "2. Crée des formes d'animaux simples",
-        "3. Raconte de courtes histoires",
-        "4. Laisse bébé toucher les ombres"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "lampe torche"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "bedtime",
-        "jour de pluie"
-      ],
-      "skills": [
-        "créatif",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ne jamais diriger la lumière directement dans les yeux",
-      "parentTips": "Garde les histoires très courtes",
-      "variations": [
-        "Utilise les mains de bébé pour faire des ombres",
-        "Ajoute des accessoires simples"
-      ],
-      "source": "original",
-      "tags": [
-        "pretend-play"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "45",
-      "title": "Danse devant le miroir",
-      "description": "Reconnaissance de soi par le mouvement",
-      "instructions": [
-        "1. Tiens bébé face au miroir",
-        "2. Danse sur de la musique",
-        "3. Montre les reflets",
-        "4. Fais des mouvements synchronisés"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "miroir sans danger pour bébé"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "normal",
-        "playtime"
-      ],
-      "skills": [
-        "moteur",
-        "emotional"
-      ],
-      "specialNeeds": [
-        "autism-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure-toi que le miroir est solidement fixé",
-      "parentTips": "Utilise des mouvements lents pour un suivi plus facile",
-      "variations": [
-        "Ajoute des foulards pour un effet visuel",
-        "Essaie différents styles de danse"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -2290,7 +2038,7 @@
     },
     {
       "id": "47",
-      "title": "Bataille de \"boules de neige\" d'intérieur",
+      "title": "Bataille de boules de neige en papier",
       "description": "Jeu sensoriel tactile avec des objets mous",
       "instructions": [
         "1. Froisse du papier en grosses boules",
@@ -2341,7 +2089,7 @@
     },
     {
       "id": "48",
-      "title": "Jeu du parachute",
+      "title": "Le parachute en drap",
       "description": "Expérience sensorielle de groupe",
       "instructions": [
         "1. Tiens les coins d'un drap avec d'autres adultes",
@@ -2391,7 +2139,7 @@
     },
     {
       "id": "49",
-      "title": "Poutre d'équilibre sensorielle",
+      "title": "Marcher sur la ligne",
       "description": "Activité de développement vestibulaire",
       "instructions": [
         "1. Crée une ligne droite avec du scotch",
@@ -2441,7 +2189,7 @@
     },
     {
       "id": "50",
-      "title": "\"Lecture\" de photos de famille",
+      "title": "Regarder les photos de famille",
       "description": "Créer des liens grâce à des images familières",
       "instructions": [
         "1. Crée un album photo simple",
@@ -2542,7 +2290,7 @@
     },
     {
       "id": "sos2",
-      "title": "Synchronisation respiratoire",
+      "title": "Respirer ensemble",
       "description": "Connection apaisante par la respiration synchronisée",
       "instructions": [
         "1. Tiens bébé contre ta poitrine",
@@ -2639,58 +2387,8 @@
       "lastUpdated": "2025-03-15T09:10:00Z"
     },
     {
-      "id": "sos4",
-      "title": "Coucou avec la chaussette",
-      "description": "Jeu de surprise doux utilisant un vêtement",
-      "instructions": [
-        "1. Enlève la chaussette de bébé",
-        "2. Cache la chaussette derrière ton dos",
-        "3. Révèle-la lentement en disant 'coucou !'",
-        "4. Frotte doucement la chaussette sur son ventre"
-      ],
-      "ageGroup": "0-2",
-      "duration": 5,
-      "location": "à l'intérieur",
-      "materials": [
-        "chaussette de bébé"
-      ],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "changement de couche",
-        "bedtime"
-      ],
-      "skills": [
-        "cognitive",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Évite de couvrir le visage",
-      "parentTips": "Utilise des chaussettes texturées pour plus d'intérêt",
-      "variations": [
-        "Utilise un bavoir à la place"
-      ],
-      "source": "traditional",
-      "tags": [
-        "bonding"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:15:00Z"
-    },
-    {
       "id": "sos5",
-      "title": "Tracé de paume",
+      "title": "Petits ronds dans la main",
       "description": "Exploration sensorielle des mains",
       "instructions": [
         "1. Ouvre la paume de bébé",
@@ -2739,11 +2437,11 @@
     },
     {
       "id": "sos6",
-      "title": "Shaker silencieux",
+      "title": "La bouteille à riz",
       "description": "Bouteille sensorielle avec des ingrédients de cuisine",
       "instructions": [
         "1. Remplis une petite bouteille avec 50g de riz",
-        "2. Ferme-la bien avec du scotch",
+        "2. Colle le bouchon, puis entoure-le de scotch",
         "3. Secoue lentement près de son oreille",
         "4. Laisse bébé attraper la bouteille"
       ],
@@ -2776,7 +2474,7 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Surveille s'il porte à la bouche",
+      "safetyNotes": "Prends une bouteille épaisse, colle le bouchon et vérifie-le avant chaque utilisation. Reste à côté : le riz peut l'étouffer.",
       "parentTips": "Fais-en plusieurs avec différents contenus",
       "variations": [
         "Ajoute du colorant alimentaire au riz"
@@ -2790,56 +2488,8 @@
       "lastUpdated": "2025-03-15T09:25:00Z"
     },
     {
-      "id": "sos7",
-      "title": "Comptines des petons",
-      "description": "Jeu doux avec les pieds sur des comptines",
-      "instructions": [
-        "1. Tiens les pieds de bébé allongé",
-        "2. Fais doucement sauter ses pieds en rythme",
-        "3. Récite 'Petit cochon'",
-        "4. Masse la plante des pieds entre les verses"
-      ],
-      "ageGroup": "0-2",
-      "duration": 5,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "changement de couche",
-        "bedtime"
-      ],
-      "skills": [
-        "cognitive",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Évite de chatouiller si bébé résiste",
-      "parentTips": "Utilise une voix chuchotée pour une ambiance calme",
-      "variations": [
-        "Invente des comptines personnalisées"
-      ],
-      "source": "traditional",
-      "tags": [
-        "bonding"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:30:00Z"
-    },
-    {
       "id": "sos8",
-      "title": "Flottement de foulard",
+      "title": "Le foulard qui flotte",
       "description": "Suivi visuel avec un tissu léger",
       "instructions": [
         "1. Tiens un foulard léger au-dessus de bébé",
@@ -2937,56 +2587,8 @@
       "lastUpdated": "2025-03-15T09:40:00Z"
     },
     {
-      "id": "sos10",
-      "title": "Saute-sur-les-genoux",
-      "description": "Mouvement doux sur des rythmes simples",
-      "instructions": [
-        "1. Assieds bébé face à toi sur tes genoux",
-        "2. Maintiens-le en sécurité sous les bras",
-        "3. Fais-le sauter doucement sur une comptine simple",
-        "4. Varie la vitesse et l'intensité"
-      ],
-      "ageGroup": "0-2",
-      "duration": 5,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "moment d'agitation",
-        "jeu en duo"
-      ],
-      "skills": [
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Soutiens sa nuque pour les jeunes nourrissons",
-      "parentTips": "Utilise des mouvements apaisants pour le calmer",
-      "variations": [
-        "Balancement latéral à la place"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:45:00Z"
-    },
-    {
       "id": "sos11",
-      "title": "Ombres des mains",
+      "title": "Ombres avec les mains",
       "description": "Exploration d'ombres murales",
       "instructions": [
         "1. Assieds-toi près d'un mur avec une lampe derrière toi",
@@ -3033,56 +2635,6 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:50:00Z"
-    },
-    {
-      "id": "sos12",
-      "title": "Promenade sensorielle",
-      "description": "Exploration sensorielle des pieds",
-      "instructions": [
-        "1. Tiens bébé debout sur le sol",
-        "2. Place différents tissus sous ses pieds",
-        "3. Fais-lui poser le pied doucement sur chaque texture",
-        "4. Décris les sensations ('bosselé', 'doux')"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "chutes de tissu (serviette, soie, moquette)"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "faible",
-      "noiseLevel": "calme",
-      "situations": [
-        "jeu sur le ventre",
-        "jeu en duo"
-      ],
-      "skills": [
-        "sensoriel",
-        "moteur"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure-toi que les tissus sont propres",
-      "parentTips": "Excellent pour les bébés qui ne marchent pas encore",
-      "variations": [
-        "Utilise des objets domestiques comme du papier bulle"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:55:00Z"
     },
     {
       "id": "sos13",
@@ -3186,7 +2738,7 @@
     },
     {
       "id": "sos15",
-      "title": "Toucher de bouteilles",
+      "title": "Chaud ou froid ?",
       "description": "Exploration des températures",
       "instructions": [
         "1. Prépare des bouteilles d'eau tiède et fraîche",
@@ -3237,171 +2789,8 @@
       "lastUpdated": "2025-03-15T10:10:00Z"
     },
     {
-      "id": "bday1",
-      "title": "Fête des bulles",
-      "description": "Jeu de bulles fascinant qui ravit les nourrissons et les tout-petits",
-      "instructions": [
-        "1. Installe une machine à bulles dans un espace dégagé",
-        "2. Allume la machine pour libérer les bulles",
-        "3. Porte les bébés qui ne tiennent pas assis seuls pour qu'ils voient les bulles",
-        "4. Encourage les tout-petits mobiles à poursuivre et éclater les bulles"
-      ],
-      "ageGroup": "0-2",
-      "duration": 15,
-      "location": "en extérieur",
-      "materials": [
-        "machine à bulles",
-        "solution à bulles"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "faible",
-      "noiseLevel": "modéré",
-      "situations": [
-        "anniversaire",
-        "jeu en duo"
-      ],
-      "skills": [
-        "moteur",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure-toi que la solution à bulles est non toxique et surveille près des surfaces glissantes",
-      "parentTips": "Place la machine en hauteur pour éviter que les tout-petits ne la fassent tomber",
-      "variations": [
-        "Fabrique des baguettes à bulles maison",
-        "Ajoute du colorant alimentaire à la solution"
-      ],
-      "source": "traditional",
-      "tags": [
-        "sensory",
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday2",
-      "title": "Piscine à balles sensorielle",
-      "description": "Espace de jeu doux avec des balles en plastique pour l'exploration tactile",
-      "instructions": [
-        "1. Remplis une piscine gonflable avec des balles de piscine à balles",
-        "2. Aide les bébés à s'asseoir parmi les balles",
-        "3. Montre aux tout-petits comment lancer et ramasser doucement les balles",
-        "4. Ajoute des jouets doux pour le jeu de découverte"
-      ],
-      "ageGroup": "0-2",
-      "duration": 20,
-      "location": "à l'intérieur",
-      "materials": [
-        "piscine gonflable",
-        "balles de piscine à balles en plastique",
-        "jouets doux"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "moyen",
-      "noiseLevel": "modéré",
-      "situations": [
-        "anniversaire",
-        "jeu en duo"
-      ],
-      "skills": [
-        "moteur",
-        "sensoriel"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "moyen",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure une surveillance constante pour éviter que les balles ne couvrent les visages",
-      "parentTips": "Utilise des balles plus grandes pour les jeunes bébés pour réduire les risques d'étouffement",
-      "variations": [
-        "Ajoute des balles texturées",
-        "Cache des jouets pour la découverte"
-      ],
-      "source": "traditional",
-      "tags": [
-        "sensory",
-        "motor"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3",
-      "title": "Parade de coucou",
-      "description": "Jeu de cache-cache interactif avec les parents et des jouets doux",
-      "instructions": [
-        "1. Les adultes forment un cercle autour des tout-petits avec un grand drap",
-        "2. Les parents apparaissent derrière le drap avec des peluches/marionnettes",
-        "3. Appelle le nom de l'enfant en apparaissant",
-        "4. Encourage les tout-petits plus âgés à apparaître à leur tour"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "grand drap",
-        "jouets doux",
-        "marionnettes"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "anniversaire",
-        "jeu en duo"
-      ],
-      "skills": [
-        "social",
-        "emotional"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure un espace dégagé sans danger de trébuchement",
-      "parentTips": "Utilise des jouets à fort contraste pour le développement visuel des jeunes bébés",
-      "variations": [
-        "Différents endroits de cachette",
-        "Intégration de personnages favoris"
-      ],
-      "source": "traditional",
-      "tags": [
-        "pretend-play",
-        "social"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "bday4",
-      "title": "Tri de couleurs simple",
+      "title": "Trier les couleurs",
       "description": "Association de couleurs de base avec de gros objets",
       "instructions": [
         "1. Dispose des paniers de différentes couleurs",
@@ -3454,172 +2843,8 @@
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
-      "id": "bday5",
-      "title": "Photomaton DIY",
-      "description": "Espace photo simple avec des accessoires sans danger pour bébé",
-      "instructions": [
-        "1. Installe un fond à thème contre un mur",
-        "2. Place des accessoires sans danger dans un panier",
-        "3. Utilise ton téléphone/tablette pour les photos",
-        "4. Prends des photos des bébés avec les parents/accessoires"
-      ],
-      "ageGroup": "0-2",
-      "duration": 20,
-      "location": "à l'intérieur",
-      "materials": [
-        "fond à thème",
-        "accessoires sans danger pour bébé",
-        "téléphone/tablette"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "anniversaire",
-        "jeu en duo"
-      ],
-      "skills": [
-        "social",
-        "créatif"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Évite les accessoires avec de petites pièces ou des bords tranchants",
-      "parentTips": "Inclus des accessoires texturés pour l'exploration sensorielle",
-      "variations": [
-        "Fonds à thèmes",
-        "Filtres numériques"
-      ],
-      "source": "original",
-      "tags": [
-        "creative",
-        "social"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday6",
-      "title": "Cercle de lecture",
-      "description": "Lecture de groupe avec des livres cartonnés interactifs",
-      "instructions": [
-        "1. Installe les bébés sur les genoux des parents en cercle",
-        "2. Lis des livres cartonnés à fort contraste",
-        "3. Utilise des voix et des bruitages animés",
-        "4. Encourage l'exploration tactile des livres"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "livres cartonnés",
-        "coussins"
-      ],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "anniversaire",
-        "jeu en duo"
-      ],
-      "skills": [
-        "cognitif",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure-toi que les livres sont solides sans parties détachables",
-      "parentTips": "Choisis des livres avec des textures ou des boutons sonores pour captiver",
-      "variations": [
-        "Histoires à thème",
-        "Lecture multilingue"
-      ],
-      "source": "traditional",
-      "tags": [
-        "storytelling",
-        "quiet-time"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday7",
-      "title": "Jeu de table à eau",
-      "description": "Exploration sensorielle de l'eau avec des ustensiles sûrs",
-      "instructions": [
-        "1. Remplis la table à eau avec quelques centimètres d'eau",
-        "2. Ajoute des verres, des passoires et des jouets de bain",
-        "3. Montre comment verser et écoper",
-        "4. Surveille de près pendant que les enfants explorent"
-      ],
-      "ageGroup": "0-2",
-      "duration": 20,
-      "location": "en extérieur",
-      "materials": [
-        "table à eau",
-        "verres",
-        "passoires",
-        "jouets de bain"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "constante",
-      "messLevel": "élevé",
-      "noiseLevel": "modéré",
-      "situations": [
-        "anniversaire",
-        "jeu en duo"
-      ],
-      "skills": [
-        "sensoriel",
-        "moteur"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "summer",
-      "safetyNotes": "Ne laisse jamais les enfants sans surveillance avec de l'eau",
-      "parentTips": "Aie des serviettes à portée de main et utilise de l'eau tiède si possible",
-      "variations": [
-        "Ajoute du colorant alimentaire",
-        "Ajoute des glaçons"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "water-play",
-        "sensory"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "bday8",
-      "title": "Danse stop pour tout-petits",
+      "title": "Danse et stop",
       "description": "Jeu de mouvement musical avec arrêt simple",
       "instructions": [
         "1. Joue de la musique enfantine entraînante",
@@ -3672,7 +2897,7 @@
     },
     {
       "id": "bday9",
-      "title": "Exploration de pâte à modeler",
+      "title": "Pâte à modeler",
       "description": "Jeu de pâte tactile avec des outils simples",
       "instructions": [
         "1. Donne des portions de pâte à modeler sans danger",
@@ -3720,58 +2945,6 @@
         "crafts"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday10",
-      "title": "Ballon de plage en l'air",
-      "description": "Jeu tout doux pour frapper un grand ballon de plage léger",
-      "instructions": [
-        "1. Gonfle un grand ballon de plage (adulte uniquement)",
-        "2. Montre comment le frapper doucement",
-        "3. Encourage à le garder en l'air",
-        "4. Félicite chaque essai"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "grand ballon de plage"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "faible",
-      "noiseLevel": "modéré",
-      "situations": [
-        "anniversaire",
-        "jeu en duo"
-      ],
-      "skills": [
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Pas de ballons de baudruche avant 3 ans : risque d'étouffement. Un grand ballon de plage est plus sûr et va lentement.",
-      "parentTips": "Dégonfle-le un peu : il sera plus mou et plus facile à attraper",
-      "variations": [
-        "Utilise un foulard léger qui retombe lentement",
-        "Jeu des couleurs : nomme les couleurs du ballon"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement",
-        "motor"
-      ],
-      "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
@@ -3831,7 +3004,7 @@
     },
     {
       "id": "bday12",
-      "title": "Capsule temporelle créative",
+      "title": "Empreinte souvenir",
       "description": "Création simple d'un souvenir pour le cap de l'anniversaire",
       "instructions": [
         "1. Fournis du papier et des tampons encreurs sans danger",
@@ -3936,7 +3109,7 @@
     },
     {
       "id": "bday14",
-      "title": "Surprise de la boîte à mouchoirs",
+      "title": "La boîte à mouchoirs magique",
       "description": "Développement de la motricité fine en tirant sur des tissus",
       "instructions": [
         "1. Fixe une boîte à mouchoirs vide au sol",
@@ -3983,59 +3156,6 @@
       "tags": [
         "sensory",
         "motor"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday15",
-      "title": "Imitation dans le miroir",
-      "description": "Exploration des expressions faciales avec un miroir sans danger",
-      "instructions": [
-        "1. Place un miroir incassable contre le mur",
-        "2. Assieds-toi avec les bébés face au miroir",
-        "3. Fais des expressions exagérées",
-        "4. Nomme les émotions pendant que vous jouez"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "miroir incassable"
-      ],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "anniversaire",
-        "jeu en duo"
-      ],
-      "skills": [
-        "emotional",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure-toi que le miroir est bien positionné et incassable",
-      "parentTips": "Utilise des accessoires à fort contraste près du miroir pour l'intérêt visuel",
-      "variations": [
-        "Ajouter des masques",
-        "Incorporer des bruitages"
-      ],
-      "source": "montessori",
-      "tags": [
-        "social",
-        "emotional"
       ],
       "difficulty": 1,
       "popularity": 0.0,
