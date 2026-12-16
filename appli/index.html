@@ -531,7 +531,7 @@ function pickLang(){var p=params.get('lang');if(T[p])return p;var s=store('play.
 function initAges(){var a=getList('play.ages').filter(function(x){return AGES.indexOf(x)>=0;});if(a.length)return a;var o=store('play.age');return [AGES.indexOf(o)>=0?o:'3-5'];}
 var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,gp:params.get('gp')==='home'||params.get('gp')==='video'?params.get('gp'):(params.get('pour')==='grands-parents'||params.get('for')==='grandparents'?'home':null),tab:['ideas','together','plans','songs','favs','more'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null,first:false,agesOpen:false}
 // First visit: ask the children's ages once (not when a shared link opens a tab or an idea)
-S.first=!store('play.ages')&&!store('play.age')&&!params.get('tab')&&!params.get('a')&&!params.get('gp')&&!params.get('pour')&&!params.get('for');
+S.first=!store('play.ages')&&!store('play.age')&&!params.get('tab')&&!params.get('a')&&!params.get('m')&&!params.get('gp')&&!params.get('pour')&&!params.get('for');
 if(S.first)S.ages=[];;
 // Songs exist in French, English and Japanese: German and Spanish speakers see them all.
 function songLang(l){return ['fr','en','ja','de','es'].indexOf(l)>=0?l:'all';}
@@ -848,18 +848,26 @@ function momentItems(m){return m.items.filter(function(i){return S.ages.some(fun
 // Quiet line, shown only when at least 2 continents each have an idea marked done 3+ times; silent on any error.
 var world=null;
 function getWorld(){if(world)return world;world=fetch('https://playnow-counter.izutech-pau.workers.dev/top').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){world=null;return null;});return world;}
+// Short title of a moment item: text before " : " if near the start, else the first sentence (trimmed).
+function shortIdea(t){t=String(t||'');var c=t.search(/\s?[:：]/);if(c>0&&c<=45)return t.slice(0,c).trim();
+  var s=t.match(/^.+?(?:[.!?…](?=\s|$)|。|[！？](?!」))/);s=(s?s[0]:t).trim();return s.length>70?s.slice(0,67).replace(/\s+\S*$/,'')+'…':s;}
+// Keys: "age:id" (activity), "m:<moment>-<n>" (one moment item, n = index in moments.json; append new items, don't reorder).
+// Old "m:<moment>" keys (whole category, before 16 Dec 2026) are skipped.
 function worldTitle(k){var p=String(k).split(':');
-  if(p[0]==='m')return getMoments().then(function(all){var m=all.filter(function(q){return q.id===p[1];})[0];return m?{t:m.icon+' '+m.label[S.lang],go:function(){openMoment(m);}}:null;});
+  if(p[0]==='m'){var q=/^(.+)-(\d+)$/.exec(p[1]||'');if(!q)return Promise.resolve(null);
+    return getMoments().then(function(all){var m=all.filter(function(x){return x.id===q[1];})[0],it=m&&m.items[+q[2]];return it?{t:m.icon+' '+shortIdea(it[S.lang]),go:function(){openMoment(m,it);}}:null;});}
   if(AGES.indexOf(p[0])<0)return Promise.resolve(null);
   return getAge(p[0]).then(function(l){var x=l.filter(function(y){return String(y.f.id)===p[1];})[0];return x?{t:x.x.title,go:function(){mode=null;open(x);}}:null;});}
+// First displayable idea of a continent's list (skips old keys / removed ideas)
+function worldFirst(list){var i=0;function next(){if(i>=list.length)return Promise.resolve(null);var r=list[i++];
+  return worldTitle(r.k).catch(function(){return null;}).then(function(t){return t?{t:t,n:r.n}:next();});}return next();}
 function renderWorld(){var box=$('world');
   getWorld().then(function(d){
     if(!d||!d.regions)return null;var l=L(),picks=[];
-    Object.keys(d.regions).forEach(function(c){if(!l.cont[c])return;var top=d.regions[c][0];if(top)picks.push({c:c,k:top.k,n:top.n});});
-    picks.sort(function(a,b){return b.n-a.n;});
-    return Promise.all(picks.map(function(p){return worldTitle(p.k).catch(function(){return null;}).then(function(t){return t&&{c:p.c,t:t};});}));
+    Object.keys(d.regions).forEach(function(c){if(l.cont[c]&&d.regions[c].length)picks.push(c);});
+    return Promise.all(picks.map(function(c){return worldFirst(d.regions[c]).then(function(r){return r&&{c:c,t:r.t,n:r.n};});}));
   }).then(function(items){
-    items=(items||[]).filter(Boolean).slice(0,3);box.innerHTML='';
+    items=(items||[]).filter(Boolean).sort(function(a,b){return b.n-a.n;}).slice(0,3);box.innerHTML='';
     if(items.length<2){box.hidden=true;return;}
     var l=L();box.appendChild(document.createTextNode(l.worldIntro+' '));
     items.forEach(function(it,i){if(i)box.appendChild(document.createTextNode(' · '));
@@ -876,18 +884,18 @@ function renderMoments(){
       b.addEventListener('click',function(){openMoment(m);});g.appendChild(b);});
   }).catch(function(){$('moments').innerHTML='';$('moments').appendChild(el('p','muted',L().error));});
 }
-function openMoment(m){
+function openMoment(m,pick){
   stopSpeak();stopTimer();current=null;mode='moment';curMoment=m;var l=L(),b=$('s-body');b.innerHTML='';
-  var pool=momentItems(m),other=!pool.length;if(other)pool=m.items;
+  var pool=momentItems(m),other=!pick&&!pool.length;if(other)pool=m.items;
   if(pool.length>1&&lastMoment)pool=pool.filter(function(i){return i!==lastMoment;});
-  var it=pool[Math.floor(Math.random()*pool.length)];lastMoment=it;
+  var it=pick||pool[Math.floor(Math.random()*pool.length)];lastMoment=it;
   if(other)b.appendChild(el('p','cycle',l.noMoment));
   settleNudge(b);
   var h=el('h2',null,m.icon+' '+m.label[S.lang]);h.id='s-title';b.appendChild(h);
   b.appendChild(el('p','muted',m.hint[S.lang]));
   var mt=el('p','mtext',it[S.lang]);b.appendChild(mt);
   speakBtn(b,function(){return [[m.label[S.lang]+'. '+it[S.lang],mt]];});
-  actions(b,m.icon+' '+m.label[S.lang],it[S.lang],SITE+'?tab=together&lang='+S.lang,false,'m:'+m.id);
+  actions(b,m.icon+' '+m.label[S.lang],it[S.lang],SITE+'?tab=together&lang='+S.lang,false,'m:'+m.id+'-'+m.items.indexOf(it));
   $('s-fav').hidden=true;$('s-next').hidden=momentItems(m).length<2&&m.items.length<2;$('s-next').textContent=l.another;
   showSheet();
 }
@@ -940,7 +948,7 @@ function openKidPick(){
 function send3Pool(){var all=list(),pool=all.filter(function(a){return energyOk(a.f);});
   if(S.lastTime){var t=pool.filter(function(a){return TEST[S.lastTime](a.f);});if(t.length>=4)pool=t;}
   if(multi()){var g=pool.filter(function(a){return a.f.kidCount!=='1';});if(g.length>=4)pool=g;}
-  if(pool.length<4)pool=all.filter(function(a){return gpOnlyOk(a.f);});return pool;}
+  if(pool.length<4)pool=all;return pool;}
 var send3=[];
 function openSend3(){
   var all=list();if(!all.length){whenReady(openSend3);return;}
@@ -1165,6 +1173,8 @@ applyLang();sync();if(!S.first)loadAge();if(S.gp){$('types').hidden=false;$('ref
 if(params.get('install')==='1'&&!standalone())setTimeout(openHowto,300);
 (function(){var a=String(params.get('a')||'').split(':');if(AGES.indexOf(a[0])<0||!a[1])return;
   getAge(a[0]).then(function(l){var x=l.filter(function(y){return String(y.f.id)===a[1];})[0];if(x){mode=null;open(x);}}).catch(function(){});})();
+(function(){var q=/^([a-z]+)-(\d+)$/.exec(String(params.get('m')||''));if(!q)return;
+  getMoments().then(function(all){var m=all.filter(function(x){return x.id===q[1];})[0],it=m&&m.items[+q[2]];if(it)openMoment(m,it);}).catch(function(){});})();
 try{if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=function(){speechSynthesis.getVoices();};}}catch(e){}
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
 })();
