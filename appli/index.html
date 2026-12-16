@@ -630,6 +630,23 @@ function settleDue(){try{return localStorage.getItem('play.settle')!==today();}c
 function settleNudge(b){var l=L(),nudge=nexts>=3&&settleDue();$('s-next').className='btn '+(nudge?'btn-f':'btn-p');if(!nudge)return;
   var sb=el('div','settle');sb.appendChild(el('p',null,l.settle));var ok=el('button','btn btn-p',l.settleBtn);ok.type='button';
   ok.addEventListener('click',function(){sb.innerHTML='';sb.appendChild(el('p',null,l.settleOk));nexts=0;$('s-next').className='btn btn-p';});sb.appendChild(ok);b.appendChild(sb);store('play.settle',today());}
+// Time of day only changes the ORDER of ideas: the best fit for the hour comes first, nothing is hidden.
+// Evening: calm, quiet, not messy. Morning and after school: more active. After dark (rough sunset by month): indoor first.
+function hourFit(f){
+  var d=new Date(),h=d.getHours()+d.getMinutes()/60,mo=d.getMonth(),s=0;
+  var dusk=[17,18,19,20.5,21.5,22,22,21,20,19,17.5,17][mo],dawn=[8.5,8,7.5,7,6.5,6,6,6.5,7,7.5,8,8.5][mo];
+  if((h>=dusk||h<dawn)&&f.location==='outdoor')s-=2;
+  if(h>=19||h<6){
+    if(f.noiseLevel==='quiet'||f.kidEnergy==='low')s+=1;
+    if(f.kidEnergy==='high'||f.noiseLevel==='loud')s-=1;
+    if(f.messLevel==='high'||f.messLevel==='medium')s-=1;
+    if(Number(f.duration)>=45)s-=1;
+  }else if((h>=6&&h<12)||(h>=16&&h<19)){
+    if(f.kidEnergy==='high'||f.kidEnergy==='medium')s+=1;
+  }
+  return s;
+}
+function bestFit(arr){var best=-9,top=[];arr.forEach(function(a){var s=hourFit(a.f);if(s>best){best=s;top=[a];}else if(s===best)top.push(a);});return top.length?top:arr;}
 function idea(k){
   var all=list();if(!all.length){whenReady(function(){idea(k);});return;}mode=k;
   var pool=all.filter(function(a){return TEST[k](a.f)&&energyOk(a.f);});
@@ -644,7 +661,7 @@ function idea(k){
   var fresh=pool.filter(function(a){return !seen[key][a.f.id];});
   cycle=false;if(!fresh.length){seen[key]={};fresh=pool;cycle=true;}
   if(fresh.length>1&&current)fresh=fresh.filter(function(a){return a.f.id!==current.f.id;});
-  var p=fresh[Math.floor(Math.random()*fresh.length)];seen[key][p.f.id]=true;open(p);
+  fresh=bestFit(fresh);var p=fresh[Math.floor(Math.random()*fresh.length)];seen[key][p.f.id]=true;open(p);
 }
 // "5 minutes": short activities and everyday micro-moments (few activities last 5 minutes past age 3)
 function timeIdea(k){
