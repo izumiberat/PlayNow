@@ -3192,6 +3192,111 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "c3001",
+      "title": "Shadow Tag",
+      "description": "On a sunny day, chase each other and try to step on the other's shadow. A game for running, laughing and discovering how shadows move.",
+      "instructions": [
+        "1. Go outside on a sunny day, ideally in the morning or late afternoon when shadows are long",
+        "2. Show your child their shadow: wave, jump, see what it does",
+        "3. Decide who is 'it': they try to step on the other's shadow",
+        "4. If someone steps on your shadow, you're 'it'",
+        "5. Hide your shadow in the shade of a tree or a wall to be safe for 5 seconds"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "sunny",
+        "park",
+        "playdate",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Play on grass or in a park, away from roads.",
+      "parentTips": "Move slowly at first so they can catch you. Notice together that shadows are long when the sun is low.",
+      "variations": [
+        "Shadow statues: freeze in a funny pose, the other copies it",
+        "Make your shadows shake hands without touching each other"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z",
+      "suggested": true
+    },
+    {
+      "id": "c3002",
+      "title": "Magic Hide-and-Seek",
+      "description": "Classic hide-and-seek with a little magic: when the seeker says the magic word, anyone hiding must answer with a tiny sound. Perfect for little ones who find it hard to stay hidden… or to find you.",
+      "instructions": [
+        "1. Choose a magic word together (abracadabra, pumpkin…) and agree which rooms you can hide in",
+        "2. The seeker covers their eyes and counts to 10 out loud",
+        "3. Everyone else hides",
+        "4. When the seeker says the magic word, anyone hiding answers with a tiny sound (a meow, a 'ding')",
+        "5. Once everyone is found, swap: the first one found counts next"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "normal",
+        "birthday-party"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Agree on places you must not hide: no fridge, washing machine, chest or anything that can close.",
+      "parentTips": "Little ones often hide in the same place every time, or giggle: play along and pretend to search everywhere else first. Being found is half the fun.",
+      "variations": [
+        "Hide a soft toy instead of yourselves",
+        "In the dark with a torch (night version)"
+      ],
+      "source": "traditional",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z",
+      "suggested": true
     }
   ]
 }
