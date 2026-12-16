@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-label="Sundial: pencil upright in a paper plate, shadow marked each hour">
+<ellipse cx="180" cy="175" rx="150" ry="62" fill="#fffaf2" stroke="#2b3a55" stroke-width="2.5"/>
+<ellipse cx="180" cy="175" rx="125" ry="50" fill="none" stroke="#2b3a55" stroke-width="1.2" opacity=".5"/>
+<g stroke="#2b3a55" stroke-width="2" fill="none" stroke-linecap="round" opacity=".55">
+<line x1="180" y1="175" x2="66" y2="150"/><line x1="180" y1="175" x2="95" y2="132"/><line x1="180" y1="175" x2="140" y2="126"/><line x1="180" y1="175" x2="195" y2="125"/><line x1="180" y1="175" x2="250" y2="132"/><line x1="180" y1="175" x2="292" y2="152"/>
+</g>
+<line x1="180" y1="175" x2="95" y2="132" stroke="#2b3a55" stroke-width="7" stroke-linecap="round" opacity=".35"/>
+<rect x="175" y="70" width="10" height="105" rx="2" fill="#e0892b" stroke="#2b3a55" stroke-width="2"/>
+<path d="M175 70 L180 56 L185 70Z" fill="#2b3a55"/>
+<g font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#2b3a55"><text x="40" y="152">9</text><text x="74" y="128">10</text><text x="126" y="118">11</text><text x="190" y="117">12</text><text x="252" y="126">13</text><text x="296" y="150">14</text></g>
+<g fill="#e0892b"><circle cx="318" cy="38" r="16"/></g>
+<g stroke="#e0892b" stroke-width="2.5" stroke-linecap="round"><path d="M318 10v-6M318 72v-6M290 38h-6M352 38h-6M298 18l-4-4M338 58l4 4M338 18l4-4M298 58l-4 4"/></g>
+</svg>
