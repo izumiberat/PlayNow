@@ -1069,6 +1069,488 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "t13021",
+      "title": "Le duel des paumes",
+      "description": "Debout face à face, pieds joints, essayez de faire perdre l'équilibre à l'autre en poussant ou en esquivant seulement avec les paumes. Ce n'est pas la force qui gagne, c'est le bon moment.",
+      "instructions": [
+        "1. Debout face à face, à une longueur de bras, pieds joints",
+        "2. Mains levées, paumes face aux paumes de l'autre",
+        "3. Seules les paumes peuvent se toucher : pousse, ou retire les tiennes pour le faire basculer en avant",
+        "4. Le premier qui bouge un pied perd la manche",
+        "5. En cinq points, puis essayez sur un pied"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "au parc",
+        "en famille"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Dans l'herbe ou sur un sol souple, avec de la place autour.",
+      "parentTips": "C'est l'un des rares jeux où un ado peut vraiment battre un adulte sans que personne ne se retienne. Faites-en un vrai duel.",
+      "variations": [
+        "Sur un pied",
+        "Les yeux fermés, paumes collées dès le départ"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "t13022",
+      "title": "La balade pile ou face",
+      "description": "Une balade sans destination : à chaque croisement, une pièce décide si vous tournez à gauche ou à droite. Vous finissez quelque part où vous n'étiez jamais allés, côte à côte.",
+      "instructions": [
+        "1. Partez de la maison avec une pièce et aucun plan",
+        "2. À chaque croisement, l'ado lance la pièce : pile à gauche, face à droite",
+        "3. Dans chaque rue, repérez une chose que vous n'aviez jamais remarquée",
+        "4. Après 15–20 minutes, retrouvez ensemble le chemin du retour sans carte, puis vérifiez",
+        "5. Arrêtez-vous boire ou grignoter quelque chose si vous trouvez un endroit"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "en extérieur",
+      "materials": [
+        "une pièce",
+        "un téléphone dans la poche pour rentrer"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "en marchant",
+        "voyage",
+        "normal",
+        "ensoleillé"
+      ],
+      "skills": [
+        "social",
+        "émotionnel"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Restez sur des rues et des chemins où l'on marche en sécurité, et gardez un téléphone pour rentrer.",
+      "parentTips": "Marcher côte à côte aide beaucoup d'ados à parler. Ne remplis pas le silence : les discussions viennent souvent au retour.",
+      "variations": [
+        "Pareil à vélo",
+        "Dans une ville que vous visitez"
+      ],
+      "source": "original",
+      "tags": [
+        "complicité",
+        "mouvement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "t13023",
+      "title": "Des vraies questions",
+      "description": "Chacun son tour, posez-vous des questions qu'on ne se pose pas d'habitude. Chacun peut passer, et toi aussi tu réponds.",
+      "instructions": [
+        "1. Chacun son tour, choisissez une question. Quelques idées :",
+        "2. « Sur quoi as-tu changé d'avis cette année ? »",
+        "3. « Si tu pouvais maîtriser une compétence du jour au lendemain, laquelle ? »",
+        "4. « Qu'est-ce que les adultes comprennent mal chez les gens de ton âge ? »",
+        "5. « Quel petit truc a rendu ta semaine meilleure ? » Chacun peut dire « je passe », sans se justifier"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "trajet en voiture",
+        "repas",
+        "restaurant",
+        "voyage",
+        "salle d'attente",
+        "en famille"
+      ],
+      "skills": [
+        "social",
+        "émotionnel",
+        "language"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Réponds toi aussi honnêtement à tes propres questions, même aux plus gênantes. Les ados s'ouvrent davantage quand l'adulte partage aussi.",
+      "variations": [
+        "Chacun écrit 5 questions sur des papiers dans un bocal",
+        "Seulement des questions sur l'avenir"
+      ],
+      "source": "original",
+      "tags": [
+        "complicité",
+        "social"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "t13024",
+      "title": "Le foot en papier",
+      "description": "Plie une feuille en petit triangle et fais-la glisser d'une pichenette sur la table. S'il dépasse du bord d'en face, c'est un essai, puis on tire entre les doigts de l'adversaire.",
+      "instructions": [
+        "1. Pliez une bande de papier en un triangle bien serré, comme un drapeau",
+        "2. Asseyez-vous aux deux bouts d'une table et lancez le triangle chacun votre tour d'une pichenette",
+        "3. S'il s'arrête en dépassant du bord adverse sans tomber : essai, 6 points",
+        "4. Après un essai, tentez la « transformation » : faites-le passer entre les doigts de l'autre, levés comme des poteaux",
+        "5. Le premier à 30 points gagne"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "à l'intérieur",
+      "materials": [
+        "une feuille de papier",
+        "une table"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "2",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "restaurant",
+        "salle d'attente",
+        "jour de pluie",
+        "normal"
+      ],
+      "skills": [
+        "moteur"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Parfait en attendant les plats au restaurant. Inventez vos règles maison ensemble, et disputez-les avec le plus grand sérieux.",
+      "variations": [
+        "Pichenette avec l'autre main",
+        "Ajouter des obstacles : un verre, la salière"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "motor"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "t13025",
+      "title": "Réparer un objet ensemble",
+      "description": "Choisissez un petit objet cassé à la maison (une chaise bancale, une poignée qui bouge, une lampe de poche qui ne marche plus) et réparez-le ensemble, avec l'ado aux commandes.",
+      "instructions": [
+        "1. Faites le tour de la maison et listez 3 petites choses cassées",
+        "2. L'ado en choisit une et devient le « chef technicien » ; tu es l'assistant",
+        "3. Regardez comment c'est fait et trouvez le problème avant de toucher à quoi que ce soit",
+        "4. Cherchez comment réparer si besoin (une vidéo, c'est très bien), sortez les outils, réparez",
+        "5. Testez, et donnez-lui un nom dont vous êtes fiers"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "à l'intérieur",
+      "materials": [
+        "l'objet à réparer",
+        "des outils simples (tournevis, colle, ruban adhésif…)"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "faible",
+      "kidCount": "1-2",
+      "supervision": "active",
+      "messLevel": "faible",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Débranche tout appareil électrique avant de l'ouvrir. L'installation électrique de la maison, c'est pour un professionnel.",
+      "parentTips": "Résiste à l'envie de reprendre le tournevis. Si ça ne marche pas du premier coup, comprendre pourquoi ensemble vaut plus que la réparation.",
+      "variations": [
+        "Démonter un objet déjà cassé juste pour voir dedans",
+        "Le transformer en autre chose"
+      ],
+      "source": "original",
+      "tags": [
+        "construction"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "t13026",
+      "title": "Des visages partout",
+      "description": "Partez à la chasse aux visages cachés dans les objets du quotidien : une prise électrique qui a l'air surprise, une maison qui semble grognon. Prenez-les en photo et comparez vos trouvailles.",
+      "instructions": [
+        "1. Mettez un minuteur de 15 minutes, à la maison ou en balade",
+        "2. Chacun cherche des objets qui semblent avoir un visage (prises, voitures, robinets, nuages)",
+        "3. Photographiez-les et donnez à chacun un nom et une humeur",
+        "4. Réunis, montrez-vous vos trois meilleurs",
+        "5. Votez pour le plus drôle, le plus triste et le plus étonné"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "partout",
+      "materials": [
+        "l'appareil photo d'un téléphone"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "en marchant",
+        "voyage",
+        "normal",
+        "jour de pluie"
+      ],
+      "skills": [
+        "visuel",
+        "créatif"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Tous les cerveaux voient des visages dans les objets. Les ados y sont souvent excellents, et c'est une jolie façon de lever les yeux du téléphone… avec le téléphone.",
+      "variations": [
+        "Ajouter des bulles de BD sur les photos",
+        "Seulement des visages dans la nature (écorce, rochers, nuages)"
+      ],
+      "source": "original",
+      "tags": [
+        "art"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "t13027",
+      "title": "Petit-déjeuner au lever du soleil",
+      "description": "Levez-vous avant l'aube, emportez une boisson chaude dans un endroit avec vue et regardez le soleil se lever ensemble. Tôt, un peu fou, et souvent un souvenir pour des années.",
+      "instructions": [
+        "1. Vérifiez l'heure du lever du soleil et choisissez un endroit avec vue vers l'est (une colline, un champ, un balcon)",
+        "2. Mettez-vous d'accord la veille ; l'ado choisit le petit-déjeuner",
+        "3. Partez 20 minutes avant le lever avec le thermos et une couverture",
+        "4. Asseyez-vous, buvez, et regardez le ciel changer de couleur, sans photo les premières minutes",
+        "5. Rentrez faire une sieste ou un grand petit-déjeuner"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "en extérieur",
+      "materials": [
+        "un thermos de chocolat chaud ou de thé",
+        "de quoi grignoter",
+        "une couverture"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "faible",
+      "noiseLevel": "calme",
+      "situations": [
+        "voyage",
+        "en famille",
+        "normal"
+      ],
+      "skills": [
+        "émotionnel",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "quelques",
+      "seasonality": "toute",
+      "safetyNotes": "Habillez-vous chaudement et prenez une lampe pour marcher dans le noir.",
+      "parentTips": "Présente-le comme une aventure unique, pas comme une leçon sur le lever tôt. C'est l'heure inhabituelle qui le rend mémorable.",
+      "variations": [
+        "Version coucher de soleil un soir de semaine",
+        "Emporter un carnet et écrire chacun une phrase"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "complicité"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "t13028",
+      "title": "Balade de nuit",
+      "description": "Une petite balade à la nuit tombée, lampe éteinte le plus possible. Le monde sonne et paraît différent, et les discussions vont souvent plus loin.",
+      "instructions": [
+        "1. Après le dîner, couvrez-vous et partez sur un trajet que vous connaissez",
+        "2. Marchez quelques minutes sans lampe et laissez vos yeux s'habituer",
+        "3. Arrêtez-vous et comptez tous les sons que vous entendez pendant une minute",
+        "4. Cherchez l'étoile ou la planète la plus brillante, et la lune",
+        "5. Au retour, racontez-vous la chose la plus étrange que vous avez remarquée"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "en extérieur",
+      "materials": [
+        "une lampe de poche (éteinte la plupart du temps)",
+        "des vêtements chauds"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "au coucher",
+        "en marchant",
+        "voyage"
+      ],
+      "skills": [
+        "sensoriel",
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Choisissez un trajet connu, loin de la circulation, et gardez la lampe à portée de main.",
+      "parentTips": "Dans le noir, personne ne voit ton visage, et ça aide certains ados à parler. Marche, simplement, et laisse-le choisir le sujet.",
+      "variations": [
+        "Emporter une boisson chaude",
+        "Marcher en silence complet les cinq premières minutes"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "temps calme"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "t13029",
+      "title": "Une minute pile",
+      "description": "Tirez un sujet au hasard et parlez-en une minute sans vous arrêter, sans vous répéter et sans « euh ». Les sujets absurdes sont les bienvenus.",
+      "instructions": [
+        "1. Chacun écrit 5 sujets sur des papiers : « les chaussettes », « le petit-déjeuner parfait », « pourquoi les chats dirigent le monde »",
+        "2. Pliez-les dans un bol. Le premier orateur en tire un",
+        "3. Lancez le minuteur : parlez une minute sans vous arrêter, sans vous répéter et sans dire « euh »",
+        "4. L'autre dit « Stop ! » à la moindre faute et reprend le sujet pour le temps restant",
+        "5. Celui qui parle quand la minute se termine gagne le point"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "partout",
+      "materials": [
+        "du papier et un crayon",
+        "un minuteur"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "trajet en voiture",
+        "repas",
+        "voyage",
+        "en famille",
+        "jour de pluie"
+      ],
+      "skills": [
+        "language",
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Commence et sois très mauvais. Voir l'adulte bafouiller et en rire rend la prise de parole beaucoup moins intimidante.",
+      "variations": [
+        "En voiture : l'autre donne le sujet à voix haute",
+        "Dans une langue étrangère, 30 secondes"
+      ],
+      "source": "original",
+      "tags": [
+        "langues",
+        "social"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
     }
   ]
 }

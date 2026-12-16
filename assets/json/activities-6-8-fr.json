@@ -3296,6 +3296,163 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "n6101",
+      "title": "Le cheval sauvage",
+      "description": "Tu es le cheval à quatre pattes, l'enfant est le cavalier. Le cheval marche, trotte, puis se met à ruer… tiendra-t-il en selle ?",
+      "instructions": [
+        "1. Mets-toi à quatre pattes sur un tapis ou un matelas, loin des meubles",
+        "2. Il monte sur ton dos et se tient à tes épaules ou à ton t-shirt",
+        "3. Marche, puis trotte doucement dans la pièce",
+        "4. Annonce « Rodéo ! » et tangue doucement de gauche à droite pendant qu'il s'accroche",
+        "5. S'il glisse, le cheval hennit de victoire… puis demande un nouveau cavalier"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "à l'intérieur",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "élevée",
+      "kidCount": "1",
+      "supervision": "constante",
+      "messLevel": "aucun",
+      "noiseLevel": "bruyant",
+      "situations": [
+        "jour de pluie",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH",
+        "adapté aux besoins sensoriels"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Sur un tapis ou un matelas, loin des meubles. Tangue doucement : le but est de faire vaciller, pas de faire tomber.",
+      "parentTips": "Laisse-le choisir le nom du cheval et poser les règles (« pas de rodéo près du canapé »). Lui laisser le contrôle garde le jeu amusant pour vous deux.",
+      "variations": [
+        "Le cheval n'obéit qu'à des mots de passe",
+        "Un cheval tout lent pour se calmer à la fin"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "complicité",
+        "mouvement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n6102",
+      "title": "Tu chauffes, tu refroidis",
+      "description": "L'un cache un petit objet, l'autre le cherche, guidé seulement par « froid », « tiède », « chaud », « tu brûles ! ». Parfait quand tu es fatigué : tu peux jouer depuis le canapé.",
+      "instructions": [
+        "1. Choisis un petit objet et envoie l'enfant hors de la pièce",
+        "2. Cache-le à un endroit qu'il peut atteindre",
+        "3. Rappelle-le : pendant qu'il cherche, dis « froid », « tiède », « chaud »… et « tu brûles ! » quand il est tout près",
+        "4. Quand il l'a trouvé, c'est lui qui cache et toi qui cherches"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "à l'intérieur",
+      "materials": [
+        "un petit objet (un jouet, une chaussette, une cuillère)"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "jour de maladie",
+        "normal",
+        "fatigue"
+      ],
+      "skills": [
+        "cognitif",
+        "language"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Laisse-le cacher l'objet pour toi, même si la cachette est évidente. Le plaisir, c'est d'être celui qui sait.",
+      "variations": [
+        "Glaçon, soupe, volcan à la place de froid, tiède, chaud",
+        "Donner les indices en fredonnant plus ou moins fort"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "cognitif"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n6103",
+      "title": "Le tir à la serviette",
+      "description": "À genoux face à face, chacun tient un bout de serviette, et on tire. Court, physique et plein de rires.",
+      "instructions": [
+        "1. Mettez-vous à genoux sur un tapis ou un matelas, face à face",
+        "2. Chacun tient un bout de la serviette roulée à deux mains",
+        "3. Au « Partez ! », tirez. Le premier qui pose une main par terre a perdu",
+        "4. Tire fort, cède un tout petit peu, puis tire de nouveau : que le match soit serré",
+        "5. En trois manches, puis serrez-vous la main comme des champions"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "à l'intérieur",
+      "materials": [
+        "une grande serviette"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "élevée",
+      "kidCount": "1-2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "bruyant",
+      "situations": [
+        "jour de pluie",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH",
+        "adapté aux besoins sensoriels"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "À genoux sur une surface molle. On se met d'accord : personne ne lâche d'un coup.",
+      "parentTips": "Sors le grand jeu : grogne, souffle, glisse lentement. Plus le match a l'air serré, plus il est fier quand il gagne.",
+      "variations": [
+        "Sur un pied (sur un matelas)",
+        "Tirer d'une seule main"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement",
+        "complicité"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
     }
   ]
 }
