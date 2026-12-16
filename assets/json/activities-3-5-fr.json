@@ -2,7 +2,7 @@
   "activities": [
     {
       "id": "3000",
-      "title": "Dessin de Créature en Duo",
+      "title": "Dessin de créature à deux",
       "description": "Dessinez à tour de rôle les différentes parties d'une créature rigolote",
       "instructions": [
         "1. Rassemble du papier et des crayons",
@@ -106,7 +106,7 @@
     },
     {
       "id": "3002",
-      "title": "Jeux de formes en scotch",
+      "title": "Formes en scotch au sol",
       "description": "Jeux de motricité avec des formes en scotch sur le sol",
       "instructions": [
         "1. Crée des formes avec du scotch de masquage",
@@ -155,7 +155,7 @@
     },
     {
       "id": "3003",
-      "title": "Boum ! Tu te figes !",
+      "title": "Danse et statue",
       "description": "Jeu musical danser et s'arrêter net",
       "instructions": [
         "1. Libère l'espace pour danser",
@@ -255,7 +255,7 @@
     },
     {
       "id": "3005",
-      "title": "Théâtre d'ombres magiques",
+      "title": "Ombres magiques",
       "description": "Créer des ombres d'animaux avec les mains et une lampe",
       "instructions": [
         "1. Assombris la pièce face à un mur nu",
@@ -305,7 +305,7 @@
     },
     {
       "id": "3006",
-      "title": "Mission : Assortir les chaussettes",
+      "title": "Mission chaussettes",
       "description": "Trier et associer les paires de chaussettes propres",
       "instructions": [
         "1. Mélange les chaussettes propres en un tas",
@@ -403,7 +403,7 @@
     },
     {
       "id": "3008",
-      "title": "Aventure sur le chemin de coussins",
+      "title": "Le chemin de coussins",
       "description": "Jeu d'équilibre et de pas sur des coussins",
       "instructions": [
         "1. Dispose des coussins sur le sol",
@@ -451,7 +451,7 @@
     },
     {
       "id": "3009",
-      "title": "Chasse aux couleurs de l'arc-en-ciel",
+      "title": "Chasse aux couleurs",
       "description": "Jeu de recherche d'objets par couleur dans la maison",
       "instructions": [
         "1. Prépare une liste ou des échantillons de couleurs",
@@ -549,58 +549,6 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3011",
-      "title": "Jeu de mémoire : le plateau mystère",
-      "description": "Jeu de mémoire pour se souvenir d'objets",
-      "instructions": [
-        "1. Rassemble 5 petits objets",
-        "2. Montre-les sur un plateau pendant 1 minute",
-        "3. Cache-les avec un tissu",
-        "4. Cite les objets de mémoire ensemble",
-        "5. Ajoute des objets pour compliquer le jeu"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [
-        "plateau",
-        "tissu",
-        "petits objets"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Utilise des objets de plus de 4 cm",
-      "parentTips": "Commence avec des objets bien distincts",
-      "variations": [
-        "Objets par catégories",
-        "Défi : un objet a disparu !"
-      ],
-      "source": "montessori",
-      "tags": [
-        "cognitive"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3012",
       "title": "Cabane douillette",
       "description": "Construire une cachette avec des couvertures",
@@ -654,14 +602,14 @@
     },
     {
       "id": "3013",
-      "title": "Jacques a dit... Aventure !",
+      "title": "Jacques a dit",
       "description": "Jeu classique d'écoute et d'action",
       "instructions": [
         "1. Désigne 'Jacques' (alterne)",
         "2. 'Jacques a dit : touche ton nez !'",
         "3. 'Jacques a dit : saute 3 fois !'",
         "4. Glisse des commandes sans 'Jacques a dit'",
-        "5. Le dernier joueur en jeu a gagné"
+        "5. Personne n'est éliminé : on rit des erreurs et on change de « Jacques »"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -704,7 +652,7 @@
     },
     {
       "id": "3014",
-      "title": "Chasse aux trésors de l'alphabet",
+      "title": "Chasse aux lettres",
       "description": "Chasse au trésor pour reconnaître les lettres",
       "instructions": [
         "1. Choisis une lettre cible",
@@ -752,7 +700,7 @@
     },
     {
       "id": "3015",
-      "title": "Détective Mémoire",
+      "title": "Qu'est-ce qui a disparu ?",
       "description": "Jeu de mémoire et d'identification d'objets",
       "instructions": [
         "1. Montre 5 à 7 petits objets",
@@ -801,110 +749,8 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3016",
-      "title": "Charades des Émotions Express",
-      "description": "Exprimer des émotions par des expressions faciales et le langage corporel",
-      "instructions": [
-        "1. Jouez à tour de rôle",
-        "2. Mime une émotion en silence (joie, tristesse, colère)",
-        "3. Les autres devinent l'émotion",
-        "4. Discutez des moments où on ressent cela",
-        "5. Changez de rôle souvent"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "normal",
-        "jour de pluie",
-        "video-call"
-      ],
-      "skills": [
-        "émotionnel",
-        "social"
-      ],
-      "specialNeeds": [
-        "autism-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure un cadre bienveillant pendant les expressions",
-      "parentTips": "Montre l'exemple avec un vocabulaire émotionnel positif",
-      "variations": [
-        "Utilise des cartes d'émotions",
-        "Combine des émotions (excité + nerveux)"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "social"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3017",
-      "title": "Basketball de Chaussettes",
-      "description": "Jeu de lancer avec des chaussettes roulées en boule",
-      "instructions": [
-        "1. Roule les chaussettes en boules",
-        "2. Place des paniers à différentes distances",
-        "3. Attribue des valeurs de points aux paniers",
-        "4. Lancez les chaussettes à tour de rôle",
-        "5. Compte les points après 5 lancers chacun"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "chaussettes",
-        "paniers"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "faible",
-      "noiseLevel": "modéré",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Enlève les objets fragiles de la zone de lancer",
-      "parentTips": "Adapte les distances en fonction de son niveau",
-      "variations": [
-        "Cibles mouvantes",
-        "Contenants de différentes tailles"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3018",
-      "title": "Safari Suis-le-Leader",
+      "title": "Safari « suis le chef »",
       "description": "Jeu d'imitation de mouvements sur le thème des animaux",
       "instructions": [
         "1. Désigne le premier meneur",
@@ -952,105 +798,8 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3019",
-      "title": "Chemin d'Équilibre sur Coussins",
-      "description": "Défi d'équilibre sur des coussins",
-      "instructions": [
-        "1. Dispose les coussins pour former un chemin",
-        "2. Montre comment marcher en équilibre",
-        "3. 'Traverse la rivière en équilibre !'",
-        "4. Essaie différents mouvements (sur la pointe des pieds, à quatre pattes)",
-        "5. Réarrange pour de nouveaux défis"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "coussins"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "faible",
-      "noiseLevel": "modéré",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Joue uniquement sur un sol moelleux ou moquette",
-      "parentTips": "Ajoute des peluches comme poids à équilibrer",
-      "variations": [
-        "Augmente la distance",
-        "Combinaisons d'obstacles"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3020",
-      "title": "Suis-le-Leader des Gestes Fous",
-      "description": "Jeu d'imitation de mouvements créatifs",
-      "instructions": [
-        "1. Choisis le premier meneur",
-        "2. Le meneur invente un mouvement rigolo",
-        "3. Les suiveurs l'imitent exactement",
-        "4. Change de meneur souvent",
-        "5. Combine les mouvements pour faire des séquences"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "élevée",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur",
-        "creative"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Garde un espace dégagé pour bouger",
-      "parentTips": "Encourage une participation non compétitive",
-      "variations": [
-        "Poses en statue",
-        "Mouvements basés sur des émotions"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3021",
-      "title": "L'École des Peluches",
+      "title": "L'école des peluches",
       "description": "Jeu de rôle où l'on enseigne à ses jouets",
       "instructions": [
         "1. Installe les peluches comme des élèves",
@@ -1102,7 +851,7 @@
     },
     {
       "id": "3022",
-      "title": "Jeu de Lumière : Attrape-la !",
+      "title": "Attrape la lumière",
       "description": "Jeu de poursuite de points lumineux dans une pièce sombre",
       "instructions": [
         "1. Assombris la pièce",
@@ -1152,7 +901,7 @@
     },
     {
       "id": "3023",
-      "title": "Défi de la Poutre d'Équilibre",
+      "title": "Marcher sur la ligne",
       "description": "Pratique de l'équilibre sur des lignes en scotch",
       "instructions": [
         "1. Crée une ligne droite avec du scotch",
@@ -1201,7 +950,7 @@
     },
     {
       "id": "3024",
-      "title": "Danse Bulles à Éclater",
+      "title": "Danse sur papier bulle",
       "description": "Activité sensorielle avec du papier bulle",
       "instructions": [
         "1. Fixe le papier bulle au sol avec du scotch",
@@ -1252,7 +1001,7 @@
     },
     {
       "id": "3025",
-      "title": "Promenade Sensorielle des Textures",
+      "title": "Chemin des textures",
       "description": "Exploration des textures pieds nus sur un parcours",
       "instructions": [
         "1. Fixe des matériaux au sol avec du scotch",
@@ -1305,7 +1054,7 @@
     },
     {
       "id": "3026",
-      "title": "Tennis de Ballon",
+      "title": "Tennis-ballon",
       "description": "Échanges de ballon avec des raquettes improvisées",
       "instructions": [
         "1. Colle des bâtons à des assiettes en carton pour faire des raquettes",
@@ -1355,7 +1104,7 @@
     },
     {
       "id": "3027",
-      "title": "Frottis d'Art Naturel",
+      "title": "Frottage de la nature",
       "description": "Exploration des textures par le frottis à la craie",
       "instructions": [
         "1. Ramasse des objets plats et texturés",
@@ -1408,7 +1157,7 @@
     },
     {
       "id": "3028",
-      "title": "Jeu du Miroir en Mouvement",
+      "title": "Le miroir",
       "description": "Reflet et imitation de mouvements",
       "instructions": [
         "1. Asseyez-vous face à face",
@@ -1459,7 +1208,7 @@
     },
     {
       "id": "3029",
-      "title": "Bulletin Météo des Émotions",
+      "title": "La météo des émotions",
       "description": "Exprimer ses sentiments par des métaphores météorologiques",
       "instructions": [
         "1. Discute des liens entre émotions et météo",
@@ -1509,58 +1258,8 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3030",
-      "title": "Statues Musicales en Histoire",
-      "description": "Jeu de stop avec des poses de personnages",
-      "instructions": [
-        "1. Mets de la musique entraînante",
-        "2. Danse librement",
-        "3. Arrête la musique et nomme un personnage",
-        "4. Figes-toi dans la pose du personnage",
-        "5. Reprends de danser quand la musique recommence"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "lecteur de musique"
-      ],
-      "prep": "none",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "creative",
-        "moteur"
-      ],
-      "specialNeeds": [],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assure un espace suffisant pour se figer",
-      "parentTips": "Utilise des personnages de livres d'histoires familiers",
-      "variations": [
-        "Statues d'émotions",
-        "Poses d'animaux"
-      ],
-      "source": "traditional",
-      "tags": [
-        "music",
-        "pretend-play"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3031",
-      "title": "Course en Taie d'Oreiller",
+      "title": "Course en taie d'oreiller",
       "description": "Course en sautillant à l'intérieur de taies d'oreiller",
       "instructions": [
         "1. Marque les lignes de départ et d'arrivée",
@@ -1611,7 +1310,7 @@
     },
     {
       "id": "3032",
-      "title": "Route en Papier Bulle",
+      "title": "La route en papier bulle",
       "description": "Jeu sensoriel avec des véhicules sur du papier bulle",
       "instructions": [
         "1. Déroule le papier bulle sur le sol",
@@ -1663,7 +1362,7 @@
     },
     {
       "id": "3033",
-      "title": "Théâtre de Marionnettes-Chaussettes",
+      "title": "Marionnettes-chaussettes",
       "description": "Création et spectacle de marionnettes",
       "instructions": [
         "1. Décore les chaussettes avec des feutres/du fil",
@@ -1715,7 +1414,7 @@
     },
     {
       "id": "3034",
-      "title": "Icebergs à Équilibrer",
+      "title": "Les icebergs",
       "description": "Défi d'équilibre sur des assiettes en carton",
       "instructions": [
         "1. Place les assiettes au sol comme des 'icebergs'",
@@ -1763,7 +1462,7 @@
     },
     {
       "id": "3035",
-      "title": "Chasse au Trésor Magnétique",
+      "title": "Chasse à l'aimant",
       "description": "Test des propriétés magnétiques des objets",
       "instructions": [
         "1. Devine si c'est magnétique ou non",
@@ -1811,7 +1510,7 @@
     },
     {
       "id": "3036",
-      "title": "Ville en Carton",
+      "title": "La ville en carton",
       "description": "Construction avec des boîtes recyclées",
       "instructions": [
         "1. Collectionne des boîtes de différentes tailles",
@@ -1862,7 +1561,7 @@
     },
     {
       "id": "3037",
-      "title": "Volley-Ballon",
+      "title": "Volley-ballon",
       "description": "Échanges coopératifs de ballon",
       "instructions": [
         "1. Tends de la ficelle entre des chaises comme filet",
@@ -1912,7 +1611,7 @@
     },
     {
       "id": "3038",
-      "title": "Aventure de Yoga des Animaux",
+      "title": "Yoga des animaux",
       "description": "Postures de yoga simples sur le thème des animaux",
       "instructions": [
         "1. Libère de l'espace sur un tapis",
@@ -1962,7 +1661,7 @@
     },
     {
       "id": "3039",
-      "title": "Boum ! Danse des Ombres",
+      "title": "Danse des ombres",
       "description": "Mouvement créatif avec des effets d'ombre",
       "instructions": [
         "1. Assombris la pièce face à un mur nu",
@@ -2011,7 +1710,7 @@
     },
     {
       "id": "3040",
-      "title": "Safari des Sons",
+      "title": "Safari des sons",
       "description": "Jeu d'exploration auditive",
       "instructions": [
         "1. Identifie des sons cibles (croustillant, tintant)",
@@ -2058,56 +1757,8 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3041",
-      "title": "Patinoire en Chaussettes",
-      "description": "Glisse sur les sols lisses avec des chaussettes",
-      "instructions": [
-        "1. Libère une zone de sol lisse",
-        "2. Enlève les tapis",
-        "3. Glisse en chaussettes",
-        "4. Entraîne-toi à tourner et t'arrêter",
-        "5. Crée des défis de glisse"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Surveille sur les sols durs",
-      "parentTips": "Utilise des genouillères pour les débutants",
-      "variations": [
-        "Glisse vers une cible",
-        "Danses glissées"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3042",
-      "title": "Relais de la Cuillère",
+      "title": "Relais de la cuillère",
       "description": "Défi d'équilibre et de coordination",
       "instructions": [
         "1. Place les lignes de départ/d'arrivée",
@@ -2156,7 +1807,7 @@
     },
     {
       "id": "3043",
-      "title": "Défi de Transfert à la Pince",
+      "title": "Transvaser à la pince",
       "description": "Développement de la motricité fine avec des pinces",
       "instructions": [
         "1. Prépare des bols avec de petits objets",
@@ -2208,7 +1859,7 @@
     },
     {
       "id": "3044",
-      "title": "Parade Spectaculaire de Jouets",
+      "title": "La parade des jouets",
       "description": "Organisation imaginative d'un défilé",
       "instructions": [
         "1. Aligne les jouets le long du 'parcours de parade'",
@@ -2259,7 +1910,7 @@
     },
     {
       "id": "3045",
-      "title": "Défi de la Tour Triomphante",
+      "title": "La plus haute tour",
       "description": "Compétition d'empilage de blocs",
       "instructions": [
         "1. Distribue un nombre égal de blocs",
@@ -2308,7 +1959,7 @@
     },
     {
       "id": "3046",
-      "title": "Course Glissée sur le Tapis",
+      "title": "Glissade sur le tapis",
       "description": "Jeu de course en glissant sur un tapis",
       "instructions": [
         "1. Libère une zone avec un tapis",
@@ -2358,7 +2009,7 @@
     },
     {
       "id": "sos3001",
-      "title": "Histoires dans les Nuages",
+      "title": "Histoires dans les nuages",
       "description": "Invente des histoires en utilisant les formes des nuages",
       "instructions": [
         "1. Allonge-toi ensemble en regardant le ciel",
@@ -2409,7 +2060,7 @@
     },
     {
       "id": "sos3002",
-      "title": "Dessin Magique au Doigt",
+      "title": "Dessin magique dans le dos",
       "description": "Dessine des images invisibles sur le dos de l'autre",
       "instructions": [
         "1. L'enfant se couche sur le ventre",
@@ -2458,56 +2109,8 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "sos3003",
-      "title": "Défi Statue",
-      "description": "Immobilise-toi dans des poses rigolotes quand la musique s'arrête",
-      "instructions": [
-        "1. Explique qu'il faut se figer quand la musique s'arrête",
-        "2. Joue une musique de fond (optionnel)",
-        "3. Dis 'Stop !' au hasard toutes les 20-30 secondes",
-        "4. Fais des poses de plus en plus folles à chaque fois"
-      ],
-      "ageGroup": "3-5",
-      "duration": 7,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "salle d'attente",
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Libère de l'espace pour bouger",
-      "parentTips": "Utilise le minuteur du téléphone si pas de musique",
-      "variations": [
-        "Poses à thème (animaux, super-héros)"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
       "id": "sos3004",
-      "title": "Respire avec ton Doudou",
+      "title": "Respire avec ton doudou",
       "description": "Enseigne des techniques de respiration apaisante",
       "instructions": [
         "1. Allonge-toi avec une peluche sur le ventre",
@@ -2554,55 +2157,8 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "sos3005",
-      "title": "Ombres Chinoises",
-      "description": "Crée des histoires avec des ombres de mains",
-      "instructions": [
-        "1. Trouve un mur blanc avec une source lumineuse",
-        "2. Montre des formes d'animaux basiques",
-        "3. Fais des créatures d'ombre à tour de rôle",
-        "4. Inventez ensemble des mini-histoires"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "bedtime",
-        "jour de pluie"
-      ],
-      "skills": [
-        "creative"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Évite les lumières vives dans les yeux",
-      "parentTips": "Commence par une simple forme de lapin",
-      "variations": [
-        "Utilise une lampe torche pour un effet dramatique"
-      ],
-      "source": "traditional",
-      "tags": [
-        "pretend-play"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
       "id": "sos3006",
-      "title": "Jeu des Couleurs",
+      "title": "Je vois une couleur",
       "description": "Un jeu d'observation pour trouver des objets par leur couleur",
       "instructions": [
         "1. Dis : « Je vois quelque chose de couleur [couleur] »",
@@ -2650,105 +2206,8 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "sos3007",
-      "title": "Copie-moi",
-      "description": "Un jeu d'imitation et de mouvement",
-      "instructions": [
-        "1. Assieds-toi face à ton enfant",
-        "2. Alterne les rôles de meneur et de suiveur",
-        "3. Fais des mouvements lents et exagérés",
-        "4. Change de rôle fréquemment"
-      ],
-      "ageGroup": "3-5",
-      "duration": 7,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "aucun",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "salle d'attente",
-        "normal"
-      ],
-      "skills": [
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [
-        "adapté-TDAH"
-      ],
-      "cost": "gratuit",
-      "repeatability": "souvent",
-      "seasonality": "any",
-      "safetyNotes": "Éloigne les objets pointus",
-      "parentTips": "Commence par des expressions faciales",
-      "variations": [
-        "Ajoute des bruitages",
-        "Version au ralenti"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "mouvement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
-      "id": "sos3008",
-      "title": "Yoga des Animaux",
-      "description": "Étirements simples sur le thème des animaux",
-      "instructions": [
-        "1. Nomme des animaux un par un",
-        "2. Imite la posture de chaque animal (l'étirement du chat, le saut de la grenouille)",
-        "3. Maintiens la posture 5 à 10 secondes",
-        "4. Enchaîne les postures en douceur"
-      ],
-      "ageGroup": "3-5",
-      "duration": 8,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "aucun",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "normal",
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [
-        "adapté-sensoriel"
-      ],
-      "cost": "gratuit",
-      "repeatability": "souvent",
-      "seasonality": "any",
-      "safetyNotes": "Installe-toi sur une surface moelleuse",
-      "parentTips": "Montre-lui l'exemple avec enthousiasme",
-      "variations": [
-        "Ajoute les cris des animaux",
-        "Postures à deux"
-      ],
-      "source": "original",
-      "tags": [
-        "mouvement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
       "id": "sos3009",
-      "title": "Safari Sonore",
+      "title": "Écoute les sons",
       "description": "Un jeu d'écoute attentive en silence",
       "instructions": [
         "1. Assieds-toi tranquillement, les yeux fermés",
@@ -2796,7 +2255,7 @@
     },
     {
       "id": "sos3010",
-      "title": "Charades des Émotions",
+      "title": "Charades des émotions",
       "description": "Devine les sentiments grâce aux expressions du visage",
       "instructions": [
         "1. Chuchote une émotion à l'enfant",
@@ -2846,7 +2305,7 @@
     },
     {
       "id": "sos3011",
-      "title": "Chasse aux Nombres",
+      "title": "Chasse aux nombres",
       "description": "Cherche et compte des objets du quotidien",
       "instructions": [
         "1. Choisis une catégorie (ex: 'choses bleues')",
@@ -2894,7 +2353,7 @@
     },
     {
       "id": "sos3012",
-      "title": "Histoire à Deux Voix",
+      "title": "Histoire à deux voix",
       "description": "On construit une histoire en alternance",
       "instructions": [
         "1. Commence l'histoire par une phrase",
@@ -2942,7 +2401,7 @@
     },
     {
       "id": "sos3013",
-      "title": "Tope-là Silencieux",
+      "title": "Tope-là silencieux",
       "description": "Jeu de connection par gestes",
       "instructions": [
         "1. Invente une poignée de main silencieuse",
@@ -2990,7 +2449,7 @@
     },
     {
       "id": "sos3014",
-      "title": "Orchestre Corporel",
+      "title": "Orchestre corporel",
       "description": "Crée de la musique avec les sons de ton corps",
       "instructions": [
         "1. Associe un son à une partie du corps (claquement = batterie)",
@@ -3039,7 +2498,7 @@
     },
     {
       "id": "sos3015",
-      "title": "Le Fort Câlin",
+      "title": "La cabane imaginaire",
       "description": "Créez un espace douillet imaginaire",
       "instructions": [
         "1. Décris des matériaux de construction imaginaires",
@@ -3086,61 +2545,8 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "bday3001",
-      "title": "Course sur Bulles à Éclater",
-      "description": "Les tout-petits font la course sur du papier bulle sans faire éclater les bulles",
-      "instructions": [
-        "1. Déroule le papier bulle sur une surface plane (sur 1-1,5 mètre)",
-        "2. Montre-lui comment marcher sur la pointe des pieds sans faire éclater les bulles",
-        "3. Les enfants traversent à tour de rôle avec précaution",
-        "4. Termine par une séance d'éclatement collective pour fêter ça !"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [
-        "rouleau de papier bulle",
-        "ruban de masquage"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "anniversaire",
-        "jeu entre amis"
-      ],
-      "skills": [
-        "moteur",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "adapté-sensoriel"
-      ],
-      "cost": "faible",
-      "repeatability": "quelques",
-      "seasonality": "any",
-      "safetyNotes": "Fixe le papier bulle pour éviter de glisser. Surveille pour éviter que le plastique ne soit porté à la bouche.",
-      "parentTips": "Utilise du papier bulle à grosses bulles pour faciliter la réussite. Prévoyez-en en extra pour l'inévitable frénésie d'éclatement !",
-      "variations": [
-        "Défi les yeux bandés",
-        "Version relais par équipe"
-      ],
-      "source": "traditionnel",
-      "tags": [
-        "mouvement",
-        "sensoriel"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "bday3002",
-      "title": "Pique-nique des Nounours",
+      "title": "Pique-nique des nounours",
       "description": "Jeu de rôle social avec des peluches et des aliments simples",
       "instructions": [
         "1. Demande aux enfants de préparer des places assises pour eux et leurs doudous",
@@ -3195,112 +2601,8 @@
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
-      "id": "bday3003",
-      "title": "Jeu de l'Âne",
-      "description": "Jeu d'anniversaire classique avec un bandeau et une version coopérative",
-      "instructions": [
-        "1. Accroche le poster à hauteur d'enfant",
-        "2. Utilise des queues en Velcro souple au lieu de punaises",
-        "3. Fais tourner chaque enfant doucement (ou saute cette étape)",
-        "4. Applaudis chaque tentative, peu importe la précision"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [
-        "Jeu de l'Âne",
-        "Velcro ou pâte adhésive"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "anniversaire"
-      ],
-      "skills": [
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [
-        "adapté-sensoriel"
-      ],
-      "cost": "faible",
-      "repeatability": "quelques",
-      "seasonality": "any",
-      "safetyNotes": "Assure-toi que le chemin vers le poster est dégagé. Évite les rotations qui donnent le tournis.",
-      "parentTips": "Passe le bandeau si les enfants sont mal à l'aise. Utilise des versions en lien avec le thème de la fête.",
-      "variations": [
-        "Pique la corne de la licorne",
-        "Pique la queue du dragon"
-      ],
-      "source": "traditionnel",
-      "tags": [
-        "mouvement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3004",
-      "title": "Atelier Pizza à Personnaliser",
-      "description": "Les enfants composent leur propre pizza avec des ingrédients préparés à l'avance",
-      "instructions": [
-        "1. Dispose des fonds de pizza ou des muffins anglais tout prêts",
-        "2. Prépare de petits bols de sauce, fromage et garnitures",
-        "3. Laisse les enfants assembler leurs pizzas personnelles",
-        "4. Fais cuire et rends-les aux enfants pour qu'ils les mangent"
-      ],
-      "ageGroup": "3-5",
-      "duration": 30,
-      "location": "à l'intérieur",
-      "materials": [
-        "fonds de pizza",
-        "sauce tomate",
-        "fromage râpé",
-        "garnitures",
-        "plaques de cuisson"
-      ],
-      "prep": "longue",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "moyen",
-      "noiseLevel": "modéré",
-      "situations": [
-        "anniversaire",
-        "jeu entre amis"
-      ],
-      "skills": [
-        "moteur",
-        "cognitif"
-      ],
-      "specialNeeds": [],
-      "cost": "moyen",
-      "repeatability": "souvent",
-      "seasonality": "any",
-      "safetyNotes": "Surveille près du four. Vérifie les allergies alimentaires.",
-      "parentTips": "Prépare les postes à l'avance. Prévoyez des options sans allergènes.",
-      "variations": [
-        "Alternative : décoration de cookies",
-        "Version sucrée : pizza aux fruits"
-      ],
-      "source": "original",
-      "tags": [
-        "cuisine"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "bday3005",
-      "title": "Chasse au Trésor",
+      "title": "Chasse au trésor en images",
       "description": "Chasse simple avec des indices en images pour trouver des trésors cachés",
       "instructions": [
         "1. Cache de petits trésors dans la zone de jeu",
@@ -3351,7 +2653,7 @@
     },
     {
       "id": "play3001",
-      "title": "Bac Sensoriel",
+      "title": "Bac sensoriel",
       "description": "Exploration tactile avec des matériaux du quotidien",
       "instructions": [
         "1. Remplis un bac avec une base (riz, haricots, pâtes)",
@@ -3405,62 +2707,8 @@
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
-      "id": "play3002",
-      "title": "Parcours d'obstacles",
-      "description": "Parcours de motricité simple avec des objets du quotidien",
-      "instructions": [
-        "1. Crée un parcours avec des coussins, tunnels et jouets",
-        "2. Démontre chaque station de mouvement",
-        "3. Laisse les enfants naviguer sur le parcours plusieurs fois",
-        "4. Concentre-toi sur la participation plutôt que la compétition"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "any",
-      "materials": [
-        "coussins",
-        "couvertures",
-        "cerceaux",
-        "tunnels"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "faible",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jeu entre amis",
-        "anniversaire"
-      ],
-      "skills": [
-        "moteur",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "adapté-TDAH"
-      ],
-      "cost": "gratuit",
-      "repeatability": "souvent",
-      "seasonality": "any",
-      "safetyNotes": "Assure des zones d'atterrissage moelleuses. Retire les angles vifs du parcours.",
-      "parentTips": "Utilise des marqueurs visuels pour le chemin. Reste simple avec 3-4 stations.",
-      "variations": [
-        "Parcours à thème (aventure pirate, jungle)",
-        "Défi contre la montre"
-      ],
-      "source": "original",
-      "tags": [
-        "mouvement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "play3003",
-      "title": "Atelier Pâte à Modeler",
+      "title": "Atelier pâte à modeler",
       "description": "Jeu créatif libre avec de la pâte à modeler maison",
       "instructions": [
         "1. Sors de la pâte à modeler de plusieurs couleurs",
@@ -3514,58 +2762,8 @@
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
-      "id": "play3004",
-      "title": "Fête à Bulles",
-      "description": "Jeu de bulles en continu avec un effort minimal pour l'adulte",
-      "instructions": [
-        "1. Installe la machine à bulles dans une zone dégagée",
-        "2. Remplis-la de solution à bulles et allume-la",
-        "3. Laisse les enfants courir après et éclater les bulles",
-        "4. Recharge la solution si nécessaire"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "en extérieur",
-      "materials": [
-        "machine à bulles",
-        "solution à bulles"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "faible",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jeu entre amis",
-        "anniversaire"
-      ],
-      "skills": [
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "faible",
-      "repeatability": "souvent",
-      "seasonality": "printemps|été|automne",
-      "safetyNotes": "Assure une surface anti-dérapante car la solution peut rendre les surfaces glissantes.",
-      "parentTips": "Place la machine sur une surface surélevée pour une meilleure dispersion des bulles.",
-      "variations": [
-        "Concours d'attraper les bulles",
-        "Baguettes à bulles géantes"
-      ],
-      "source": "traditionnel",
-      "tags": [
-        "mouvement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "play3005",
-      "title": "Sauvetage de Jouets Gelés",
+      "title": "Sauvetage de jouets gelés",
       "description": "Jeu scientifique pour faire fondre la glace et libérer des jouets",
       "instructions": [
         "1. Congèle de petits jouets dans des glaçons ou blocs de glace",
@@ -3619,7 +2817,7 @@
     },
     {
       "id": "bday3006",
-      "title": "Parade Déguisée",
+      "title": "Défilé déguisé",
       "description": "Jeu de déguisement et parade pour l'expression imaginative",
       "instructions": [
         "1. Sors une variété de vêtements et accessoires de déguisement",
@@ -3670,61 +2868,8 @@
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
-      "id": "bday3007",
-      "title": "Statues Musicales",
-      "description": "Jeu de mouvement et d'écoute avec de la musique",
-      "instructions": [
-        "1. Joue une musique entraînante et adaptée aux enfants",
-        "2. Quand la musique s'arrête, tout le monde se fige",
-        "3. Relance la musique après quelques secondes",
-        "4. Continue jusqu'à ce que les enfants perdent interest"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "lecteur de musique",
-        "playlist"
-      ],
-      "prep": "aucun",
-      "parentEnergy": "faible",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "anniversaire",
-        "jeu entre amis"
-      ],
-      "skills": [
-        "moteur",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "adapté-TDAH"
-      ],
-      "cost": "gratuit",
-      "repeatability": "souvent",
-      "seasonality": "any",
-      "safetyNotes": "Assure un espace dégagé pour danser sans collisions.",
-      "parentTips": "Varie le tempo de la musique pour différents vitesses de mouvement. Pas d'élimination - tout le monde joue jusqu'au bout.",
-      "variations": [
-        "Mouvements à thème (danse des animaux, des émotions)",
-        "Danse au ralenti"
-      ],
-      "source": "traditionnel",
-      "tags": [
-        "musique",
-        "mouvement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "bday3008",
-      "title": "Décore ta Propre Couronne",
+      "title": "Couronne à décorer",
       "description": "Activité créative où les enfants créent une œuvre à porter",
       "instructions": [
         "1. Fournis des couronnes en papier pré-découpées",
@@ -3778,7 +2923,7 @@
     },
     {
       "id": "play3006",
-      "title": "Plantation de Mini-Jardin",
+      "title": "Petit jardin en pot",
       "description": "Activité nature pour planter des graines qui poussent facilement",
       "instructions": [
         "1. Remplis de petits pots de terreau",

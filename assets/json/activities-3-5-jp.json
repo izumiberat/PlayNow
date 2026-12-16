@@ -550,58 +550,6 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3011",
-      "title": "記憶力ゲーム！トレイの上の宝物",
-      "description": "トレイの上の物を覚える記憶ゲームです",
-      "instructions": [
-        "1. 5つの小さな物を集めます",
-        "2. 1分間トレイの上に並べて見せます",
-        "3. 布で覆い隠します",
-        "4. 一緒にどんな物があったか思い出します",
-        "5. 物の数を増やして難易度を上げられます"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "室内",
-      "materials": [
-        "トレイ",
-        "布",
-        "小さな物"
-      ],
-      "prep": "簡単",
-      "parentEnergy": "中程度",
-      "kidEnergy": "低い",
-      "kidCount": "2-4",
-      "supervision": "最小限",
-      "messLevel": "なし",
-      "noiseLevel": "静か",
-      "situations": [
-        "雨の日"
-      ],
-      "skills": [
-        "認知"
-      ],
-      "specialNeeds": [
-        "静かなお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "直径3.8cm（1.5インチ）以上の大きさの物を使いましょう",
-      "parentTips": "最初は特徴的な物から始めましょう",
-      "variations": [
-        "テーマを決めて集める",
-        "物を増やしたり減らしたりする"
-      ],
-      "source": "montessori",
-      "tags": [
-        "認知"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3012",
       "title": "あったか毛布の秘密基地",
       "description": "毛布と家具で室内に隠れ家を作ります",
@@ -662,7 +610,7 @@
         "2. 「シマンが言いました、鼻を触りましょう！」",
         "3. 「シマンが言いました、3回ジャンプ！」",
         "4. 「シマンが言いました」をつけない命令も混ぜます",
-        "5. 最後まで残った人の勝ちです"
+        "5. 脱落はなし。まちがえたら笑って、シマン役を交代します"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -802,108 +750,6 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3016",
-      "title": "気持ち当てゲーム",
-      "description": "表情や体の動きで感情を表現するゲームです",
-      "instructions": [
-        "1. 順番に演じる人を決めます",
-        "2. 声を出さずに感情（嬉しい、悲しい、怒っている）を表現します",
-        "3. 他の人はその感情を当てます",
-        "4. その感情を感じる時について話し合います",
-        "5. 役割を頻繁に入れ替えます"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "室内",
-      "materials": [],
-      "prep": "なし",
-      "parentEnergy": "中程度",
-      "kidEnergy": "低い",
-      "kidCount": "2-4",
-      "supervision": "最小限",
-      "messLevel": "なし",
-      "noiseLevel": "普通",
-      "situations": [
-        "普段",
-        "雨の日",
-        "ビデオ通話"
-      ],
-      "skills": [
-        "感情",
-        "社会性"
-      ],
-      "specialNeeds": [
-        "自閉症のお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "感情表現中の心理的安全性を確保しましょう",
-      "parentTips": "ポジティブな感情表現の言葉をモデルとして示しましょう",
-      "variations": [
-        "感情カードを使う",
-        "感情を組み合わせる（ワクワク＋ドキドキ）"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "社会性"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3017",
-      "title": "靴下バスケットボール",
-      "description": "丸めた靴下で的当てゲームをします",
-      "instructions": [
-        "1. 靴下を丸めてボール状にします",
-        "2. 距離を変えてかごを置きます",
-        "3. かごごとに点数をつけます",
-        "4. 順番に靴下を投げ入れます",
-        "5. それぞれ5回投げ終えたら点数を計算します"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "室内",
-      "materials": [
-        "靴下",
-        "かご"
-      ],
-      "prep": "簡単",
-      "parentEnergy": "低い",
-      "kidEnergy": "中程度",
-      "kidCount": "1",
-      "supervision": "最小限",
-      "messLevel": "少なめ",
-      "noiseLevel": "普通",
-      "situations": [
-        "雨の日"
-      ],
-      "skills": [
-        "運動"
-      ],
-      "specialNeeds": [
-        "感覚過敏なお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "投げるエリアから壊れやすい物を片付けましょう",
-      "parentTips": "お子様のスキルに合わせて距離を調整しましょう",
-      "variations": [
-        "動く的",
-        "大きさの違う容器"
-      ],
-      "source": "original",
-      "tags": [
-        "運動遊び"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3018",
       "title": "リーダーに続け！サファリゲーム",
       "description": "動物をテーマにした動きの真似っこゲームです",
@@ -943,104 +789,6 @@
       "variations": [
         "生息地のテーマ",
         "スローモーションの動物"
-      ],
-      "source": "original",
-      "tags": [
-        "運動遊び"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3019",
-      "title": "枕のバランス道",
-      "description": "クッションを使ったバランスに挑戦する遊びです",
-      "instructions": [
-        "1. 枕を道のように並べます",
-        "2. 歩き方のお手本を見せます",
-        "3. 「川を渡るようにバランス！」",
-        "4. つま先立ちやハイハイなど色々な動きを試します",
-        "5. 並べ替えて新しい挑戦を作りましょう"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "室内",
-      "materials": [
-        "枕",
-        "クッション"
-      ],
-      "prep": "簡単",
-      "parentEnergy": "低い",
-      "kidEnergy": "中程度",
-      "kidCount": "1",
-      "supervision": "最小限",
-      "messLevel": "少なめ",
-      "noiseLevel": "普通",
-      "situations": [
-        "雨の日"
-      ],
-      "skills": [
-        "運動"
-      ],
-      "specialNeeds": [],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "カーペットの上など安全な場所で行いましょう",
-      "parentTips": "ぬいぐるみをバランスのおもりとして乗せてみましょう",
-      "variations": [
-        "距離を伸ばす",
-        "障害物の組み合わせ"
-      ],
-      "source": "original",
-      "tags": [
-        "運動遊び"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3020",
-      "title": "おかしな動き真似っこゲーム",
-      "description": "創造的な動きを真似するゲームです",
-      "instructions": [
-        "1. 最初のリーダーを選びます",
-        "2. リーダーがおかしな動きを作ります",
-        "3. 他の人はそれを正確に真似します",
-        "4. 頻繁にリーダーを交代します",
-        "5. 動きを組み合わせてシーケンスを作ります"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "室内",
-      "materials": [],
-      "prep": "なし",
-      "parentEnergy": "高い",
-      "kidEnergy": "高い",
-      "kidCount": "2-4",
-      "supervision": "最小限",
-      "messLevel": "なし",
-      "noiseLevel": "大きい",
-      "situations": [
-        "雨の日"
-      ],
-      "skills": [
-        "運動",
-        "創造性"
-      ],
-      "specialNeeds": [
-        "ADHDのお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "動くスペースを確保しましょう",
-      "parentTips": "競争ではなく参加を励ましましょう",
-      "variations": [
-        "ポーズで静止",
-        "感情に基づいた動き"
       ],
       "source": "original",
       "tags": [
@@ -1507,56 +1255,6 @@
         "感情"
       ],
       "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3030",
-      "title": "音楽でストップ！キャラクターごっこ",
-      "description": "音楽が止まったらキャラクターのポーズで静止するゲームです",
-      "instructions": [
-        "1. 元気な音楽を流します",
-        "2. 自由にダンスします",
-        "3. 音楽を止めてキャラクターを呼びます",
-        "4. キャラクターのポーズで静止します",
-        "5. 音楽が流れたらまたダンスを再開します"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "室内",
-      "materials": [
-        "音楽プレイヤー"
-      ],
-      "prep": "なし",
-      "parentEnergy": "中程度",
-      "kidEnergy": "高い",
-      "kidCount": "2-4",
-      "supervision": "最小限",
-      "messLevel": "なし",
-      "noiseLevel": "大きい",
-      "situations": [
-        "雨の日"
-      ],
-      "skills": [
-        "創造性",
-        "運動"
-      ],
-      "specialNeeds": [],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "静止するための十分なスペースを確保しましょう",
-      "parentTips": "よく知っている絵本のキャラクターを使いましょう",
-      "variations": [
-        "感情の彫像",
-        "動物のポーズ"
-      ],
-      "source": "traditional",
-      "tags": [
-        "音楽",
-        "ごっこ遊び"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -2060,54 +1758,6 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3041",
-      "title": "靴下スケートリンク",
-      "description": "靴下で滑るように動く遊びです",
-      "instructions": [
-        "1. 滑りやすい床のスペースを確保します",
-        "2. 敷物は取り除きます",
-        "3. 靴下で滑ります",
-        "4. 回転や止まり方を練習します",
-        "5. 滑りのチャレンジを作ります"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "室内",
-      "materials": [],
-      "prep": "なし",
-      "parentEnergy": "低い",
-      "kidEnergy": "高い",
-      "kidCount": "2-4",
-      "supervision": "要見守り",
-      "messLevel": "なし",
-      "noiseLevel": "普通",
-      "situations": [
-        "雨の日"
-      ],
-      "skills": [
-        "運動"
-      ],
-      "specialNeeds": [
-        "ADHDのお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "硬い床の上では見守りましょう",
-      "parentTips": "初心者はひざパッドを使いましょう",
-      "variations": [
-        "的滑り",
-        "ダンスのように滑る"
-      ],
-      "source": "original",
-      "tags": [
-        "運動遊び"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3042",
       "title": "スプーンバランスリレー",
       "description": "バランスと協調性を養うチャレンジです",
@@ -2460,54 +2110,6 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "sos3003",
-      "title": "フリーズゲーム",
-      "description": "音楽が止まったら変なポーズで静止！",
-      "instructions": [
-        "1. 音楽が止まったら動きを止めるルールを説明します",
-        "2. バックグラウンドで音楽を流します（なくても可）",
-        "3. 20～30秒おきにランダムで「ストップ！」と声をかけます",
-        "4. ラウンドごとにどんどん面白いポーズをしていきましょう"
-      ],
-      "ageGroup": "3-5",
-      "duration": 7,
-      "location": "室内",
-      "materials": [],
-      "prep": "なし",
-      "parentEnergy": "低い",
-      "kidEnergy": "中程度",
-      "kidCount": "1",
-      "supervision": "少なめ",
-      "messLevel": "なし",
-      "noiseLevel": "普通",
-      "situations": [
-        "待合室",
-        "雨の日"
-      ],
-      "skills": [
-        "運動",
-        "社会性"
-      ],
-      "specialNeeds": [
-        "ADHDのお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "動き回れるスペースを確保しましょう",
-      "parentTips": "音楽がなければスマホのタイマーでも代用できます",
-      "variations": [
-        "ポーズのテーマを決める（動物、ヒーローなど）"
-      ],
-      "source": "traditional",
-      "tags": [
-        "体を動ばす"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
       "id": "sos3004",
       "title": "呼吸法の練習",
       "description": "落ち着く呼吸の仕方を学びます",
@@ -2552,53 +2154,6 @@
         "静かな時間"
       ],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
-      "id": "sos3005",
-      "title": "影絵遊び",
-      "description": "手の影でお話を作ろう",
-      "instructions": [
-        "1. 光が当たる何もない壁を探します",
-        "2. 簡単な動物の形の作り方をやって見せます",
-        "3. 交代で影の生き物を作ります",
-        "4. 一緒に短いお話を作ってみましょう"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "室内",
-      "materials": [],
-      "prep": "なし",
-      "parentEnergy": "低い",
-      "kidEnergy": "低い",
-      "kidCount": "1",
-      "supervision": "少なめ",
-      "messLevel": "なし",
-      "noiseLevel": "静か",
-      "situations": [
-        "寝る前",
-        "雨の日"
-      ],
-      "skills": [
-        "創造性"
-      ],
-      "specialNeeds": [
-        "おとなしいお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "明るい光を直接目に当てないようにしましょう",
-      "parentTips": "まずは簡単なウサギの形から始めましょう",
-      "variations": [
-        "懐中電灯を使ってドラマチックに"
-      ],
-      "source": "traditional",
-      "tags": [
-        "ごっこ遊び"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
@@ -2648,103 +2203,6 @@
         "認知"
       ],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
-      "id": "sos3007",
-      "title": "まねっこ遊び",
-      "description": "動きをまねるゲーム",
-      "instructions": [
-        "1. 向かい合って座ります",
-        "2. リーダーとフォロワーを交代でやります",
-        "3. ゆっくり大げさな動きをしてみます",
-        "4. こまめに役割を交代しましょう"
-      ],
-      "ageGroup": "3-5",
-      "duration": 7,
-      "location": "室内",
-      "materials": [],
-      "prep": "なし",
-      "parentEnergy": "低い",
-      "kidEnergy": "中程度",
-      "kidCount": "1",
-      "supervision": "少なめ",
-      "messLevel": "なし",
-      "noiseLevel": "静か",
-      "situations": [
-        "待合室",
-        "普段"
-      ],
-      "skills": [
-        "運動",
-        "社会性"
-      ],
-      "specialNeeds": [
-        "ADHDのお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "周りに危ないものがないか確認しましょう",
-      "parentTips": "まずは顔の表情のまねから始めましょう",
-      "variations": [
-        "効果音をつける",
-        "スローモーションでやってみる"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "体を動ばす"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
-      "id": "sos3008",
-      "title": "動物ヨガ",
-      "description": "動物の真似をしながら簡単なストレッチ",
-      "instructions": [
-        "1. 動物の名前を一つずつ言います",
-        "2. その動物のポーズをします（猫の伸び、カエルのジャンプなど）",
-        "3. ポーズを5～10秒キープします",
-        "4. 動物を変える時は、ゆっくり動きをつなげましょう"
-      ],
-      "ageGroup": "3-5",
-      "duration": 8,
-      "location": "室内",
-      "materials": [],
-      "prep": "なし",
-      "parentEnergy": "低い",
-      "kidEnergy": "中程度",
-      "kidCount": "1",
-      "supervision": "少なめ",
-      "messLevel": "なし",
-      "noiseLevel": "普通",
-      "situations": [
-        "普段",
-        "雨の日"
-      ],
-      "skills": [
-        "運動"
-      ],
-      "specialNeeds": [
-        "感覚過敏のお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "柔らかい床の上で行いましょう",
-      "parentTips": "楽しそうにやって見せてあげましょう",
-      "variations": [
-        "動物の鳴き声もつける",
-        "二人でするポーズに挑戦"
-      ],
-      "source": "original",
-      "tags": [
-        "体を動ばす"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
@@ -3088,59 +2546,6 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "bday3001",
-      "title": "プチプチ歩き競争",
-      "description": "プチプチシートを割らずに歩くゲーム",
-      "instructions": [
-        "1. 平らな場所にプチプチシートを広げます（長さ約1m）",
-        "2. プチプチを割らないようにゆっくり歩くお手本を見せます",
-        "3. 順番に慎重に渡らせます",
-        "4. 最後はみんなで思いきり踏んで楽しみましょう"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "室内",
-      "materials": [
-        "プチプチシート",
-        "養生テープ"
-      ],
-      "prep": "簡単",
-      "parentEnergy": "低い",
-      "kidEnergy": "中程度",
-      "kidCount": "2-4",
-      "supervision": "要見守り",
-      "messLevel": "なし",
-      "noiseLevel": "普通",
-      "situations": [
-        "誕生日会",
-        "お友達と遊ぶ日"
-      ],
-      "skills": [
-        "運動",
-        "認知"
-      ],
-      "specialNeeds": [
-        "感覚過敏のお子様向け"
-      ],
-      "cost": "安価",
-      "repeatability": "少なめ",
-      "seasonality": "いつでも",
-      "safetyNotes": "プチプチシートは滑らないように固定し、プラスチックを口に入れないよう注意しましょう",
-      "parentTips": "大きめのプチプチだと成功しやすいです。最後に思いきり踏む用に多めに準備を",
-      "variations": [
-        "目かくしチャレンジ",
-        "チームリレー形式"
-      ],
-      "source": "traditional",
-      "tags": [
-        "体を動ばす",
-        "感覚遊び"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "bday3002",
       "title": "ぬいぐるみピクニック",
       "description": "ぬいぐるみと一緒にするごっこ遊び",
@@ -3193,110 +2598,6 @@
         "ごっこ遊び"
       ],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3003",
-      "title": "ロバのしっぽ付け",
-      "description": "目かくしをしてしっぽを貼るクラシックなパーティーゲーム",
-      "instructions": [
-        "1. 子供の目の高さにポスターを貼ります",
-        "2. ピンの代わりに柔らかい面ファスナーのしっぽを使います",
-        "3. 子供を優しく回します（回さなくても可）",
-        "4. 正確さに関わらず全ての挑戦を応援しましょう"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "室内",
-      "materials": [
-        "ロバのしっぽ付けゲームセット",
-        "面ファスナーや粘着タック"
-      ],
-      "prep": "簡単",
-      "parentEnergy": "中程度",
-      "kidEnergy": "中程度",
-      "kidCount": "2-4",
-      "supervision": "要見守り",
-      "messLevel": "なし",
-      "noiseLevel": "普通",
-      "situations": [
-        "誕生日会"
-      ],
-      "skills": [
-        "運動",
-        "社会性"
-      ],
-      "specialNeeds": [
-        "感覚過敏のお子様向け"
-      ],
-      "cost": "安価",
-      "repeatability": "少なめ",
-      "seasonality": "いつでも",
-      "safetyNotes": "ポスターまでの道を確保し、目まいがするような回転は避けましょう",
-      "parentTips": "子供が嫌がる場合は目かくしを省略し、パーティーのテーマに合ったバージョンを使いましょう",
-      "variations": [
-        "ユニコーンの角付け",
-        "ドラゴンのしっぽ付け"
-      ],
-      "source": "traditional",
-      "tags": [
-        "体を動ばす"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3004",
-      "title": "手作りピザづくり",
-      "description": "準備済みの材料で自分だけのピザを作ります",
-      "instructions": [
-        "1. 既成のピザクラストやイングリッシュマフィンを用意します",
-        "2. ソース、チーズ、トッピングを小さなボウルで提供します",
-        "3. 子供たちに自分でピザを組み立てさせます",
-        "4. 焼いてから子供に返して食べさせます"
-      ],
-      "ageGroup": "3-5",
-      "duration": 30,
-      "location": "室内",
-      "materials": [
-        "既成のクラスト",
-        "ピザソース",
-        "シュレッドチーズ",
-        "トッピング",
-        "天板"
-      ],
-      "prep": "要準備",
-      "parentEnergy": "中程度",
-      "kidEnergy": "中程度",
-      "kidCount": "2-4",
-      "supervision": "要見守り",
-      "messLevel": "中程度",
-      "noiseLevel": "普通",
-      "situations": [
-        "誕生日会",
-        "お友達と遊ぶ日"
-      ],
-      "skills": [
-        "運動",
-        "認知"
-      ],
-      "specialNeeds": [],
-      "cost": "中程度",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "オーブンの近くは監督し、食物アレルギーを確認しましょう",
-      "parentTips": "お客様が来る前にステーションを準備し、アレルギー対応オプションも含めましょう",
-      "variations": [
-        "クッキー飾りつけ",
-        "フルーツピザの甘いバージョン"
-      ],
-      "source": "original",
-      "tags": [
-        "料理"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
@@ -3407,60 +2708,6 @@
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
     {
-      "id": "play3002",
-      "title": "障害物コースチャレンジ",
-      "description": "家庭用品を使った簡単な運動コース",
-      "instructions": [
-        "1. クッション、トンネル、おもちゃを使ってコースを作ります",
-        "2. 各運動ステーションのデモンストレーションをします",
-        "3. 子供たちに何度もコースを進ませます",
-        "4. 競争ではなく参加に重点を置きましょう"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "どこでも",
-      "materials": [
-        "クッション",
-        "毛布",
-        "フラフープ",
-        "トンネル"
-      ],
-      "prep": "簡単",
-      "parentEnergy": "中程度",
-      "kidEnergy": "高い",
-      "kidCount": "2-4",
-      "supervision": "要見守り",
-      "messLevel": "少なめ",
-      "noiseLevel": "大きい",
-      "situations": [
-        "お友達と遊ぶ日",
-        "誕生日会"
-      ],
-      "skills": [
-        "運動",
-        "認知"
-      ],
-      "specialNeeds": [
-        "ADHDのお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "柔らかい着地エリアを確保し、コースから鋭い角を取り除きましょう",
-      "parentTips": "コースの道筋に視覚的マーカーを使い、3～4つのステーションで簡潔に保ちましょう",
-      "variations": [
-        "テーマコース（海賊アドベンチャー、ジャングル）",
-        "時間挑戦"
-      ],
-      "source": "original",
-      "tags": [
-        "体を動ばす"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "play3003",
       "title": "プレイドウ創作ステーション",
       "description": "手作りプレイドウを使った自由な創造遊び",
@@ -3510,56 +2757,6 @@
       "tags": [
         "工作",
         "感覚遊び"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "play3004",
-      "title": "バブルマシン祭り",
-      "description": "最小限の労力で続くシャボン玉遊び",
-      "instructions": [
-        "1. 広い場所にバブルマシンを設置します",
-        "2. シャボン液を入れて電源を入れます",
-        "3. 子供たちにシャボン玉を追いかけさせ、割らせます",
-        "4. 必要に応じて液を補充します"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "屋外",
-      "materials": [
-        "バブルマシン",
-        "シャボン液"
-      ],
-      "prep": "簡単",
-      "parentEnergy": "低い",
-      "kidEnergy": "高い",
-      "kidCount": "2-4",
-      "supervision": "少なめ",
-      "messLevel": "少なめ",
-      "noiseLevel": "大きい",
-      "situations": [
-        "お友達と遊ぶ日",
-        "誕生日会"
-      ],
-      "skills": [
-        "運動",
-        "社会性"
-      ],
-      "specialNeeds": [],
-      "cost": "安価",
-      "repeatability": "何度でも",
-      "seasonality": "春|夏|秋",
-      "safetyNotes": "シャボン液で表面が滑りやすくなる可能性があるため、滑り止めの表面を確保しましょう",
-      "parentTips": "バブルマシンを高い場所に置くとシャボン玉が広がりやすくなります",
-      "variations": [
-        "シャボン玉キャッチ競争",
-        "巨大シャボン玉ワンド"
-      ],
-      "source": "traditional",
-      "tags": [
-        "体を動ばす"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -3668,59 +2865,6 @@
         "ごっこ遊び"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3007",
-      "title": "フリーズダンス",
-      "description": "音楽を使った動きとリスニングゲーム",
-      "instructions": [
-        "1. アップビートの子供向け音楽を流します",
-        "2. 音楽が止まったら全員静止します",
-        "3. 数秒後に音楽を再開します",
-        "4. 子供たちが興味を失うまで続けます"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "室内",
-      "materials": [
-        "音楽プレーヤー",
-        "プレイリスト"
-      ],
-      "prep": "なし",
-      "parentEnergy": "低い",
-      "kidEnergy": "高い",
-      "kidCount": "2-4",
-      "supervision": "少なめ",
-      "messLevel": "なし",
-      "noiseLevel": "大きい",
-      "situations": [
-        "誕生日会",
-        "お友達と遊ぶ日"
-      ],
-      "skills": [
-        "運動",
-        "認知"
-      ],
-      "specialNeeds": [
-        "ADHDのお子様向け"
-      ],
-      "cost": "無料",
-      "repeatability": "何度でも",
-      "seasonality": "いつでも",
-      "safetyNotes": "衝突がないようにダンス用の明確なスペースを確保しましょう",
-      "parentTips": "さまざまな音楽のテンポで動きの速度を変え、脱落者は出さず全員参加にしましょう",
-      "variations": [
-        "テーマ動き（動物のダンス、感情）",
-        "スローモーションダンス"
-      ],
-      "source": "traditional",
-      "tags": [
-        "音楽",
-        "体を動ばす"
-      ],
-      "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },

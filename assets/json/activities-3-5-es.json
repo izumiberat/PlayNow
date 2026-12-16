@@ -232,29 +232,6 @@
    ]
   },
   {
-   "id": "3011",
-   "title": "La bandeja de la memoria",
-   "description": "Juego de memoria con objetos",
-   "instructions": [
-    "1. Reúne 5 objetos pequeños",
-    "2. Déjalos en una bandeja durante 1 minuto",
-    "3. Tápalos con un paño",
-    "4. Recordad juntos qué había",
-    "5. Más objetos para hacerlo más difícil"
-   ],
-   "materials": [
-    "bandeja",
-    "paño",
-    "objetos pequeños"
-   ],
-   "safetyNotes": "Objetos de más de 4 cm",
-   "parentTips": "Empieza con objetos muy distintos",
-   "variations": [
-    "Categorías temáticas",
-    "Añadir o quitar un objeto"
-   ]
-  },
-  {
    "id": "3012",
    "title": "Cabaña de mantas",
    "description": "Construir escondites en casa con mantas",
@@ -285,7 +262,7 @@
     "2. «¡Simón dice: tócate la nariz!»",
     "3. «¡Simón dice: salta 3 veces!»",
     "4. Mezcla órdenes sin «Simón dice»",
-    "5. El último que queda gana"
+    "5. Nadie queda fuera: reíos de los fallos y cambiad de Simón"
    ],
    "safetyNotes": "Nada de órdenes con las que se pueda caer",
    "parentTips": "Empieza con movimientos sencillos",
@@ -337,46 +314,6 @@
    ]
   },
   {
-   "id": "3016",
-   "title": "Mímica de emociones",
-   "description": "Representar emociones con la cara y el cuerpo",
-   "instructions": [
-    "1. Por turnos, uno es el actor",
-    "2. Representa sin hablar una emoción (contento, triste, enfadado)",
-    "3. Los demás la adivinan",
-    "4. Hablad de cuándo nos sentimos así",
-    "5. Cambiad de papel a menudo"
-   ],
-   "safetyNotes": "Que todos se sientan seguros al expresarse",
-   "parentTips": "Da ejemplo usando palabras para las emociones",
-   "variations": [
-    "Usar tarjetas de emociones",
-    "Mezclar emociones (emocionado + nervioso)"
-   ]
-  },
-  {
-   "id": "3017",
-   "title": "Baloncesto de calcetines",
-   "description": "Juego de puntería con calcetines enrollados",
-   "instructions": [
-    "1. Enrolla calcetines en bolas",
-    "2. Pon cestos a distintas distancias",
-    "3. Dale puntos a cada cesto",
-    "4. Lanzad por turnos",
-    "5. Sumad los puntos tras 5 lanzamientos cada uno"
-   ],
-   "materials": [
-    "calcetines",
-    "cestos"
-   ],
-   "safetyNotes": "Retira lo que se pueda romper",
-   "parentTips": "Ajusta las distancias a su nivel",
-   "variations": [
-    "Objetivos que se mueven",
-    "Recipientes de distintos tamaños"
-   ]
-  },
-  {
    "id": "3018",
    "title": "Safari: sigue al jefe",
    "description": "Juego de imitar con animales",
@@ -392,46 +329,6 @@
    "variations": [
     "Temas de hábitats",
     "Animales a cámara lenta"
-   ]
-  },
-  {
-   "id": "3019",
-   "title": "Camino de equilibrio con cojines",
-   "description": "Reto de equilibrio con cojines",
-   "instructions": [
-    "1. Pon los cojines formando un camino",
-    "2. Enseña cómo cruzarlo",
-    "3. «¡Cruza el río sin caerte!»",
-    "4. Probad movimientos distintos (de puntillas, gateando)",
-    "5. Cambiad los cojines de sitio para nuevos retos"
-   ],
-   "materials": [
-    "almohadas",
-    "cojines"
-   ],
-   "safetyNotes": "Solo sobre alfombra o moqueta",
-   "parentTips": "Llevad peluches para hacer equilibrio",
-   "variations": [
-    "Aumentar la distancia",
-    "Combinar con otros obstáculos"
-   ]
-  },
-  {
-   "id": "3020",
-   "title": "Sigue al jefe con movimientos locos",
-   "description": "Juego creativo de imitar movimientos",
-   "instructions": [
-    "1. Elegid al primer jefe",
-    "2. Hace un movimiento divertido",
-    "3. Los demás lo imitan exactamente",
-    "4. Cambiad de jefe a menudo",
-    "5. Juntad los movimientos en secuencias"
-   ],
-   "safetyNotes": "Espacio despejado para moverse",
-   "parentTips": "Que todos participen sin competir",
-   "variations": [
-    "Posturas congeladas",
-    "Movimientos de emociones"
    ]
   },
   {
@@ -628,27 +525,6 @@
    "variations": [
     "Previsión del tiempo del día",
     "Mapa de emociones de la familia"
-   ]
-  },
-  {
-   "id": "3030",
-   "title": "Estatuas musicales con personajes",
-   "description": "Juego de estatuas con posturas de personajes",
-   "instructions": [
-    "1. Pon música alegre",
-    "2. Bailad libremente",
-    "3. Para la música y di un personaje",
-    "4. Quedaos quietos en su postura",
-    "5. Seguid bailando cuando vuelva la música"
-   ],
-   "materials": [
-    "música (teléfono, altavoz)"
-   ],
-   "safetyNotes": "Espacio suficiente para las estatuas",
-   "parentTips": "Usa personajes de cuentos que conozca",
-   "variations": [
-    "Estatuas de emociones",
-    "Posturas de animales"
    ]
   },
   {
@@ -868,24 +744,6 @@
    ]
   },
   {
-   "id": "3041",
-   "title": "Pista de patinaje en calcetines",
-   "description": "Deslizarse en calcetines sobre suelo liso",
-   "instructions": [
-    "1. Despeja una zona de suelo liso",
-    "2. Quita las alfombras",
-    "3. Deslizaos en calcetines",
-    "4. Practicad giros y frenadas",
-    "5. Inventad retos de deslizamiento"
-   ],
-   "safetyNotes": "Vigila bien en suelos duros",
-   "parentTips": "Unas rodilleras ayudan a los principiantes",
-   "variations": [
-    "Deslizarse hasta un objetivo",
-    "Coreografías deslizándose"
-   ]
-  },
-  {
    "id": "3042",
    "title": "Relevos con cuchara",
    "description": "Un reto de equilibrio y coordinación",
@@ -1027,22 +885,6 @@
    ]
   },
   {
-   "id": "sos3003",
-   "title": "Reto de las estatuas",
-   "description": "Quedarse quieto en posturas graciosas cuando para la música",
-   "instructions": [
-    "1. Explica que hay que quedarse quieto cuando pare la música",
-    "2. Pon música de fondo (opcional)",
-    "3. Di «¡Estatua!» al azar cada 20–30 segundos",
-    "4. Posturas cada vez más graciosas"
-   ],
-   "safetyNotes": "Espacio despejado para moverse",
-   "parentTips": "Sin música, usa el temporizador del móvil",
-   "variations": [
-    "Posturas temáticas (animales, superhéroes)"
-   ]
-  },
-  {
    "id": "sos3004",
    "title": "Amigos de la respiración",
    "description": "Aprender a respirar para calmarse",
@@ -1056,22 +898,6 @@
    "parentTips": "Exagera la respiración para que te imite",
    "variations": [
     "Soplar velas (de mentira)"
-   ]
-  },
-  {
-   "id": "sos3005",
-   "title": "Sombras chinescas",
-   "description": "Contar historias con sombras de manos",
-   "instructions": [
-    "1. Buscad una pared lisa y una luz",
-    "2. Enseña formas sencillas de animales",
-    "3. Por turnos, haced criaturas de sombra",
-    "4. Inventad pequeñas historias juntos"
-   ],
-   "safetyNotes": "Nada de luces fuertes a los ojos",
-   "parentTips": "Empieza por un conejo",
-   "variations": [
-    "Usar una linterna para más efecto"
    ]
   },
   {
@@ -1089,40 +915,6 @@
    "variations": [
     "Versión con formas",
     "Versión con texturas"
-   ]
-  },
-  {
-   "id": "sos3007",
-   "title": "Hazlo como yo",
-   "description": "Juego de copiar movimientos",
-   "instructions": [
-    "1. Sentaos uno frente al otro",
-    "2. Por turnos, uno guía y el otro sigue",
-    "3. Haced movimientos lentos y exagerados",
-    "4. Cambiad de papel a menudo"
-   ],
-   "safetyNotes": "Nada de objetos punzantes cerca",
-   "parentTips": "Empezad por las expresiones de la cara",
-   "variations": [
-    "Añadir efectos de sonido",
-    "Modo cámara lenta"
-   ]
-  },
-  {
-   "id": "sos3008",
-   "title": "Yoga de animales",
-   "description": "Estiramientos sencillos con animales",
-   "instructions": [
-    "1. Di nombres de animales uno a uno",
-    "2. Poneos como cada animal (gato que se estira, rana que salta)",
-    "3. Mantened cada postura 5–10 segundos",
-    "4. Pasad con calma de un animal a otro"
-   ],
-   "safetyNotes": "Sobre una superficie blanda",
-   "parentTips": "Haz las posturas con entusiasmo",
-   "variations": [
-    "Añadir sonidos de animales",
-    "Posturas en pareja"
    ]
   },
   {
@@ -1243,27 +1035,6 @@
    ]
   },
   {
-   "id": "bday3001",
-   "title": "Carrera sigilosa sobre burbujas",
-   "description": "Los peques cruzan el plástico de burbujas sin explotarlas",
-   "instructions": [
-    "1. Extiende plástico de burbujas sobre una superficie plana (1 metro más o menos)",
-    "2. Enseña a cruzar despacito de puntillas sin explotarlas",
-    "3. Los niños cruzan por turnos con cuidado",
-    "4. Al final, todos pisan fuerte a la vez"
-   ],
-   "materials": [
-    "rollo de plástico de burbujas",
-    "cinta de carrocero"
-   ],
-   "safetyNotes": "Sujeta el plástico para que no resbale. Vigila que no se lo lleven a la boca",
-   "parentTips": "Con burbujas grandes es más fácil. Lleva plástico de sobra para el inevitable festival de explosiones",
-   "variations": [
-    "Con los ojos vendados",
-    "Relevos por equipos"
-   ]
-  },
-  {
    "id": "bday3002",
    "title": "Picnic de peluches",
    "description": "Juego simbólico en grupo con peluches y comida sencilla",
@@ -1284,51 +1055,6 @@
    "variations": [
     "Picnics temáticos (merienda de té, superhéroes)",
     "Versión al aire libre"
-   ]
-  },
-  {
-   "id": "bday3003",
-   "title": "Ponle la cola al burro",
-   "description": "El clásico juego de fiesta con ojos vendados, sin perdedores",
-   "instructions": [
-    "1. Cuelga el póster a la altura de los niños",
-    "2. Usa colas con velcro en vez de chinchetas",
-    "3. Da una vuelta suave a cada niño (o sáltatela)",
-    "4. Aplaudid cada intento, acierte o no"
-   ],
-   "materials": [
-    "juego de ponerle la cola al burro",
-    "velcro o masilla adhesiva"
-   ],
-   "safetyNotes": "Camino despejado hasta el póster. Nada de vueltas que mareen",
-   "parentTips": "Si algún niño no está a gusto, sin venda. Usa una versión que vaya con la temática de la fiesta",
-   "variations": [
-    "Ponerle el cuerno al unicornio",
-    "Ponerle la cola al dragón"
-   ]
-  },
-  {
-   "id": "bday3004",
-   "title": "Taller de pizzas",
-   "description": "Los niños preparan su propia pizza con ingredientes ya listos",
-   "instructions": [
-    "1. Pon bases de pizza ya hechas o panecillos",
-    "2. Prepara cuencos pequeños con tomate, queso e ingredientes",
-    "3. Deja que cada niño monte su pizza",
-    "4. Hornéalas y devuélveselas para comer"
-   ],
-   "materials": [
-    "bases de pizza",
-    "tomate para pizza",
-    "queso rallado",
-    "ingredientes",
-    "bandejas de horno"
-   ],
-   "safetyNotes": "Vigila cerca del horno. Pregunta por alergias",
-   "parentTips": "Monta los puestos antes de que lleguen. Incluye opciones sin alérgenos",
-   "variations": [
-    "Decorar galletas",
-    "Pizza dulce de fruta"
    ]
   },
   {
@@ -1377,29 +1103,6 @@
    ]
   },
   {
-   "id": "play3002",
-   "title": "Reto del circuito de obstáculos",
-   "description": "Un circuito sencillo con cosas de casa",
-   "instructions": [
-    "1. Montad un circuito con cojines, túneles y juguetes",
-    "2. Enseña cada estación",
-    "3. Deja que lo recorran una y otra vez",
-    "4. Lo importante es participar, no ganar"
-   ],
-   "materials": [
-    "cojines",
-    "mantas",
-    "aros",
-    "túneles"
-   ],
-   "safetyNotes": "Zonas blandas para caer. Quita bordes cortantes",
-   "parentTips": "Marca bien el recorrido. Sencillo, con 3–4 estaciones",
-   "variations": [
-    "Circuitos temáticos (aventura pirata, selva)",
-    "Contra el reloj"
-   ]
-  },
-  {
    "id": "play3003",
    "title": "Taller de plastilina",
    "description": "Juego creativo libre con plastilina casera",
@@ -1420,27 +1123,6 @@
    "variations": [
     "Tartas de cumpleaños de plastilina",
     "Huellas de la naturaleza"
-   ]
-  },
-  {
-   "id": "play3004",
-   "title": "Festival de pompas",
-   "description": "Pompas sin parar, con poco esfuerzo",
-   "instructions": [
-    "1. Pon una máquina de pompas en un espacio despejado",
-    "2. Llénala de líquido y enciéndela",
-    "3. Deja que persigan y exploten las pompas",
-    "4. Rellena cuando haga falta"
-   ],
-   "materials": [
-    "máquina de pompas",
-    "líquido de pompas"
-   ],
-   "safetyNotes": "Suelo antideslizante: el líquido puede hacer que resbale",
-   "parentTips": "En alto, la máquina reparte mejor las pompas",
-   "variations": [
-    "Concurso de atrapar pompas",
-    "Pomperos gigantes"
    ]
   },
   {
@@ -1487,27 +1169,6 @@
    "variations": [
     "Disfraces temáticos (superhéroes, hadas)",
     "Que participe la familia"
-   ]
-  },
-  {
-   "id": "bday3007",
-   "title": "Baile de las estatuas",
-   "description": "Juego de movimiento y escucha con música",
-   "instructions": [
-    "1. Pon música alegre para niños",
-    "2. Cuando pare, todos se quedan quietos",
-    "3. Vuelve a ponerla a los pocos segundos",
-    "4. Seguid mientras les apetezca"
-   ],
-   "materials": [
-    "música (teléfono, altavoz)",
-    "lista de canciones"
-   ],
-   "safetyNotes": "Espacio despejado para bailar sin chocar",
-   "parentTips": "Cambia el ritmo de la música. Nadie queda eliminado, todos siguen",
-   "variations": [
-    "Movimientos temáticos (bailes de animales, emociones)",
-    "Bailar a cámara lenta"
    ]
   },
   {

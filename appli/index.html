@@ -524,6 +524,12 @@ function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localSto
 function getList(k){try{return JSON.parse(store(k)||'[]');}catch(e){return [];}}
 var $=function(id){return document.getElementById(id);};
 function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+var MERGED={"0-2:sos4":"1","0-2:bday3":"1","0-2:45":"8","0-2:bday15":"8","0-2:31":"7","0-2:sos10":"17","0-2:sos7":"20","0-2:38":"42","0-2:44":"sos11","0-2:sos12":"37","0-2:33":"21","0-2:bday10":"bday13","0-2:bday1":"4","0-2:bday6":"29","3-5:3030":"3003","3-5:bday3007":"3003","3-5:sos3003":"3003","3-5:sos3005":"3005","3-5:bday3001":"3024","3-5:3019":"3008","3-5:3011":"3015","3-5:3020":"3018","3-5:3017":"3004","3-5:sos3007":"3028","3-5:sos3008":"3038","3-5:3016":"sos3010","3-5:play3002":"3001","6-8:sos6104":"6012","6-8:bday6005":"6012","6-8:bday6009":"6042","6-8:bday6012":"6002","6-8:6018":"6021","6-8:bday6001":"6021","6-8:sos6112":"6001","6-8:bday6018":"sos6108","6-8:6041":"6019","6-8:6022":"bday6008","6-8:bday6014":"6020","6-8:bday6004":"sos6102","6-8:bday6003":"6024","6-8:bday6002":"6026","6-8:6034":"bday6006","6-8:6027":"bday6011","9-12:bday9013":"9005","9-12:bday9007":"9013","9-12:9028":"bday9011","9-12:sos9007":"9024","9-12:sos9014":"9004","9-12:bday9016":"9003","9-12:9016":"9022"};
+// Activities merged on 16 Dec 2026: point saved favourites, history and plans to the idea that was kept.
+function mergedKey(k){return MERGED[k]?k.split(':')[0]+':'+MERGED[k]:k;}
+(function(){try{['play.favs','play.hist'].forEach(function(n){var l=JSON.parse(localStorage.getItem(n)||'[]'),o=[];l.forEach(function(k){k=mergedKey(String(k));if(o.indexOf(k)<0)o.push(k);});localStorage.setItem(n,JSON.stringify(o));});
+  var p=JSON.parse(localStorage.getItem('play.plans')||'[]');localStorage.setItem('play.plans',JSON.stringify(p.map(function(k){var s=String(k).split('|');if(s.length<3)return k;var ages=s[1].split('+');
+    s[2]=s[2].split(',').map(function(id){for(var i=0;i<ages.length;i++){var m=MERGED[ages[i]+':'+id];if(m)return m;}return id;}).filter(function(id,i,arr){return arr.indexOf(id)===i;}).join(',');return s.join('|');})));}catch(e){}})();
 var params=new URLSearchParams(location.search);
 function pickLang(){var p=params.get('lang');if(T[p])return p;var s=store('play.lang');if(T[s])return s;
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
@@ -853,7 +859,7 @@ function shortIdea(t){t=String(t||'');var c=t.search(/\s?[:：]/);if(c>0&&c<=45)
   var s=t.match(/^.+?(?:[.!?…](?=\s|$)|。|[！？](?!」))/);s=(s?s[0]:t).trim();return s.length>70?s.slice(0,67).replace(/\s+\S*$/,'')+'…':s;}
 // Keys: "age:id" (activity), "m:<moment>-<n>" (one moment item, n = index in moments.json; append new items, don't reorder).
 // Old "m:<moment>" keys (whole category, before 16 Dec 2026) are skipped.
-function worldTitle(k){var p=String(k).split(':');
+function worldTitle(k){var p=mergedKey(String(k)).split(':');
   if(p[0]==='m'){var q=/^(.+)-(\d+)$/.exec(p[1]||'');if(!q)return Promise.resolve(null);
     return getMoments().then(function(all){var m=all.filter(function(x){return x.id===q[1];})[0],it=m&&m.items[+q[2]];return it?{t:m.icon+' '+shortIdea(it[S.lang]),go:function(){openMoment(m,it);}}:null;});}
   if(AGES.indexOf(p[0])<0)return Promise.resolve(null);
@@ -1171,7 +1177,7 @@ $('plan-save').addEventListener('click',function(){if(plan)togglePlan();});
 
 applyLang();sync();if(!S.first)loadAge();if(S.gp){$('types').hidden=false;$('refine').open=true;sync();}
 if(params.get('install')==='1'&&!standalone())setTimeout(openHowto,300);
-(function(){var a=String(params.get('a')||'').split(':');if(AGES.indexOf(a[0])<0||!a[1])return;
+(function(){var a=mergedKey(String(params.get('a')||'')).split(':');if(AGES.indexOf(a[0])<0||!a[1])return;
   getAge(a[0]).then(function(l){var x=l.filter(function(y){return String(y.f.id)===a[1];})[0];if(x){mode=null;open(x);}}).catch(function(){});})();
 (function(){var q=/^([a-z]+)-(\d+)$/.exec(String(params.get('m')||''));if(!q)return;
   getMoments().then(function(all){var m=all.filter(function(x){return x.id===q[1];})[0],it=m&&m.items[+q[2]];if(it)openMoment(m,it);}).catch(function(){});})();

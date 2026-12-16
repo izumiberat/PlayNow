@@ -125,28 +125,6 @@
    ]
   },
   {
-   "id": "9006",
-   "title": "Landkarten-Challenge",
-   "description": "Zeichnet detaillierte 3D-Karten von Fantasiewelten! Mit Höhen und Sehenswürdigkeiten.",
-   "instructions": [
-    "1. Zerknüllt Papier, um Berge zu formen",
-    "2. Zeichnet Höhenlinien um die Erhebungen",
-    "3. Beschriftet wichtige Orte (Flüsse, Städte)",
-    "4. Erstellt eine Legende mit Symbolen",
-    "5. Erzählt die Geschichte eurer Welt"
-   ],
-   "materials": [
-    "Papier",
-    "Bleistifte",
-    "Filzstifte"
-   ],
-   "parentTips": "Zeig vorher echte topografische Karten. Schattierungen lassen Höhen plastisch wirken",
-   "variations": [
-    "Reliefkarten aus Knete",
-    "Schatzsuche mit Koordinatengitter"
-   ]
-  },
-  {
    "id": "9007",
    "title": "Familien-Rhythmusorchester",
    "description": "Komponiert Stücke mit Haushaltsgegenständen als Schlagzeug! Rhythmen und Lautstärken übereinanderlegen.",
@@ -343,64 +321,21 @@
    ]
   },
   {
-   "id": "9016",
-   "title": "Zoetrop-Trickfilmstudio",
-   "description": "Zeichnet Bewegungsgeschichten in 12 Bildern! Erlebt, wie das Auge Bewegung sieht.",
-   "instructions": [
-    "1. Teilt einen Pappteller in 12 Felder",
-    "2. Zeichnet eine Bewegung Schritt für Schritt",
-    "3. Schneidet Sehschlitze zwischen die Bilder",
-    "4. Dreht den Teller und schaut durch die Schlitze",
-    "5. Passt die Zeichnungen an, bis es flüssig läuft"
-   ],
-   "materials": [
-    "Pappteller",
-    "Filzstifte",
-    "Bleistifte"
-   ],
-   "parentTips": "Mit einfachen Bewegungen anfangen (hüpfender Ball). Beispiele im Netz ansehen",
-   "variations": [
-    "Wunderscheibe mit zwei Bildern",
-    "Daumenkino als Alternative"
-   ]
-  },
-  {
-   "id": "9017",
-   "title": "Unmögliche Balancierkünstler",
-   "description": "Baut Figuren, die der Schwerkraft trotzen! Testet sie auf ungewöhnlichen Flächen.",
-   "instructions": [
-    "1. Klebt Münzen auf festen Karton",
-    "2. Probiert verschiedene Positionen für das Gegengewicht",
-    "3. Balanciert die Figur auf der Fingerspitze oder einer Kante",
-    "4. Zeichnet die gelungenen Modelle",
-    "5. Challenge: auf einer gewölbten Fläche balancieren"
-   ],
-   "materials": [
-    "fester Karton",
-    "Münzen",
-    "Klebeband"
-   ],
-   "parentTips": "Sprecht über den Schwerpunkt. Mit der Zeitlupe des Handys genauer hinschauen",
-   "variations": [
-    "Balancierfiguren aus Naturmaterial",
-    "Mobiles"
-   ]
-  },
-  {
    "id": "9018",
    "title": "Luftkissen-Ingenieure",
    "description": "Baut Luftkissenfahrzeuge! Messt, wie weit sie gleiten.",
    "instructions": [
-    "1. Klebt einen Flaschendeckel über das Loch einer alten CD",
-    "2. Dichtet die Ränder mit Klebeband ab",
-    "3. Stülpt den aufgeblasenen Ballon über den Deckel",
-    "4. Lasst die CD auf einer glatten Fläche los",
-    "5. Messt Gleitweg und Zeit"
+    "1. Ein Erwachsener bohrt ein kleines Loch in einen Flaschendeckel (oder nehmt einen Sportflaschen-Deckel)",
+    "2. Klebt den Deckel über das Loch einer alten CD und dichtet die Ränder mit Klebeband ab",
+    "3. Blast einen Ballon auf, haltet ihn zu und stülpt ihn über den Deckel",
+    "4. Legt die CD flach auf einen glatten Tisch und lasst den Ballon los",
+    "5. Messt, wie weit und wie lange sie gleitet"
    ],
    "materials": [
     "alte CD",
     "Luftballon",
-    "Flaschendeckel"
+    "Flaschendeckel",
+    "Kleber oder starkes Klebeband"
    ],
    "safetyNotes": "Beim Aufblasen der Ballons dabei sein",
    "parentTips": "Mit Heißkleber (durch einen Erwachsenen) wird es dichter. Probiert verschiedene Oberflächen",
@@ -597,27 +532,6 @@
    ]
   },
   {
-   "id": "9028",
-   "title": "Gemeinsame Kritzel-Comics",
-   "description": "Zeichnet zusammen einen Comic! Gebt das Blatt weiter und erzählt weiter.",
-   "instructions": [
-    "1. Faltet ein Blatt in 4 Felder",
-    "2. Der Erste zeichnet Feld 1",
-    "3. Blatt weitergeben: Der Nächste erzählt weiter",
-    "4. Beim Zeichnen wird nicht gesprochen",
-    "5. Zeigt euch die fertigen Geschichten"
-   ],
-   "materials": [
-    "Papier",
-    "Stifte"
-   ],
-   "parentTips": "Ein Thema vorgeben. Ein Timer hilft beim Konzentrieren",
-   "variations": [
-    "Wie beim Spiel „Kopf, Bauch, Beine“",
-    "Digitale Version auf einem gemeinsamen Tablet"
-   ]
-  },
-  {
    "id": "9029",
    "title": "Detail-Detektiv",
    "description": "Entdeckt kleine Veränderungen im Raum! Punkte für scharfe Augen.",
@@ -749,26 +663,6 @@
    ]
   },
   {
-   "id": "sos9007",
-   "title": "Geschichtenwürfel vom Tisch",
-   "description": "Spontan Geschichten mit Würfeln erzählen",
-   "instructions": [
-    "1. Malt 9 einfache Symbole auf Papierquadrate",
-    "2. Zieht 3-4 „Würfel“ auf einmal",
-    "3. Erfindet eine Geschichte, die die Bilder verbindet",
-    "4. Gebt die Geschichte an den Nächsten weiter"
-   ],
-   "materials": [
-    "Papier",
-    "Bleistift"
-   ],
-   "parentTips": "Ohne Schere einfach Papier reißen",
-   "variations": [
-    "Symbole zu einem Thema",
-    "Regeln für die Geschichte festlegen"
-   ]
-  },
-  {
    "id": "sos9008",
    "title": "Farben-Atmung",
    "description": "Angeleitete Entspannung",
@@ -864,26 +758,6 @@
    ]
   },
   {
-   "id": "sos9014",
-   "title": "Geheimbotschaften verschlüsseln",
-   "description": "Verschlüsselte Nachrichten schreiben",
-   "instructions": [
-    "1. Erfindet einen einfachen Ersetzungs-Code",
-    "2. Schreibt verschlüsselte Botschaften",
-    "3. Tauscht sie aus und entschlüsselt sie",
-    "4. Macht es jede Runde etwas schwerer"
-   ],
-   "materials": [
-    "Papier",
-    "Bleistift"
-   ],
-   "parentTips": "Mit Zahlen statt Buchstaben anfangen",
-   "variations": [
-    "Geheimtinte",
-    "Code-Scheiben"
-   ]
-  },
-  {
    "id": "sos9015",
    "title": "Leises Ballwerfen",
    "description": "Geschicklichkeitsspiel ohne Worte",
@@ -901,25 +775,6 @@
    "variations": [
     "Mehrere Gegenstände gleichzeitig",
     "Der Fänger hat die Augen verbunden"
-   ]
-  },
-  {
-   "id": "bday9001",
-   "title": "Keks-Gesicht",
-   "description": "Eine lustige, schnelle Challenge: Wer bringt den Keks nur mit den Gesichtsmuskeln von der Stirn in den Mund?",
-   "instructions": [
-    "1. Jeder legt sich auf den Rücken, ein Keks kommt auf die Stirn.",
-    "2. Auf „Los!“ wackelt jeder mit dem Gesicht, damit der Keks zum Mund rutscht.",
-    "3. Hände verboten! Wer den Keks zuerst isst, gewinnt die Runde."
-   ],
-   "materials": [
-    "Doppelkekse"
-   ],
-   "safetyNotes": "Für genug Platz sorgen, damit niemand von einer Fläche rollt. Aufpassen, dass sich vor Lachen niemand verschluckt.",
-   "parentTips": "Kamera bereithalten! Das ist pure Komik. Ein Küchenwecker sorgt für die Minute.",
-   "variations": [
-    "Mit kleinen Crackern oder Brezeln geht es sauberer.",
-    "In Teams spielen und Punkte zählen."
    ]
   },
   {
@@ -943,29 +798,6 @@
    "variations": [
     "Jedem Abschnitt eine Aufgabe geben (ein Lied singen, das Alphabet rückwärts aufsagen).",
     "Mit verbundenen Augen, ein Partner gibt Anweisungen."
-   ]
-  },
-  {
-   "id": "bday9003",
-   "title": "Stummer Künstler, verrückte Leinwand",
-   "description": "Eine Variante von Montagsmaler: Der Künstler bleibt stumm und malt auf einem Brett über seinem Kopf, das Team rät.",
-   "instructions": [
-    "1. Ein Spieler ist der Künstler. Er setzt Kopfhörer auf und bekommt eine Wortkarte.",
-    "2. Er malt das Wort auf das Papier eines Klemmbretts, das er auf dem Kopf hält, OHNE hinzusehen.",
-    "3. Sein Team hat eine Minute, um das Wort aus der abstrakten Zeichnung zu erraten."
-   ],
-   "materials": [
-    "Klemmbretter",
-    "Papier",
-    "Filzstifte",
-    "Kopfhörer/Ohrenschützer",
-    "vorbereitete Wortkarten"
-   ],
-   "safetyNotes": "Das Klemmbrett soll gut halten, aber nicht drücken.",
-   "parentTips": "Nehmt bekannte Filmtitel, Lieder oder einfache Gegenstände. Je schlechter die Zeichnung, desto lustiger.",
-   "variations": [
-    "Im Wettkampf zwischen Teams.",
-    "Wörter passend zum Partymotto (Superhelden, Tiere)."
    ]
   },
   {
@@ -1017,7 +849,7 @@
    "instructions": [
     "1. Verkündet: „Der Boden ist Lava!“ Er ist jetzt giftig und darf nicht berührt werden.",
     "2. Die Spieler müssen von einer Seite des Raums zur anderen, nur über Möbel und „sichere Inseln“ (Kissen, Pappteller).",
-    "3. Wer den Boden berührt, ist in dieser Runde raus."
+    "3. Boden berührt? Zurück zum Start. Schafft ihr es alle zusammen in unter einer Minute?"
    ],
    "materials": [
     "Sofakissen",
@@ -1029,55 +861,6 @@
    "variations": [
     "Mit Geschichte: „Rettet das Kuscheltier aus dem Vulkan!“",
     "Nur Luftballons sind sichere Inseln."
-   ]
-  },
-  {
-   "id": "bday9007",
-   "title": "Papierflieger-Wettbewerb",
-   "description": "Ein Test für Konstruktion und Geschick. Wessen Flieger fliegt am weitesten oder macht die besten Kunststücke?",
-   "instructions": [
-    "1. Gebt jedem Spieler ein paar Blatt Papier.",
-    "2. Jeder entwirft und faltet seinen eigenen Flieger.",
-    "3. Legt Kategorien fest: größte Weite, bestes Kunststück, längste Flugzeit.",
-    "4. Fliegt abwechselnd und kürt die Sieger jeder Kategorie."
-   ],
-   "materials": [
-    "Papier",
-    "Maßband (optional)"
-   ],
-   "safetyNotes": "Für eine lange, freie Flugbahn sorgen, weg von Lampen und Ventilatoren.",
-   "parentTips": "Ein Tablet mit ein paar kurzen Falt-Anleitungen (Pfeil, Gleiter) ist praktisch.",
-   "variations": [
-    "Flieger vorher mit Filzstiften verzieren.",
-    "Ein Landeziel für Punkte aufmalen."
-   ]
-  },
-  {
-   "id": "bday9008",
-   "title": "Schleim-Labor",
-   "description": "Ein Sinnes- und Wissenschaftsspaß, der in diesem Alter super ankommt. Die Kinder nehmen ihren Schleim mit nach Hause.",
-   "instructions": [
-    "1. Richtet für jedes Kind einen Platz mit Schüssel und Löffel ein.",
-    "2. In jeder Schüssel 120 ml Bastelkleber und 120 ml Wasser mit Lebensmittelfarbe mischen.",
-    "3. In einem Becher ½ TL Natron in 240 ml Kontaktlinsenlösung einrühren.",
-    "4. Die Lösung langsam zum Kleber geben und ständig rühren, bis sich die Masse vom Schüsselrand löst.",
-    "5. Mit den Händen kneten, bis sie glatt ist."
-   ],
-   "materials": [
-    "weißer oder durchsichtiger Bastelkleber (PVA)",
-    "Wasser",
-    "Natron",
-    "Kontaktlinsenlösung (muss Borsäure enthalten)",
-    "Lebensmittelfarbe",
-    "Rührschüsseln",
-    "Löffel",
-    "Gefrierbeutel"
-   ],
-   "safetyNotes": "Ungiftig, aber nicht essbar. Beim Mischen dabei sein. Kann Flecken machen: Tisch mit Zeitung oder Wachstuch abdecken. Feuchte Tücher für klebrige Hände bereithalten.",
-   "parentTips": "Zutaten vorher in kleine Becher abmessen, das geht schneller. Gefrierbeutel sind ideal zum Mitnehmen.",
-   "variations": [
-    "Glitzer, Schaumkügelchen oder Duftöl für Struktur und Duft.",
-    "Thermochromes Pigment für Schleim, der die Farbe wechselt."
    ]
   },
   {
@@ -1102,25 +885,6 @@
    ]
   },
   {
-   "id": "bday9010",
-   "title": "Ballon-Platz-Challenge",
-   "description": "Eine Reihe verrückter, bewegter Aufgaben rund ums Luftballon-Platzen.",
-   "instructions": [
-    "1. Blast mehrere Luftballons auf.",
-    "2. Ruft nacheinander Aufgaben aus: „Bring ihn durch Draufsetzen zum Platzen!“, „Zu zweit Rücken an Rücken!“, „Ohne Hände und Füße!“",
-    "3. Das Team oder der Spieler, dessen Ballon zuerst platzt, bekommt einen Punkt."
-   ],
-   "materials": [
-    "Luftballons"
-   ],
-   "safetyNotes": "Auf Kinder mit Angst vor Ballons achten. Geplatzte Ballonreste sofort aufsammeln: Erstickungsgefahr für kleine Geschwister und Haustiere.",
-   "parentTips": "Ein gutes Spiel mit viel Energie vor etwas Ruhigerem wie dem Kuchen. Einen Müllbeutel bereithalten.",
-   "variations": [
-    "Aufgaben vor dem Aufblasen auf Zettel in die Ballons stecken.",
-    "Als Staffellauf im Team."
-   ]
-  },
-  {
    "id": "bday9011",
    "title": "Comic-Staffel",
    "description": "Ein gemeinsames Zeichenspiel: Jeder zeichnet ein Bild eines spontanen, oft urkomischen Comics.",
@@ -1139,50 +903,6 @@
    "variations": [
     "Ein Thema vorgeben (Superhelden, Tiere, Science-Fiction).",
     "Auf einer großen Papierbahn als Gruppen-Comic."
-   ]
-  },
-  {
-   "id": "bday9012",
-   "title": "Brettspiel-Turnier",
-   "description": "Wenig Aufwand, viel Begeisterung, mit Spielen, die ihr schon habt. Als besonderes Ereignis aufgezogen.",
-   "instructions": [
-    "1. Wählt 2-3 Lieblingsbrettspiele, die zur Gruppengröße passen.",
-    "2. Baut im Raum Spielstationen auf.",
-    "3. Die Kinder wählen ein Spiel und spielen eine feste Zeit (20-30 Min.).",
-    "4. Die Sieger jedes Spiels bekommen einen kleinen Preis (z. B. ein Extra-Muffin, den nächsten Film aussuchen)."
-   ],
-   "materials": [
-    "Brettspiele"
-   ],
-   "parentTips": "Wählt Spiele mit klaren Regeln, die du nicht erklären musst. Deine Chance auf einen Kaffee, während sie spielen.",
-   "variations": [
-    "Kooperative statt Wettkampf-Spiele.",
-    "Ein Turnierbaum für ein Spiel wie Vier gewinnt oder Jenga."
-   ]
-  },
-  {
-   "id": "bday9013",
-   "title": "Großer Höhlenbau",
-   "description": "Pure Kindheits-Kreativität: Die Kinder bauen zusammen eine riesige Deckenhöhle als Hauptquartier.",
-   "instructions": [
-    "1. Sammelt alle verfügbaren Decken, Laken, Kissen und Stühle.",
-    "2. Die Kinder planen und bauen ihre Höhle gemeinsam.",
-    "3. Laken über die Möbel legen und mit schweren Büchern oder Klammern sichern.",
-    "4. Fertig gebaut, wird sie zum Stützpunkt für den Rest der Party (Kuchen essen, Geschichten erzählen, drinnen spielen)."
-   ],
-   "materials": [
-    "Decken",
-    "Laken",
-    "Kissen",
-    "Stühle",
-    "Sofa",
-    "Wäscheklammern oder Foldback-Klammern"
-   ],
-   "safetyNotes": "Die Konstruktion muss stabil sein und darf nicht einstürzen. Keine Lüftungen oder Durchgänge versperren.",
-   "parentTips": "Nimm das Chaos an! Das sorgt für eine lange Zeit begeistertes, gemeinsames Spielen. Eine Taschenlampe macht es noch schöner.",
-   "variations": [
-    "Eine Lichterkette zum Aufhängen innen.",
-    "Höhle mit Thema (Raumschiff, Burg, Geheimlabor)."
    ]
   },
   {
@@ -1228,26 +948,6 @@
    ]
   },
   {
-   "id": "bday9016",
-   "title": "Ballon-Volleyball",
-   "description": "Ein lustiges Spiel für drinnen, das wenig Chaos macht und die Kinder bewegt. Perfekt zum Austoben.",
-   "instructions": [
-    "1. Spannt eine Schnur oder ein Seil quer durch den Raum als „Netz“.",
-    "2. Bildet zwei Teams, eins auf jeder Seite.",
-    "3. Ein Luftballon ist der Ball. Er muss übers Netz, ohne den Boden zu berühren.",
-    "4. Spielt, bis ein Team eine festgelegte Punktzahl erreicht (z. B. 10)."
-   ],
-   "materials": [
-    "Luftballon",
-    "Schnur/Seil als Netz"
-   ],
-   "parentTips": "Ein weicher Ballon verhindert Unfälle. Platz schaffen, damit nichts Zerbrechliches getroffen wird.",
-   "variations": [
-    "Nur mit einer Hand spielen.",
-    "In kleinen Räumen mit Teams zu 2-3."
-   ]
-  },
-  {
    "id": "bday9017",
    "title": "Kategorien-Sprint",
    "description": "Ein schnelles Wortspiel fürs flinke Denken. Perfekt, um die Wartezeit auf die Pizza zu überbrücken.",
@@ -1255,57 +955,13 @@
     "1. Ein Spieler wählt eine Kategorie (z. B. „Pizzabeläge“, „Videospiele“, „Länder“).",
     "2. Reihum nennt jeder etwas aus dieser Kategorie.",
     "3. Nichts darf doppelt genannt werden.",
-    "4. Wer zu lange zögert oder nichts weiß, ist raus.",
-    "5. Der Letzte gewinnt und wählt die nächste Kategorie."
+    "4. Zählt gemeinsam mit: Schafft ihr 20, bevor jemandem nichts mehr einfällt?",
+    "5. Dann wählt der Nächste eine Kategorie und ihr versucht, euren Rekord zu schlagen"
    ],
    "parentTips": "Am Anfang breite Kategorien nehmen. Der Druck in der Runde macht es spannend.",
    "variations": [
     "3 Sekunden pro Antwort.",
     "In Teams spielen, dann ist der Druck geringer."
-   ]
-  },
-  {
-   "id": "bday9018",
-   "title": "Pizza-Bar zum Selbermachen",
-   "description": "Mehr Essen als Spiel. Kinder lieben es, ihr Essen selbst zu gestalten, und es ist gleich das Mittag- oder Abendessen.",
-   "instructions": [
-    "1. Legt fertige Pizzaböden bereit (Toastbrötchen, Pita, fertiger Teig).",
-    "2. Stellt Schüsseln mit Belag hin: Soße, Käse, Salami, Gemüse usw.",
-    "3. Jedes Kind gestaltet sein eigenes Pizza-Meisterwerk.",
-    "4. Nach Packungsangabe backen und genießen!"
-   ],
-   "materials": [
-    "fertige Pizzaböden",
-    "Pizzasoße",
-    "geriebener Käse",
-    "verschiedene Beläge",
-    "Backbleche"
-   ],
-   "safetyNotes": "Beim Backofen dabei sein. Vorher nach Allergien fragen.",
-   "parentTips": "Kommt immer super an und löst die Essensfrage. Backpapier auf den Blechen spart das Putzen.",
-   "variations": [
-    "Challenge mit „verrückten Zutaten“.",
-    "Mit Ausstechformen lustige Formen aus dem Teig machen."
-   ]
-  },
-  {
-   "id": "bday9019",
-   "title": "Marshmallow-Ingenieure",
-   "description": "Eine einfache Bau-Challenge nur mit Zahnstochern und Marshmallows.",
-   "instructions": [
-    "1. Jeder Spieler oder jedes Team bekommt einen Haufen Mini-Marshmallows und Zahnstocher.",
-    "2. Stellt eine Aufgabe: „Baut den höchsten Turm“, „Baut eine Brücke, die ein Buch trägt“, „Baut einen Würfel“.",
-    "3. Legt eine Zeit fest. Testet die Bauwerke und kürt die Sieger."
-   ],
-   "materials": [
-    "Mini-Marshmallows",
-    "Zahnstocher"
-   ],
-   "safetyNotes": "Vorsicht mit den Spitzen der Zahnstocher. Bei kleinen Geschwistern dabei sein.",
-   "parentTips": "Die Marshmallows kleben etwas, sind aber ein lustiges, essbares Baumaterial. Danach dürfen die Bauwerke gegessen werden!",
-   "variations": [
-    "Gummibärchen oder Weingummi statt Marshmallows.",
-    "Ein bestimmtes Tier oder einen Gegenstand bauen."
    ]
   },
   {

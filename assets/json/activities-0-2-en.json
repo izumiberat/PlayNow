@@ -1489,58 +1489,6 @@
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
     {
-      "id": "31",
-      "title": "Baby dance party",
-      "description": "Musical exploration through movement",
-      "instructions": [
-        "1. Hold baby securely",
-        "2. Play diverse music styles",
-        "3. Change movements with each song",
-        "4. Watch for engagement cues"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "music player"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "constant",
-      "messLevel": "none",
-      "noiseLevel": "loud",
-      "situations": [
-        "normal",
-        "rainy-day"
-      ],
-      "skills": [
-        "motor",
-        "creative"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Keep volume moderate",
-      "parentTips": "Notice which rhythms baby prefers",
-      "variations": [
-        "Use scarves for visual tracking",
-        "Try cultural music styles"
-      ],
-      "source": "traditional",
-      "tags": [
-        "music",
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "32",
       "title": "Where's baby?",
       "description": "Object permanence development",
@@ -1586,54 +1534,6 @@
         "cognitive"
       ],
       "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "33",
-      "title": "Gentle baby exercises",
-      "description": "Range-of-motion activities",
-      "instructions": [
-        "1. Place baby on back",
-        "2. Gently cycle legs",
-        "3. Cross arms over chest",
-        "4. Narrate movements ('Bend! Stretch!')"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "normal",
-        "playtime"
-      ],
-      "skills": [
-        "motor"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Stop if baby resists movement",
-      "parentTips": "Perfect for diaper change transitions",
-      "variations": [
-        "Add nursery rhymes",
-        "Incorporate massage"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
@@ -1829,56 +1729,6 @@
         "Include outdoor textures"
       ],
       "source": "reggio-emilia",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "38",
-      "title": "Flashlight shadows",
-      "description": "Visual tracking in low light",
-      "instructions": [
-        "1. Dim room slightly",
-        "2. Shine flashlight on wall",
-        "3. Move light slowly",
-        "4. Encourage baby to track movement"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "flashlight"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "bedtime",
-        "rainy-day"
-      ],
-      "skills": [
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Never shine directly in eyes",
-      "parentTips": "Use warm white light to reduce glare",
-      "variations": [
-        "Add colored gels",
-        "Create simple shadow shapes"
-      ],
-      "source": "original",
       "tags": [
         "sensory"
       ],
@@ -2131,108 +1981,6 @@
       "source": "original",
       "tags": [
         "motor"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "44",
-      "title": "Shadow puppet show",
-      "description": "Imaginative light play",
-      "instructions": [
-        "1. Shine flashlight on wall",
-        "2. Create simple animal shapes",
-        "3. Narrate short stories",
-        "4. Let baby touch shadows"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "flashlight"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "bedtime",
-        "rainy-day"
-      ],
-      "skills": [
-        "creative",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Never shine directly in eyes",
-      "parentTips": "Keep stories very short",
-      "variations": [
-        "Use baby's hands to make shadows",
-        "Add simple props"
-      ],
-      "source": "original",
-      "tags": [
-        "pretend-play"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "45",
-      "title": "Mirror dancing",
-      "description": "Self-recognition through movement",
-      "instructions": [
-        "1. Hold baby facing mirror",
-        "2. Dance to music",
-        "3. Point to reflections",
-        "4. Make synchronized movements"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "baby-safe mirror"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "normal",
-        "playtime"
-      ],
-      "skills": [
-        "motor",
-        "emotional"
-      ],
-      "specialNeeds": [
-        "autism-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure mirror is securely mounted",
-      "parentTips": "Use slow movements for easier tracking",
-      "variations": [
-        "Add scarves for visual effect",
-        "Try different dance styles"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -2639,56 +2387,6 @@
       "lastUpdated": "2025-03-15T09:10:00Z"
     },
     {
-      "id": "sos4",
-      "title": "Sock Peekaboo",
-      "description": "Gentle surprise game using clothing",
-      "instructions": [
-        "1. Remove baby's sock",
-        "2. Hide sock behind your back",
-        "3. Slowly reveal sock saying 'peek!'",
-        "4. Gently rub sock on baby's tummy"
-      ],
-      "ageGroup": "0-2",
-      "duration": 5,
-      "location": "indoor",
-      "materials": [
-        "baby sock"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "diaper-change",
-        "bedtime"
-      ],
-      "skills": [
-        "cognitive",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Avoid covering face",
-      "parentTips": "Use textured socks for extra interest",
-      "variations": [
-        "Use bib instead of sock"
-      ],
-      "source": "traditional",
-      "tags": [
-        "bonding"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:15:00Z"
-    },
-    {
       "id": "sos5",
       "title": "Palm Tracing",
       "description": "Sensory exploration of hands",
@@ -2743,7 +2441,7 @@
       "description": "Sensory bottle using pantry items",
       "instructions": [
         "1. Fill small bottle with 1/4 cup rice",
-        "2. Seal tightly with tape",
+        "2. Glue the lid on, then wrap tape around it",
         "3. Shake slowly near baby's ear",
         "4. Let baby grasp bottle"
       ],
@@ -2776,7 +2474,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Supervise mouthing",
+      "safetyNotes": "Use a thick bottle, glue the lid shut and check it before each use. Stay close: rice is a choking hazard.",
       "parentTips": "Make multiple with different fillers",
       "variations": [
         "Add food coloring to rice"
@@ -2788,54 +2486,6 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:25:00Z"
-    },
-    {
-      "id": "sos7",
-      "title": "Footsie Rhymes",
-      "description": "Gentle foot play with nursery rhymes",
-      "instructions": [
-        "1. Hold baby's feet while they lie down",
-        "2. Gently bounce feet to rhythm",
-        "3. Recite 'This Little Piggy'",
-        "4. Massage soles between verses"
-      ],
-      "ageGroup": "0-2",
-      "duration": 5,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "diaper-change",
-        "bedtime"
-      ],
-      "skills": [
-        "cognitive",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Avoid tickling if baby resists",
-      "parentTips": "Use whisper-voice for calm mood",
-      "variations": [
-        "Invent personalized rhymes"
-      ],
-      "source": "traditional",
-      "tags": [
-        "bonding"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:30:00Z"
     },
     {
       "id": "sos8",
@@ -2937,54 +2587,6 @@
       "lastUpdated": "2025-03-15T09:40:00Z"
     },
     {
-      "id": "sos10",
-      "title": "Lap Bounces",
-      "description": "Gentle movement to simple rhythms",
-      "instructions": [
-        "1. Sit baby facing outward on knees",
-        "2. Hold securely under arms",
-        "3. Gently bounce to simple chant",
-        "4. Vary speed and intensity"
-      ],
-      "ageGroup": "0-2",
-      "duration": 5,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "fussy-time",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Support neck for young infants",
-      "parentTips": "Use calming motions when winding down",
-      "variations": [
-        "Side-to-side rocking instead"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:45:00Z"
-    },
-    {
       "id": "sos11",
       "title": "Shadow Hands",
       "description": "Wall shadow exploration",
@@ -3033,56 +2635,6 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-03-15T09:50:00Z"
-    },
-    {
-      "id": "sos12",
-      "title": "Texture Walk",
-      "description": "Sensory foot exploration",
-      "instructions": [
-        "1. Hold baby standing on floor",
-        "2. Place different fabrics under feet",
-        "3. Gently step on each texture",
-        "4. Describe sensations ('bumpy', 'soft')"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "fabric scraps (towel, silk, carpet)"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "low",
-      "noiseLevel": "quiet",
-      "situations": [
-        "tummy-time",
-        "playdate"
-      ],
-      "skills": [
-        "sensory",
-        "motor"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure fabrics are clean",
-      "parentTips": "Great for pre-walkers",
-      "variations": [
-        "Use household items like bubble wrap"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:55:00Z"
     },
     {
       "id": "sos13",
@@ -3237,169 +2789,6 @@
       "lastUpdated": "2025-03-15T10:10:00Z"
     },
     {
-      "id": "bday1",
-      "title": "Bubble Bonanza",
-      "description": "Mesmerizing bubble play that delights infants and toddlers",
-      "instructions": [
-        "1. Set up a bubble machine in an open area",
-        "2. Turn on the machine to release bubbles",
-        "3. Hold babies who can't sit independently to see bubbles",
-        "4. Encourage mobile toddlers to chase and pop bubbles"
-      ],
-      "ageGroup": "0-2",
-      "duration": 15,
-      "location": "outdoor",
-      "materials": [
-        "bubble machine",
-        "bubble solution"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "low",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure bubble solution is non-toxic and supervise near slippery surfaces",
-      "parentTips": "Place machine elevated to prevent toddlers from tipping it over",
-      "variations": [
-        "DIY bubble wands",
-        "Add food coloring to solution"
-      ],
-      "source": "traditional",
-      "tags": [
-        "sensory",
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday2",
-      "title": "Sensory Ball Pit",
-      "description": "Soft play area with plastic balls for tactile exploration",
-      "instructions": [
-        "1. Fill inflatable kiddie pool with plastic balls",
-        "2. Assist babies in sitting among the balls",
-        "3. Show toddlers how to gently toss and scoop balls",
-        "4. Add soft toys for discovery play"
-      ],
-      "ageGroup": "0-2",
-      "duration": 20,
-      "location": "indoor",
-      "materials": [
-        "inflatable pool",
-        "plastic ball pit balls",
-        "soft toys"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "medium",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "sensory"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "medium",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure constant supervision to prevent balls from covering faces",
-      "parentTips": "Use larger balls for younger babies to reduce choking risk",
-      "variations": [
-        "Add textured balls",
-        "Hide toys for discovery"
-      ],
-      "source": "traditional",
-      "tags": [
-        "sensory",
-        "motor"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday3",
-      "title": "Peek-a-Boo Parade",
-      "description": "Interactive hiding game with parents and soft toys",
-      "instructions": [
-        "1. Adults form circle around toddlers with large sheet",
-        "2. Parents pop up from behind sheet with puppets/soft toys",
-        "3. Call child's name when appearing",
-        "4. Encourage older toddlers to take turns popping up"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "large sheet",
-        "soft toys",
-        "puppets"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "social",
-        "emotional"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure clear space without tripping hazards",
-      "parentTips": "Use high-contrast toys for younger babies' visual development",
-      "variations": [
-        "Different hiding spots",
-        "Incorporating favorite characters"
-      ],
-      "source": "traditional",
-      "tags": [
-        "pretend-play",
-        "social"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
       "id": "bday4",
       "title": "Simple Color Sorting",
       "description": "Basic color matching with large, chunky items",
@@ -3448,170 +2837,6 @@
       "tags": [
         "cognitive",
         "motor"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday5",
-      "title": "DIY Photo Booth",
-      "description": "Simple photo area with baby-safe props",
-      "instructions": [
-        "1. Set up themed backdrop against wall",
-        "2. Place baby-safe props in basket",
-        "3. Use phone/tablet for photos",
-        "4. Capture babies with parents/props"
-      ],
-      "ageGroup": "0-2",
-      "duration": 20,
-      "location": "indoor",
-      "materials": [
-        "themed backdrop",
-        "baby-safe props",
-        "phone/tablet"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "social",
-        "creative"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Avoid props with small parts or sharp edges",
-      "parentTips": "Include texture props for sensory exploration",
-      "variations": [
-        "Themed backgrounds",
-        "Digital filters"
-      ],
-      "source": "original",
-      "tags": [
-        "creative",
-        "social"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday6",
-      "title": "Storytime Circle",
-      "description": "Group reading with interactive board books",
-      "instructions": [
-        "1. Arrange babies on parents' laps in circle",
-        "2. Read high-contrast board books",
-        "3. Use animated voices and sounds",
-        "4. Encourage tactile exploration of books"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "board books",
-        "cushions"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "cognitive",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure books are sturdy without detachable parts",
-      "parentTips": "Choose books with textures or sound buttons for engagement",
-      "variations": [
-        "Themed stories",
-        "Multilingual reading"
-      ],
-      "source": "traditional",
-      "tags": [
-        "storytelling",
-        "quiet-time"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday7",
-      "title": "Water Table Fun",
-      "description": "Sensory water exploration with safe utensils",
-      "instructions": [
-        "1. Fill water table with few inches of water",
-        "2. Add cups, strainers, and bath toys",
-        "3. Demonstrate pouring and scooping",
-        "4. Supervise closely as children explore"
-      ],
-      "ageGroup": "0-2",
-      "duration": 20,
-      "location": "outdoor",
-      "materials": [
-        "water table",
-        "cups",
-        "strainers",
-        "bath toys"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "constant",
-      "messLevel": "high",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "sensory",
-        "motor"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "summer",
-      "safetyNotes": "Never leave children unattended with water",
-      "parentTips": "Have towels ready and use warm water if possible",
-      "variations": [
-        "Add food coloring",
-        "Ice cube addition"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "water-play",
-        "sensory"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -3672,10 +2897,10 @@
     },
     {
       "id": "bday9",
-      "title": "Play-Doh Exploration",
+      "title": "Play Dough Exploration",
       "description": "Tactile dough play with simple tools",
       "instructions": [
-        "1. Provide toddler-safe Play-Doh portions",
+        "1. Provide toddler-safe play dough portions",
         "2. Offer simple tools and cutters",
         "3. Demonstrate pressing and poking",
         "4. Supervise to prevent mouthing"
@@ -3684,7 +2909,7 @@
       "duration": 15,
       "location": "indoor",
       "materials": [
-        "toddler-safe Play-Doh",
+        "toddler-safe play dough",
         "simple tools"
       ],
       "prep": "quick",
@@ -3720,58 +2945,6 @@
         "crafts"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday10",
-      "title": "Beach Ball Keep-Up",
-      "description": "Gentle batting game with a big, light beach ball",
-      "instructions": [
-        "1. Inflate a large beach ball (adult only)",
-        "2. Show how to gently bat the ball",
-        "3. Encourage keeping it in the air",
-        "4. Celebrate every effort"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "large beach ball"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "low",
-      "noiseLevel": "moderate",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "No balloons before 3: they are a choking hazard. A big beach ball is safer and moves slowly.",
-      "parentTips": "Let a little air out so the ball is softer and easier to catch",
-      "variations": [
-        "Use a light scarf that floats down slowly",
-        "Colour game: name the colours on the ball"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement",
-        "motor"
-      ],
-      "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
     },
@@ -3983,59 +3156,6 @@
       "tags": [
         "sensory",
         "motor"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
-    },
-    {
-      "id": "bday15",
-      "title": "Mirror Mimic",
-      "description": "Facial expression exploration with safe mirror",
-      "instructions": [
-        "1. Place unbreakable mirror against wall",
-        "2. Sit with babies facing mirror",
-        "3. Make exaggerated expressions",
-        "4. Name emotions as you play"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "unbreakable mirror"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "birthday-party",
-        "playdate"
-      ],
-      "skills": [
-        "emotional",
-        "social"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure mirror is securely positioned and unbreakable",
-      "parentTips": "Use high-contrast props near mirror for visual interest",
-      "variations": [
-        "Adding masks",
-        "Incorporating sound effects"
-      ],
-      "source": "montessori",
-      "tags": [
-        "social",
-        "emotional"
       ],
       "difficulty": 1,
       "popularity": 0.0,
