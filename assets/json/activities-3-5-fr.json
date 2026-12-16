@@ -3028,6 +3028,272 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "n3101",
+      "title": "Le burrito",
+      "description": "Enroule l'enfant dans une couverture comme un burrito, ajoute une garniture pour de faux, puis déroule-le d'un grand geste.",
+      "instructions": [
+        "1. Étale une couverture par terre et fais-le s'allonger sur un bord, la tête dehors",
+        "2. Enroule-le bien, sans serrer",
+        "3. Ajoute la garniture avec les mains : du fromage (chatouilles du bout des doigts), de la sauce (une petite pression)",
+        "4. Fais semblant de croquer un gros morceau… puis tiens le bord et déroule-le sur le sol",
+        "5. Inversez : il enroule une peluche, ou toi si tu oses"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "à l'intérieur",
+      "materials": [
+        "une couverture ou une grande serviette"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "moyenne",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "normal",
+        "playtime"
+      ],
+      "skills": [
+        "sensoriel",
+        "émotionnel",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté aux besoins sensoriels"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Garde toujours la tête et le visage hors de la couverture. On arrête dès qu'il dit stop.",
+      "parentTips": "Beaucoup d'enfants adorent cette pression ferme et douillette. Laisse-le choisir la garniture et s'il veut être plus ou moins serré.",
+      "variations": [
+        "Un sushi avec une serviette",
+        "Dérouler lentement en faisant le compte à rebours d'une fusée"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "complicité",
+        "sensoriel"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n3102",
+      "title": "1, 2, 3, soleil",
+      "description": "Tu es face au mur et tu comptes ; l'enfant avance vers toi et se fige dès que tu te retournes. Un classique qui te demande très peu d'énergie.",
+      "instructions": [
+        "1. Place-toi au bout de la pièce ou du jardin, face au mur",
+        "2. L'enfant part de l'autre bout",
+        "3. Dis « 1, 2, 3… » dos tourné : il avance vers toi",
+        "4. Dis « …soleil ! » et retourne-toi : s'il bouge encore, il recule de quelques pas",
+        "5. Quand il touche ton dos, vous échangez les rôles"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "élevée",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "au parc",
+        "jour de pluie",
+        "playdate",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Joue la surprise en grand quand il arrive près de toi. À cet âge, tout le plaisir est d'approcher en cachette et de gagner.",
+      "variations": [
+        "Avancer comme un animal : un chat, puis une statue",
+        "Compter très lentement, puis très vite"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n3103",
+      "title": "L'enfant le plus fort du monde",
+      "description": "Mets-toi à genoux ou assieds-toi sur un coussin et laisse l'enfant te renverser d'une petite poussée. Tu tombes à chaque fois en faisant tout un cinéma. Rire ensemble aide à évacuer les frustrations.",
+      "instructions": [
+        "1. Mets-toi à genoux ou assieds-toi sur un matelas ou un tas de coussins",
+        "2. Fanfaronne un peu : « Personne ne peut me faire tomber ! »",
+        "3. Il pousse tes épaules : tu résistes une seconde, puis tu tombes avec un grand « Noooon ! »",
+        "4. Relève-toi, fanfaronne encore, sois de plus en plus surpris",
+        "5. Fais parfois semblant d'être sur le point de gagner, puis laisse-le gagner à la fin"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "à l'intérieur",
+      "materials": [
+        "un matelas ou des coussins"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "élevée",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "bruyant",
+      "situations": [
+        "jour de pluie",
+        "normal",
+        "fatigue"
+      ],
+      "skills": [
+        "émotionnel",
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Jouez sur une surface molle et poussez seulement les épaules ou les mains. On arrête si quelqu'un a mal ou peur.",
+      "parentTips": "Les enfants sont petits et on leur dit quoi faire toute la journée. Se sentir fort et te faire rire leur fait beaucoup de bien, surtout après une journée difficile.",
+      "variations": [
+        "Il n'a le droit de pousser qu'avec un doigt",
+        "Le coussin est un bateau : si tu tombes, tu es dans la mer"
+      ],
+      "source": "original",
+      "tags": [
+        "complicité",
+        "mouvement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "c3001",
+      "title": "Le chat-ombre",
+      "description": "Par une journée de soleil, courez l'un après l'autre et essayez de marcher sur l'ombre de l'autre. Un jeu pour courir, rire et découvrir comment bougent les ombres.",
+      "instructions": [
+        "1. Sortez par une journée ensoleillée, idéalement le matin ou en fin d'après-midi quand les ombres sont longues",
+        "2. Montre-lui son ombre : agitez les bras, sautez, regardez ce qu'elle fait",
+        "3. Choisissez qui est le chat : il essaie de marcher sur l'ombre de l'autre",
+        "4. Si on marche sur ton ombre, c'est toi le chat",
+        "5. Cache ton ombre à l'ombre d'un arbre ou d'un mur pour être à l'abri 5 secondes"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "en extérieur",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "élevée",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "bruyant",
+      "situations": [
+        "ensoleillé",
+        "au parc",
+        "playdate",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "science"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Dans l'herbe ou dans un parc, loin des routes.",
+      "parentTips": "Va doucement au début pour qu'il puisse t'attraper. Remarquez ensemble que les ombres sont longues quand le soleil est bas.",
+      "variations": [
+        "Statues d'ombre : on se fige dans une pose rigolote, l'autre la copie",
+        "Faire se serrer la main à vos ombres sans vous toucher"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "c3002",
+      "title": "Cache-cache magique",
+      "description": "Le cache-cache classique avec un peu de magie : quand le chercheur dit le mot magique, ceux qui sont cachés répondent par un tout petit bruit. Parfait pour les petits qui ont du mal à rester cachés… ou à te trouver.",
+      "instructions": [
+        "1. Choisissez ensemble un mot magique (abracadabra, citrouille…) et les pièces où l'on peut se cacher",
+        "2. Le chercheur se cache les yeux et compte jusqu'à 10 à voix haute",
+        "3. Les autres se cachent",
+        "4. Quand le chercheur dit le mot magique, ceux qui sont cachés répondent par un tout petit bruit (un miaou, un « ding »)",
+        "5. Une fois tout le monde trouvé, on échange : le premier trouvé compte à son tour"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "à l'intérieur",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "playdate",
+        "normal",
+        "anniversaire"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Mettez-vous d'accord sur les cachettes interdites : pas de frigo, de machine à laver, de coffre ni rien qui se ferme.",
+      "parentTips": "Les petits se cachent souvent au même endroit ou pouffent de rire : joue le jeu et fais semblant de chercher partout ailleurs d'abord. Être trouvé, c'est la moitié du plaisir.",
+      "variations": [
+        "Cacher une peluche au lieu de se cacher",
+        "Dans le noir avec une lampe de poche (version « nuit »)"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "social"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
     }
   ]
 }

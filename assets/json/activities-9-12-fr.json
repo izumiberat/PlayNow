@@ -3277,6 +3277,275 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "n9115",
+      "title": "Debout dos à dos",
+      "description": "Asseyez-vous dos à dos, bras dessus bras dessous, et essayez de vous lever ensemble sans les mains. Ça ne marche que si vous coopérez.",
+      "instructions": [
+        "1. Asseyez-vous par terre dos à dos, genoux pliés, pieds à plat",
+        "2. Accrochez-vous par les coudes",
+        "3. Comptez jusqu'à trois et poussez l'un contre l'autre pour vous lever ensemble",
+        "4. Si vous tombez, riez, cherchez ce qui n'a pas marché et recommencez",
+        "5. Réussi ? Essayez de vous rasseoir lentement sans tomber"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "moyenne",
+      "kidCount": "2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "au parc",
+        "jour de pluie",
+        "playdate"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Sur un sol qui ne glisse pas ou dans l'herbe, pas sur un tapis qui peut glisser.",
+      "parentTips": "Il n'y a pas de gagnant : soit vous y arrivez tous les deux, soit non. Se parler (« pousse plus », « attends-moi »), c'est ça le vrai jeu.",
+      "variations": [
+        "Face à face en se tenant les mains, pointes de pieds collées",
+        "Ajouter une troisième personne"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement",
+        "complicité"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n9116",
+      "title": "Les mains rapides",
+      "description": "L'un tend les mains paumes vers le haut, l'autre pose les siennes dessus, paumes vers le bas. Celui du dessous essaie de taper les mains du dessus avant qu'elles s'échappent. Un jeu de réflexes qui se joue partout, même assis.",
+      "instructions": [
+        "1. Mettez-vous face à face. Tu tends les mains, paumes vers le haut",
+        "2. Il pose ses mains sur les tiennes, paumes vers le bas, en les effleurant à peine",
+        "3. Quand tu veux, essaie de taper le dos de ses mains avant qu'il les retire",
+        "4. Si tu touches, tu rejoues. Si tu rates, vous échangez",
+        "5. Les feintes sont permises : sursauter ne compte pas, seule la touche compte"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "salle d'attente",
+        "restaurant",
+        "normal",
+        "voyage",
+        "fatigue"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Tape légèrement : le but est de toucher, pas de faire mal.",
+      "parentTips": "Les enfants ont souvent de meilleurs réflexes que les adultes. Laisse-le s'en rendre compte, et savoure tes défaites.",
+      "variations": [
+        "Avec une seule main",
+        "En cinq points"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n9117",
+      "title": "Sumo à genoux",
+      "description": "À genoux dans un cercle de coussins, poussez-vous doucement avec les épaules ou les mains. Celui qui sort du cercle ou tombe perd la manche. À genoux, vous êtes à la même hauteur : le combat est équitable.",
+      "instructions": [
+        "1. Faites un cercle sur un sol souple avec des coussins ou une corde",
+        "2. À genoux face à face au milieu, saluez-vous comme des sumos",
+        "3. Au « Hakkeyoi ! », poussez avec les épaules ou les mains",
+        "4. Le premier qui touche le sol hors du cercle, ou tombe sur le côté, perd",
+        "5. En cinq manches. Dose ta force pour que chaque combat soit serré"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "à l'intérieur",
+      "materials": [
+        "un matelas, un tapis ou des coussins"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "élevée",
+      "kidCount": "2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "bruyant",
+      "situations": [
+        "jour de pluie",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH",
+        "adapté aux besoins sensoriels"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "On pousse seulement épaule contre épaule ou main contre main, jamais la tête. Écarte les meubles.",
+      "parentTips": "À genoux, la différence de taille s'efface. Laisse-le sentir qu'il peut vraiment te faire bouger, et dis-le tout haut quand il est fort.",
+      "variations": [
+        "Chacun tient un coussin devant lui",
+        "Version équilibre : accroupis au lieu d'à genoux"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement",
+        "complicité"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n9118",
+      "title": "Heureusement, malheureusement",
+      "description": "Construisez une histoire une phrase chacun, en alternant bonne et mauvaise nouvelle. Ça devient absurde très vite.",
+      "instructions": [
+        "1. Le premier commence : « Un matin, un chien a trouvé un ballon. »",
+        "2. La phrase suivante commence par « Heureusement… » (« Heureusement, le ballon pouvait voler. »)",
+        "3. La suivante commence par « Malheureusement… » (« Malheureusement, il a foncé droit dans un orage. »)",
+        "4. Continuez à alterner jusqu'à ce que quelqu'un trouve une fin heureuse (ou ridicule)",
+        "5. Celui qui finit commence l'histoire suivante"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "trajet en voiture",
+        "salle d'attente",
+        "restaurant",
+        "au coucher",
+        "voyage"
+      ],
+      "skills": [
+        "language",
+        "créatif"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Fais tes « malheureusement » les plus dramatiques possible. C'est en sortant le héros du pétrin que son imagination s'envole.",
+      "variations": [
+        "Partir d'un vrai moment de la journée",
+        "Le même jeu dans une langue que vous apprenez"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "histoire",
+        "langues"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n9119",
+      "title": "Défis d'une minute",
+      "description": "Trois petits défis contre la montre, avec ce qui traîne à la maison. Chacun essaie et vous comparez… ou vous faites équipe pour battre votre record.",
+      "instructions": [
+        "1. Règle un minuteur sur une minute",
+        "2. Défi 1 : empiler un maximum de pièces d'une seule main",
+        "3. Défi 2 : garder un ballon de baudruche en l'air seulement avec la tête et les genoux",
+        "4. Défi 3 : monter une pyramide de gobelets et la redémonter",
+        "5. L'enfant invente le défi 4, avec des règles que tu dois suivre"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "à l'intérieur",
+      "materials": [
+        "un minuteur",
+        "quelques pièces",
+        "des gobelets en carton",
+        "un ballon de baudruche"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "jour de pluie",
+        "playdate",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Essayez de battre votre meilleur score commun plutôt que l'un l'autre. Comme ça personne ne perd, et on a envie de rejouer.",
+      "variations": [
+        "De la main gauche seulement",
+        "Des boules de coton d'un bol à l'autre avec une cuillère"
+      ],
+      "source": "original",
+      "tags": [
+        "mouvement",
+        "motor"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
     }
   ]
 }
