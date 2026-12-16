@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-label="Card trick: the key card ends up just before the chosen card">
+<g font-family="Arial,sans-serif" font-weight="700">
+<!-- step 1: peek bottom card -->
+<g transform="translate(20,40)"><rect width="70" height="100" rx="8" fill="#fffaf2" stroke="#2b3a55" stroke-width="2.5"/><rect x="6" y="-6" width="70" height="100" rx="8" fill="#fffaf2" stroke="#2b3a55" stroke-width="2.5"/>
+<path d="M18 120 q22 14 44 0" stroke="#e0892b" stroke-width="2.5" fill="none"/><circle cx="40" cy="130" r="4" fill="#e0892b"/>
+<text x="26" y="58" font-size="26" fill="#e0892b">♥7</text><text x="30" y="-16" font-size="16" fill="#2b3a55">1</text></g>
+<!-- step 2: chosen card on top, cut -->
+<g transform="translate(140,40)"><rect width="70" height="100" rx="8" fill="#fffaf2" stroke="#2b3a55" stroke-width="2.5"/><text x="20" y="58" font-size="30" fill="#2b3a55">?</text>
+<path d="M80 30 q20 20 0 40" stroke="#2b3a55" stroke-width="2.5" fill="none"/><path d="M76 66 l4 6 6 -4" stroke="#2b3a55" stroke-width="2.5" fill="none"/>
+<text x="30" y="-16" font-size="16" fill="#2b3a55">2</text></g>
+<!-- step 3: spread, key then chosen -->
+<g transform="translate(240,40)"><text x="40" y="-16" font-size="16" fill="#2b3a55">3</text>
+<g fill="#fffaf2" stroke="#2b3a55" stroke-width="2"><rect x="0" y="10" width="44" height="64" rx="6"/><rect x="18" y="14" width="44" height="64" rx="6" stroke="#e0892b" stroke-width="3"/><rect x="36" y="18" width="44" height="64" rx="6" stroke="#2b3a55" stroke-width="3"/><rect x="54" y="22" width="44" height="64" rx="6"/></g>
+<text x="20" y="46" font-size="15" fill="#e0892b">♥7</text><text x="46" y="54" font-size="20" fill="#2b3a55">★</text>
+<path d="M58 98 v18" stroke="#2b3a55" stroke-width="2.5"/><path d="M52 110 l6 8 6-8" stroke="#2b3a55" stroke-width="2.5" fill="none"/></g>
+</g>
+</svg>

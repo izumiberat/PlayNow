@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-label="Card castle: leaning pairs, flat cards on top">
+<g fill="#fffaf2" stroke="#2b3a55" stroke-width="2.5" stroke-linejoin="round">
+<!-- bottom row: 3 A-frames -->
+<path d="M40 230 L70 160 L74 162 L46 230Z"/><path d="M100 230 L70 160 L66 162 L94 230Z"/>
+<path d="M140 230 L170 160 L174 162 L146 230Z"/><path d="M200 230 L170 160 L166 162 L194 230Z"/>
+<path d="M240 230 L270 160 L274 162 L246 230Z"/><path d="M300 230 L270 160 L266 162 L294 230Z"/>
+<!-- flat cards -->
+<rect x="66" y="152" width="108" height="6" rx="1"/><rect x="166" y="152" width="108" height="6" rx="1"/>
+<!-- second row: 2 A-frames -->
+<path d="M90 152 L120 82 L124 84 L96 152Z"/><path d="M150 152 L120 82 L116 84 L144 152Z"/>
+<path d="M190 152 L220 82 L224 84 L196 152Z"/><path d="M250 152 L220 82 L216 84 L244 152Z"/>
+<rect x="116" y="74" width="108" height="6" rx="1"/>
+<!-- top -->
+<path d="M140 74 L170 10 L174 12 L146 74Z"/><path d="M200 74 L170 10 L166 12 L194 74Z"/>
+</g>
+<line x1="10" y1="232" x2="350" y2="232" stroke="#2b3a55" stroke-width="1.5" stroke-dasharray="3 5"/>
+</svg>

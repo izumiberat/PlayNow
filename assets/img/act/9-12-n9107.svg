@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-label="Big Dipper pointing to the Pole Star">
+<g fill="none" stroke="#2b3a55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="30,230 75,212 115,205 150,194 155,150 215,140 212,185 150,194"/>
+</g>
+<line x1="215" y1="140" x2="226" y2="44" stroke="#e0892b" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round"/>
+<g fill="#2b3a55"><circle cx="30" cy="230" r="5"/><circle cx="75" cy="212" r="5"/><circle cx="115" cy="205" r="5"/><circle cx="150" cy="194" r="5.5"/><circle cx="155" cy="150" r="5"/><circle cx="215" cy="140" r="6.5"/><circle cx="212" cy="185" r="6.5"/></g>
+<path fill="#e0892b" d="M227 16l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z"/>
+<g fill="none" stroke="#e0892b" stroke-width="2"><path d="M232 186 h14 M232 140 h14 M240 140 v46"/></g>
+<text x="252" y="168" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#e0892b">×1</text>
+<text x="238" y="98" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#e0892b">×5</text>
+</svg>
