@@ -686,9 +686,21 @@ function pickVoice(){try{var vs=speechSynthesis.getVoices()||[],want=VOICE_LANG[
   function score(v){var n=v.name||'',sc=0;if(/premium|enhanced|améliorée|natural|neural|siri/i.test(n))sc+=4;if(v.localService)sc+=2;if(v.default)sc+=1;
     if(v.lang.replace('_','-')===want)sc+=1;if(/compact|eloquence|grandpa|grandma|bahh|bells|boing|bubbles|cellos|wobble|zarvox|trinoids|whisper|organ|albert|bad news|good news|jester|superstar/i.test(n))sc-=10;return sc;}
   return same.slice().sort(function(a,b){return score(b)-score(a);})[0];}catch(e){return null;}}
+// iPhone Safari mutes spoken voices with the silent switch on, but not <audio>. Playing a silent, looping
+// sound while reading moves the page's audio to "playback", so the voice can be heard too.
+var silentEl=null;
+function keepAudio(on){try{
+  if(!/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)||!('ontouchend' in document))return;
+  if(!silentEl){var n=8000,b=new Uint8Array(44+n),v=new DataView(b.buffer),w=function(o,t){for(var i=0;i<t.length;i++)b[o+i]=t.charCodeAt(i);};
+    w(0,'RIFF');v.setUint32(4,36+n,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+    v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);w(36,'data');v.setUint32(40,n,true);
+    for(var i=44;i<b.length;i++)b[i]=128;var str='';for(var j=0;j<b.length;j++)str+=String.fromCharCode(b[j]);
+    silentEl=new Audio('data:audio/wav;base64,'+btoa(str));silentEl.loop=true;silentEl.setAttribute('playsinline','');}
+  if(on){var pr=silentEl.play();if(pr&&pr.catch)pr.catch(function(){});}else silentEl.pause();
+}catch(e){}}
 function clearNow(){document.querySelectorAll('#s-body .now').forEach(function(n){n.classList.remove('now');});}
-function speakEnd(){speaking=false;clearNow();var b=$('speak');if(b)syncSpeak(b);}
-function stopSpeak(){var on=speaking;speaking=false;
+function speakEnd(){keepAudio(false);speaking=false;clearNow();var b=$('speak');if(b)syncSpeak(b);}
+function stopSpeak(){var on=speaking;speaking=false;keepAudio(false);
   if(nativeSpeech()){if(on)try{window.ReactNativeWebView.postMessage(JSON.stringify({speakStop:true}));}catch(e){}}
   else if(on||('speechSynthesis' in window&&speechSynthesis.speaking)){try{speechSynthesis.cancel();}catch(e){}}
   clearNow();var b=$('speak');if(b)syncSpeak(b);}
@@ -708,6 +720,7 @@ function speakBtn(b,parts){
     if(nativeSpeech()){try{window.ReactNativeWebView.postMessage(JSON.stringify({speak:{id:speakId,lang:VOICE_LANG[S.lang],rate:1,parts:list.map(function(p){return p[0];})}}));}catch(x){speakEnd();}return;}
     // iPhone/iPad Safari: 'playback' lets the voice be heard even with the silent switch on (Safari 16.4+, ignored elsewhere)
     try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch(x){}
+    keepAudio(true);
     try{speechSynthesis.cancel();}catch(x){}var v=pickVoice();
     list.forEach(function(p,i){var u=new SpeechSynthesisUtterance(p[0]);u.lang=v?v.lang:VOICE_LANG[S.lang];if(v)u.voice=v;u.rate=1;
       u.onstart=function(){if(speaking)showNow(p);};
