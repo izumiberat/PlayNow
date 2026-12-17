@@ -706,6 +706,8 @@ function speakBtn(b,parts){
     var list=parts().filter(function(p){return p[0];});if(!list.length)return;
     speaking=true;syncSpeak(btn);speakId++;speakParts=list;
     if(nativeSpeech()){try{window.ReactNativeWebView.postMessage(JSON.stringify({speak:{id:speakId,lang:VOICE_LANG[S.lang],rate:1,parts:list.map(function(p){return p[0];})}}));}catch(x){speakEnd();}return;}
+    // iPhone/iPad Safari: 'playback' lets the voice be heard even with the silent switch on (Safari 16.4+, ignored elsewhere)
+    try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch(x){}
     try{speechSynthesis.cancel();}catch(x){}var v=pickVoice();
     list.forEach(function(p,i){var u=new SpeechSynthesisUtterance(p[0]);u.lang=v?v.lang:VOICE_LANG[S.lang];if(v)u.voice=v;u.rate=1;
       u.onstart=function(){if(speaking)showNow(p);};
