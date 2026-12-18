@@ -427,7 +427,7 @@ footer li{margin-bottom:6px}
     <p data-i18n="story.insp">Play Now s'inspire aussi de ressources qui m'ont beaucoup apporté :</p>
     <ul class="story-links">
       <li><a href="https://handsonaswegrow.com/" target="_blank" rel="noopener">Hands On As We Grow</a><span data-i18n="story.r1">Un blog plein de bricolages et d'activités simples pour les petits, souvent avec ce qu'on a déjà à la maison : carton, scotch, papier, bouchons.</span></li>
-      <li><a href="https://handinhandparenting.com/fr" data-href-fr="https://handinhandparenting.com/fr" data-href-other="https://www.handinhandparenting.org/" target="_blank" rel="noopener">Hand in Hand Parenting</a><span data-i18n="story.r2">Une approche pour garder le lien avec son enfant quand c'est difficile (colères, pleurs, refus). C'est là que j'ai découvert le « temps spécial » : quelques minutes où l'enfant mène le jeu et où le parent suit, sans téléphone.</span><span class="only-fr" data-only-lang="fr">Il existe aussi une <a href="https://join.handinhandparenting.org/users/onboarding/choose_plan?plan_id=1784215&amp;bundle_token=631b450a8d3e8c0b5f80961ce81d242a&amp;prefer_signup=false&amp;utm_source=manual" target="_blank" rel="noopener">communauté gratuite en français</a> pour échanger avec d'autres parents.</span></li>
+      <li><a href="https://handinhandparenting.com/fr" data-href-fr="https://handinhandparenting.com/fr" data-href-other="https://www.handinhandparenting.org/" target="_blank" rel="noopener">Hand in Hand Parenting</a><span data-i18n="story.r2">Une approche pour garder le lien avec son enfant quand c'est difficile (colères, pleurs, refus). C'est là que j'ai découvert le « temps spécial » : quelques minutes où l'enfant mène le jeu et où le parent suit, sans téléphone.</span></li>
       <li><i>The Art of Roughhousing</i>, Anthony T. DeBenedet &amp; Lawrence J. Cohen<span data-i18n="story.r3">Un livre d'un médecin et d'un psychologue sur les jeux de chahut pour rire : bataille de coussins, lutte sur le tapis, avion sur les jambes. Il explique pourquoi ces jeux rapprochent et propose des dizaines d'idées avec des règles simples pour que ça reste sûr. Parfait pour dépenser l'énergie ensemble.</span></li>
     </ul>
     <p data-i18n="story.p3">J'espère que Play Now aidera les parents, et tous ceux qui se sentent un peu loin des enfants, à se faire de beaux souvenirs avec eux. Quand les enfants auront quitté la maison, de quoi aurez-vous envie de vous souvenir ?</p>
@@ -734,7 +734,6 @@ function applyLang(){
   });
   // Some resources have French pages: link to them only on the French version.
   document.querySelectorAll('[data-href-fr]').forEach(function(a){ a.href = state.lang==='fr' ? a.dataset.hrefFr : a.dataset.hrefOther; });
-  document.querySelectorAll('[data-only-lang]').forEach(function(el){ el.hidden = el.dataset.onlyLang!==state.lang; });
   document.querySelectorAll('.langs button, .menu-langs button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===state.lang); });
   // German and Spanish are secondary: they only show in the header while chosen (otherwise in the menu and footer).
   document.querySelectorAll('.langs .lang-more').forEach(function(b){ b.hidden = b.dataset.lang!==state.lang; });
