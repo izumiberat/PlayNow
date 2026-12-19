@@ -1,0 +1,275 @@
+{
+ "note": "Books and shows to enjoy together, by age. To add a title: copy an entry, give it a new unique id, kind 'book' or 'show', 'title' = original title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age (Common Sense Media or publisher), 'by' = author or channel and years, 'about' and 'after' in fr/en/ja (de/es optional, English is used if missing), optional 'ours' = a personal line in fr/en/ja. No cover images (copyright).",
+ "items": [
+  {
+   "id": "team-umizoomi",
+   "kind": "show",
+   "title": "Team Umizoomi",
+   "ages": [
+    "3-5"
+   ],
+   "from": 3,
+   "by": "Nick Jr., 2010–2015",
+   "about": {
+    "fr": "Milli, Geo et leur ami robot Bot aident les habitants de leur ville avec des formes, des motifs et des nombres. Ils parlent aux enfants et les font compter avec eux.",
+    "en": "Milli, Geo and their robot friend Bot help people around their city using shapes, patterns and numbers. They talk to children and get them counting along.",
+    "ja": "ミリーとジオ、ロボットのボットが、形・パターン・数を使って町の人たちを助けます。画面の向こうから話しかけてくるので、子どもも一緒に数えます。",
+    "de": "Milli, Geo und ihr Roboterfreund Bot helfen den Leuten in ihrer Stadt mit Formen, Mustern und Zahlen. Sie sprechen die Kinder direkt an und zählen mit ihnen.",
+    "es": "Milli, Geo y su amigo robot Bot ayudan a la gente de su ciudad con formas, patrones y números. Hablan a los niños y cuentan con ellos."
+   },
+   "after": {
+    "fr": "Une chasse aux formes dans la maison ou dans la rue : qui trouve le premier un rond, un triangle, un rectangle ?",
+    "en": "Go on a shape hunt at home or outside: who can spot a circle, a triangle and a rectangle first?",
+    "ja": "家の中や外で「形さがし」。まる、さんかく、しかくを最初に見つけるのはだれ？",
+    "de": "Eine Formenjagd zu Hause oder draußen: Wer findet zuerst einen Kreis, ein Dreieck, ein Rechteck?",
+    "es": "Una caza de formas en casa o en la calle: ¿quién encuentra primero un círculo, un triángulo y un rectángulo?"
+   }
+  },
+  {
+   "id": "tumble-leaf",
+   "kind": "show",
+   "title": "Tumble Leaf",
+   "ages": [
+    "3-5"
+   ],
+   "from": 4,
+   "by": "Amazon, 2014–2019",
+   "about": {
+    "fr": "Fig, un petit renard bleu, découvre chaque jour un objet dans sa cabane à trouvailles et explore avec ses amis comment il fonctionne. Animation en pâte à modeler, douce et lente.",
+    "en": "Fig, a little blue fox, finds a new object in his Finding Place each day and explores how it works with his friends. Gentle, slow-paced stop-motion.",
+    "ja": "青い小さなキツネのフィグが、毎日「見つけ小屋」で見つけた物を友だちと試して、どう動くのかを発見します。ゆっくりやさしいストップモーション作品。",
+    "de": "Fig, ein kleiner blauer Fuchs, findet jeden Tag einen neuen Gegenstand und erforscht mit seinen Freunden, wie er funktioniert. Ruhiger, sanfter Stop-Motion-Trickfilm.",
+    "es": "Fig, un pequeño zorro azul, encuentra cada día un objeto nuevo y descubre con sus amigos cómo funciona. Animación stop-motion tranquila y tierna."
+   },
+   "after": {
+    "fr": "Faites votre « boîte à trouvailles » : mettez-y un objet du quotidien (entonnoir, aimant, ressort, lampe) et cherchez ensemble tout ce qu'on peut faire avec.",
+    "en": "Make your own finding box: put an everyday object in it (a funnel, a magnet, a spring, a torch) and explore together everything you can do with it.",
+    "ja": "自分たちの「見つけ箱」を作りましょう。じょうご、磁石、ばね、懐中電灯など身近な物を入れて、何ができるかいっしょに試します。",
+    "de": "Bastelt eure eigene Fundkiste: Legt einen Alltagsgegenstand hinein (Trichter, Magnet, Feder, Taschenlampe) und probiert zusammen aus, was man alles damit machen kann.",
+    "es": "Haced vuestra caja de hallazgos: meted un objeto cotidiano (un embudo, un imán, un muelle, una linterna) y descubrid juntos todo lo que se puede hacer con él."
+   }
+  },
+  {
+   "id": "mouk",
+   "kind": "show",
+   "title": "Mouk",
+   "t": {
+    "ja": "ムーク"
+   },
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "from": 4,
+   "by": "France 5, 2011",
+   "about": {
+    "fr": "Mouk l'ours et Chavapa le chat font le tour du monde à vélo. Dans chaque pays, ils rencontrent des enfants et découvrent leur vie, leurs jeux, leur cuisine.",
+    "en": "Mouk the bear and Chavapa the cat travel around the world by bike. In each country they meet children and discover their daily life, games and food.",
+    "ja": "クマのムークとネコのシャバパが自転車で世界一周。それぞれの国で子どもたちと出会い、くらしや遊び、食べ物を知っていきます。",
+    "de": "Mouk der Bär und Chavapa der Kater reisen mit dem Fahrrad um die Welt. In jedem Land treffen sie Kinder und entdecken ihren Alltag, ihre Spiele und ihr Essen.",
+    "es": "Mouk el oso y Chavapa el gato dan la vuelta al mundo en bici. En cada país conocen a niños y descubren su vida, sus juegos y su comida."
+   },
+   "after": {
+    "fr": "Retrouvez le pays de l'épisode sur une carte ou un globe, puis cherchez un plat de là-bas à cuisiner ensemble.",
+    "en": "Find the episode's country on a map or globe, then look up a dish from there to cook together.",
+    "ja": "地図や地球儀でその回の国をさがして、その国の料理をいっしょに作ってみましょう。",
+    "de": "Sucht das Land der Folge auf einer Karte oder einem Globus und dann ein Gericht von dort, das ihr zusammen kocht.",
+    "es": "Buscad el país del episodio en un mapa o un globo terráqueo, y luego un plato de allí para cocinar juntos."
+   }
+  },
+  {
+   "id": "creative-galaxy",
+   "kind": "show",
+   "title": "Creative Galaxy",
+   "ages": [
+    "3-5"
+   ],
+   "from": 4,
+   "by": "Amazon, 2013–2019",
+   "about": {
+    "fr": "Arty, un petit extraterrestre, résout les problèmes de sa planète grâce à l'art, en s'inspirant de vrais artistes. Chaque épisode se termine par un enfant qui fait un bricolage facile à refaire.",
+    "en": "Arty, a little alien, solves problems on his planet through art, inspired by real artists. Each episode ends with a child making an easy craft you can copy.",
+    "ja": "小さな宇宙人アーティが、本物の画家にヒントをもらいながら、アートで星の問題を解決します。最後に子どもがかんたんな工作を見せてくれます。",
+    "de": "Arty, ein kleiner Außerirdischer, löst Probleme auf seinem Planeten mit Kunst, inspiriert von echten Künstlern. Am Ende jeder Folge zeigt ein Kind eine einfache Bastelei.",
+    "es": "Arty, un pequeño extraterrestre, resuelve los problemas de su planeta con arte, inspirándose en artistas reales. Cada episodio termina con un niño haciendo una manualidad fácil."
+   },
+   "after": {
+    "fr": "Refaites le bricolage de la fin avec ce que vous avez à la maison : papier, colle, bouchons, peinture.",
+    "en": "Make the end-of-episode craft with whatever you have at home: paper, glue, bottle tops, paint.",
+    "ja": "最後の工作を、家にある紙、のり、ペットボトルのふた、絵の具でまねして作ってみましょう。",
+    "de": "Macht die Bastelei vom Ende mit dem nach, was ihr zu Hause habt: Papier, Kleber, Deckel, Farbe.",
+    "es": "Repetid la manualidad del final con lo que tengáis en casa: papel, pegamento, tapones, pintura."
+   }
+  },
+  {
+   "id": "wishenpoof",
+   "kind": "show",
+   "title": "Wishenpoof!",
+   "ages": [
+    "3-5"
+   ],
+   "from": 4,
+   "by": "Amazon, 2014–2019",
+   "about": {
+    "fr": "Bianca a le pouvoir d'exaucer des vœux, mais elle apprend avec son ours Bob que beaucoup de problèmes se règlent mieux sans magie : en parlant, en essayant, en s'entraidant.",
+    "en": "Bianca can make wishes come true, but with her bear Bob she learns that many problems are better solved without magic: by talking, trying and helping each other.",
+    "ja": "願いをかなえる力をもつビアンカ。でもクマのボブといっしょに、話し合ったり、やってみたり、助け合ったりすれば、魔法なしで解決できることが多いと学びます。",
+    "de": "Bianca kann Wünsche wahr werden lassen, aber mit ihrem Bären Bob lernt sie, dass sich viele Probleme ohne Zauberei besser lösen lassen: durch Reden, Ausprobieren und Helfen.",
+    "es": "Bianca puede hacer realidad los deseos, pero con su oso Bob aprende que muchos problemas se resuelven mejor sin magia: hablando, intentándolo y ayudándose."
+   },
+   "after": {
+    "fr": "Jouez à « Si j'avais un vœu » : chacun en fait un, puis on cherche ensemble comment le réaliser un peu, pour de vrai et sans magie.",
+    "en": "Play \"If I had a wish\": each of you makes one, then work out together how to make a little bit of it come true, for real and without magic.",
+    "ja": "「もし願いがひとつかなうなら」ごっこ。ひとりずつ願いを言って、魔法なしで少しだけ本当にかなえる方法をいっしょに考えます。",
+    "de": "Spielt „Wenn ich einen Wunsch frei hätte“: Jeder wünscht sich etwas, dann überlegt ihr zusammen, wie ein kleines Stück davon wirklich wahr werden kann, ohne Zauberei.",
+    "es": "Jugad a «Si tuviera un deseo»: cada uno pide uno y luego pensáis juntos cómo hacer realidad un poquito, de verdad y sin magia."
+   }
+  },
+  {
+   "id": "daniel-tiger",
+   "kind": "show",
+   "title": "Daniel Tiger's Neighborhood",
+   "t": {
+    "es": "Daniel Tigre"
+   },
+   "ages": [
+    "3-5"
+   ],
+   "from": 3,
+   "by": "PBS Kids, 2012–",
+   "about": {
+    "fr": "Daniel, un petit tigre, vit les petits soucis de son âge (colère, déception, nouveau bébé, première fois chez le coiffeur) et trouve à chaque fois une petite chanson pour s'aider. Inspiré de l'émission de Fred Rogers.",
+    "en": "Daniel, a little tiger, faces the small worries of his age (anger, disappointment, a new baby, a first haircut) and each time finds a little song to help. Inspired by Fred Rogers' show.",
+    "ja": "小さなトラのダニエルが、怒り、がっかり、赤ちゃんの誕生、初めての散髪など、その年ごろの小さな悩みに出会い、そのたびに短い歌で乗りこえます。フレッド・ロジャースの番組がもとになっています。",
+    "de": "Daniel, ein kleiner Tiger, erlebt die kleinen Sorgen seines Alters (Wut, Enttäuschung, ein neues Baby, der erste Friseurbesuch) und findet jedes Mal ein kleines Lied, das hilft. Inspiriert von der Sendung von Fred Rogers.",
+    "es": "Daniel, un pequeño tigre, vive las preocupaciones de su edad (enfado, decepción, un nuevo bebé, el primer corte de pelo) y siempre encuentra una cancioncita que le ayuda. Inspirada en el programa de Fred Rogers."
+   },
+   "after": {
+    "fr": "Reprenez ses petites chansons dans la vraie vie : au moment d'une colère, chantez ensemble celle qui dit de respirer et compter jusqu'à quatre.",
+    "en": "Use his little songs in real life: when anger comes, sing the one about taking a deep breath and counting to four, together.",
+    "ja": "ダニエルの短い歌をふだんの生活でも使いましょう。怒りそうなときは、「深呼吸して4つ数えよう」の歌をいっしょに。",
+    "de": "Nutzt seine kleinen Lieder im echten Leben: Wenn die Wut kommt, singt zusammen das Lied vom tiefen Durchatmen und Bis-vier-Zählen.",
+    "es": "Usad sus cancioncitas en la vida real: cuando llegue un enfado, cantad juntos la de respirar hondo y contar hasta cuatro."
+   }
+  },
+  {
+   "id": "curious-george",
+   "kind": "show",
+   "title": "Curious George",
+   "t": {
+    "fr": "Georges le petit curieux",
+    "ja": "おさるのジョージ",
+    "de": "Coco, der neugierige Affe",
+    "es": "Jorge el curioso"
+   },
+   "ages": [
+    "3-5"
+   ],
+   "from": 3,
+   "by": "PBS Kids, 2006–",
+   "about": {
+    "fr": "Georges, petit singe très curieux, veut tout essayer, se trompe et recommence. Plein de petites découvertes de sciences et de maths. D'après les albums de H. A. et Margret Rey (1941).",
+    "en": "George, a very curious little monkey, wants to try everything, gets it wrong and tries again. Full of small science and maths discoveries. Based on the books by H. A. and Margret Rey (1941).",
+    "ja": "好奇心いっぱいのジョージは、なんでも試して、失敗して、またやってみます。理科や算数の小さな発見がいっぱい。H・A・レイとマーグレット・レイの絵本（1941年）が原作です。",
+    "de": "Coco, ein sehr neugieriger kleiner Affe, will alles ausprobieren, macht Fehler und versucht es noch einmal. Voller kleiner Entdeckungen aus Naturwissenschaft und Mathe. Nach den Büchern von H. A. und Margret Rey (1941).",
+    "es": "Jorge, un monito muy curioso, quiere probarlo todo, se equivoca y lo vuelve a intentar. Lleno de pequeños descubrimientos de ciencia y matemáticas. Basada en los libros de H. A. y Margret Rey (1941)."
+   },
+   "after": {
+    "fr": "Empruntez un des albums d'origine à la bibliothèque. Puis laissez votre enfant être curieux : il pose une question, et on essaie pour voir (ça flotte ou ça coule ?).",
+    "en": "Borrow one of the original books from the library. Then let your child be curious: they ask a question, and you try it to find out (does it float or sink?).",
+    "ja": "図書館で原作の絵本を借りてみましょう。それから子どもの「なぜ？」をそのまま試してみます（浮く？しずむ？）。",
+    "de": "Leiht eines der Originalbücher in der Bücherei aus. Dann darf dein Kind neugierig sein: Es stellt eine Frage, und ihr probiert es aus (schwimmt es oder geht es unter?).",
+    "es": "Tomad prestado uno de los libros originales en la biblioteca. Luego deja que tu hijo sea curioso: hace una pregunta y lo probáis para ver qué pasa (¿flota o se hunde?)."
+   }
+  },
+  {
+   "id": "magic-school-bus",
+   "kind": "show",
+   "title": "The Magic School Bus",
+   "t": {
+    "fr": "Le Bus magique",
+    "ja": "マジック・スクール・バス",
+    "de": "Der Zauberschulbus",
+    "es": "El autobús mágico"
+   },
+   "ages": [
+    "6-8"
+   ],
+   "from": 5,
+   "by": "1994–1997 · Netflix 2017–2021",
+   "about": {
+    "fr": "Mme Frizzle emmène sa classe dans un bus magique qui rétrécit, vole ou plonge : dans le corps humain, l'espace, une ruche. Les sciences en grande aventure, avec beaucoup d'humour.",
+    "en": "Ms. Frizzle takes her class on a magic bus that shrinks, flies or dives: inside the human body, into space, into a beehive. Science as a big adventure, with lots of humour.",
+    "ja": "フリズル先生がクラスを乗せたバスは、小さくなったり、飛んだり、もぐったり。人の体の中、宇宙、ミツバチの巣へ。ユーモアたっぷりの科学の大冒険です。",
+    "de": "Frau Frizzle nimmt ihre Klasse mit in einen Zauberbus, der schrumpft, fliegt oder taucht: in den menschlichen Körper, ins All, in einen Bienenstock. Naturwissenschaft als großes Abenteuer, mit viel Humor.",
+    "es": "La señorita Frizzle lleva a su clase en un autobús mágico que encoge, vuela o se sumerge: dentro del cuerpo humano, al espacio, a una colmena. La ciencia como una gran aventura, con mucho humor."
+   },
+   "after": {
+    "fr": "Choisissez une question de l'épisode et faites une petite expérience à la maison : planter une graine, faire fondre un glaçon au soleil, un volcan au bicarbonate.",
+    "en": "Pick a question from the episode and try a small experiment at home: plant a seed, melt an ice cube in the sun, make a baking-soda volcano.",
+    "ja": "その回のテーマからひとつ選んで、家で小さな実験を。種をまく、氷を日なたでとかす、重曹で火山を作る、など。",
+    "de": "Sucht euch eine Frage aus der Folge aus und macht zu Hause ein kleines Experiment: einen Samen pflanzen, einen Eiswürfel in der Sonne schmelzen, einen Natron-Vulkan bauen.",
+    "es": "Elegid una pregunta del episodio y haced un pequeño experimento en casa: plantar una semilla, derretir un cubito al sol, un volcán de bicarbonato."
+   }
+  },
+  {
+   "id": "magic-tree-house",
+   "kind": "book",
+   "title": "Magic Tree House",
+   "t": {
+    "fr": "La Cabane magique",
+    "ja": "マジック・ツリーハウス",
+    "de": "Das magische Baumhaus",
+    "es": "La casa del árbol"
+   },
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 6,
+   "by": "Mary Pope Osborne, 1992–",
+   "about": {
+    "fr": "Tom et Léa trouvent une cabane pleine de livres qui les emmène dans le temps : dinosaures, chevaliers, Égypte ancienne. Des chapitres courts : un par soir à voix haute, puis ils le liront seuls.",
+    "en": "Jack and Annie find a tree house full of books that takes them back in time: dinosaurs, knights, ancient Egypt. Short chapters: one a night read aloud, and later they'll read them on their own.",
+    "ja": "ジャックとアニーが見つけたのは、本でいっぱいの木の上の小屋。恐竜、騎士、古代エジプトへと時をこえて旅します。章が短いので、毎晩1章ずつ読み聞かせ、やがて自分で読めるようになります。",
+    "de": "Philipp und Anne finden ein Baumhaus voller Bücher, das sie in die Vergangenheit bringt: Dinosaurier, Ritter, das alte Ägypten. Kurze Kapitel: jeden Abend eins zum Vorlesen, später lesen sie selbst.",
+    "es": "Dos hermanos encuentran una casa en un árbol llena de libros que los lleva al pasado: dinosaurios, caballeros, el antiguo Egipto. Capítulos cortos: uno cada noche en voz alta, y más adelante los leerán solos."
+   },
+   "after": {
+    "fr": "Après chaque aventure, dessinez ensemble la carte du voyage, ou cherchez à la bibliothèque un documentaire sur l'époque visitée.",
+    "en": "After each adventure, draw a map of the journey together, or find a library book about the time they visited.",
+    "ja": "冒険を読み終えたら、いっしょに旅の地図をかいたり、図書館でその時代の図鑑をさがしたりしましょう。",
+    "de": "Zeichnet nach jedem Abenteuer zusammen eine Karte der Reise oder sucht in der Bücherei ein Sachbuch über die besuchte Zeit.",
+    "es": "Después de cada aventura, dibujad juntos el mapa del viaje o buscad en la biblioteca un libro sobre la época visitada."
+   }
+  },
+  {
+   "id": "artemis-fowl",
+   "kind": "book",
+   "title": "Artemis Fowl",
+   "t": {
+    "ja": "アルテミス・ファウル"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 9,
+   "by": "Eoin Colfer, 2001",
+   "about": {
+    "fr": "Artemis, 12 ans, génie du crime, enlève une fée, le capitaine Holly Short, pour s'emparer de l'or du Peuple des fées. Humour, gadgets et action. Quelques scènes de combat : plutôt à partir de 9–10 ans.",
+    "en": "Artemis, a 12-year-old criminal mastermind, kidnaps a fairy, Captain Holly Short, to get his hands on fairy gold. Humour, gadgets and action. Some fight scenes: best from about 9–10.",
+    "ja": "12歳の天才犯罪者アルテミスが、妖精の黄金を手に入れるため、妖精のホリー・ショート警部を誘拐します。ユーモア、ハイテク機器、アクションが満載。戦いの場面もあるので9〜10歳ごろからがおすすめ。",
+    "de": "Artemis, ein 12-jähriges kriminelles Genie, entführt eine Elfe, Captain Holly Short, um an das Gold der Elfen zu kommen. Humor, Gadgets und Action. Einige Kampfszenen: eher ab 9–10 Jahren.",
+    "es": "Artemis, un genio criminal de 12 años, secuestra a una hada, la capitana Holly Short, para hacerse con el oro de las hadas. Humor, artilugios y acción. Algunas escenas de lucha: mejor a partir de 9–10 años."
+   },
+   "after": {
+    "fr": "Lisez-le en même temps (chacun son exemplaire, ou à voix haute un chapitre chacun), puis parlez-en : Artemis est-il un méchant ou un héros ? Qu'est-ce qui le fait changer ?",
+    "en": "Read it at the same time (a copy each, or take turns reading a chapter aloud), then talk about it: is Artemis a villain or a hero? What makes him change?",
+    "ja": "同じ時期にいっしょに読みましょう（1冊ずつ、または1章ずつ交代で音読）。そして話し合います。アルテミスは悪者？ヒーロー？彼を変えたのは何？",
+    "de": "Lest es zur gleichen Zeit (jeder ein eigenes Buch oder abwechselnd ein Kapitel laut), dann redet darüber: Ist Artemis ein Bösewicht oder ein Held? Was bringt ihn dazu, sich zu ändern?",
+    "es": "Leedlo a la vez (un ejemplar cada uno, o un capítulo en voz alta por turnos) y luego hablad: ¿Artemis es un villano o un héroe? ¿Qué le hace cambiar?"
+   }
+  }
+ ]
+}

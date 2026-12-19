@@ -310,6 +310,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
     <div class="morelist">
       <button type="button" class="planbtn" data-go="plans"><span class="e" aria-hidden="true">📋</span><span><b data-t="tabPlans"></b><small data-t="morePlans"></small></span></button>
       <button type="button" class="planbtn" data-go="songs"><span class="e" aria-hidden="true">🎵</span><span><b data-t="tabSongs"></b><small data-t="moreSongs"></small></span></button>
+      <button type="button" class="planbtn" data-go="books"><span class="e" aria-hidden="true">📚</span><span><b data-t="tabBooks"></b><small data-t="moreBooks"></small></span></button>
       <label class="planbtn" for="lang"><span class="e" aria-hidden="true">🌐</span><span><b data-t="langLbl"></b></span>
         <select class="lang" id="lang" aria-label="Langue / Language / 言語">
           <option value="fr">Français</option><option value="en">English</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="es">Español</option>
@@ -362,6 +363,19 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
     </div>
     <div id="song-list" class="list"></div>
     <p class="muted" id="song-other" style="margin-top:12px" hidden></p>
+  </section>
+
+  <!-- Books and shows to enjoy together (assets/json/books.json) -->
+  <section id="p-books" role="tabpanel" hidden>
+    <h2 data-t="booksTitle"></h2>
+    <p class="note" data-t="booksNote"></p>
+    <div class="chips" id="bookkind">
+      <button type="button" class="chip" data-bk="all" data-t="bkAll"></button>
+      <button type="button" class="chip" data-bk="book" data-t="bkBook"></button>
+      <button type="button" class="chip" data-bk="show" data-t="bkShow"></button>
+    </div>
+    <div id="book-list" class="list"></div>
+    <p class="muted" id="book-other" style="margin-top:12px" hidden></p>
   </section>
   <p class="foot" id="foot"><a href="../" id="site-link" data-t="site"></a> · <a href="../submit-activity.html?from=app" id="foot-idea" data-t="idea"></a></p>
 </div>
@@ -488,6 +502,14 @@ var Y={
  es:{silentHint:"¿Sin sonido? En el iPhone, desactiva el modo silencio (botón lateral).",suggested:"💡 Idea propuesta por alguien que usa Play Now. ¡Gracias!",sendBtn:"📤 Enviarle 3 ideas",sendTitle:"3 ideas para enviar",sendHint:"Toca 🔄 para cambiar una idea. Responde 1, 2 o 3.",sendGo:"📤 Enviar",sendMsg:"¿Qué hacemos esta noche? Responde 1, 2 o 3 😉",sendSwap:"Cambiar esta idea",sendNote:"Las 3 ideas quedan en Favoritos > Vistos recientemente.",helloT:"Hola 👋 ¿Para qué edad?",helloHint:"Puedes elegir varias.",go:"¡Vamos!",forLbl:"Para: ",edit:"cambiar",ok:"✓ OK",timeQ:"¿Cuánto tiempo tienes?",t5:"5–10 min",t5s:"ahora mismo",t15:"15 minutos",t15s:"un juego de verdad",t30:"30 min o más",t30s:"hay tiempo",kidShort:"🃏 Eligen ellos",types:"Elegir un tipo de juego ›",typesOpen:"Ocultar los tipos de juego",tabMore:"Más",moreTitle:"Más",morePlans:"Una mañana, un día de lluvia…",moreSongs:"Para cantar juntos",langLbl:"Idioma",speak:"Escuchar",speakSub:"lee la idea en voz alta, paso a paso",speakStop:"Dejar de leer",speakingSub:"leyendo…"}
 };
 Object.keys(Y).forEach(function(k){Object.keys(Y[k]).forEach(function(n){T[k][n]=Y[k][n];});});
+var Z={
+ fr:{tabBooks:"Livres et séries",moreBooks:"Nos coups de cœur à lire et regarder ensemble",booksTitle:"À lire et à regarder ensemble",booksNote:"Un écran partagé peut aussi être un vrai moment ensemble : on s'assoit à côté, on regarde un épisode, puis on éteint et on en parle. Chaque fiche propose une idée pour continuer sans écran.",bkAll:"Tout",bkBook:"📖 Livres",bkShow:"📺 Séries",bkBookOne:"Livre",bkShowOne:"Série",bkFrom:"dès {n} ans",bkAboutBook:"L'histoire",bkAboutShow:"La série",bkOurs:"💛 Chez nous",bkWatch:"📺 Un ou deux épisodes, assis à côté, puis on éteint.",bkAfter:"Après, sans écran",bkAfterBook:"Après la lecture",bkNext:"Un autre titre",bkNone:"Pas encore de titre pour cet âge. La liste s'agrandit bientôt.",bkBaby:"Avant 3 ans, mieux vaut éviter les écrans. Des albums à lire ensemble arrivent bientôt ici.",bkOther:"D'autres titres sont rangés sous les autres âges."},
+ en:{tabBooks:"Books & shows",moreBooks:"Our favourites to read and watch together",booksTitle:"Read and watch together",booksNote:"A shared screen can be a real moment together too: sit side by side, watch one episode, then switch off and talk about it. Each title comes with an idea to carry it on without a screen.",bkAll:"All",bkBook:"📖 Books",bkShow:"📺 Shows",bkBookOne:"Book",bkShowOne:"Show",bkFrom:"from age {n}",bkAboutBook:"The story",bkAboutShow:"The show",bkOurs:"💛 In our family",bkWatch:"📺 One or two episodes, side by side, then switch off.",bkAfter:"Afterwards, screen-free",bkAfterBook:"After reading",bkNext:"Another title",bkNone:"No titles for this age yet. More are coming soon.",bkBaby:"Under 3, it's best to avoid screens. Picture books to read together are coming here soon.",bkOther:"More titles are listed under the other ages."},
+ ja:{tabBooks:"本と番組",moreBooks:"いっしょに読みたい本・観たい番組",booksTitle:"いっしょに読む・いっしょに観る",booksNote:"画面も、となりに座っていっしょに観れば大切な時間になります。1話観たら消して、お話ししましょう。それぞれに、画面なしで続ける遊びのアイデアがついています。",bkAll:"すべて",bkBook:"📖 本",bkShow:"📺 番組",bkBookOne:"本",bkShowOne:"番組",bkFrom:"{n}歳から",bkAboutBook:"どんなお話？",bkAboutShow:"どんな番組？",bkOurs:"💛 わが家では",bkWatch:"📺 となりに座って1〜2話。観たら消しましょう。",bkAfter:"観たあとに（画面なしで）",bkAfterBook:"読んだあとに",bkNext:"ほかの作品",bkNone:"この年齢の作品はまだありません。もうすぐ増えます。",bkBaby:"3歳までは画面をなるべく避けるのがおすすめです。いっしょに読む絵本をもうすぐここに追加します。",bkOther:"ほかの作品は別の年齢に入っています。"},
+ de:{tabBooks:"Bücher & Serien",moreBooks:"Unsere Lieblinge zum gemeinsamen Lesen und Schauen",booksTitle:"Gemeinsam lesen und schauen",booksNote:"Auch ein geteilter Bildschirm kann ein echter gemeinsamer Moment sein: nebeneinander sitzen, eine Folge schauen, dann ausschalten und darüber reden. Zu jedem Titel gibt es eine Idee, wie es ohne Bildschirm weitergeht.",bkAll:"Alle",bkBook:"📖 Bücher",bkShow:"📺 Serien",bkBookOne:"Buch",bkShowOne:"Serie",bkFrom:"ab {n} Jahren",bkAboutBook:"Die Geschichte",bkAboutShow:"Die Serie",bkOurs:"💛 Bei uns",bkWatch:"📺 Ein oder zwei Folgen nebeneinander, dann ausschalten.",bkAfter:"Danach, ohne Bildschirm",bkAfterBook:"Nach dem Lesen",bkNext:"Ein anderer Titel",bkNone:"Für dieses Alter gibt es noch keine Titel. Bald kommen mehr dazu.",bkBaby:"Unter 3 Jahren vermeidet man Bildschirme besser. Bilderbücher zum gemeinsamen Lesen kommen bald hierher.",bkOther:"Weitere Titel findest du bei den anderen Altersstufen."},
+ es:{tabBooks:"Libros y series",moreBooks:"Nuestros favoritos para leer y ver juntos",booksTitle:"Para leer y ver juntos",booksNote:"Una pantalla compartida también puede ser un momento juntos: sentaos al lado, ved un episodio, luego apagad y hablad de ello. Cada título trae una idea para seguir sin pantalla.",bkAll:"Todo",bkBook:"📖 Libros",bkShow:"📺 Series",bkBookOne:"Libro",bkShowOne:"Serie",bkFrom:"desde {n} años",bkAboutBook:"La historia",bkAboutShow:"La serie",bkOurs:"💛 En casa",bkWatch:"📺 Uno o dos episodios, uno al lado del otro, y luego apagar.",bkAfter:"Después, sin pantalla",bkAfterBook:"Después de leer",bkNext:"Otro título",bkNone:"Todavía no hay títulos para esta edad. Pronto habrá más.",bkBaby:"Antes de los 3 años, mejor evitar las pantallas. Pronto habrá aquí álbumes para leer juntos.",bkOther:"Hay más títulos en las otras edades."}
+};
+Object.keys(Z).forEach(function(k){Object.keys(Z[k]).forEach(function(n){T[k][n]=Z[k][n];});});
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
 function fillFrom(t,e){Object.keys(e).forEach(function(k){if(t[k]==null)t[k]=e[k];else if(e[k]&&typeof e[k]==='object'&&!Array.isArray(e[k]))fillFrom(t[k],e[k]);});}
 ['de','es'].forEach(function(l){fillFrom(T[l],T.en);});
@@ -540,7 +562,7 @@ function pickLang(){var p=params.get('lang');if(T[p])return p;var s=store('play.
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
   if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';if(n.indexOf('de')===0)return 'de';if(n.indexOf('es')===0)return 'es';return 'en';}
 function initAges(){var a=getList('play.ages').filter(function(x){return AGES.indexOf(x)>=0;});if(a.length)return a;var o=store('play.age');return [AGES.indexOf(o)>=0?o:'3-5'];}
-var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,gp:params.get('gp')==='home'||params.get('gp')==='video'?params.get('gp'):(params.get('pour')==='grands-parents'||params.get('for')==='grandparents'?'home':null),tab:['ideas','together','plans','songs','favs','more'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null,first:false,agesOpen:false}
+var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,gp:params.get('gp')==='home'||params.get('gp')==='video'?params.get('gp'):(params.get('pour')==='grands-parents'||params.get('for')==='grandparents'?'home':null),tab:['ideas','together','plans','songs','books','favs','more'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null,bk:'all',first:false,agesOpen:false}
 // First visit: ask the children's ages once (not when a shared link opens a tab or an idea)
 S.first=!store('play.ages')&&!store('play.age')&&!params.get('tab')&&!params.get('a')&&!params.get('m')&&!params.get('gp')&&!params.get('pour')&&!params.get('for');
 if(S.first)S.ages=[];;
@@ -599,12 +621,14 @@ function sync(){
   document.querySelectorAll('[data-opt]').forEach(function(b){b.setAttribute('aria-pressed',!!S[b.dataset.opt]);});
   document.querySelectorAll('[data-gp]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.gp===S.gp);});
   $('pehint').hidden=S.pe!=='low';$('refine-s').textContent=refineLbl();
-  var tabOn=S.tab==='plans'||S.tab==='songs'?'more':S.tab;
+  var tabOn=S.tab==='plans'||S.tab==='songs'||S.tab==='books'?'more':S.tab;
   document.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab===tabOn);});
-  ['ideas','together','plans','songs','favs','more'].forEach(function(t){$('p-'+t).hidden=S.first||t!==S.tab;});
+  ['ideas','together','plans','songs','books','favs','more'].forEach(function(t){$('p-'+t).hidden=S.first||t!==S.tab;});
   syncFirst();
   document.querySelectorAll('[data-sl]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.sl===S.sl);});
+  document.querySelectorAll('[data-bk]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.bk===S.bk);});
   if(S.tab==='songs')renderSongs();
+  if(S.tab==='books')renderBooks();
   if(S.tab==='together')renderTogether();
 }
 function syncFirst(){var l=L(),f=S.first;
@@ -860,6 +884,44 @@ function openSong(x){
   openSong.last=x;
 }
 function nextSong(){var o=songList.filter(function(x){return x!==openSong.last;});if(o.length)openSong(o[Math.floor(Math.random()*o.length)]);}
+
+// ---- Books and shows to enjoy together (assets/json/books.json) ----
+// Shows are framed as watching together: one episode side by side, then a screen-free idea to carry it on.
+var books=null,bookList=[];
+function getBooks(){if(books)return Promise.resolve(books);return fetch('../assets/json/books.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){books=d.items||[];return books;});}
+function tx(o){return o?(o[S.lang]||o.en||o.fr||''):'';}
+function bookTitle(x){return (x.t&&x.t[S.lang])||x.title;}
+function bookFrom(x){return L().bkFrom.replace('{n}',x.from);}
+function renderBooks(){
+  var box=$('book-list');
+  getBooks().then(function(all){
+    var l=L();box.innerHTML='';
+    var ofKind=all.filter(function(x){return S.bk==='all'||x.kind===S.bk;});
+    bookList=ofKind.filter(function(x){return S.ages.some(function(a){return x.ages.indexOf(a)>=0;});});
+    bookList.forEach(function(x){
+      var c=el('button','card song');c.type='button';
+      var f=el('span','flag',x.kind==='book'?'📖':'📺');f.setAttribute('aria-hidden','true');c.appendChild(f);
+      var d=el('span');d.appendChild(el('h3',null,bookTitle(x)));d.appendChild(el('p','muted',(x.kind==='book'?l.bkBookOne:l.bkShowOne)+' · '+bookFrom(x)));c.appendChild(d);
+      c.addEventListener('click',function(){openBook(x);});box.appendChild(c);
+    });
+    if(!box.children.length)box.appendChild(el('p','empty',S.ages.length===1&&S.ages[0]==='0-2'?l.bkBaby:l.bkNone));
+    $('book-other').textContent=l.bkOther;$('book-other').hidden=bookList.length===ofKind.length;
+  }).catch(function(){box.innerHTML='';box.appendChild(el('p','muted',L().error));});
+}
+function openBook(x){
+  current=null;mode='book';var l=L(),b=$('s-body');b.innerHTML='';
+  var h=el('h2',null,(x.kind==='book'?'📖 ':'📺 ')+bookTitle(x));h.id='s-title';b.appendChild(h);
+  var sub=(bookTitle(x)!==x.title?x.title+' · ':'')+x.by;b.appendChild(el('p','muted',sub));
+  var tg=el('div','tags');tg.appendChild(el('span','tag',bookFrom(x)));x.ages.forEach(function(a){tg.appendChild(el('span','tag',l.ages[a]));});b.appendChild(tg);
+  sec(b,x.kind==='book'?l.bkAboutBook:l.bkAboutShow,el('p',null,tx(x.about)));
+  if(x.ours&&tx(x.ours))sec(b,l.bkOurs,el('p','box tip',tx(x.ours)));
+  if(x.kind==='show')b.appendChild(el('p','note',l.bkWatch));
+  sec(b,x.kind==='book'?l.bkAfterBook:l.bkAfter,el('p','box tip',tx(x.after)));
+  $('s-fav').hidden=true;$('s-next').hidden=bookList.length<2;$('s-next').textContent=l.bkNext;
+  showSheet();
+  openBook.last=x;
+}
+function nextBook(){var o=bookList.filter(function(x){return x!==openBook.last;});if(o.length)openBook(o[Math.floor(Math.random()*o.length)]);}
 
 
 // ---- Together: moments of the day, special time, child's choice, journal, sharing ----
@@ -1197,8 +1259,9 @@ document.querySelectorAll('[data-gp]').forEach(function(b){b.addEventListener('c
 document.querySelectorAll('[data-gpgo]').forEach(function(b){b.addEventListener('click',function(){goGp(b.dataset.gpgo);});});
 $('gpcard-x').addEventListener('click',function(){store('play.gpcard',String(weekNo()));$('gpcard').hidden=true;});
 document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){S.tab=b.dataset.tab;sync();window.scrollTo(0,0);if(S.tab==='favs')renderFavs();});});
-$('s-next').addEventListener('click',function(){if(mode==='t5'){nexts++;timeIdea('t5');}else if(mode==='song')nextSong();else if(mode==='moment'){nexts++;openMoment(curMoment);}else if(mode){nexts++;idea(mode);}});
+$('s-next').addEventListener('click',function(){if(mode==='t5'){nexts++;timeIdea('t5');}else if(mode==='song')nextSong();else if(mode==='book')nextBook();else if(mode==='moment'){nexts++;openMoment(curMoment);}else if(mode){nexts++;idea(mode);}});
 document.querySelectorAll('[data-sl]').forEach(function(b){b.addEventListener('click',function(){S.sl=b.dataset.sl;sync();});});
+document.querySelectorAll('[data-bk]').forEach(function(b){b.addEventListener('click',function(){S.bk=b.dataset.bk;sync();});});
 $('kidpick').addEventListener('click',openKidPick);
 $('pehint-go').addEventListener('click',openTired);
 $('q-tired').addEventListener('click',openTired);
