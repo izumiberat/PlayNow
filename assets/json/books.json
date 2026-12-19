@@ -1,5 +1,5 @@
 {
- "note": "Books and shows to enjoy together, by age. To add a title: copy an entry, give it a new unique id, kind 'book' or 'show', 'title' = original title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age (Common Sense Media or publisher), 'by' = author or channel and years, 'about' and 'after' in fr/en/ja (de/es optional, English is used if missing), optional 'ours' = a personal line in fr/en/ja. No cover images (copyright).",
+ "note": "Books and shows to enjoy together, by age. To add a title: copy an entry, give it a new unique id, kind 'book', 'show' or 'film', 'title' = original title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age (Common Sense Media or publisher), 'by' = author or channel and years, 'about' and 'after' in fr/en/ja (de/es optional, English is used if missing), 'fav': true for a title our own kids loved (shows a 💛 tag; leave it out for a suggestion), optional 'ours' = a personal line in fr/en/ja. No cover images (copyright).",
  "items": [
   {
    "id": "team-umizoomi",
@@ -23,7 +23,8 @@
     "ja": "家の中や外で「形さがし」。まる、さんかく、しかくを最初に見つけるのはだれ？",
     "de": "Eine Formenjagd zu Hause oder draußen: Wer findet zuerst einen Kreis, ein Dreieck, ein Rechteck?",
     "es": "Una caza de formas en casa o en la calle: ¿quién encuentra primero un círculo, un triángulo y un rectángulo?"
-   }
+   },
+   "fav": true
   },
   {
    "id": "tumble-leaf",
@@ -47,7 +48,8 @@
     "ja": "自分たちの「見つけ箱」を作りましょう。じょうご、磁石、ばね、懐中電灯など身近な物を入れて、何ができるかいっしょに試します。",
     "de": "Bastelt eure eigene Fundkiste: Legt einen Alltagsgegenstand hinein (Trichter, Magnet, Feder, Taschenlampe) und probiert zusammen aus, was man alles damit machen kann.",
     "es": "Haced vuestra caja de hallazgos: meted un objeto cotidiano (un embudo, un imán, un muelle, una linterna) y descubrid juntos todo lo que se puede hacer con él."
-   }
+   },
+   "fav": true
   },
   {
    "id": "mouk",
@@ -75,7 +77,8 @@
     "ja": "地図や地球儀でその回の国をさがして、その国の料理をいっしょに作ってみましょう。",
     "de": "Sucht das Land der Folge auf einer Karte oder einem Globus und dann ein Gericht von dort, das ihr zusammen kocht.",
     "es": "Buscad el país del episodio en un mapa o un globo terráqueo, y luego un plato de allí para cocinar juntos."
-   }
+   },
+   "fav": true
   },
   {
    "id": "creative-galaxy",
@@ -99,7 +102,8 @@
     "ja": "最後の工作を、家にある紙、のり、ペットボトルのふた、絵の具でまねして作ってみましょう。",
     "de": "Macht die Bastelei vom Ende mit dem nach, was ihr zu Hause habt: Papier, Kleber, Deckel, Farbe.",
     "es": "Repetid la manualidad del final con lo que tengáis en casa: papel, pegamento, tapones, pintura."
-   }
+   },
+   "fav": true
   },
   {
    "id": "wishenpoof",
@@ -123,7 +127,8 @@
     "ja": "「もし願いがひとつかなうなら」ごっこ。ひとりずつ願いを言って、魔法なしで少しだけ本当にかなえる方法をいっしょに考えます。",
     "de": "Spielt „Wenn ich einen Wunsch frei hätte“: Jeder wünscht sich etwas, dann überlegt ihr zusammen, wie ein kleines Stück davon wirklich wahr werden kann, ohne Zauberei.",
     "es": "Jugad a «Si tuviera un deseo»: cada uno pide uno y luego pensáis juntos cómo hacer realidad un poquito, de verdad y sin magia."
-   }
+   },
+   "fav": true
   },
   {
    "id": "daniel-tiger",
@@ -150,7 +155,8 @@
     "ja": "ダニエルの短い歌をふだんの生活でも使いましょう。怒りそうなときは、「深呼吸して4つ数えよう」の歌をいっしょに。",
     "de": "Nutzt seine kleinen Lieder im echten Leben: Wenn die Wut kommt, singt zusammen das Lied vom tiefen Durchatmen und Bis-vier-Zählen.",
     "es": "Usad sus cancioncitas en la vida real: cuando llegue un enfado, cantad juntos la de respirar hondo y contar hasta cuatro."
-   }
+   },
+   "fav": true
   },
   {
    "id": "curious-george",
@@ -180,7 +186,8 @@
     "ja": "図書館で原作の絵本を借りてみましょう。それから子どもの「なぜ？」をそのまま試してみます（浮く？しずむ？）。",
     "de": "Leiht eines der Originalbücher in der Bücherei aus. Dann darf dein Kind neugierig sein: Es stellt eine Frage, und ihr probiert es aus (schwimmt es oder geht es unter?).",
     "es": "Tomad prestado uno de los libros originales en la biblioteca. Luego deja que tu hijo sea curioso: hace una pregunta y lo probáis para ver qué pasa (¿flota o se hunde?)."
-   }
+   },
+   "fav": true
   },
   {
    "id": "magic-school-bus",
@@ -210,7 +217,8 @@
     "ja": "その回のテーマからひとつ選んで、家で小さな実験を。種をまく、氷を日なたでとかす、重曹で火山を作る、など。",
     "de": "Sucht euch eine Frage aus der Folge aus und macht zu Hause ein kleines Experiment: einen Samen pflanzen, einen Eiswürfel in der Sonne schmelzen, einen Natron-Vulkan bauen.",
     "es": "Elegid una pregunta del episodio y haced un pequeño experimento en casa: plantar una semilla, derretir un cubito al sol, un volcán de bicarbonato."
-   }
+   },
+   "fav": true
   },
   {
    "id": "magic-tree-house",
@@ -241,7 +249,8 @@
     "ja": "冒険を読み終えたら、いっしょに旅の地図をかいたり、図書館でその時代の図鑑をさがしたりしましょう。",
     "de": "Zeichnet nach jedem Abenteuer zusammen eine Karte der Reise oder sucht in der Bücherei ein Sachbuch über die besuchte Zeit.",
     "es": "Después de cada aventura, dibujad juntos el mapa del viaje o buscad en la biblioteca un libro sobre la época visitada."
-   }
+   },
+   "fav": true
   },
   {
    "id": "artemis-fowl",
@@ -269,6 +278,394 @@
     "ja": "同じ時期にいっしょに読みましょう（1冊ずつ、または1章ずつ交代で音読）。そして話し合います。アルテミスは悪者？ヒーロー？彼を変えたのは何？",
     "de": "Lest es zur gleichen Zeit (jeder ein eigenes Buch oder abwechselnd ein Kapitel laut), dann redet darüber: Ist Artemis ein Bösewicht oder ein Held? Was bringt ihn dazu, sich zu ändern?",
     "es": "Leedlo a la vez (un ejemplar cada uno, o un capítulo en voz alta por turnos) y luego hablad: ¿Artemis es un villano o un héroe? ¿Qué le hace cambiar?"
+   },
+   "fav": true
+  },
+  {
+   "id": "percy-jackson",
+   "kind": "book",
+   "title": "Percy Jackson and the Olympians",
+   "t": {
+    "fr": "Percy Jackson et les Olympiens",
+    "ja": "パーシー・ジャクソンとオリンポスの神々",
+    "de": "Percy Jackson",
+    "es": "Percy Jackson y los dioses del Olimpo"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 9,
+   "by": "Rick Riordan, 2005–2009 · Disney+ 2023–",
+   "about": {
+    "fr": "Percy, 12 ans, dyslexique et souvent renvoyé de l'école, découvre qu'il est le fils de Poséidon. Les dieux grecs vivent parmi nous, et les monstres aussi. Drôle, rapide, et une super porte d'entrée vers la mythologie. Il existe aussi une série (Disney+).",
+    "en": "Percy, 12, dyslexic and always getting expelled, finds out he's the son of Poseidon. The Greek gods live among us, and so do the monsters. Funny, fast-paced and a great way into mythology. There's also a series (Disney+).",
+    "ja": "12歳のパーシーは失読症で、学校を追い出されてばかり。ところが自分がポセイドンの息子だと知ります。ギリシャの神々も怪物も、今の世界にいるのです。笑えてテンポがよく、神話への入り口にぴったり。ドラマ版（Disney+）もあります。",
+    "de": "Percy, 12, Legastheniker und ständig von der Schule geflogen, erfährt, dass er der Sohn Poseidons ist. Die griechischen Götter leben mitten unter uns, die Monster auch. Witzig, rasant und ein toller Einstieg in die Mythologie. Es gibt auch eine Serie (Disney+).",
+    "es": "Percy, de 12 años, disléxico y expulsado una y otra vez, descubre que es hijo de Poseidón. Los dioses griegos viven entre nosotros, y los monstruos también. Divertido, trepidante y una gran puerta a la mitología. También hay serie (Disney+)."
+   },
+   "after": {
+    "fr": "Jouez à « Qui suis-je ? » avec les dieux et les monstres grecs, ou cherchez ensemble le vrai mythe derrière un chapitre (la Méduse, le Minotaure).",
+    "en": "Play \"Who am I?\" with Greek gods and monsters, or look up together the real myth behind a chapter (Medusa, the Minotaur).",
+    "ja": "ギリシャの神々や怪物で「わたしはだれでしょう？」クイズ。または、章に出てきた本当の神話（メドゥーサ、ミノタウロス）をいっしょに調べてみましょう。",
+    "de": "Spielt „Wer bin ich?“ mit griechischen Göttern und Monstern oder sucht zusammen den echten Mythos hinter einem Kapitel (Medusa, der Minotaurus).",
+    "es": "Jugad a «¿Quién soy?» con dioses y monstruos griegos, o buscad juntos el mito real detrás de un capítulo (Medusa, el Minotauro)."
+   },
+   "fav": true
+  },
+  {
+   "id": "avatar",
+   "kind": "show",
+   "title": "Avatar: The Last Airbender",
+   "t": {
+    "fr": "Avatar, le dernier maître de l'air",
+    "ja": "アバター 伝説の少年アン",
+    "de": "Avatar – Der Herr der Elemente",
+    "es": "Avatar: la leyenda de Aang"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 8,
+   "by": "Nickelodeon, 2005–2008",
+   "about": {
+    "fr": "Aang, 12 ans, dernier maître de l'air, doit apprendre à maîtriser l'eau, la terre et le feu pour ramener la paix. Une grande aventure pleine d'humour, d'amitié et de questions sur le bien et le mal. La suite continue en bandes dessinées.",
+    "en": "Aang, 12, the last airbender, must master water, earth and fire to bring back peace. A big adventure full of humour, friendship and questions about right and wrong. The story carries on in graphic novels.",
+    "ja": "12歳のアンは最後のエアベンダー。平和を取りもどすため、水・土・火の術を身につけていきます。ユーモアと友情、善と悪について考えさせる大冒険。続きはコミックで読めます。",
+    "de": "Aang, 12, der letzte Luftbändiger, muss Wasser, Erde und Feuer meistern, um den Frieden zurückzubringen. Ein großes Abenteuer voller Humor, Freundschaft und Fragen über Gut und Böse. Die Geschichte geht in Comics weiter.",
+    "es": "Aang, de 12 años, el último maestro aire, debe dominar el agua, la tierra y el fuego para traer la paz. Una gran aventura llena de humor, amistad y preguntas sobre el bien y el mal. La historia continúa en cómics."
+   },
+   "after": {
+    "fr": "Chacun choisit son élément (eau, terre, feu, air) et explique pourquoi. Puis inventez ensemble les mouvements de « maîtrise » et faites un duel au ralenti dans le salon.",
+    "en": "Each of you picks your element (water, earth, fire, air) and says why. Then invent your bending moves together and have a slow-motion duel in the living room.",
+    "ja": "それぞれ自分のエレメント（水・土・火・風）をえらんで、その理由を話します。それから「ベンディング」の動きを考えて、リビングでスローモーション対決！",
+    "de": "Jeder wählt sein Element (Wasser, Erde, Feuer, Luft) und sagt, warum. Dann erfindet ihr zusammen eure Bändiger-Bewegungen und macht ein Zeitlupen-Duell im Wohnzimmer.",
+    "es": "Cada uno elige su elemento (agua, tierra, fuego, aire) y explica por qué. Luego inventad juntos los movimientos de control y haced un duelo a cámara lenta en el salón."
+   },
+   "fav": true
+  },
+  {
+   "id": "my-hero-academia",
+   "kind": "show",
+   "title": "My Hero Academia",
+   "t": {
+    "fr": "My Hero Academia",
+    "ja": "僕のヒーローアカデミア"
+   },
+   "ages": [
+    "13-16"
+   ],
+   "from": 14,
+   "by": "Kōhei Horikoshi, 2014–2024 · anime 2016–2025",
+   "about": {
+    "fr": "Dans un monde où presque tout le monde a un super-pouvoir, Izuku, né sans pouvoir, rêve de devenir un héros et entre dans une école de héros. Sur l'effort, l'amitié et le courage. Beaucoup de combats : Common Sense Media conseille dès 14 ans, à vous de juger selon votre enfant.",
+    "en": "In a world where almost everyone has a superpower, Izuku, born without one, dreams of becoming a hero and gets into a hero school. About effort, friendship and courage. Lots of fighting: Common Sense Media suggests 14+, so judge for your own child.",
+    "ja": "ほとんどの人が「個性」という超能力をもつ世界。無個性で生まれた出久は、ヒーローになる夢をあきらめず、ヒーロー育成の高校に入ります。努力、友情、勇気の物語。戦いの場面が多いので、Common Sense Media は14歳からとしています。お子さんに合わせて判断してください。",
+    "de": "In einer Welt, in der fast jeder eine Superkraft hat, träumt Izuku, der ohne geboren wurde, davon, ein Held zu werden, und kommt auf eine Heldenschule. Über Anstrengung, Freundschaft und Mut. Viele Kämpfe: Common Sense Media empfiehlt ab 14, entscheide selbst für dein Kind.",
+    "es": "En un mundo donde casi todos tienen un superpoder, Izuku, que nació sin ninguno, sueña con ser héroe y entra en una escuela de héroes. Sobre el esfuerzo, la amistad y el valor. Muchas peleas: Common Sense Media lo recomienda desde 14 años, así que valora según tu hijo."
+   },
+   "after": {
+    "fr": "Inventez chacun votre « alter » (super-pouvoir) avec ses forces et ses limites, dessinez votre costume de héros, et racontez la première mission.",
+    "en": "Each invent your own Quirk (superpower) with its strengths and limits, draw your hero costume and tell the story of your first mission.",
+    "ja": "それぞれ自分の「個性」を考えて、強みと弱点を決めましょう。ヒーローコスチュームを描いて、最初の任務のお話を作ります。",
+    "de": "Erfindet jeder seine eigene Spezialität (Superkraft) mit Stärken und Grenzen, zeichnet euer Heldenkostüm und erzählt von eurer ersten Mission.",
+    "es": "Inventad cada uno vuestro «don» (superpoder) con sus puntos fuertes y sus límites, dibujad vuestro traje de héroe y contad vuestra primera misión."
+   },
+   "fav": true
+  },
+  {
+   "id": "dragon-prince",
+   "kind": "show",
+   "title": "The Dragon Prince",
+   "t": {
+    "fr": "Le Prince des dragons",
+    "ja": "ドラゴン王子",
+    "de": "Der Prinz der Drachen",
+    "es": "El príncipe dragón"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 10,
+   "by": "Netflix, 2018–2024",
+   "about": {
+    "fr": "Deux princes humains et une elfe envoyée pour les tuer découvrent un œuf de dragon et décident de le rendre à sa mère pour arrêter la guerre. Magie, humour et personnages qui changent. La série se prolonge en romans et en bandes dessinées.",
+    "en": "Two human princes and an elf sent to kill them discover a dragon egg and set out to return it to its mother to stop a war. Magic, humour and characters who grow and change. The story carries on in novels and graphic novels.",
+    "ja": "人間の二人の王子と、彼らをねらって送られたエルフの少女が、ドラゴンの卵を見つけます。戦争を止めるため、卵を母ドラゴンに返す旅へ。魔法とユーモア、成長していく登場人物たち。小説やコミックもあります。",
+    "de": "Zwei Menschenprinzen und eine Elfe, die sie töten sollte, finden ein Drachenei und wollen es seiner Mutter zurückbringen, um einen Krieg zu beenden. Magie, Humor und Figuren, die sich verändern. Die Geschichte geht in Romanen und Comics weiter.",
+    "es": "Dos príncipes humanos y una elfa enviada para matarlos descubren un huevo de dragón y deciden devolvérselo a su madre para detener una guerra. Magia, humor y personajes que cambian. La historia sigue en novelas y cómics."
+   },
+   "after": {
+    "fr": "Dessinez ensemble la carte de Xadia et inventez votre propre créature magique : son nom, son pouvoir, ce qu'elle mange.",
+    "en": "Draw a map of Xadia together and invent your own magical creature: its name, its power, what it eats.",
+    "ja": "いっしょにザディアの地図を描いて、自分だけの魔法の生き物を考えましょう。名前、力、何を食べるか。",
+    "de": "Zeichnet zusammen eine Karte von Xadia und erfindet euer eigenes magisches Wesen: Name, Kraft, was es frisst.",
+    "es": "Dibujad juntos el mapa de Xadia e inventad vuestra propia criatura mágica: su nombre, su poder, qué come."
+   },
+   "fav": true
+  },
+  {
+   "id": "very-hungry-caterpillar",
+   "kind": "book",
+   "title": "The Very Hungry Caterpillar",
+   "t": {
+    "fr": "La Chenille qui fait des trous",
+    "ja": "はらぺこあおむし",
+    "de": "Die kleine Raupe Nimmersatt",
+    "es": "La pequeña oruga glotona"
+   },
+   "ages": [
+    "0-2",
+    "3-5"
+   ],
+   "from": 1,
+   "by": "Eric Carle, 1969",
+   "about": {
+    "fr": "Une petite chenille mange, mange, mange… à travers les pages trouées, puis devient un papillon. Les jours, les nombres, les fruits, et un grand final coloré.",
+    "en": "A little caterpillar eats and eats and eats… right through the pages, then turns into a butterfly. Days, numbers, fruit, and a big colourful ending.",
+    "ja": "小さなあおむしが、穴のあいたページを食べて食べて食べて…最後はきれいなちょうちょに。曜日、数、くだもの、そしてカラフルなラスト。",
+    "de": "Eine kleine Raupe frisst und frisst und frisst… durch die Seiten mit Löchern, und wird dann ein Schmetterling. Wochentage, Zahlen, Obst und ein großes buntes Finale.",
+    "es": "Una pequeña oruga come y come y come… a través de las páginas agujereadas, y luego se convierte en mariposa. Los días, los números, la fruta y un gran final de colores."
+   },
+   "after": {
+    "fr": "Faites passer un doigt-chenille dans les trous en comptant les fruits, puis goûtez ensemble un des fruits du livre.",
+    "en": "Wiggle a caterpillar finger through the holes while counting the fruit, then taste one of the book's fruits together.",
+    "ja": "指をあおむしにして穴をくぐらせながら、くだものを数えましょう。そのあと、絵本に出てくるくだものをいっしょに食べてみて。",
+    "de": "Lasst einen Raupenfinger durch die Löcher krabbeln und zählt dabei das Obst, dann probiert zusammen eine Frucht aus dem Buch.",
+    "es": "Pasad un dedo-oruga por los agujeros contando la fruta, y luego probad juntos una de las frutas del libro."
+   }
+  },
+  {
+   "id": "gruffalo",
+   "kind": "book",
+   "title": "The Gruffalo",
+   "t": {
+    "fr": "Gruffalo",
+    "ja": "もりでいちばんつよいのは？",
+    "de": "Der Grüffelo",
+    "es": "El grúfalo"
+   },
+   "ages": [
+    "3-5"
+   ],
+   "from": 3,
+   "by": "Julia Donaldson & Axel Scheffler, 1999",
+   "about": {
+    "fr": "Une petite souris malicieuse invente un monstre terrible, le Gruffalo, pour effrayer ceux qui veulent la manger… jusqu'au jour où elle le rencontre vraiment. En rimes, parfait à lire à voix haute.",
+    "en": "A clever little mouse invents a terrible monster, the Gruffalo, to scare off those who want to eat her… until she actually meets one. In rhyme, perfect for reading aloud.",
+    "ja": "かしこい小さなネズミが、食べられないように「グラファロ」というこわい怪物をでっちあげます…ところが本当に出会ってしまい…。リズムのある文で、読み聞かせにぴったり。",
+    "de": "Eine schlaue kleine Maus erfindet ein schreckliches Monster, den Grüffelo, um die zu verscheuchen, die sie fressen wollen… bis sie ihm wirklich begegnet. In Reimen, perfekt zum Vorlesen.",
+    "es": "Un ratoncito listo se inventa un monstruo terrible, el grúfalo, para asustar a quienes quieren comérselo… hasta que se encuentra con uno de verdad. En rima, perfecto para leer en voz alta."
+   },
+   "after": {
+    "fr": "Rejouez l'histoire : l'un fait la souris, l'autre le Gruffalo, le renard ou le hibou. Puis inventez ensemble votre propre monstre.",
+    "en": "Act out the story: one is the mouse, the other the Gruffalo, the fox or the owl. Then invent your own monster together.",
+    "ja": "お話を劇にしてみましょう。ひとりがネズミ、もうひとりがグラファロやキツネ、フクロウに。それから自分たちの怪物を考えます。",
+    "de": "Spielt die Geschichte nach: Einer ist die Maus, der andere der Grüffelo, der Fuchs oder die Eule. Dann erfindet ihr zusammen euer eigenes Monster.",
+    "es": "Representad el cuento: uno es el ratón, el otro el grúfalo, el zorro o el búho. Luego inventad juntos vuestro propio monstruo."
+   }
+  },
+  {
+   "id": "bluey",
+   "kind": "show",
+   "title": "Bluey",
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "from": 4,
+   "by": "ABC Kids / BBC, 2018–",
+   "about": {
+    "fr": "Bluey, une petite chienne de 6 ans, invente des jeux sans fin avec sa sœur et ses parents. Des épisodes courts, drôles et souvent touchants, qui montrent des parents qui jouent vraiment.",
+    "en": "Bluey, a 6-year-old puppy, makes up endless games with her sister and parents. Short, funny and often moving episodes, showing parents who really play.",
+    "ja": "6歳の子犬ブルーイが、妹やパパ・ママと次々に遊びを考えます。短くて笑えて、ときどき胸にしみるエピソード。本気で遊ぶ親の姿が描かれています。",
+    "de": "Bluey, eine 6-jährige Hündin, erfindet mit ihrer Schwester und ihren Eltern endlos neue Spiele. Kurze, lustige und oft berührende Folgen, in denen Eltern wirklich mitspielen.",
+    "es": "Bluey, una perrita de 6 años, se inventa juegos sin fin con su hermana y sus padres. Episodios cortos, divertidos y a menudo emotivos, con padres que juegan de verdad."
+   },
+   "after": {
+    "fr": "Rejouez le jeu de l'épisode (« Le sol, c'est de la lave », « Keepy Uppy » avec un ballon de baudruche), en laissant votre enfant fixer les règles.",
+    "en": "Play the game from the episode (\"The floor is lava\", Keepy Uppy with a balloon), and let your child make the rules.",
+    "ja": "その回の遊び（「床はマグマ！」、風船を落とさない「キーピー・アッピー」など）をやってみましょう。ルールは子どもに決めてもらいます。",
+    "de": "Spielt das Spiel aus der Folge nach („Der Boden ist Lava“, Keepy Uppy mit einem Luftballon), und lass dein Kind die Regeln bestimmen.",
+    "es": "Jugad al juego del episodio («El suelo es lava», Keepy Uppy con un globo), y deja que tu hijo ponga las reglas."
+   }
+  },
+  {
+   "id": "octonauts",
+   "kind": "show",
+   "title": "Octonauts",
+   "t": {
+    "fr": "Les Octonauts",
+    "ja": "オクトノーツ",
+    "de": "Die Oktonauten",
+    "es": "Los Octonautas"
+   },
+   "ages": [
+    "3-5"
+   ],
+   "from": 4,
+   "by": "Silvergate / BBC, 2010–",
+   "about": {
+    "fr": "Le capitaine Barnaclès, Kwazii et leur équipe explorent les océans à bord de leur base sous-marine et aident les animaux marins. Chaque épisode présente une vraie créature, du poulpe au requin-baleine.",
+    "en": "Captain Barnacles, Kwazii and their crew explore the oceans from their undersea base and help sea creatures. Each episode features a real animal, from octopus to whale shark.",
+    "ja": "バーナクルズ隊長、クワジーたちが海底基地から海を探検し、海の生き物を助けます。毎回、タコからジンベエザメまで本物の生き物が登場します。",
+    "de": "Käpt'n Barnius, Kwazii und ihre Crew erforschen die Ozeane von ihrer Unterwasserbasis aus und helfen Meerestieren. Jede Folge stellt ein echtes Tier vor, vom Oktopus bis zum Walhai.",
+    "es": "El capitán Percebe, Kwazii y su equipo exploran los océanos desde su base submarina y ayudan a los animales marinos. Cada episodio presenta un animal real, del pulpo al tiburón ballena."
+   },
+   "after": {
+    "fr": "Transformez le bain ou une grande bassine en océan : quels objets flottent, lesquels coulent ? Ou cherchez l'animal de l'épisode dans un livre de la bibliothèque.",
+    "en": "Turn the bath or a big tub into an ocean: which things float and which sink? Or find the episode's animal in a library book.",
+    "ja": "お風呂や大きなたらいを海にして、浮く物・しずむ物をためしましょう。または、その回の生き物を図書館の図鑑でさがします。",
+    "de": "Macht aus der Badewanne oder einer großen Wanne einen Ozean: Was schwimmt, was geht unter? Oder sucht das Tier aus der Folge in einem Buch aus der Bücherei.",
+    "es": "Convertid la bañera o un barreño en un océano: ¿qué flota y qué se hunde? O buscad el animal del episodio en un libro de la biblioteca."
+   }
+  },
+  {
+   "id": "totoro",
+   "kind": "film",
+   "title": "My Neighbor Totoro",
+   "t": {
+    "fr": "Mon voisin Totoro",
+    "ja": "となりのトトロ",
+    "de": "Mein Nachbar Totoro",
+    "es": "Mi vecino Totoro"
+   },
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "from": 5,
+   "by": "Hayao Miyazaki, Studio Ghibli, 1988",
+   "about": {
+    "fr": "Satsuki et sa petite sœur Mei emménagent à la campagne et rencontrent Totoro, un grand esprit de la forêt. Un film doux, sans méchant, sur la nature, l'imagination et la famille.",
+    "en": "Satsuki and her little sister Mei move to the countryside and meet Totoro, a big forest spirit. A gentle film with no villain, about nature, imagination and family.",
+    "ja": "サツキと妹のメイが田舎に引っこし、森の大きな生き物トトロに出会います。悪役の出てこない、自然と想像力と家族のやさしい物語。",
+    "de": "Satsuki und ihre kleine Schwester Mei ziehen aufs Land und begegnen Totoro, einem großen Waldgeist. Ein sanfter Film ohne Bösewicht, über Natur, Fantasie und Familie.",
+    "es": "Satsuki y su hermana pequeña Mei se mudan al campo y conocen a Totoro, un gran espíritu del bosque. Una película tierna, sin villano, sobre la naturaleza, la imaginación y la familia."
+   },
+   "after": {
+    "fr": "Partez en balade chercher la « maison de Totoro » : un grand arbre, un tunnel de branches, des glands à ramasser.",
+    "en": "Go for a walk to look for Totoro's home: a big tree, a tunnel of branches, acorns to collect.",
+    "ja": "散歩に出て「トトロの家」をさがしましょう。大きな木、枝のトンネル、どんぐりひろい。",
+    "de": "Macht einen Spaziergang und sucht Totoros Zuhause: einen großen Baum, einen Tunnel aus Ästen, Eicheln zum Sammeln.",
+    "es": "Salid de paseo a buscar la casa de Totoro: un árbol grande, un túnel de ramas, bellotas para recoger."
+   }
+  },
+  {
+   "id": "kiki",
+   "kind": "film",
+   "title": "Kiki's Delivery Service",
+   "t": {
+    "fr": "Kiki la petite sorcière",
+    "ja": "魔女の宅急便",
+    "de": "Kikis kleiner Lieferservice",
+    "es": "Nicky, la aprendiz de bruja"
+   },
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 5,
+   "by": "Hayao Miyazaki, Studio Ghibli, 1989",
+   "about": {
+    "fr": "À 13 ans, Kiki, jeune sorcière, part vivre seule dans une ville au bord de la mer et ouvre un service de livraison sur son balai. Sur l'indépendance, le doute et la confiance en soi.",
+    "en": "At 13, Kiki, a young witch, goes to live on her own in a seaside town and starts a delivery service on her broom. About independence, self-doubt and confidence.",
+    "ja": "13歳の魔女キキが、海辺の町でひとり暮らしを始め、ほうきで宅急便を開きます。自立、迷い、自信についての物語。",
+    "de": "Mit 13 zieht die junge Hexe Kiki allein in eine Stadt am Meer und eröffnet einen Lieferservice auf ihrem Besen. Über Selbstständigkeit, Zweifel und Selbstvertrauen.",
+    "es": "A los 13 años, Kiki, una joven bruja, se va a vivir sola a una ciudad junto al mar y abre un servicio de reparto en su escoba. Sobre la independencia, las dudas y la confianza en uno mismo."
+   },
+   "after": {
+    "fr": "Faites une vraie « livraison » ensemble : préparez un gâteau ou une carte et apportez-la à un voisin ou à un grand-parent.",
+    "en": "Do a real delivery together: bake a cake or make a card and take it to a neighbour or a grandparent.",
+    "ja": "本当に「お届け」をしてみましょう。ケーキやカードを作って、ご近所さんやおじいちゃん・おばあちゃんに届けます。",
+    "de": "Macht zusammen eine echte Lieferung: Backt einen Kuchen oder bastelt eine Karte und bringt sie einem Nachbarn oder den Großeltern.",
+    "es": "Haced un reparto de verdad: preparad un bizcocho o una tarjeta y llevádsela a un vecino o a los abuelos."
+   }
+  },
+  {
+   "id": "hilda",
+   "kind": "show",
+   "title": "Hilda",
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 6,
+   "by": "Luke Pearson, 2010– · Netflix 2018–2023",
+   "about": {
+    "fr": "Hilda, fillette aux cheveux bleus, explore un monde rempli de trolls, d'elfes minuscules et de géants, avec son renard-cerf Brindille. Curieuse et courageuse, elle préfère comprendre les créatures plutôt que les combattre. D'abord des bandes dessinées, puis une série.",
+    "en": "Hilda, a blue-haired girl, explores a world full of trolls, tiny elves and giants with her deerfox Twig. Curious and brave, she'd rather understand creatures than fight them. Graphic novels first, then a series.",
+    "ja": "青い髪の女の子ヒルダが、シカギツネのトゥイッグといっしょに、トロルや小さなエルフ、巨人のいる世界を探検します。好奇心旺盛で勇敢な彼女は、生き物と戦うより理解しようとします。原作はコミック、その後アニメに。",
+    "de": "Hilda, ein Mädchen mit blauen Haaren, erkundet mit ihrem Hirschfuchs Zweig eine Welt voller Trolle, winziger Elfen und Riesen. Neugierig und mutig will sie die Wesen lieber verstehen als bekämpfen. Zuerst Comics, dann eine Serie.",
+    "es": "Hilda, una niña de pelo azul, explora un mundo lleno de trolls, elfos diminutos y gigantes con su ciervozorro Twig. Curiosa y valiente, prefiere entender a las criaturas antes que pelear con ellas. Primero cómics, luego serie."
+   },
+   "after": {
+    "fr": "Une sortie « explorateurs » en forêt ou au parc avec un carnet : dessinez les créatures qui pourraient se cacher sous les pierres ou dans les arbres.",
+    "en": "An explorers' outing to the woods or the park with a notebook: draw the creatures that might hide under stones or in the trees.",
+    "ja": "ノートを持って森や公園へ「探検」に。石の下や木の上にかくれていそうな生き物を描いてみましょう。",
+    "de": "Ein Entdeckerausflug in den Wald oder Park mit einem Notizbuch: Zeichnet die Wesen, die sich unter Steinen oder in Bäumen verstecken könnten.",
+    "es": "Una salida de exploradores al bosque o al parque con un cuaderno: dibujad las criaturas que podrían esconderse bajo las piedras o en los árboles."
+   }
+  },
+  {
+   "id": "harry-potter",
+   "kind": "book",
+   "title": "Harry Potter",
+   "t": {
+    "ja": "ハリー・ポッター"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 8,
+   "by": "J.K. Rowling, 1997–2007",
+   "about": {
+    "fr": "Harry, 11 ans, apprend qu'il est sorcier et entre à l'école de Poudlard. Amitié, magie et mystère, avec des tomes de plus en plus sombres : le premier dès 8 ans, les derniers plutôt vers 11–12 ans.",
+    "en": "Harry, 11, learns he's a wizard and goes to Hogwarts. Friendship, magic and mystery, with books that get darker as they go: the first from about 8, the last ones nearer 11–12.",
+    "ja": "11歳のハリーは自分が魔法使いだと知り、ホグワーツ魔法学校に入学します。友情、魔法、なぞ。巻が進むほど暗い内容になるので、1巻は8歳ごろから、最後の巻は11〜12歳ごろからがおすすめ。",
+    "de": "Harry, 11, erfährt, dass er ein Zauberer ist, und kommt nach Hogwarts. Freundschaft, Magie und Geheimnisse, und die Bände werden immer düsterer: der erste ab etwa 8, die letzten eher ab 11–12.",
+    "es": "Harry, de 11 años, descubre que es mago y entra en Hogwarts. Amistad, magia y misterio, con libros cada vez más oscuros: el primero desde unos 8 años, los últimos más bien hacia los 11–12."
+   },
+   "after": {
+    "fr": "Lisez le premier tome à voix haute, un chapitre chacun. Puis faites votre « choixpeau » maison : dans quelle maison irait chaque membre de la famille, et pourquoi ?",
+    "en": "Read the first book aloud, taking turns by chapter. Then do your own Sorting Hat: which house would each family member be in, and why?",
+    "ja": "1巻を1章ずつ交代で音読しましょう。それから家族で「組分け帽子」ごっこ。家族のひとりひとりはどの寮？その理由は？",
+    "de": "Lest den ersten Band abwechselnd Kapitel für Kapitel laut vor. Dann macht euren eigenen Sprechenden Hut: In welches Haus käme jedes Familienmitglied, und warum?",
+    "es": "Leed el primer libro en voz alta, un capítulo cada uno. Luego haced vuestro propio Sombrero Seleccionador: ¿a qué casa iría cada miembro de la familia, y por qué?"
+   }
+  },
+  {
+   "id": "spirited-away",
+   "kind": "film",
+   "title": "Spirited Away",
+   "t": {
+    "fr": "Le Voyage de Chihiro",
+    "ja": "千と千尋の神隠し",
+    "de": "Chihiros Reise ins Zauberland",
+    "es": "El viaje de Chihiro"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 9,
+   "by": "Hayao Miyazaki, Studio Ghibli, 2001",
+   "about": {
+    "fr": "Chihiro, 10 ans, se retrouve dans un monde d'esprits où ses parents ont été changés en cochons. Pour les sauver, elle travaille dans des bains pour les dieux. Magnifique et parfois effrayant.",
+    "en": "Chihiro, 10, ends up in a spirit world where her parents have been turned into pigs. To save them, she works in a bathhouse for the gods. Beautiful and sometimes scary.",
+    "ja": "10歳の千尋は、両親が豚にされてしまった不思議な世界に迷いこみます。両親を助けるため、神さまたちの湯屋で働くことに。美しく、ときにこわい物語。",
+    "de": "Chihiro, 10, landet in einer Geisterwelt, in der ihre Eltern in Schweine verwandelt wurden. Um sie zu retten, arbeitet sie in einem Badehaus für Götter. Wunderschön und manchmal unheimlich.",
+    "es": "Chihiro, de 10 años, acaba en un mundo de espíritus donde sus padres han sido convertidos en cerdos. Para salvarlos, trabaja en una casa de baños para dioses. Precioso y a veces inquietante."
+   },
+   "after": {
+    "fr": "Parlez-en après : quel personnage vous a le plus surpris ? Puis cuisinez ensemble un plat japonais simple, comme des onigiri.",
+    "en": "Talk about it afterwards: which character surprised you most? Then cook a simple Japanese dish together, like onigiri.",
+    "ja": "観たあとに話しましょう。いちばん意外だったキャラクターはだれ？それから、おにぎりなどかんたんな和食をいっしょに作ってみて。",
+    "de": "Redet danach darüber: Welche Figur hat euch am meisten überrascht? Dann kocht zusammen ein einfaches japanisches Gericht, zum Beispiel Onigiri.",
+    "es": "Hablad después: ¿qué personaje os sorprendió más? Luego cocinad juntos un plato japonés sencillo, como onigiri."
    }
   }
  ]
