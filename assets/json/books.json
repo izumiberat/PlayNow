@@ -1,5 +1,5 @@
 {
- "note": "Books and shows to enjoy together, by age. To add a title: copy an entry, give it a new unique id, kind 'book', 'show' or 'film', 'title' = original title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age (Common Sense Media or publisher), 'by' = author or channel and years, 'about' and 'after' in fr/en/ja (de/es optional, English is used if missing), 'fav': true for a title our own kids loved (shows a 💛 tag; leave it out for a suggestion), optional 'ours' = a personal line in fr/en/ja. No cover images (copyright).",
+ "note": "Books and shows to enjoy together, by age. To add a title: copy an entry, give it a new unique id, kind 'book', 'show' or 'film', 'title' = original title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age (Common Sense Media or publisher), 'by' = author or channel and years, 'about' and 'after' in fr/en/ja (de/es optional, English is used if missing), optional 'also': 'book' or 'show' when the story also exists in the other form (it then shows under both filters), 'fav': true for a title our own kids loved (shows a 💛 tag; leave it out for a suggestion), optional 'ours' = a personal line in fr/en/ja. No cover images (copyright).",
  "items": [
   {
    "id": "team-umizoomi",
@@ -187,7 +187,8 @@
     "de": "Leiht eines der Originalbücher in der Bücherei aus. Dann darf dein Kind neugierig sein: Es stellt eine Frage, und ihr probiert es aus (schwimmt es oder geht es unter?).",
     "es": "Tomad prestado uno de los libros originales en la biblioteca. Luego deja que tu hijo sea curioso: hace una pregunta y lo probáis para ver qué pasa (¿flota o se hunde?)."
    },
-   "fav": true
+   "fav": true,
+   "also": "book"
   },
   {
    "id": "magic-school-bus",
@@ -311,7 +312,8 @@
     "de": "Spielt „Wer bin ich?“ mit griechischen Göttern und Monstern oder sucht zusammen den echten Mythos hinter einem Kapitel (Medusa, der Minotaurus).",
     "es": "Jugad a «¿Quién soy?» con dioses y monstruos griegos, o buscad juntos el mito real detrás de un capítulo (Medusa, el Minotauro)."
    },
-   "fav": true
+   "fav": true,
+   "also": "show"
   },
   {
    "id": "avatar",
@@ -343,7 +345,8 @@
     "de": "Jeder wählt sein Element (Wasser, Erde, Feuer, Luft) und sagt, warum. Dann erfindet ihr zusammen eure Bändiger-Bewegungen und macht ein Zeitlupen-Duell im Wohnzimmer.",
     "es": "Cada uno elige su elemento (agua, tierra, fuego, aire) y explica por qué. Luego inventad juntos los movimientos de control y haced un duelo a cámara lenta en el salón."
    },
-   "fav": true
+   "fav": true,
+   "also": "book"
   },
   {
    "id": "my-hero-academia",
@@ -372,7 +375,8 @@
     "de": "Erfindet jeder seine eigene Spezialität (Superkraft) mit Stärken und Grenzen, zeichnet euer Heldenkostüm und erzählt von eurer ersten Mission.",
     "es": "Inventad cada uno vuestro «don» (superpoder) con sus puntos fuertes y sus límites, dibujad vuestro traje de héroe y contad vuestra primera misión."
    },
-   "fav": true
+   "fav": true,
+   "also": "book"
   },
   {
    "id": "dragon-prince",
@@ -404,7 +408,8 @@
     "de": "Zeichnet zusammen eine Karte von Xadia und erfindet euer eigenes magisches Wesen: Name, Kraft, was es frisst.",
     "es": "Dibujad juntos el mapa de Xadia e inventad vuestra propia criatura mágica: su nombre, su poder, qué come."
    },
-   "fav": true
+   "fav": true,
+   "also": "book"
   },
   {
    "id": "very-hungry-caterpillar",
@@ -608,7 +613,8 @@
     "ja": "ノートを持って森や公園へ「探検」に。石の下や木の上にかくれていそうな生き物を描いてみましょう。",
     "de": "Ein Entdeckerausflug in den Wald oder Park mit einem Notizbuch: Zeichnet die Wesen, die sich unter Steinen oder in Bäumen verstecken könnten.",
     "es": "Una salida de exploradores al bosque o al parque con un cuaderno: dibujad las criaturas que podrían esconderse bajo las piedras o en los árboles."
-   }
+   },
+   "also": "book"
   },
   {
    "id": "harry-potter",
