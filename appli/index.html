@@ -580,6 +580,14 @@ var F={
  es:{fcT:"Teléfono en pausa",fcW:"No hace falta una app para bloquear las demás",fcIntro:"Tu teléfono ya tiene un modo que silencia las notificaciones durante el rato con los niños. Gratis, sin dar permisos, y eliges quién puede seguir localizándote.",fcIos:"Ajustes › Concentración › + › Personalizado (p. ej. «Familia»). Puedes programarlo cada tarde a la misma hora.",fcAnd:"Ajustes › Bienestar digital › Modo Concentración (o No molestar). También se puede programar.",fcEnd:"Lo más sencillo: déjalo boca abajo, en otra habitación si puedes."}
 };
 Object.keys(F).forEach(function(k){Object.keys(F[k]).forEach(function(n){T[k][n]=F[k][n];});});
+var G={
+ fr:{stuckTeen:"Ces moments concernent surtout les plus jeunes. Avec un ado, essayez plutôt « Un moment à deux » dans l'onglet Ensemble."},
+ en:{stuckTeen:"These moments are mostly about younger children. With a teenager, try \u201cJust the two of you\u201d in the Together tab instead."},
+ ja:{stuckTeen:"ここにあるのは主に小さい子の場面です。ティーンには「いっしょに」タブの「ふたりの時間」をどうぞ。"},
+ de:{stuckTeen:"Diese Momente betreffen vor allem jüngere Kinder. Mit einem Teenager probier lieber „Zeit zu zweit“ im Tab Zusammen."},
+ es:{stuckTeen:"Estos momentos son sobre todo de niños más pequeños. Con un adolescente, prueba mejor «Un rato a solas» en la pestaña Juntos."}
+};
+Object.keys(G).forEach(function(k){Object.keys(G[k]).forEach(function(n){T[k][n]=G[k][n];});});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -1006,7 +1014,10 @@ function renderStuck(){var box=$('stuck-list');
     var c=el('details','card stuck calm'),cs=el('summary'),ce=el('span','e','💛');ce.setAttribute('aria-hidden','true');cs.appendChild(ce);
     var ch=el('span');ch.appendChild(el('b',null,l.calmT));ch.appendChild(el('small',null,l.calmW));cs.appendChild(ch);c.appendChild(cs);
     c.appendChild(listNode('ol',l.calmS));c.appendChild(el('p','box tip',l.calmEnd));box.appendChild(c);
-    all.forEach(function(x){var t=x.tx[S.lang]||x.tx.en,d=el('details','card stuck'),sm=el('summary');
+    // Only the moments that fit the chosen ages (e.g. no "leaving the park" for teens)
+    var fit=all.filter(function(x){return !x.ages||x.ages.some(function(a){return S.ages.indexOf(a)>=0;});});
+    if(!fit.length)box.appendChild(el('p','note',l.stuckTeen));
+    fit.forEach(function(x){var t=x.tx[S.lang]||x.tx.en,d=el('details','card stuck'),sm=el('summary');
       var e=el('span','e',x.e);e.setAttribute('aria-hidden','true');sm.appendChild(e);
       var h=el('span');h.appendChild(el('b',null,t.t));h.appendChild(el('small',null,t.w));sm.appendChild(h);d.appendChild(sm);
       d.appendChild(el('h3',null,l.sSay));d.appendChild(el('p','box tip',t.say));
