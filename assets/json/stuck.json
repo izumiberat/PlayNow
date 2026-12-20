@@ -584,6 +584,245 @@
    }
   },
   {
+   "id": "big",
+   "e": "🌧️",
+   "ages": [
+    "0-2",
+    "3-5",
+    "6-8"
+   ],
+   "games": {},
+   "tx": {
+    "fr": {
+     "t": "Une grosse colère, de gros pleurs",
+     "w": "Pour une broutille (le mauvais gobelet), il pleure ou crie, et rien ne le calme.",
+     "say": "« Tu voulais le gobelet bleu. C'est dur. Je reste là. » Puis peu de mots : restez près de lui, calme, et laissez les larmes couler.",
+     "no": "« C'est rien, arrête, ce n'est qu'un gobelet. »",
+     "why": "Souvent, la broutille n'est que la goutte d'eau : l'enfant laisse sortir une tension accumulée. Rester près de lui, calme et chaleureux, sans chercher à arrêter les pleurs, l'aide à aller jusqu'au bout. Vous pouvez garder la limite (le gobelet reste vert) tout en accueillant l'émotion. S'il tape, arrêtez doucement sa main : « Je ne te laisse pas taper. » Après, il est souvent plus détendu."
+    },
+    "en": {
+     "t": "A big meltdown",
+     "w": "Over something small (the wrong cup), they cry or scream, and nothing calms them.",
+     "say": "“You wanted the blue cup. That's hard. I'm staying right here.” Then few words: stay close, calm, and let the tears come.",
+     "no": "“It's nothing, stop it, it's just a cup.”",
+     "why": "Often the small thing is just the last drop: the child is letting out tension that built up. Staying close, calm and warm, without trying to stop the crying, helps them get through it. You can keep the limit (the cup stays green) while welcoming the feeling. If they hit, gently stop their hand: “I won't let you hit.” Afterwards they're often more relaxed."
+    },
+    "ja": {
+     "t": "大泣き、かんしゃく",
+     "w": "ささいなこと（コップの色がちがう）で泣いたりさけんだりして、何をしてもおさまらない。",
+     "say": "「青いコップがよかったんだね。つらいね。ここにいるよ」。あとは言葉は少なく。そばにいて、落ち着いて、涙が出るままにしておきます。",
+     "no": "「なんでもないでしょ、やめなさい。ただのコップじゃない」",
+     "why": "ささいなことは最後のひとしずくにすぎないことが多く、子どもはたまっていた気持ちを外に出しています。泣きやませようとせず、落ち着いてあたたかくそばにいると、最後まで出しきれます。気持ちは受けとめながら、決めたこと（コップは緑のまま）は守ってかまいません。たたこうとしたら、そっと手を止めて「たたくのはだめだよ」。そのあとは、すっきりしていることが多いです。"
+    },
+    "de": {
+     "t": "Ein großer Wutanfall, viele Tränen",
+     "w": "Wegen einer Kleinigkeit (der falsche Becher) weint oder schreit es, und nichts beruhigt es.",
+     "say": "„Du wolltest den blauen Becher. Das ist schwer. Ich bleibe hier.“ Dann wenig Worte: Bleib nah, ruhig, und lass die Tränen kommen.",
+     "no": "„Ist doch nichts, hör auf, das ist nur ein Becher.“",
+     "why": "Oft ist die Kleinigkeit nur der letzte Tropfen: Das Kind lässt angestaute Spannung raus. Ruhig und warm in der Nähe zu bleiben, ohne das Weinen stoppen zu wollen, hilft ihm, da durchzugehen. Du kannst die Grenze halten (der Becher bleibt grün) und trotzdem das Gefühl annehmen. Wenn es haut, halte sanft seine Hand: „Ich lasse dich nicht hauen.“ Danach ist es oft entspannter."
+    },
+    "es": {
+     "t": "Una gran rabieta, mucho llanto",
+     "w": "Por una tontería (el vaso equivocado) llora o grita, y nada lo calma.",
+     "say": "«Querías el vaso azul. Es difícil. Me quedo aquí.» Luego pocas palabras: quédate cerca, con calma, y deja que salgan las lágrimas.",
+     "no": "«No es nada, para ya, solo es un vaso.»",
+     "why": "A menudo la tontería es solo la última gota: el niño deja salir una tensión acumulada. Quedarte cerca, tranquilo y cariñoso, sin intentar parar el llanto, le ayuda a llegar hasta el final. Puedes mantener el límite (el vaso sigue siendo el verde) y a la vez acoger la emoción. Si pega, detén su mano con suavidad: «No te dejo pegar.» Después suele estar más relajado."
+    }
+   }
+  },
+  {
+   "id": "laugh",
+   "e": "😂",
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "games": {
+    "3-5": "d3014",
+    "6-8": "d6016"
+   },
+   "tx": {
+    "fr": {
+     "t": "Il fait tout de travers",
+     "w": "Il traîne, provoque un peu, dit non à tout : souvent, il cherche le contact.",
+     "say": "Prenez le rôle du plus faible : « Oh non, pas toi ! Tu ne vas quand même pas m'attraper ? » Laissez-le gagner, ratez exprès, tombez de façon comique. Refaites tant qu'il rit.",
+     "no": "« Ça suffit maintenant, va dans ta chambre. »",
+     "why": "Rire ensemble fait retomber les petites frustrations et recrée le lien, souvent plus vite qu'une remarque. Quand vous jouez le perdant, il se sent fort, et il a moins besoin de s'opposer ensuite. Pas de chatouilles : c'est son rire qui guide, pas vos doigts."
+    },
+    "en": {
+     "t": "Everything goes sideways",
+     "w": "They dawdle, push a bit, say no to everything: often they're looking for connection.",
+     "say": "Take the weaker role: “Oh no, not you! You're not going to catch me, are you?” Let them win, miss on purpose, fall over comically. Keep going as long as they laugh.",
+     "no": "“That's enough now, go to your room.”",
+     "why": "Laughing together lets small frustrations drain away and rebuilds the connection, often faster than a telling-off. When you play the loser, they feel strong, and need to push back less afterwards. No tickling: their laughter leads, not your fingers."
+    },
+    "ja": {
+     "t": "何をやってもうまくいかない",
+     "w": "ぐずぐずしたり、わざと逆らったり、何でも「いや」。つながりを求めていることが多いです。",
+     "say": "大人が弱い役になります：「えっ、きみ？まさかつかまえる気じゃないよね？」 わざと負けたり、失敗したり、大げさにころんだり。笑っているあいだは、くり返しましょう。",
+     "no": "「もういいかげんにして。部屋に行きなさい」",
+     "why": "いっしょに笑うと、小さなイライラが消えて、つながりがもどります。注意するより早いことも多いです。大人が負け役をすると、子どもは自分が強いと感じて、そのあと逆らう必要が少なくなります。くすぐりはなし。リードするのは子どもの笑いで、大人の指ではありません。"
+    },
+    "de": {
+     "t": "Alles läuft schief",
+     "w": "Es trödelt, provoziert ein bisschen, sagt zu allem Nein: Oft sucht es Verbindung.",
+     "say": "Übernimm die schwächere Rolle: „Oh nein, nicht du! Du willst mich doch nicht etwa fangen?“ Lass es gewinnen, verfehle absichtlich, fall komisch hin. Mach weiter, solange es lacht.",
+     "no": "„Jetzt reicht's, geh in dein Zimmer.“",
+     "why": "Gemeinsames Lachen lässt kleinen Frust abfließen und stellt die Verbindung wieder her, oft schneller als eine Ermahnung. Wenn du den Verlierer spielst, fühlt es sich stark und muss sich danach weniger widersetzen. Kein Kitzeln: Sein Lachen führt, nicht deine Finger."
+    },
+    "es": {
+     "t": "Todo sale al revés",
+     "w": "Se entretiene, provoca un poco, dice que no a todo: a menudo busca conexión.",
+     "say": "Hazte el más débil: «¡Oh no, tú no! ¿No me irás a atrapar, verdad?» Déjale ganar, falla a propósito, cáete de forma cómica. Sigue mientras se ría.",
+     "no": "«Ya basta, vete a tu cuarto.»",
+     "why": "Reír juntos hace que bajen las pequeñas frustraciones y reconstruye el vínculo, a menudo más rápido que un reproche. Cuando haces de perdedor, se siente fuerte y luego necesita oponerse menos. Nada de cosquillas: guía su risa, no tus dedos."
+    }
+   }
+  },
+  {
+   "id": "home",
+   "e": "🏠",
+   "ages": [
+    "0-2",
+    "3-5",
+    "6-8",
+    "9-12"
+   ],
+   "games": {
+    "0-2": "d0001"
+   },
+   "tx": {
+    "fr": {
+     "t": "Les retrouvailles du soir",
+     "w": "Vous le récupérez après la crèche ou l'école, et c'est là que tout explose.",
+     "say": "« Tu m'as manqué. » Puis 5 minutes rien que pour lui avant le reste : un câlin, s'asseoir ensemble, l'écouter s'il a envie de parler.",
+     "no": "« Tu as été sage ? » ou « Allez, vite, on a plein de choses à faire. »",
+     "why": "Il a tenu toute la journée, et c'est avec vous qu'il se sent assez en sécurité pour lâcher. Les pleurs du soir sont souvent un signe de confiance. Quelques minutes de lien au retour remplissent son réservoir, et la suite de la soirée se passe souvent mieux."
+    },
+    "en": {
+     "t": "Reunion at the end of the day",
+     "w": "You pick them up from nursery or school, and that's when it all falls apart.",
+     "say": "“I missed you.” Then 5 minutes just for them before anything else: a hug, sitting together, listening if they feel like talking.",
+     "no": "“Were you good?” or “Come on, quick, we've got lots to do.”",
+     "why": "They held it together all day, and you're the one they feel safe enough with to let go. Evening tears are often a sign of trust. A few minutes of connection when you meet again fills their tank, and the rest of the evening often goes better."
+    },
+    "ja": {
+     "t": "夕方のお迎え",
+     "w": "保育園や学校にお迎えに行くと、そこで一気にくずれる。",
+     "say": "「会いたかったよ」。そのあと、ほかのことの前に5分だけ子どもの時間を：だっこ、いっしょにすわる、話したければ聞く。",
+     "no": "「いい子にしてた？」や「ほら早く、やることがいっぱいあるんだから」",
+     "why": "一日中がんばってきて、安心できるあなたの前だから気がゆるむのです。夕方の涙は、信頼のしるしであることも多いです。会えたときに少しつながる時間をとると、心のタンクが満たされて、そのあとの夜がうまくいきやすくなります。"
+    },
+    "de": {
+     "t": "Wiedersehen am Abend",
+     "w": "Du holst es von der Kita oder der Schule ab, und genau dann bricht alles zusammen.",
+     "say": "„Du hast mir gefehlt.“ Dann 5 Minuten nur für dein Kind, bevor alles andere kommt: eine Umarmung, zusammen sitzen, zuhören, wenn es erzählen mag.",
+     "no": "„Warst du brav?“ oder „Los, schnell, wir haben viel zu tun.“",
+     "why": "Es hat sich den ganzen Tag zusammengerissen, und bei dir fühlt es sich sicher genug, um loszulassen. Tränen am Abend sind oft ein Zeichen von Vertrauen. Ein paar Minuten Verbindung beim Wiedersehen füllen seinen Tank, und der restliche Abend läuft oft besser."
+    },
+    "es": {
+     "t": "El reencuentro de la tarde",
+     "w": "Lo recoges de la guardería o del colegio, y justo entonces todo estalla.",
+     "say": "«Te he echado de menos.» Luego 5 minutos solo para él antes de lo demás: un abrazo, sentaros juntos, escucharle si quiere hablar.",
+     "no": "«¿Te has portado bien?» o «Venga, rápido, que tenemos mucho que hacer.»",
+     "why": "Ha aguantado todo el día, y contigo se siente lo bastante seguro para soltarlo. Las lágrimas de la tarde suelen ser una señal de confianza. Unos minutos de conexión al reencontraros llenan su depósito, y el resto de la tarde suele ir mejor."
+    }
+   }
+  },
+  {
+   "id": "listen",
+   "e": "🎲",
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "games": {},
+   "tx": {
+    "fr": {
+     "t": "Il n'écoute pas",
+     "w": "Vous l'avez dit trois fois, et rien ne bouge.",
+     "say": "Approchez-vous, touchez son épaule, puis faites-en un jeu ou un choix : « Tu mets tes chaussures en sautant comme un kangourou ou en marchant comme un robot ? »",
+     "no": "« Combien de fois il faut te le dire ?! »",
+     "why": "À cet âge, le cerveau a du mal à passer d'une activité à une autre sur commande, surtout de loin. Un contact, puis un jeu ou un choix entre deux options qui vous vont, lui donnent un peu de pouvoir et l'envie de coopérer."
+    },
+    "en": {
+     "t": "They don't listen",
+     "w": "You've said it three times, and nothing happens.",
+     "say": "Go close, touch their shoulder, then turn it into a game or a choice: “Are you putting your shoes on hopping like a kangaroo or walking like a robot?”",
+     "no": "“How many times do I have to tell you?!”",
+     "why": "At this age the brain struggles to switch from one activity to another on command, especially from across the room. Contact first, then a game or a choice between two options you're fine with, gives them a bit of power and the wish to cooperate."
+    },
+    "ja": {
+     "t": "言うことを聞かない",
+     "w": "3回言っても、何も変わらない。",
+     "say": "近くに行って、肩にふれてから、遊びか選択にします：「くつをはくの、カンガルーみたいにぴょんぴょん？それともロボットみたいに歩く？」",
+     "no": "「何回言ったらわかるの！」",
+     "why": "この年ごろの脳は、言われてすぐに次のことに切りかえるのが苦手です。遠くから言われるとなおさら。まずふれて、それから遊びか、大人がどちらでもいい2つの選択にすると、子どもは自分で決められる気持ちになり、協力しやすくなります。"
+    },
+    "de": {
+     "t": "Es hört nicht",
+     "w": "Du hast es dreimal gesagt, und nichts passiert.",
+     "say": "Geh hin, berühr seine Schulter, und mach dann ein Spiel oder eine Wahl daraus: „Ziehst du die Schuhe an und hüpfst wie ein Känguru, oder läufst du wie ein Roboter?“",
+     "no": "„Wie oft muss ich dir das noch sagen?!“",
+     "why": "In diesem Alter fällt es dem Gehirn schwer, auf Kommando von einer Sache zur nächsten zu wechseln, vor allem aus der Ferne. Erst Kontakt, dann ein Spiel oder eine Wahl zwischen zwei Möglichkeiten, die für dich passen: Das gibt ihm ein bisschen Macht und Lust mitzumachen."
+    },
+    "es": {
+     "t": "No escucha",
+     "w": "Lo has dicho tres veces y nada cambia.",
+     "say": "Acércate, tócale el hombro y conviértelo en un juego o una elección: «¿Te pones los zapatos saltando como un canguro o andando como un robot?»",
+     "no": "«¡¿Cuántas veces te lo tengo que decir?!»",
+     "why": "A esta edad al cerebro le cuesta pasar de una actividad a otra cuando se lo mandan, sobre todo de lejos. Primero el contacto, luego un juego o una elección entre dos opciones que te parezcan bien: le da un poco de poder y ganas de cooperar."
+    }
+   }
+  },
+  {
+   "id": "praise",
+   "e": "🖍️",
+   "ages": [
+    "3-5",
+    "6-8",
+    "9-12"
+   ],
+   "games": {},
+   "tx": {
+    "fr": {
+     "t": "Il me montre son dessin",
+     "w": "« Regarde ! » Et vous répondez « C'est beau ! » sans vraiment regarder.",
+     "say": "Regardez vraiment, puis décrivez ce que vous voyez : « Tu as mis beaucoup de bleu. Et là, c'est qui ? » Ou dites ce que vous ressentez : « Ce soleil me donne le sourire. »",
+     "no": "« Bravo, c'est magnifique, tu es un vrai artiste ! » (à chaque fois)",
+     "why": "Un « c'est beau » automatique lui dit peu de choses. Décrire montre que vous avez vraiment regardé, et l'invite à raconter. Il apprend à juger son travail lui-même, sans dépendre des compliments. Ça marche aussi pour une tour, un saut, un devoir."
+    },
+    "en": {
+     "t": "They show me their drawing",
+     "w": "“Look!” And you say “That's lovely!” without really looking.",
+     "say": "Really look, then describe what you see: “You used lots of blue. And who's this?” Or say how it makes you feel: “This sun makes me smile.”",
+     "no": "“Well done, it's amazing, you're a real artist!” (every time)",
+     "why": "An automatic “lovely” tells them little. Describing shows you really looked, and invites them to tell you more. They learn to judge their own work without depending on compliments. It works for a tower, a jump or homework too."
+    },
+    "ja": {
+     "t": "絵を見せてくれた",
+     "w": "「見て！」と言われて、ちゃんと見ないまま「じょうずだね！」と答えてしまう。",
+     "say": "しっかり見てから、見えたことを言葉にします：「青をたくさん使ったね。ここにいるのはだれ？」 または感じたことを：「この太陽を見ると、にこにこしちゃう」",
+     "no": "「すごい、天才だね！」（毎回）",
+     "why": "決まり文句の「じょうず」は、あまり伝わりません。見えたことを言うと、ちゃんと見てくれたとわかり、子どもはもっと話したくなります。ほめ言葉にたよらずに、自分で自分の作品を感じられるようになります。積み木の塔や、ジャンプや、宿題にも使えます。"
+    },
+    "de": {
+     "t": "Es zeigt mir sein Bild",
+     "w": "„Schau mal!“ Und du sagst „Schön!“, ohne richtig hinzusehen.",
+     "say": "Schau wirklich hin und beschreib, was du siehst: „Du hast viel Blau genommen. Und wer ist das?“ Oder sag, was es in dir auslöst: „Diese Sonne bringt mich zum Lächeln.“",
+     "no": "„Super, wunderschön, du bist ein echter Künstler!“ (jedes Mal)",
+     "why": "Ein automatisches „schön“ sagt ihm wenig. Beschreiben zeigt, dass du wirklich hingesehen hast, und lädt zum Erzählen ein. So lernt es, seine Arbeit selbst einzuschätzen, ohne von Lob abhängig zu sein. Das klappt auch bei einem Turm, einem Sprung oder Hausaufgaben."
+    },
+    "es": {
+     "t": "Me enseña su dibujo",
+     "w": "«¡Mira!» Y respondes «¡Qué bonito!» sin mirar de verdad.",
+     "say": "Mira de verdad y luego describe lo que ves: «Has usado mucho azul. ¿Y quién es este?» O di lo que sientes: «Este sol me hace sonreír.»",
+     "no": "«¡Bravo, precioso, eres todo un artista!» (cada vez)",
+     "why": "Un «qué bonito» automático le dice poco. Describir demuestra que has mirado de verdad y le invita a contar más. Aprende a valorar su trabajo por sí mismo, sin depender de los elogios. También sirve para una torre, un salto o los deberes."
+    }
+   }
+  },
+  {
    "id": "leave",
    "e": "🛝",
    "ages": [
@@ -913,6 +1152,55 @@
      "say": "«Voy a por pan, ¿me acompañas?» Y luego, caminando, sin insistir: «Estoy aquí si algún día te apetece hablarlo.»",
      "no": "«¿Por qué nunca me cuentas nada?»",
      "why": "Muchos adolescentes hablan más fácilmente uno al lado del otro (en el coche, caminando, cocinando) que cara a cara. Un rato sin presión, sin preguntas en ráfaga, mantiene la puerta abierta. Replegarse un poco forma parte de crecer."
+    }
+   }
+  },
+  {
+   "id": "shout",
+   "e": "💬",
+   "ages": [
+    "0-2",
+    "3-5",
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "games": {},
+   "tx": {
+    "fr": {
+     "t": "J'ai crié",
+     "w": "C'est parti trop fort, et vous vous en voulez.",
+     "say": "Une fois calmé : « Je suis désolé d'avoir crié. J'étais très fatigué, ce n'est pas ta faute. On recommence ? »",
+     "no": "« Tu vois ce que tu me fais faire ? »",
+     "why": "Tous les parents crient parfois. Ce qui compte, c'est de réparer : en vous excusant, vous lui montrez que le lien tient, et vous lui apprenez à réparer à son tour. Inutile de vous justifier longtemps. Et soyez aussi doux avec vous qu'avec lui."
+    },
+    "en": {
+     "t": "I shouted",
+     "w": "It came out too loud, and you feel bad.",
+     "say": "Once you've calmed down: “I'm sorry I shouted. I was really tired, it's not your fault. Shall we start again?”",
+     "no": "“See what you made me do?”",
+     "why": "Every parent shouts sometimes. What matters is the repair: by apologising, you show them the bond holds, and you teach them how to repair too. No need for a long justification. And be as gentle with yourself as with them."
+    },
+    "ja": {
+     "t": "どなってしまった",
+     "w": "つい大きな声が出て、自分を責めている。",
+     "say": "落ち着いてから：「どなってごめんね。すごく疲れてたの。きみのせいじゃないよ。もう一回やり直そうか？」",
+     "no": "「ほら、あなたのせいでこうなったのよ」",
+     "why": "どの親もときにはどなってしまいます。大事なのは、そのあとの仲直り。あやまることで、関係はこわれていないと伝わり、子ども自身も仲直りのしかたを学びます。長い言い訳はいりません。子どもにやさしくするのと同じくらい、自分にもやさしく。"
+    },
+    "de": {
+     "t": "Ich habe geschrien",
+     "w": "Es war zu laut, und du machst dir Vorwürfe.",
+     "say": "Wenn du dich beruhigt hast: „Es tut mir leid, dass ich geschrien habe. Ich war sehr müde, es ist nicht deine Schuld. Fangen wir nochmal an?“",
+     "no": "„Siehst du, wozu du mich bringst?“",
+     "why": "Alle Eltern schreien manchmal. Wichtig ist die Reparatur: Wenn du dich entschuldigst, zeigst du, dass die Verbindung hält, und bringst ihm bei, selbst etwas wiedergutzumachen. Lange Rechtfertigungen braucht es nicht. Und sei so sanft mit dir wie mit deinem Kind."
+    },
+    "es": {
+     "t": "He gritado",
+     "w": "Se te ha ido de las manos y te sientes mal.",
+     "say": "Cuando te hayas calmado: «Siento haber gritado. Estaba muy cansado, no es culpa tuya. ¿Empezamos de nuevo?»",
+     "no": "«¿Ves lo que me haces hacer?»",
+     "why": "Todos los padres gritan alguna vez. Lo que cuenta es reparar: al pedir perdón, le muestras que el vínculo sigue ahí y le enseñas a reparar también. No hace falta justificarse mucho. Y sé tan amable contigo como con él."
     }
    }
   }
