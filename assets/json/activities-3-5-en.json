@@ -3297,6 +3297,327 @@
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z",
       "suggested": true
+    },
+    {
+      "id": "d3001",
+      "title": "Magic Remote Control",
+      "description": "You hold an invisible remote control and your child is the film: pause, rewind, fast-forward, slow motion. You can play it sitting on the sofa.",
+      "instructions": [
+        "1. Show your invisible remote and explain the buttons: play, pause, rewind, fast-forward, slow motion",
+        "2. Press play: your child walks, dances or jumps around the room",
+        "3. Press pause: they freeze. Rewind: they move backwards",
+        "4. Try fast-forward and slow motion, and add silly buttons (mute, robot mode)",
+        "5. Swap: they hold the remote and you are the film"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "tired",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Clear the floor for rewind: walking backwards can mean bumping into things.",
+      "parentTips": "Perfect for a tired evening: you stay seated and they spend their energy. Laugh at the rewind, it's always the funniest part.",
+      "variations": [
+        "Remote buttons for animals (cat mode, elephant mode)",
+        "Use it at bath or bedtime: slow-motion pyjamas"
+      ],
+      "source": "original",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3002",
+      "title": "Slowest Wins",
+      "description": "A race where the slowest one wins. You must keep moving all the time, but as slowly as you can.",
+      "instructions": [
+        "1. Mark a start and a finish a few steps apart",
+        "2. Rule: you must never stop, but move as slowly as possible",
+        "3. Say 'Ready, steady… slooow!' and set off together",
+        "4. Anyone who stops or speeds up goes back to the start",
+        "5. The last one to cross the finish line wins"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "park",
+        "waiting-room"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "It calms an excited child in a few minutes. Make slow-motion faces and noises: it's hard not to laugh.",
+      "variations": [
+        "Slow-motion crawling or tiptoeing",
+        "Carry a soft toy on your head"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3003",
+      "title": "Copy My Rhythm",
+      "description": "Clap a short rhythm, your child copies it, then it's their turn to lead. All you need is your hands.",
+      "instructions": [
+        "1. Clap a very short rhythm (3 or 4 claps)",
+        "2. Your child copies it",
+        "3. Make it a little longer or add a knee pat or a finger snap",
+        "4. Swap: they invent a rhythm and you copy it",
+        "5. Make a deliberate mistake now and then: they'll love correcting you"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "waiting-room",
+        "car-ride",
+        "restaurant",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "autism-friendly",
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Great for waiting rooms or the table at a restaurant: it's quiet if you tap softly on your knees.",
+      "variations": [
+        "Tap on the table, a book or a box",
+        "Whisper version: tap with one finger only"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3004",
+      "title": "Beat the Song Tidy-Up",
+      "description": "Put on one song and try to tidy the toys before it ends. Tidying becomes a race, not a battle.",
+      "instructions": [
+        "1. Choose a short, lively song (or count down from 60 together)",
+        "2. Say what needs tidying: 'all the cars in the box'",
+        "3. Start the song and tidy together as fast as you can",
+        "4. Cheer at the end, finished or not",
+        "5. Next time, let your child pick the song"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "a song to play (or a countdown)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "playdate",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Tidy alongside them, don't direct from the sofa: they copy what you do. Give one clear task at a time.",
+      "variations": [
+        "Sort by colour: first everything red",
+        "Tidy like an animal (a crab, a rabbit)"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3005",
+      "title": "Raindrop Race",
+      "description": "On a rainy day, each of you picks a raindrop at the top of the window. Which one will reach the bottom first?",
+      "instructions": [
+        "1. Sit together at a window (or in the car) on a rainy day",
+        "2. Each choose a raindrop near the top and name it",
+        "3. Cheer them on as they slide down",
+        "4. If two drops join together, decide who it belongs to",
+        "5. Play again: best of five"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "car-ride",
+        "tired",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "A calm game for a grey day: you sit side by side, close together, and nobody needs to move.",
+      "variations": [
+        "Bet on the fattest drop or the thinnest one",
+        "Draw your drop's path with a finger on the steamy glass"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3006",
+      "title": "Leaf Blowing Race",
+      "description": "Each pick a big dry leaf, kneel down and blow it to a finish line. Breath is the only engine allowed.",
+      "instructions": [
+        "1. Find a flat path or a smooth patch of ground",
+        "2. Each choose a big dry leaf",
+        "3. Mark a finish line two or three metres away",
+        "4. Kneel and blow your leaf to the line, no hands",
+        "5. Swap leaves and race again"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "dry leaves"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "Stay away from roads and choose clean leaves.",
+      "parentTips": "Lots of laughs and great breathing practice. Get down to their level: the race is half the fun, being on the ground together is the other half.",
+      "variations": [
+        "Blow through a paper tube",
+        "Indoors: blow a scrunched paper ball across the table"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

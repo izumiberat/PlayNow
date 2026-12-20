@@ -3453,6 +3453,279 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d6001",
+      "title": "おうちのガイドツアー",
+      "description": "子どもがツアーガイドになって、部屋の1つを有名な博物館のように案内します。大人は好奇心いっぱいの観光客。",
+      "instructions": [
+        "1. 子どもが部屋を1つ選んで、ガイドになる",
+        "2. 大人は観光客：「すみません、これは何ですか？」",
+        "3. ガイドは物ごとにお話を作る（「このくつ下は王さまのものでした…」）",
+        "4. 写真をとるふりをして、「おお〜！」とたくさん言う",
+        "5. 最後に観光客からガイドにチップ：ハグかハイタッチ"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "video-call",
+        "tired"
+      ],
+      "skills": [
+        "language",
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "疲れていてもできます。ついて歩いて質問するだけ。お話がへんてこなほど楽しくなります。",
+      "variations": [
+        "作った言葉でガイドする",
+        "入口で見えないチケットを売る"
+      ],
+      "source": "original",
+      "tags": [
+        "pretend-play",
+        "storytelling"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6002",
+      "title": "やさしい手紙ポスト",
+      "description": "くつの箱を家族のポストにします。1週間、みんなでおたがいにやさしい言葉や小さな絵を入れていきます。",
+      "instructions": [
+        "1. 箱のふたに細い穴をあけて、いっしょに箱をかざる",
+        "2. みんなが通る場所に置いて、紙とえんぴつをそばに用意",
+        "3. 1週間のあいだ、だれでもだれかにやさしい言葉や絵を入れられる",
+        "4. 「配達の日」を決める（たとえば日曜の夜）",
+        "5. いっしょに箱をあけて、手紙をくばる"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "くつの箱",
+        "紙",
+        "えんぴつ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "emotional",
+        "language",
+        "creative"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "穴をあけるのは大人がします。",
+      "parentTips": "最初の手紙は大人から。短く、具体的に：「買い物の荷物を持ってくれてありがとう」。子どもは見たことをまねします。",
+      "variations": [
+        "1人1つずつポストを作る",
+        "まだ字が書けない子は、絵だけのポストで"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "art"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6003",
+      "title": "紙のふね",
+      "description": "いっしょに紙のふねを折って、たらいやおふろ、雨あがりの水たまりにうかべます。どれがいちばん長くうかぶかな？",
+      "instructions": [
+        "1. 長方形の紙で1そうずつふねを折る（折り方は「紙のふね 折り方」で調べても）",
+        "2. 絵をかいて、名前をつける",
+        "3. たらいやおふろに水を入れるか、外で水たまりを見つける",
+        "4. ふねをうかべて、そっと息をふいて進める",
+        "5. ふやけるまで、どのくらいうかんでいるか数える"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "紙（A4や新聞紙）",
+        "たらい、おふろ、または水たまり"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "水のそばでは、浅くても必ず子どものそばにいます。",
+      "parentTips": "最初のふねはゆがんでも大丈夫。いっしょに折る時間が大切です。古い雑誌の紙は、コピー用紙より長くうかびます。",
+      "variations": [
+        "小さなお客さん（硬貨や小さなおもちゃ）をのせて：いくつまでのせられる？",
+        "ストローでふいてレース"
+      ],
+      "source": "traditional",
+      "tags": [
+        "crafts",
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6004",
+      "title": "しぜんビンゴ",
+      "description": "紙に3×3のマスをかいて、外で見つけるものを書きます：羽根、まるい石、赤い葉っぱ…。1列そろったら「ビンゴ！」",
+      "instructions": [
+        "1. 出かける前に、いっしょに紙に3×3のマスをかく",
+        "2. マスごとに見つけるものを絵か字でかく（羽根、つるつるの石、花、かたつむりのから、まつぼっくり…）",
+        "3. 公園や庭へ散歩に出かける",
+        "4. 見つけたらマスにしるしをつける（見るだけでOK、拾わなくていい）",
+        "5. 1列そろったら勝ち、全部そろったらスーパービンゴ"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "紙",
+        "えんぴつ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "park",
+        "walking",
+        "normal",
+        "playdate"
+      ],
+      "skills": [
+        "cognitive",
+        "science"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "きのこ、木の実、動物のふんは見るだけで、さわりません。",
+      "parentTips": "マスの半分は子どもに決めてもらって。見つけたい気持ちが2倍になります。",
+      "variations": [
+        "色ビンゴ：黄色いもの、むらさきのもの…",
+        "音ビンゴ：鳥、かね、風"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6005",
+      "title": "冬のあかりさんぽ",
+      "description": "冬は暗くなるのが早い季節。あたたかくして、あかりを見つける短い散歩へ。窓、星、かざり、月…いちばん多く見つけるのはだれ？",
+      "instructions": [
+        "1. 暗くなったら、コート、ぼうし、手ぶくろを身につける",
+        "2. 家の近くの短いコースを決める",
+        "3. あかりをさがす：明かりのついた窓、星、かざり、街灯、自転車のライト",
+        "4. 見つけたら1ポイント、とくべつなもの（星や月）は3ポイント",
+        "5. 家に帰ったら、あたたかい飲み物をのみながら、お気に入りのあかりを話す"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "あたたかい服"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "walking",
+        "family",
+        "normal",
+        "car-ride"
+      ],
+      "skills": [
+        "cognitive",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "winter",
+      "safetyNotes": "道路の近くでは手をつなぎ、明るい色か反射するものを身につけます。",
+      "parentTips": "暗い中をならんで歩くと、子どもは一日のことを話しはじめることがよくあります。だまっている時間もそのままで。",
+      "variations": [
+        "冬の夜、車の中から",
+        "あかりに名前をつける：「きいろい窓」「はずかしがりやの星」"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

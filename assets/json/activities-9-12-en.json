@@ -3546,6 +3546,57 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d9001",
+      "title": "Who's the Leader?",
+      "description": "One player leaves the room. The others secretly choose a leader who makes small movements that everyone copies. The guesser has to spot who's leading.",
+      "instructions": [
+        "1. You need at least 4 people. One player goes out of the room",
+        "2. The others sit in a circle and quietly choose a leader",
+        "3. The leader starts a movement (clapping, tapping knees, scratching a nose) and everyone copies",
+        "4. The guesser comes back and stands in the middle. The leader changes movement every so often, without getting caught",
+        "5. The guesser has three tries to find the leader. Then swap roles"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "playdate",
+        "family",
+        "birthday-party",
+        "rainy-day"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Great with cousins or grandparents of all ages. The trick for the copiers: don't all stare at the leader!",
+      "variations": [
+        "Leader makes sounds instead of movements",
+        "Play it seated at the table after a meal"
+      ],
+      "source": "traditional",
+      "tags": [
+        "social",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

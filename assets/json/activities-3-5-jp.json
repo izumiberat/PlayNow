@@ -3295,6 +3295,327 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d3001",
+      "title": "まほうのリモコン",
+      "description": "見えないリモコンを持つのは大人、子どもは映画の主人公。一時停止、巻き戻し、早送り、スローモーション。ソファに座ったままでも遊べます。",
+      "instructions": [
+        "1. 見えないリモコンを見せて、ボタンを説明：再生、一時停止、巻き戻し、早送り、スロー",
+        "2. 再生を押すと、子どもは部屋の中を歩いたり、踊ったり、跳んだり",
+        "3. 一時停止でピタッと止まる。巻き戻しで後ろ向きに動く",
+        "4. 早送りやスローも試して、おもしろボタンも作る（消音、ロボットモード）",
+        "5. 交代：子どもがリモコンを持って、大人が映画になる"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "tired",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "巻き戻しのときは後ろ向きに動くので、床の物を片づけておきます。",
+      "parentTips": "疲れた夜にぴったり。大人は座ったまま、子どもは体を動かせます。巻き戻しは毎回いちばん盛り上がるので、いっしょに笑って。",
+      "variations": [
+        "動物ボタン（ねこモード、ぞうモード）",
+        "パジャマに着がえるときに：スローモーションでお着がえ"
+      ],
+      "source": "original",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3002",
+      "title": "いちばんおそい人が勝ち",
+      "description": "いちばんゆっくりな人が勝つ競走。止まってはいけないけれど、できるだけゆっくり進みます。",
+      "instructions": [
+        "1. 数歩はなれたところに、スタートとゴールを決める",
+        "2. ルール：止まるのはだめ。でもできるだけゆっくり進む",
+        "3. 「よーい…ゆっくり！」でいっしょにスタート",
+        "4. 止まったり、速くなったりしたらスタートにもどる",
+        "5. 最後にゴールした人の勝ち"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "park",
+        "waiting-room"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "興奮している子も数分で落ち着きます。スローモーションの顔や声を出すと、笑いが止まりません。",
+      "variations": [
+        "はいはいや、つま先歩きで",
+        "ぬいぐるみを頭にのせて"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3003",
+      "title": "リズムをまねしてね",
+      "description": "大人が短いリズムを手でたたき、子どもがまねします。次は子どもの番。手があれば遊べます。",
+      "instructions": [
+        "1. とても短いリズムを手でたたく（3〜4回）",
+        "2. 子どもがまねする",
+        "3. 少し長くしたり、ひざをたたく、指をならすなどを加える",
+        "4. 交代：子どもがリズムを作って、大人がまねする",
+        "5. ときどきわざとまちがえると、子どもは大よろこびで直してくれます"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "waiting-room",
+        "car-ride",
+        "restaurant",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "autism-friendly",
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "待合室やレストランでも。ひざをそっとたたけば静かに遊べます。",
+      "variations": [
+        "テーブルや本、箱をたたいて",
+        "ひそひそ版：指1本だけで"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3004",
+      "title": "歌が終わる前にお片づけ",
+      "description": "歌を1曲かけて、終わる前におもちゃを片づけられるかな？片づけが、けんかではなく競争になります。",
+      "instructions": [
+        "1. 短くて元気な歌を選ぶ（または、いっしょに60から数える）",
+        "2. 何を片づけるか伝える：「車を全部箱に入れよう」",
+        "3. 歌をスタートして、いっしょにできるだけ速く片づける",
+        "4. 終わったら、片づけきれなくても拍手",
+        "5. 次は子どもに歌を選んでもらう"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "かける歌（またはカウントダウン）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "playdate",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "ソファから指示するより、いっしょに片づけて。子どもは大人のまねをします。お願いは1回に1つだけ。",
+      "variations": [
+        "色ごとに：まずは赤いものから",
+        "動物になって片づけ（かに、うさぎ）"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3005",
+      "title": "雨つぶレース",
+      "description": "雨の日、窓の上のほうの雨つぶを1つずつ選びます。どれが先に下まで着くかな？",
+      "instructions": [
+        "1. 雨の日に、窓の前（または車の中）にいっしょに座る",
+        "2. 上のほうの雨つぶを1つずつ選んで、名前をつける",
+        "3. すべり落ちる雨つぶを応援する",
+        "4. 2つの雨つぶがくっついたら、どっちのものか決める",
+        "5. もう一度：5回勝負"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "car-ride",
+        "tired",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "雨の日の静かな遊び。となりにくっついて座って、だれも動かなくていい時間です。",
+      "variations": [
+        "いちばん大きいつぶか、いちばん細いつぶに賭ける",
+        "くもったガラスに、雨つぶの道を指でなぞる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3006",
+      "title": "はっぱのふーふーレース",
+      "description": "大きなかれ葉を1まいずつ選んで、ひざをついて、息でゴールまでふき進めます。使っていいのは息だけ。",
+      "instructions": [
+        "1. 平らな道や、なめらかな地面を見つける",
+        "2. 大きなかれ葉を1まいずつ選ぶ",
+        "3. 2〜3メートル先にゴールを決める",
+        "4. ひざをついて、手を使わずに息でゴールまでふく",
+        "5. 葉っぱを交換して、もう一度"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "かれ葉"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "道路からはなれて、きれいな葉っぱを選びます。",
+      "parentTips": "笑いがいっぱいで、息の練習にもなります。子どもと同じ高さになって。レースも楽しいけれど、いっしょに地面にいることも同じくらい楽しいのです。",
+      "variations": [
+        "紙の筒でふく",
+        "家の中で：丸めた紙をテーブルの上で"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

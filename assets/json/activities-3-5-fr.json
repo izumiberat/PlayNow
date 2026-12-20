@@ -3294,6 +3294,327 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d3001",
+      "title": "La télécommande magique",
+      "description": "Vous tenez une télécommande invisible et votre enfant est le film : pause, retour, avance rapide, ralenti. Ça se joue assis sur le canapé.",
+      "instructions": [
+        "1. Montrez votre télécommande invisible et ses boutons : lecture, pause, retour, avance rapide, ralenti",
+        "2. Appuyez sur lecture : l'enfant marche, danse ou saute dans la pièce",
+        "3. Pause : il se fige. Retour : il recule",
+        "4. Essayez l'avance rapide et le ralenti, puis inventez des boutons rigolos (muet, mode robot)",
+        "5. Échangez : il prend la télécommande et c'est vous le film"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "tired",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Dégagez le sol pour le « retour » : en reculant, on se cogne facilement.",
+      "parentTips": "Idéal un soir de fatigue : vous restez assis, il se dépense. Riez au moment du retour en arrière, c'est toujours le plus drôle.",
+      "variations": [
+        "Des boutons animaux (mode chat, mode éléphant)",
+        "Au moment du pyjama : on s'habille au ralenti"
+      ],
+      "source": "original",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3002",
+      "title": "Le plus lent gagne",
+      "description": "Une course où c'est le plus lent qui gagne. Il faut avancer tout le temps, mais le plus doucement possible.",
+      "instructions": [
+        "1. Choisissez un départ et une arrivée à quelques pas",
+        "2. La règle : interdit de s'arrêter, mais on avance le plus lentement possible",
+        "3. « À vos marques, prêts… doucement ! » et partez ensemble",
+        "4. Celui qui s'arrête ou accélère retourne au départ",
+        "5. Le dernier à franchir la ligne a gagné"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "park",
+        "waiting-room"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Ça calme un enfant excité en quelques minutes. Faites des grimaces et des bruits au ralenti : difficile de ne pas rire.",
+      "variations": [
+        "À quatre pattes ou sur la pointe des pieds",
+        "Avec une peluche posée sur la tête"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3003",
+      "title": "Copie mon rythme",
+      "description": "Tapez un petit rythme dans vos mains, l'enfant le recopie, puis c'est lui qui mène. Il suffit de vos mains.",
+      "instructions": [
+        "1. Tapez un rythme très court (3 ou 4 coups)",
+        "2. L'enfant le reproduit",
+        "3. Allongez un peu, ou ajoutez une tape sur les genoux, un claquement de doigts",
+        "4. Échangez : il invente un rythme et vous le copiez",
+        "5. Trompez-vous exprès de temps en temps : il adorera vous corriger"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "waiting-room",
+        "car-ride",
+        "restaurant",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "autism-friendly",
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Parfait en salle d'attente ou au restaurant : ça reste discret si vous tapotez doucement sur les genoux.",
+      "variations": [
+        "Sur la table, un livre ou une boîte",
+        "Version chuchotée : avec un seul doigt"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3004",
+      "title": "Rangement en musique",
+      "description": "Lancez une chanson et essayez de ranger les jouets avant la fin. Le rangement devient une course, pas une bataille.",
+      "instructions": [
+        "1. Choisissez une chanson courte et entraînante (ou comptez à rebours depuis 60 ensemble)",
+        "2. Dites ce qu'il faut ranger : « toutes les voitures dans la caisse »",
+        "3. Lancez la chanson et rangez ensemble le plus vite possible",
+        "4. Applaudissez à la fin, que ce soit fini ou pas",
+        "5. La prochaine fois, c'est l'enfant qui choisit la chanson"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "une chanson (ou un compte à rebours)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "playdate",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Rangez avec lui plutôt que de diriger depuis le canapé : il copie ce que vous faites. Une consigne claire à la fois.",
+      "variations": [
+        "Par couleur : d'abord tout ce qui est rouge",
+        "Ranger en marchant comme un animal (un crabe, un lapin)"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3005",
+      "title": "La course des gouttes",
+      "description": "Un jour de pluie, chacun choisit une goutte en haut de la fenêtre. Laquelle arrivera en bas la première ?",
+      "instructions": [
+        "1. Installez-vous ensemble devant une fenêtre (ou en voiture) un jour de pluie",
+        "2. Chacun choisit une goutte près du haut et lui donne un nom",
+        "3. Encouragez-les pendant qu'elles glissent",
+        "4. Si deux gouttes se rejoignent, décidez à qui elle appartient",
+        "5. Rejouez : en cinq manches"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "car-ride",
+        "tired",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Un jeu calme pour un jour gris : on est assis côte à côte, tout près, et personne n'a besoin de bouger.",
+      "variations": [
+        "Parier sur la plus grosse goutte ou la plus fine",
+        "Tracer le chemin de sa goutte du doigt sur la buée"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3006",
+      "title": "La course des feuilles",
+      "description": "Chacun choisit une grande feuille sèche, s'agenouille et la pousse en soufflant jusqu'à l'arrivée. Seul moteur autorisé : le souffle.",
+      "instructions": [
+        "1. Trouvez une allée plate ou un sol bien lisse",
+        "2. Chacun choisit une grande feuille sèche",
+        "3. Marquez une arrivée à deux ou trois mètres",
+        "4. À genoux, soufflez sur votre feuille jusqu'à la ligne, sans les mains",
+        "5. Échangez les feuilles et recommencez"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "des feuilles sèches"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "Restez loin des routes et choisissez des feuilles propres.",
+      "parentTips": "Beaucoup de rires et un bon exercice de souffle. Mettez-vous à sa hauteur : la course, c'est la moitié du plaisir, être par terre ensemble, c'est l'autre moitié.",
+      "variations": [
+        "Souffler avec un tube en papier",
+        "À l'intérieur : une boule de papier sur la table"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

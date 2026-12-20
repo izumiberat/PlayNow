@@ -3546,6 +3546,57 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d9001",
+      "title": "リーダーはだれだ？",
+      "description": "1人が部屋の外へ。残りの人はこっそりリーダーを決め、リーダーの小さな動きをみんなでまねします。もどってきた人は、だれがリーダーか当てます。",
+      "instructions": [
+        "1. 4人以上で。1人が部屋の外に出る",
+        "2. 残りの人は輪になって座り、静かにリーダーを決める",
+        "3. リーダーが動きを始め（手をたたく、ひざをたたく、鼻をかく）、みんながまねする",
+        "4. 外の人がもどって真ん中に立つ。リーダーは見つからないように、ときどき動きを変える",
+        "5. 3回のうちにリーダーを当てられるかな。そのあと役を交代"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "playdate",
+        "family",
+        "birthday-party",
+        "rainy-day"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "いとこやおじいちゃんおばあちゃんと、年れいに関係なく楽しめます。まねする人のコツ：みんなでリーダーをじっと見ないこと！",
+      "variations": [
+        "動きのかわりに音でまねする",
+        "食事のあと、テーブルに座ったまま"
+      ],
+      "source": "traditional",
+      "tags": [
+        "social",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }
