@@ -194,6 +194,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .typesbtn{display:block;margin:10px auto 0;background:none;border:0;color:var(--primary-dark);font-weight:700;font-size:1rem;cursor:pointer;padding:10px;min-height:44px}
 #types{margin-top:6px}
 .morelist{display:grid;gap:10px}
+details.focus{margin-top:12px}details.focus summary{display:flex;gap:12px;align-items:center;list-style:none;cursor:pointer;min-height:44px}details.focus summary::-webkit-details-marker{display:none}details.focus summary .e{font-size:1.5rem}details.focus summary small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}details.focus p{margin:10px 0 0}
 details.stuck summary{display:flex;gap:12px;align-items:center;list-style:none;cursor:pointer;min-height:44px}
 details.stuck summary::-webkit-details-marker{display:none}
 details.stuck summary .e{font-size:1.6rem;flex-shrink:0}
@@ -291,6 +292,8 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
     <button type="button" class="special" id="special"><span class="e" aria-hidden="true">⏳</span><span><b data-t="spTitle"></b><small data-t="spSub"></small></span></button>
     <button type="button" class="special duo" id="duo" hidden><span class="e" aria-hidden="true">🤝</span><span><b data-t="duoTitle"></b><small data-t="duoSub"></small></span></button>
     <div class="chal" id="chal" hidden><p class="label" data-t="chalLabel"></p><p id="chal-text"></p></div>
+    <details class="card focus" id="focus"><summary><span class="e" aria-hidden="true">📵</span><span><b data-t="fcT"></b><small data-t="fcW"></small></span></summary>
+      <p data-t="fcIntro"></p><p class="fcos" id="fc-ios"><b>iPhone</b> · <span data-t="fcIos"></span></p><p class="fcos" id="fc-and"><b>Android</b> · <span data-t="fcAnd"></span></p><p class="box tip" data-t="fcEnd"></p></details>
     <p class="label" style="margin-top:16px" data-t="momLabel"></p>
     <div class="moments" id="moments"></div>
     <div class="gpcard" id="gpcard" hidden><p data-t="gpCard"></p><div class="row"><button type="button" class="btn btn-g" data-gpgo="home" data-t="gpGoHome"></button><button type="button" class="btn btn-g" data-gpgo="video" data-t="gpGoVideo"></button></div><button type="button" class="x" id="gpcard-x">×</button></div>
@@ -569,6 +572,14 @@ var X={
  es:{qPh:"🔍 Buscar un juego (p. ej. gorila)",qNone:"No hemos encontrado ningún juego. Prueba con otra palabra.",qMore:"Y {n} más: prueba con una palabra más precisa."}
 };
 Object.keys(X).forEach(function(k){Object.keys(X[k]).forEach(function(n){T[k][n]=X[k][n];});});
+var F={
+ fr:{fcT:"Téléphone en pause",fcW:"Pas besoin d'une appli pour bloquer les autres",fcIntro:"Votre téléphone a déjà un mode qui coupe les notifications pendant le moment avec les enfants. Gratuit, sans autorisation à donner, et vous choisissez qui peut encore vous joindre.",fcIos:"Réglages › Concentration › + › Personnalisé (par ex. « Famille »). Vous pouvez le programmer chaque soir à la même heure.",fcAnd:"Paramètres › Bien-être numérique › Mode Concentration (ou Ne pas déranger). Programmable aussi.",fcEnd:"Le plus simple reste de le poser face contre la table, dans une autre pièce si possible."},
+ en:{fcT:"Phone on pause",fcW:"No app needed to block the others",fcIntro:"Your phone already has a mode that silences notifications during time with the kids. Free, no permissions to give, and you choose who can still reach you.",fcIos:"Settings › Focus › + › Custom (e.g. \u201cFamily\u201d). You can schedule it every evening at the same time.",fcAnd:"Settings › Digital Wellbeing › Focus mode (or Do Not Disturb). It can be scheduled too.",fcEnd:"Simplest of all: put it face down, in another room if you can."},
+ ja:{fcT:"スマホはお休み",fcW:"ほかのアプリを止めるのに、専用アプリはいりません",fcIntro:"スマホには、子どもとの時間に通知を止めるモードがすでにあります。無料で、許可もいらず、連絡が来てもいい人を選べます。",fcIos:"設定 › 集中モード › ＋ › カスタム（例：「家族」）。毎晩同じ時間に自動でオンにもできます。",fcAnd:"設定 › Digital Wellbeing › 集中モード（またはサイレントモード）。スケジュール設定もできます。",fcEnd:"いちばんかんたんなのは、画面を下にして置くこと。できれば別の部屋に。"},
+ de:{fcT:"Handy in Pause",fcW:"Keine App nötig, um die anderen zu sperren",fcIntro:"Dein Handy hat schon einen Modus, der Benachrichtigungen während der Zeit mit den Kindern stummschaltet. Kostenlos, ohne Berechtigungen, und du wählst, wer dich trotzdem erreichen kann.",fcIos:"Einstellungen › Fokus › + › Eigener (z. B. „Familie“). Du kannst ihn jeden Abend zur gleichen Zeit einplanen.",fcAnd:"Einstellungen › Digital Wellbeing › Konzentrationsmodus (oder Nicht stören). Auch planbar.",fcEnd:"Am einfachsten: Leg es mit dem Display nach unten hin, wenn möglich in einem anderen Raum."},
+ es:{fcT:"Teléfono en pausa",fcW:"No hace falta una app para bloquear las demás",fcIntro:"Tu teléfono ya tiene un modo que silencia las notificaciones durante el rato con los niños. Gratis, sin dar permisos, y eliges quién puede seguir localizándote.",fcIos:"Ajustes › Concentración › + › Personalizado (p. ej. «Familia»). Puedes programarlo cada tarde a la misma hora.",fcAnd:"Ajustes › Bienestar digital › Modo Concentración (o No molestar). También se puede programar.",fcEnd:"Lo más sencillo: déjalo boca abajo, en otra habitación si puedes."}
+};
+Object.keys(F).forEach(function(k){Object.keys(F[k]).forEach(function(n){T[k][n]=F[k][n];});});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -679,6 +690,7 @@ function applyLang(){
   $('site-link').href='../?lang='+S.lang;$('more-site').href='../?lang='+S.lang;$('more-idea').href=$('foot-idea').href='../submit-activity.html?from=app&lang='+S.lang;
   document.querySelector('[data-sl="all"]').textContent=l.slAll;
   $('q').placeholder=l.qPh;$('q').setAttribute('aria-label',l.qPh.replace(/^🔍\s*/,''));if($('q').value)runSearch();
+  var ua=navigator.userAgent;$('fc-ios').hidden=/Android/.test(ua);$('fc-and').hidden=/iPhone|iPad|PlayNowiOS/.test(ua);
   $('jtext').placeholder=l.jPh;if(S.tab==='together')renderTogether();
   renderPlanBtns();showInstall();
 }
