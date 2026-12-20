@@ -3,12 +3,12 @@
     {
       "id": "6000",
       "title": "Ballon alphabet",
-      "description": "Jeu de reconnaissance des lettres en lançant un ballon",
+      "description": "On se lance le ballon en récitant l'alphabet",
       "instructions": [
-        "1. Mets-toi en cercle, en extérieur",
-        "2. Lance un ballon doux en énonçant les lettres dans l'ordre",
-        "3. Pour plus de défi : Épelle des mots entiers en demandant à chaque joueur de dire la lettre suivante",
-        "4. Récupère tout de suite les ballons tombés par terre"
+        "1. Mettez-vous en cercle, en extérieur",
+        "2. Lancez un ballon doux en disant les lettres dans l'ordre",
+        "3. Pour corser le jeu : épelez des mots entiers en demandant à chaque joueur de dire la lettre suivante",
+        "4. Si le ballon tombe, on reprend à la lettre où l'on s'était arrêté"
       ],
       "ageGroup": "6-8",
       "duration": 5,
@@ -38,12 +38,12 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Assure-toi que l'espace est dégagé et sans obstacles",
-      "parentTips": "Commence par les majuscules, puis passe aux minuscules. Félicite l'effort plus que la précision",
+      "safetyNotes": "Assurez-vous que l'espace est dégagé et sans obstacles",
+      "parentTips": "Commencez par l'alphabet, puis passez aux mots. Félicitez l'effort plus que la réussite",
       "variations": [
-        "Cercle assis pour les petits espaces",
-        "Version avec des chiffres et du calcul",
-        "Mots à thème (animaux/aliments)"
+        "En cercle assis s'il y a peu de place",
+        "Version avec les chiffres ou les tables",
+        "Mots sur un thème (animaux, aliments)"
       ],
       "source": "traditional",
       "tags": [
@@ -57,13 +57,13 @@
     {
       "id": "6001",
       "title": "Chaîne de papier",
-      "description": "Défi chronométré de création de chaînes en papier",
+      "description": "Qui fera la plus longue guirlande en papier ?",
       "instructions": [
-        "1. Découpe le papier en bandes de 2,5 x 15 cm",
-        "2. Programme un minuteur (10-15 min)",
-        "3. Forme des boucles en scotchant les extrémités",
-        "4. Relie les chaînes en passant par les boucles précédentes",
-        "5. Mesure la longueur totale quand le temps est écoulé"
+        "1. Découpez le papier en bandes de 2,5 × 15 cm",
+        "2. Réglez un minuteur (10 à 15 min)",
+        "3. Formez des boucles en scotchant les extrémités",
+        "4. Passez chaque nouvelle bande dans la boucle précédente avant de la fermer",
+        "5. Mesurez la longueur totale quand le temps est écoulé"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -96,12 +96,12 @@
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Surveille l'utilisation des ciseaux",
-      "parentTips": "Prédécoupe les bandes pour les débutants. Utilise du papier recyclé",
+      "safetyNotes": "Surveillez l'utilisation des ciseaux",
+      "parentTips": "Prédécoupez les bandes pour les débutants. Utilisez du papier recyclé",
       "variations": [
-        "Défis de suites de couleurs",
-        "Chaîne collaborative en famille",
-        "Décorations de fête"
+        "Suites de couleurs imposées",
+        "Une guirlande géante en famille",
+        "Guirlande pour une fête"
       ],
       "source": "traditional",
       "tags": [
@@ -115,13 +115,13 @@
     {
       "id": "6002",
       "title": "Le mime",
-      "description": "Jeu de devinettes sans paroles",
+      "description": "Faire deviner un mot sans parler",
       "instructions": [
-        "1. Écris des mots adaptés à son âge sur des petits papiers",
+        "1. Écrivez des mots adaptés à son âge sur des petits papiers",
         "2. Les joueurs piochent un papier sans le montrer",
-        "3. Mime le mot sans parler",
-        "4. Les autres joueurs crient les réponses",
-        "5. Change de mime à chaque bonne réponse"
+        "3. Mimez le mot sans parler",
+        "4. Les autres proposent des réponses",
+        "5. Celui qui trouve mime à son tour"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -154,11 +154,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Dégage tout obstacle pour éviter de trébucher pendant les jeux actifs",
-      "parentTips": "Commence par des catégories faciles. Utilise des cartes avec des images pour ceux qui ne lisent pas encore bien",
+      "safetyNotes": "Dégagez l'espace pour ne pas trébucher",
+      "parentTips": "Commencez par des catégories faciles. Utilisez des cartes avec des images pour ceux qui ne lisent pas encore bien",
       "variations": [
         "Version uniquement avec des animaux",
-        "Charades d'émotions",
+        "Mimer des émotions",
         "Indices chuchotés pour aider celui qui mime"
       ],
       "source": "traditional",
@@ -172,13 +172,13 @@
     {
       "id": "6003",
       "title": "Camping au jardin",
-      "description": "Construction d'une cabane en couvertures à l'extérieur",
+      "description": "Une cabane en couvertures au jardin",
       "instructions": [
-        "1. Drape des couvertures sur des meubles stables ou des arbres",
-        "2. Fixe-les avec des poids (sans grimper)",
-        "3. Ajoute des coussins à l'intérieur",
-        "4. Utilise des lampes torches pour l'ambiance",
-        "5. Raconte des histoires ou lis des livres à l'intérieur"
+        "1. Drapez des couvertures sur des meubles stables ou des arbres",
+        "2. Calez-les avec des poids (sans grimper)",
+        "3. Ajoutez des coussins à l'intérieur",
+        "4. Utilisez des lampes torches pour l'ambiance",
+        "5. Racontez des histoires ou lisez des livres à l'intérieur"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -209,12 +209,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "spring|summer|fall",
-      "safetyNotes": "Évite les structures plus hautes que la taille de l'enfant",
-      "parentTips": "Utilise des pinces à linge pour fixer facilement les couvertures. Ajoute des livres sur la nature pour jouer dans le thème",
+      "safetyNotes": "Évitez les structures plus hautes que la taille de l'enfant",
+      "parentTips": "Utilisez des pinces à linge pour fixer facilement les couvertures. Ajoutez des livres sur la nature pour rester dans le thème",
       "variations": [
-        "Campement dans le salon",
+        "Camping dans le salon",
         "Coin lecture avec des livres à thème",
-        "Observation des étoiles avec un guide des constellations"
+        "Observer les étoiles avec une carte du ciel"
       ],
       "source": "traditional",
       "tags": [
@@ -228,13 +228,13 @@
     {
       "id": "6004",
       "title": "Parcours à la craie",
-      "description": "Défi de motricité sur l'allée",
+      "description": "Un parcours dessiné à la craie dans la cour ou l'allée",
       "instructions": [
-        "1. Dessine 10 à 15 mouvements connectés sur le sol",
-        "2. Inclus : des pierres à sauter, des lignes d'équilibre, des zigzags",
-        "3. Montre chaque mouvement",
-        "4. Chronomètre le temps pour finir le parcours",
-        "5. Efface et replace les éléments pour de nouveaux défis"
+        "1. Dessinez au sol un parcours de 10 à 15 étapes",
+        "2. Par exemple : des ronds où sauter, des lignes d'équilibre, des zigzags",
+        "3. Montrez chaque mouvement",
+        "4. Chronométrez le temps pour finir le parcours",
+        "5. Effacez et redessinez des étapes pour de nouveaux défis"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -261,11 +261,11 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "spring|summer|fall",
-      "safetyNotes": "Évite les surfaces glissantes. Porte des chaussures fermées",
-      "parentTips": "Incorpore des apprentissages : marelle numérotée, sauts de formes",
+      "safetyNotes": "Évitez les surfaces glissantes. Portez des chaussures fermées",
+      "parentTips": "Glissez des apprentissages : marelle avec des chiffres, sauts sur des formes",
       "variations": [
-        "Mouvements codés par couleur",
-        "Version « suis-le-leader »",
+        "Une couleur = un mouvement",
+        "Version « suivez le chef »",
         "Parcours en scotch sur la moquette à l'intérieur"
       ],
       "source": "traditional",
@@ -279,13 +279,13 @@
     {
       "id": "6005",
       "title": "Château de cartes",
-      "description": "Initiation au génie structurel avec des cartes",
+      "description": "Construire un château de cartes, tout en délicatesse",
       "instructions": [
-        "1. Plie légèrement les cartes pour plus de stabilité",
-        "2. Construis des bases triangulaires",
-        "3. Ajoute des supports verticaux",
-        "4. Pose délicatement les traverses horizontales",
-        "5. Mesure la hauteur avant l'effondrement !"
+        "1. Pliez légèrement les cartes pour plus de stabilité",
+        "2. Appuyez deux cartes l'une contre l'autre en triangle",
+        "3. Alignez plusieurs triangles côte à côte",
+        "4. Posez délicatement une carte à plat pour faire l'étage",
+        "5. Mesurez la hauteur avant l'effondrement !"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -316,11 +316,11 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Sois attentif(ve) à la frustration en cas d'effondrement",
-      "parentTips": "Commence par des tipis de 5 cartes. Photographie les réussites",
+      "safetyNotes": "Quand tout s'écroule, dédramatisez : on en rit et on recommence",
+      "parentTips": "Commencez par un petit tipi de 5 cartes. Photographiez les réussites",
       "variations": [
-        "Méga-structures collaboratives",
-        "Fondations avec boîtes à mouchoirs",
+        "Un château géant à plusieurs",
+        "Partir d'une base en boîtes à mouchoirs",
         "Défis chronométrés"
       ],
       "source": "traditional",
@@ -334,13 +334,13 @@
     {
       "id": "6006",
       "title": "La boîte mystère",
-      "description": "Défi d'identification tactile",
+      "description": "Deviner un objet rien qu'au toucher",
       "instructions": [
-        "1. Découpe un trou de la taille d'une main dans une boîte à chaussures",
-        "2. Place des objets aux textures variées à l'intérieur",
+        "1. Découpez un trou de la taille d'une main dans une boîte à chaussures",
+        "2. Placez des objets aux textures variées à l'intérieur",
         "3. L'enfant touche l'objet sans regarder",
         "4. Il devine en fonction de la texture et de la forme",
-        "5. Révèle l'objet après 3 essais"
+        "5. Révélez l'objet après 3 essais"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -372,12 +372,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Assure-toi qu'il n'y a pas d'objets pointus ou coupants",
-      "parentTips": "Change les objets chaque semaine. Inclus des items familiers et nouveaux",
+      "safetyNotes": "Assurez-vous qu'il n'y a pas d'objets pointus ou coupants",
+      "parentTips": "Changez les objets chaque semaine. Mélangez objets connus et inconnus",
       "variations": [
-        "Objets uniquement de la nature",
-        "Identification des formes",
-        "Jouets lettres/chiffres"
+        "Uniquement des trésors de la nature",
+        "Deviner des formes",
+        "Lettres et chiffres en plastique ou en bois"
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -389,14 +389,14 @@
     },
     {
       "id": "6007",
-      "title": "Le carré (jeu de balle)",
+      "title": "Le carré (balle au carré)",
       "description": "Jeu de balle classique de cour de récré",
       "instructions": [
-        "1. Dessine 4 carrés connectés (2x2m chacun)",
-        "2. Attribue un carré à chaque joueur",
-        "3. Fais rebondir la balle dans le carré des autres",
+        "1. Dessinez un grand carré divisé en 4 (2 × 2 m chacun)",
+        "2. Attribuez un carré à chaque joueur",
+        "3. Envoyez la balle, d'un rebond, dans le carré d'un autre joueur",
         "4. Les joueurs doivent la renvoyer dans un autre carré",
-        "5. On est éliminé si : on rate, la balle rebondit deux fois, ou on fait une faute"
+        "5. On change de carré si on rate ou si la balle rebondit deux fois"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -426,12 +426,12 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Garde des limites bien nettes entre les carrés",
-      "parentTips": "Utilise des balles en mousse pour les débutants. Fais tourner les joueurs souvent",
+      "safetyNotes": "Tracez des lignes bien nettes entre les carrés",
+      "parentTips": "Utilisez des balles en mousse pour les débutants. Faites tourner les joueurs souvent",
       "variations": [
         "3 carrés pour moins de joueurs",
-        "Thèmes (faire le cri d'un animal avant de frapper)",
-        "Jeu uniquement avec la main non dominante"
+        "Faire le cri d'un animal avant de taper",
+        "Jouer seulement avec l'autre main"
       ],
       "source": "traditional",
       "tags": [
@@ -444,13 +444,13 @@
     {
       "id": "6008",
       "title": "Histoire à plusieurs voix",
-      "description": "Création collaborative d'une histoire",
+      "description": "Inventer une histoire tous ensemble",
       "instructions": [
-        "1. Assieds-toi en cercle",
-        "2. Commence par une phrase d'ouverture",
+        "1. Asseyez-vous en cercle",
+        "2. Lancez l'histoire par une première phrase (« Il était une fois… »)",
         "3. Chacun ajoute 1 phrase à son tour",
-        "4. Note les moments absurdes ou drôles",
-        "5. Termine par une conclusion dramatique"
+        "4. Notez les passages les plus drôles",
+        "5. Terminez par une fin spectaculaire"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -480,11 +480,11 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Propose des thèmes inclusifs. Utilise des accessoires pour faire naître des idées",
+      "parentTips": "Proposez des thèmes qui plaisent à tous. Un objet posé au milieu peut donner des idées",
       "variations": [
-        "Thèmes imposés (espace/animaux)",
-        "Contributions d'un seul mot",
-        "Illustre l'histoire ensuite"
+        "Thèmes imposés (espace, animaux)",
+        "Un seul mot chacun",
+        "Illustrer l'histoire ensuite"
       ],
       "source": "waldorf",
       "tags": [
@@ -497,13 +497,13 @@
     {
       "id": "6009",
       "title": "Code secret",
-      "description": "Invention d'un système de cryptographie",
+      "description": "Inventer un alphabet secret",
       "instructions": [
-        "1. Associe des symboles aux lettres de l'alphabet",
-        "2. Crée une feuille de référence avec la clé du code",
-        "3. Écris des messages aux membres de la famille",
-        "4. Laisse des notes codées à déchiffrer",
-        "5. Développe un système de livraison (boîte aux lettres/sous la porte)"
+        "1. Associez des symboles aux lettres de l'alphabet",
+        "2. Faites une feuille avec la clé du code",
+        "3. Écrivez des messages aux membres de la famille",
+        "4. Laissez des notes codées à déchiffrer",
+        "5. Inventez un mode de livraison (boîte aux lettres, sous la porte)"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -536,10 +536,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Commence par des codes à substitution simples. Décode les messages avec enthousiasme",
+      "parentTips": "Commencez simple : un symbole par lettre. Décodez les messages avec enthousiasme",
       "variations": [
         "Messages à l'encre invisible (jus de citron)",
-        "Codes numériques",
+        "Codes avec des chiffres (A = 1, B = 2…)",
         "Indices pour une chasse au trésor"
       ],
       "source": "original",
@@ -553,13 +553,13 @@
     {
       "id": "6010",
       "title": "Ma bande dessinée",
-      "description": "Apprends à raconter une histoire en images",
+      "description": "Raconter une histoire en images",
       "instructions": [
-        "1. Plie une feuille de papier en 4 sections",
-        "2. Dessine tes personnages dans la première case",
-        "3. Fais progresser l'action de gauche à droite",
-        "4. Ajoute des bulles de dialogue ou de pensée",
-        "5. Partage tes histoires terminées"
+        "1. Pliez une feuille de papier en 4 cases",
+        "2. Dessinez vos personnages dans la première case",
+        "3. Faites avancer l'histoire de case en case",
+        "4. Ajoutez des bulles de dialogue ou de pensée",
+        "5. Lisez-vous vos BD terminées"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -591,11 +591,11 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Propose des amorces d'histoire. Les personnages en bâton sont parfaits !",
+      "parentTips": "Proposez un début d'histoire. Des bonshommes bâtons, c'est parfait !",
       "variations": [
-        "Série sur les aventures familiales",
-        "Origines de super-héros",
-        "Parodie de documentaire sur la nature"
+        "Les aventures de la famille, en plusieurs épisodes",
+        "Comment est né votre super-héros",
+        "Un faux documentaire animalier"
       ],
       "source": "original",
       "tags": [
@@ -609,13 +609,13 @@
     {
       "id": "6011",
       "title": "Ville à la craie",
-      "description": "Dessin collaboratif d'une ville",
+      "description": "Dessiner une ville ensemble à la craie",
       "instructions": [
-        "1. Attribue une zone à chaque joueur",
-        "2. Dessine des routes qui relient les zones",
-        "3. Ajoute des bâtiments et des services",
-        "4. Crée des réseaux de transport",
-        "5. Discutez du fonctionnement de la ville"
+        "1. Attribuez une zone à chaque joueur",
+        "2. Dessinez des routes qui relient les zones",
+        "3. Ajoutez des maisons, une école, une boulangerie",
+        "4. Ajoutez une ligne de bus, une gare",
+        "5. Imaginez la vie dans la ville : qui va où ?"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -643,12 +643,12 @@
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "spring|summer|fall",
-      "safetyNotes": "Attention à la circulation sur les allées",
-      "parentTips": "Intègre des monuments locaux. Utilise des petites voitures pour prolonger le jeu",
+      "safetyNotes": "Jouez loin des voitures",
+      "parentTips": "Ajoutez des lieux que vous connaissez (la mairie, le parc). Utilisez des petites voitures pour prolonger le jeu",
       "variations": [
-        "Royaumes fantastiques",
-        "Mondes souterrains",
-        "Conception de ville écologique"
+        "Royaume imaginaire",
+        "Ville souterraine",
+        "Ville écologique"
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -661,13 +661,13 @@
     {
       "id": "6012",
       "title": "La grande cabane",
-      "description": "Ingénierie de structure d'intérieur",
+      "description": "Construire une cabane géante au salon",
       "instructions": [
-        "1. Utilise les meubles comme points d'ancrage",
-        "2. Drape les couvertures sans grimper",
-        "3. Fixe avec des poids non cassants",
-        "4. Crée plusieurs pièces et entrées",
-        "5. Vérifie la stabilité avant d'entrer"
+        "1. Utilisez les meubles comme points d'ancrage",
+        "2. Drapez les couvertures sans grimper",
+        "3. Calez avec des objets lourds qui ne cassent pas",
+        "4. Créez plusieurs pièces et entrées",
+        "5. Vérifiez la stabilité avant d'entrer"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -695,12 +695,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Interdis de grimper sur les meubles. Surveille la ventilation",
-      "parentTips": "Fournis des pinces à linge pour faciliter la construction. Prévois le rangement à l'avance",
+      "safetyNotes": "Interdisez de grimper sur les meubles. Vérifiez que l'air circule",
+      "parentTips": "Des pinces à linge facilitent la construction. Prévoyez qui range, et quand",
       "variations": [
-        "Coins lecture douillets",
-        "Châteaux ou vaisseaux spatiaux à thème",
-        "Spectacles d'ombres à la lampe torche"
+        "Coin lecture douillet",
+        "Château fort ou vaisseau spatial",
+        "Spectacle d'ombres à la lampe torche"
       ],
       "source": "traditional",
       "tags": [
@@ -714,13 +714,13 @@
     {
       "id": "6013",
       "title": "Tissage nature",
-      "description": "Art textile avec des matériaux naturels",
+      "description": "Tisser avec des trésors de la nature",
       "instructions": [
-        "1. Fixe un bâton en Y dans le sol",
-        "2. Attache une base de fil entre les branches",
-        "3. Tisse des éléments naturels horizontalement",
-        "4. Alterne les matériaux pour contraster",
-        "5. Accroche ton œuvre finie à l'extérieur"
+        "1. Fixez un bâton en Y dans le sol",
+        "2. Enroulez de la laine d'une branche à l'autre",
+        "3. Glissez feuilles, herbes et plumes entre les fils",
+        "4. Alternez les matières et les couleurs",
+        "5. Accrochez votre œuvre finie à l'extérieur"
       ],
       "ageGroup": "6-8",
       "duration": 20,
@@ -749,12 +749,12 @@
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "spring|summer|fall",
-      "safetyNotes": "Vérifie l'absence de nids d'insectes dans les matériaux",
-      "parentTips": "Prépare le métier à tisser pour les débutants. Insiste : on n'utilise que ce qui est tombé par terre",
+      "safetyNotes": "Vérifiez l'absence de nids d'insectes dans les matériaux",
+      "parentTips": "La première fois, préparez vous-même les fils. Insistez : on n'utilise que ce qui est tombé par terre",
       "variations": [
-        "Métiers à tisser circulaires avec des branches",
-        "Thèmes de couleurs saisonniers",
-        "Tapisserie collaborative de groupe"
+        "Un métier rond fait d'une branche souple",
+        "Couleurs d'une saison",
+        "Un grand tissage à plusieurs"
       ],
       "source": "waldorf",
       "tags": [
@@ -768,13 +768,13 @@
     {
       "id": "6014",
       "title": "Masques en assiette en carton",
-      "description": "Création de personnages portables",
+      "description": "Fabriquer un masque avec une assiette en carton",
       "instructions": [
-        "1. Découpe les trous pour les yeux en toute sécurité",
-        "2. Décore avec des feutres ou de la peinture",
-        "3. Ajoute des cheveux en laine ou des oreilles en papier",
-        "4. Fixe un bâtonnet artisanale comme manche",
-        "5. Organise une petite pièce de théâtre improvisée"
+        "1. Découpez les trous des yeux (adulte)",
+        "2. Décorez avec des feutres ou de la peinture",
+        "3. Ajoutez des cheveux en laine ou des oreilles en papier",
+        "4. Collez un bâtonnet de glace comme manche",
+        "5. Organisez une petite pièce de théâtre improvisée"
       ],
       "ageGroup": "6-8",
       "duration": 20,
@@ -803,12 +803,12 @@
       "cost": "faible",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Supervise la découpe des trous pour les yeux. Évite les attaches élastiques",
-      "parentTips": "Montre des exemples de personnages. Utilise de la peinture lavable",
+      "safetyNotes": "L'adulte découpe les yeux. Préférez un manche à un élastique",
+      "parentTips": "Montrez des exemples de personnages. Utilisez de la peinture lavable",
       "variations": [
-        "Sets de familles d'animaux",
+        "Une famille d'animaux",
         "Masques d'émotions",
-        "Personnages de fêtes"
+        "Masques de carnaval"
       ],
       "source": "traditional",
       "tags": [
@@ -822,13 +822,13 @@
     {
       "id": "6015",
       "title": "Safari des petites bêtes",
-      "description": "Expédition d'observation des insectes",
+      "description": "Partir à la recherche des petites bêtes",
       "instructions": [
-        "1. Équipe-toi d'une loupe et d'un carnet",
-        "2. Cherche au sol et sur les plantes",
-        "3. Observe sans toucher",
-        "4. Note tes découvertes",
-        "5. Identifie les insectes après la chasse"
+        "1. Équipez-vous d'une loupe et d'un carnet",
+        "2. Cherchez au sol et sur les plantes",
+        "3. Observez sans toucher",
+        "4. Notez vos découvertes",
+        "5. Cherchez leurs noms dans un livre après la chasse"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -858,12 +858,12 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "spring|summer|fall",
-      "safetyNotes": "Ne pas manipuler les insectes. Attention aux nids de guêpes",
-      "parentTips": "Fournis un guide d'identification. Apprends-lui à observer à distance respectueuse",
+      "safetyNotes": "On ne touche pas les insectes. Attention aux nids de guêpes",
+      "parentTips": "Un petit guide des insectes aide beaucoup. Apprenez-lui à observer sans déranger",
       "variations": [
-        "Focus sur les micro-habitats (sous les pierres, les rondins)",
-        "Construction d'un hôtel à insectes",
-        "Observation des insectes nocturnes avec une lampe torche"
+        "Regarder sous les pierres et les bûches (et les remettre en place)",
+        "Fabriquer un hôtel à insectes",
+        "Observer les insectes de nuit à la lampe torche"
       ],
       "source": "montessori",
       "tags": [
@@ -877,13 +877,13 @@
     {
       "id": "6016",
       "title": "Formes en laine",
-      "description": "Création de formes au sol",
+      "description": "Dessiner au sol avec un fil de laine",
       "instructions": [
-        "1. Déroule de la laine sur une surface plane",
-        "2. Forme des lignes droites entre des points d'ancrage",
-        "3. Crée des formes qui s'entrecroisent",
-        "4. Photographie tes designs terminés",
-        "5. Enroule la laine pour la réutiliser"
+        "1. Déroulez de la laine sur une surface plane",
+        "2. Tendez la laine entre des points fixes (pieds de chaise, pots)",
+        "3. Créez des formes qui s'entrecroisent",
+        "4. Prenez en photo vos formes terminées",
+        "5. Enroulez la laine pour la réutiliser"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -914,11 +914,11 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Attention aux risques de trébuchement",
-      "parentTips": "Commence par des formes basiques. Utilise du scotch de peintre pour les points d'ancrage",
+      "parentTips": "Commencez par des formes simples. Utilisez du scotch de peintre pour les points d'ancrage",
       "variations": [
-        "Structures 3D avec des pailles",
-        "Fresques collaboratives",
-        "Art au fil dans la nature"
+        "Formes en relief avec des pailles",
+        "Une grande fresque à plusieurs",
+        "Dessins de laine entre les arbres"
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -931,13 +931,13 @@
     {
       "id": "6017",
       "title": "Frottage de feuilles",
-      "description": "Impression artistique à partir de textures naturelles",
+      "description": "Faire apparaître les nervures des feuilles",
       "instructions": [
-        "1. Place une feuille face nervurée vers le haut",
-        "2. Recouvre-la d'une feuille de papier fin",
-        "3. Frotte latéralement avec un crayon de cire",
-        "4. Expérimente avec des couleurs et des angles",
-        "5. Étiquette avec le nom de l'arbre"
+        "1. Placez une feuille face nervurée vers le haut",
+        "2. Recouvrez-la d'une feuille de papier fin",
+        "3. Frottez avec un crayon de cire couché sur le côté",
+        "4. Essayez différentes couleurs",
+        "5. Étiquetez avec le nom de l'arbre"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -966,12 +966,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "summer|fall",
-      "safetyNotes": "Évite les zones où il y a du sumac vénéneux",
-      "parentTips": "Utilise des feuilles fraîches et flexibles. Scotche les coins du papier pour plus de stabilité",
+      "safetyNotes": "Évitez les orties et les plantes piquantes",
+      "parentTips": "Prenez des feuilles fraîches et souples. Scotchez les coins du papier pour plus de stabilité",
       "variations": [
-        "Compositions à plusieurs feuilles",
-        "Collection comparative des saisons",
-        "Frottis d'écorce et d'autres textures"
+        "Un tableau avec plusieurs feuilles",
+        "Comparer les feuilles d'une saison à l'autre",
+        "Frottage d'écorce et d'autres reliefs"
       ],
       "source": "waldorf",
       "tags": [
@@ -985,13 +985,13 @@
     {
       "id": "6019",
       "title": "Mandalas nature",
-      "description": "Arrangements artistiques circulaires avec des éléments naturels",
+      "description": "Des rosaces en feuilles, cailloux et fleurs",
       "instructions": [
-        "1. Ramasse des éléments naturels tombés au sol",
-        "2. Commence le centre avec un élément remarquable",
-        "3. Crée des couches symétriques",
-        "4. Photographie tes créations terminées",
-        "5. Laisse ton mandala en place quand tu as fini"
+        "1. Ramassez des éléments naturels tombés au sol",
+        "2. Posez au centre un bel objet",
+        "3. Ajoutez des cercles tout autour, de façon symétrique",
+        "4. Prenez votre création en photo",
+        "5. Laissez votre mandala en place quand vous avez fini"
       ],
       "ageGroup": "6-8",
       "duration": 20,
@@ -1020,12 +1020,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Se laver les mains après avoir manipulé des éléments naturels",
-      "parentTips": "L'important c'est le processus, pas le résultat. Discute du caractère éphémère de l'œuvre",
+      "safetyNotes": "Lavez-vous les mains après",
+      "parentTips": "Ce qui compte, c'est de faire ensemble, pas le résultat. Parlez du vent ou de la pluie qui va l'emporter",
       "variations": [
-        "Designs sur un thème de couleur",
-        "Mini-mandalas dans des couvercles",
-        "Méga-mandalas collaboratifs"
+        "Mandala d'une seule couleur",
+        "Mini-mandalas dans un couvercle",
+        "Un mandala géant à plusieurs"
       ],
       "source": "waldorf",
       "tags": [
@@ -1039,13 +1039,13 @@
     {
       "id": "6020",
       "title": "Marionnettes en sac en papier",
-      "description": "Transforme des sacs en papier en personnages et monte de petits spectacles",
+      "description": "Transformez des sacs en papier en personnages et montez de petits spectacles",
       "instructions": [
-        "1. Décore les sacs en papier avec des feutres pour créer des personnages",
-        "2. Utilise des ciseaux sécurité enfant pour découper les traits du visage",
-        "3. Ajoute des cheveux en laine ou des chutes de tissu pour les détails",
-        "4. Installe un théâtre sur une table avec une boîte en carton",
-        "5. Joue des histoires avec des dialogues et du mouvement"
+        "1. Décorez les sacs en papier avec des feutres pour créer des personnages",
+        "2. Avec des ciseaux à bouts ronds, découper les traits du visage",
+        "3. Ajoutez des cheveux en laine ou des chutes de tissu pour les détails",
+        "4. Faites un petit théâtre avec une boîte en carton sur une table",
+        "5. Jouez des histoires avec des dialogues et du mouvement"
       ],
       "ageGroup": "6-8",
       "duration": 60,
@@ -1079,12 +1079,12 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Surveille l'utilisation des ciseaux ; évite les petites pièces amovibles pour les jeunes enfants",
-      "parentTips": "Propose des amorces d'histoire pour les timides ; utilise ton téléphone pour enregistrer les spectacles",
+      "safetyNotes": "Surveillez l'utilisation des ciseaux ; évitez les petites pièces amovibles pour les jeunes enfants",
+      "parentTips": "Proposez un début d'histoire aux plus timides ; vous pouvez filmer le spectacle avec votre téléphone",
       "variations": [
-        "Thème de sauvetage d'animaux",
-        "Biographies de personnages historiques",
-        "Marionnettes pour exprimer les émotions"
+        "Sauvetage d'animaux",
+        "Personnages historiques",
+        "Des marionnettes qui disent ce qu'elles ressentent"
       ],
       "source": "traditional",
       "tags": [
@@ -1098,12 +1098,12 @@
     {
       "id": "6021",
       "title": "Tennis-ballon",
-      "description": "Volley-ball d'intérieur avec un ballon et des raquettes maison",
+      "description": "Un match au-dessus d'un filet, avec des raquettes maison",
       "instructions": [
-        "1. Fixe des bâtonnets artisanaux à des assiettes en carton pour faire des raquettes",
-        "2. Gonfle les ballons modérément",
-        "3. Installe un filet avec de la ficelle entre deux chaises",
-        "4. Fais voler le ballon par-dessus le filet sans le faire éclater",
+        "1. Fixez des bâtonnets de bois à des assiettes en carton pour faire des raquettes",
+        "2. Gonflez les ballons modérément",
+        "3. Installez un filet avec de la ficelle entre deux chaises",
+        "4. Faites voler le ballon par-dessus le filet sans le faire éclater",
         "5. Jouez jusqu'à 10 points pour gagner"
       ],
       "ageGroup": "6-8",
@@ -1112,7 +1112,7 @@
       "materials": [
         "ballons de baudruche",
         "assiettes en carton",
-        "bâtonnets artisanaux",
+        "bâtonnets de bois",
         "scotch"
       ],
       "prep": "rapide",
@@ -1136,11 +1136,11 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Ramasse immédiatement les morceaux de ballon éclatés ; évite de trop gonfler",
-      "parentTips": "Utilise la hauteur sous plafond pour ajuster la difficulté ; change les équipes souvent",
+      "safetyNotes": "Ramassez immédiatement les morceaux de ballon éclatés ; évitez de trop gonfler",
+      "parentTips": "Montez ou baissez le filet pour ajuster la difficulté ; changez souvent les équipes",
       "variations": [
         "Volley-ball assis",
-        "Jeu uniquement avec la main non dominante",
+        "Jouer seulement avec l'autre main",
         "Plusieurs ballons en même temps"
       ],
       "source": "original",
@@ -1154,13 +1154,13 @@
     {
       "id": "6023",
       "title": "Défis de construction en briques",
-      "description": "Défis de construction basés sur des prompts",
+      "description": "Construire sur un thème tiré au sort",
       "instructions": [
-        "1. Prépare des cartes de catégories (véhicules, bâtiments)",
-        "2. Programme un minuteur (15-20 min)",
-        "3. Pioche une carte défi au hasard",
-        "4. Construis une création correspondant au thème",
-        "5. Présente tes designs avec une histoire créative"
+        "1. Préparez des cartes de catégories (véhicules, bâtiments)",
+        "2. Réglez un minuteur (15 à 20 min)",
+        "3. Piochez une carte défi au hasard",
+        "4. Construisez quelque chose sur ce thème",
+        "5. Présentez vos créations en racontant leur histoire"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -1191,12 +1191,12 @@
       "cost": "medium",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Attention aux petites pièces avec les frères et sœurs plus jeunes",
-      "parentTips": "Photographie les créations avant de les démonter ; utilise des objets du quotidien comme matériaux supplémentaires",
+      "safetyNotes": "Attention aux petites pièces si des tout-petits sont là",
+      "parentTips": "Prenez les créations en photo avant de les démonter ; ajoutez des objets du quotidien comme matériaux",
       "variations": [
-        "Constructions à deux les yeux bandés",
-        "Défis à l'échelle miniature",
-        "Constructions basées sur une histoire"
+        "À deux : l'un construit les yeux fermés, l'autre guide",
+        "La plus petite construction possible",
+        "Construire le décor d'une histoire"
       ],
       "source": "original",
       "tags": [
@@ -1209,13 +1209,13 @@
     {
       "id": "6024",
       "title": "Concours d'avions en papier",
-      "description": "Conception d'avions et concours de distance",
+      "description": "Plier des avions et voir lequel vole le plus loin",
       "instructions": [
-        "1. Plie différents modèles d'avions en papier",
-        "2. Marque la ligne de lancement avec du scotch",
-        "3. Teste les vols un par un",
-        "4. Mesure les distances avec un mètre ruban",
-        "5. Remets des prix pour les catégories de design créatif"
+        "1. Pliez différents modèles d'avions en papier",
+        "2. Marquez la ligne de lancement avec du scotch",
+        "3. Testez les vols un par un",
+        "4. Mesurez les distances avec un mètre ruban",
+        "5. Remettez des prix : le plus loin, le plus beau, le plus original"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -1243,12 +1243,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Assure un espace de vol dégagé, loin des objets fragiles",
-      "parentTips": "Fournis des guides de pliage pour les débutants ; teste des modifications (volets d'aile)",
+      "safetyNotes": "Dégagez l'espace, loin des objets fragiles",
+      "parentTips": "Montrez un modèle simple aux débutants ; testez des petites modifications (bout des ailes relevé)",
       "variations": [
-        "Cibles d'atterrissage pour la précision",
-        "Concours de durée de vol",
-        "Designs d'avions à thème"
+        "Viser une cible d'atterrissage",
+        "Celui qui vole le plus longtemps",
+        "Avions décorés sur un thème"
       ],
       "source": "traditional",
       "tags": [
@@ -1261,13 +1261,13 @@
     {
       "id": "6025",
       "title": "Spectacle de talents en famille",
-      "description": "Spectacle mettant en avant les talents de la famille",
+      "description": "Chacun montre un talent devant la famille",
       "instructions": [
-        "1. Prépare des numéros simples (2-3 min chacun)",
-        "2. Crée une scène avec des rideaux et des lumières",
-        "3. Utilise ton téléphone pour la musique de fond",
-        "4. Applaudis après chaque performance",
-        "5. Remets des certificats faits main"
+        "1. Préparez des numéros simples (2 à 3 min chacun)",
+        "2. Installez une scène avec un drap et une lampe",
+        "3. Mettez de la musique avec votre téléphone",
+        "4. Applaudissez après chaque numéro",
+        "5. Remettez des certificats faits main"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -1293,12 +1293,12 @@
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Dégage l'espace de performance de tout risque de trébuchement",
-      "parentTips": "Inclus des numéros de groupe participatifs ; valorise l'effort plus que la perfection",
+      "safetyNotes": "Dégagez la scène pour que personne ne trébuche",
+      "parentTips": "Prévoyez un numéro tous ensemble ; valorisez l'effort plus que la perfection",
       "variations": [
         "Spectacles à thème (comédie musicale, magie)",
-        "Spectacles caritatifs pour la famille",
-        "Compilations vidéo enregistrées"
+        "Spectacle pour les grands-parents",
+        "Filmer les numéros et regarder la vidéo ensemble"
       ],
       "source": "traditional",
       "tags": [
@@ -1312,13 +1312,13 @@
     {
       "id": "6026",
       "title": "Parcours d'obstacles à inventer",
-      "description": "Crée des défis de motricité avec des objets du quotidien",
+      "description": "Inventez un parcours avec ce qu'il y a à la maison",
       "instructions": [
-        "1. Identifie des ancres de meubles sûres",
-        "2. Conçois un enchaînement : ramper sous, sauter par-dessus, tenir en équilibre",
-        "3. Chronomètre le parcours de chaque participant",
-        "4. Reconfigure le parcours pour de nouveaux défis",
-        "5. Récompense l'obstacle le plus créatif"
+        "1. Repérez des meubles stables pour le parcours",
+        "2. Concevez un enchaînement : ramper sous, sauter par-dessus, tenir en équilibre",
+        "3. Chronométrez le parcours de chaque participant",
+        "4. Modifiez le parcours pour de nouveaux défis",
+        "5. Récompensez l'obstacle le plus créatif"
       ],
       "ageGroup": "6-8",
       "duration": 45,
@@ -1349,12 +1349,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Protège les angles pointus ; assure des passages dégagés entre les obstacles",
-      "parentTips": "Utilise du scotch de peintre pour les marques au sol ; intègre des apprentissages (compte les sauts)",
+      "safetyNotes": "Protégez les angles pointus ; laissez de la place entre les obstacles",
+      "parentTips": "Utilisez du scotch de peintre pour les marques au sol ; glissez un peu de calcul (comptez les sauts)",
       "variations": [
-        "Parcours à thème (entraînement d'espion)",
-        "Parcours les yeux bandés avec guidage verbal",
-        "Parcours collaboratifs en équipe"
+        "Parcours à thème (école d'espions)",
+        "Les yeux fermés, guidé par la voix d'un autre",
+        "Parcours en équipe"
       ],
       "source": "original",
       "tags": [
@@ -1367,13 +1367,13 @@
     {
       "id": "6028",
       "title": "Cartographe en herbe",
-      "description": "Exploration cartographique d'espaces familiers",
+      "description": "Dessiner le plan de sa chambre, du jardin ou du quartier",
       "instructions": [
-        "1. Choisis une zone à cartographier (pièce, jardin, quartier)",
-        "2. Dessine les points de repère principaux à l'échelle",
-        "3. Ajoute des représentations symboliques",
-        "4. Crée une légende pour les éléments de la carte",
-        "5. Cache un trésor pour que d'autres le trouvent avec ta carte"
+        "1. Choisissez une zone à cartographier (pièce, jardin, quartier)",
+        "2. Dessinez les principaux repères, à peu près à la bonne taille",
+        "3. Ajoutez des symboles (un arbre, une porte)",
+        "4. Créez une légende pour les éléments de la carte",
+        "5. Cachez un trésor pour que d'autres le trouvent avec votre carte"
       ],
       "ageGroup": "6-8",
       "duration": 45,
@@ -1404,12 +1404,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Fixe des limites pour l'exploration du quartier",
-      "parentTips": "Commence par des plans de pièce avant de passer à l'extérieur ; utilise du papier quadrillé",
+      "safetyNotes": "Dans le quartier, restez ensemble",
+      "parentTips": "Commencez par des plans de pièce avant de passer à l'extérieur ; utilisez du papier quadrillé",
       "variations": [
-        "Création de mondes fantastiques",
-        "Reproductions de cartes historiques",
-        "Cartes en relief 3D avec de l'argile"
+        "Carte d'un monde imaginaire",
+        "Carte au trésor de pirate",
+        "Carte en relief en pâte à modeler"
       ],
       "source": "montessori",
       "tags": [
@@ -1422,20 +1422,20 @@
     {
       "id": "6029",
       "title": "L'équilibriste",
-      "description": "Défis de mouvement sur des surfaces étroites",
+      "description": "Marcher en équilibre sur une ligne étroite",
       "instructions": [
-        "1. Identifie des lignes surélevées sûres (bordures, lignes de scotch)",
-        "2. Entraîne-toi à marcher en avant et en arrière",
-        "3. Ajoute des défis : porter des objets, tourner",
-        "4. Chronomètre les durées d'équilibre",
-        "5. Récompense les points de style d'équilibre"
+        "1. Trouvez des lignes sûres (bordure de trottoir au parc, ligne de scotch)",
+        "2. Entraînez-vous à marcher en avant et en arrière",
+        "3. Ajoutez des défis : porter des objets, tourner",
+        "4. Chronométrez combien de temps chacun tient",
+        "5. Donnez des points de style"
       ],
       "ageGroup": "6-8",
       "duration": 20,
       "location": "en extérieur",
       "materials": [
         "scotch",
-        "sacs de grains"
+        "petits sacs de riz"
       ],
       "prep": "none",
       "parentEnergy": "moyenne",
@@ -1456,8 +1456,8 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Assure les enfants sur les poutres hautes ; utilise des zones d'atterrissage herbeuses",
-      "parentTips": "Commence par des poutres larges comme une chaussure ; progresse vers des défis larges comme un orteil",
+      "safetyNotes": "Tenez la main de l'enfant sur ce qui est en hauteur ; jouez au-dessus de l'herbe",
+      "parentTips": "Commencez par une ligne large comme une chaussure, puis de plus en plus fine",
       "variations": [
         "Parcours d'obstacles",
         "Défis d'équilibre à deux",
@@ -1474,19 +1474,19 @@
     {
       "id": "6030",
       "title": "Tours en gobelets",
-      "description": "Défis d'ingénierie avec des gobelets en plastique",
+      "description": "Construire des tours avec des gobelets",
       "instructions": [
-        "1. Lance des défis de construction (le plus haut, le plus large)",
-        "2. Empile les gobelets en formes structurelles",
-        "3. Teste la stabilité avec de légères secousses sur la table",
-        "4. Mesure les structures réussies",
-        "5. Photographie avant de tout démonter"
+        "1. Lancez des défis de construction (le plus haut, le plus large)",
+        "2. Empilez les gobelets en pyramide, en mur, en tour",
+        "3. Testez la solidité en tapotant doucement la table",
+        "4. Mesurez les tours qui tiennent",
+        "5. Prenez une photo avant de tout démonter"
       ],
       "ageGroup": "6-8",
       "duration": 20,
       "location": "à l'intérieur",
       "materials": [
-        "gobelets en plastique",
+        "gobelets réutilisables",
         "fiches cartonnées"
       ],
       "prep": "none",
@@ -1511,12 +1511,12 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Évite d'empiler plus haut que la portée de l'enfant",
-      "parentTips": "Intègre des cartes à jouer comme éléments structurels ; organise des défis chronométrés",
+      "safetyNotes": "Évitez d'empiler plus haut que la portée de l'enfant",
+      "parentTips": "Glissez des cartes à jouer entre les étages ; lancez des défis chronométrés",
       "variations": [
         "Ponts suspendus",
-        "Constructions de labyrinthes",
-        "Méga-structures collaboratives"
+        "Labyrinthe en gobelets",
+        "Une tour géante à plusieurs"
       ],
       "source": "original",
       "tags": [
@@ -1529,20 +1529,20 @@
     {
       "id": "6031",
       "title": "Lancer de précision",
-      "description": "Jeu de lancer de précision avec des zones de score",
+      "description": "Viser des cibles qui rapportent des points",
       "instructions": [
-        "1. Dispose des cerceaux ou contenants à différentes distances",
-        "2. Attribue des valeurs de points aux cibles",
-        "3. Lance à tour de rôle les sacs de grains",
-        "4. Additionne les scores",
-        "5. Fais tourner les lignes de lancer pour varier la difficulté"
+        "1. Disposez des cerceaux ou contenants à différentes distances",
+        "2. Donnez une valeur en points à chaque cible",
+        "3. Lancez à tour de rôle les petits sacs",
+        "4. Additionnez les scores",
+        "5. Reculez la ligne de lancer pour corser le jeu"
       ],
       "ageGroup": "6-8",
       "duration": 15,
       "location": "en extérieur",
       "materials": [
         "cerceaux",
-        "sacs de grains"
+        "petits sacs de riz ou chaussettes roulées"
       ],
       "prep": "rapide",
       "parentEnergy": "faible",
@@ -1562,12 +1562,12 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Établis des lignes de lancer sûres et des règles de récupération",
-      "parentTips": "Ajuste les distances selon l'âge et les compétences ; utilise des paniers à linge comme cibles",
+      "safetyNotes": "Fixez une règle : on ramasse seulement quand tout le monde a lancé",
+      "parentTips": "Ajustez les distances selon l'âge et les compétences ; utilisez des paniers à linge comme cibles",
       "variations": [
-        "Lancers les yeux bandés avec guidage verbal",
+        "Lancer les yeux fermés, guidé par la voix",
         "Cibles mouvantes",
-        "Intégration de maths (multiplication des scores)"
+        "Un peu de calcul (on double les points)"
       ],
       "source": "traditional",
       "tags": [
@@ -1580,13 +1580,13 @@
     {
       "id": "6032",
       "title": "Constructions en journal",
-      "description": "Conception structurelle avec du journal roulé",
+      "description": "Construire avec des rouleaux de journal",
       "instructions": [
-        "1. Roule fermement des feuilles de journal pour faire des tiges",
-        "2. Fixe les extrémités avec du scotch",
-        "3. Construis des structures de base géométriques",
-        "4. Teste la capacité à supporter du poids",
-        "5. Mesure la hauteur avant l'effondrement"
+        "1. Roulez fermement des feuilles de journal pour faire des tiges",
+        "2. Fixez les extrémités avec du scotch",
+        "3. Assemblez-les en triangles et en carrés",
+        "4. Testez ce que ça peut porter (un livre, deux livres…)",
+        "5. Mesurez la hauteur avant l'effondrement"
       ],
       "ageGroup": "6-8",
       "duration": 45,
@@ -1614,11 +1614,11 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "On ne vise jamais le visage avec les tiges.",
-      "parentTips": "Préroule le matériel pour les plus jeunes ; lance des défis de structures spécifiques (ponts)",
+      "parentTips": "Roulez quelques tubes à l'avance pour les plus jeunes ; lancez des défis précis (un pont)",
       "variations": [
-        "Circuits de bille",
-        "Défi de conception de chaise",
-        "Installations collaboratives"
+        "Circuit de billes",
+        "Une chaise qui tient… un ours en peluche",
+        "Une grande construction à plusieurs"
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -1632,19 +1632,19 @@
     {
       "id": "6033",
       "title": "Chasse aux maths",
-      "description": "Exploration mathématique du monde réel",
+      "description": "Chercher des formes et des chiffres autour de soi",
       "instructions": [
-        "1. Crée une liste de formes et de motifs à trouver",
-        "2. Explore le quartier en documentant tes découvertes",
-        "3. Photographie des exemples géométriques",
-        "4. Catégorise tes trouvailles",
-        "5. Crée un collage de tes découvertes mathématiques"
+        "1. Créez une liste de formes et de motifs à trouver",
+        "2. Promenez-vous dans le quartier et notez vos découvertes",
+        "3. Photographiez les formes trouvées",
+        "4. Classez vos trouvailles",
+        "5. Créez un collage de vos découvertes mathématiques"
       ],
       "ageGroup": "6-8",
       "duration": 30,
       "location": "en extérieur",
       "materials": [
-        "appareil photo/téléphone",
+        "appareil photo ou téléphone",
         "carnet"
       ],
       "prep": "rapide",
@@ -1666,12 +1666,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Établis des limites d'exploration sûres",
-      "parentTips": "Différencie les listes selon les capacités ; intègre des activités de mesure",
+      "safetyNotes": "Restez ensemble",
+      "parentTips": "Adaptez la liste à son âge ; ajoutez des choses à mesurer en pas",
       "variations": [
-        "Chasse aux angles architecturaux",
-        "Défis mathématiques au supermarché",
-        "Recherches de symétrie"
+        "Chasse aux angles des bâtiments",
+        "Défis calcul au marché ou au supermarché",
+        "Chercher des choses symétriques"
       ],
       "source": "montessori",
       "tags": [
@@ -1685,13 +1685,13 @@
     {
       "id": "6035",
       "title": "Planches à toucher",
-      "description": "Panels d'exploration tactile",
+      "description": "Des cartes à toucher de toutes les matières",
       "instructions": [
-        "1. Découpe du carton en carrés de la taille d'une main",
-        "2. Colle différentes textures (papier de verre, velours)",
-        "3. Dispose-les en grille",
-        "4. Identification tactile les yeux bandés",
-        "5. Associe les textures à leurs sources naturelles"
+        "1. Découpez du carton en carrés de la taille d'une main",
+        "2. Collez différentes textures (papier de verre, velours)",
+        "3. Disposez-les en grille",
+        "4. Les yeux fermés, devinez chaque matière au toucher",
+        "5. Retrouvez d'où vient chaque matière"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -1723,12 +1723,12 @@
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Assure-toi que les matériaux sont bien collés ; évite les petits objets détachés",
-      "parentTips": "Intègre des textures domestiques (papier bulle) ; discute du vocabulaire sensoriel",
+      "safetyNotes": "Assurez-vous que les matériaux sont bien collés ; évitez les petits objets détachés",
+      "parentTips": "Ajoutez des matières de la maison (papier bulle) ; cherchez les mots justes (rugueux, soyeux)",
       "variations": [
-        "Planches à contrastes thermiques",
-        "Panels d'association d'odeurs",
-        "Planches sonores auditives"
+        "Matières chaudes ou froides au toucher",
+        "Associer des odeurs",
+        "Matières qui font du bruit"
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -1741,13 +1741,13 @@
     {
       "id": "6036",
       "title": "Mon pluviomètre",
-      "description": "Création d'un instrument de mesure météorologique",
+      "description": "Fabriquer un pluviomètre pour mesurer la pluie",
       "instructions": [
-        "1. Coupe le haut d'une bouteille en plastique",
-        "2. Inverse le haut dans la base pour créer un entonnoir",
-        "3. Marque des lignes de mesure avec un marqueur permanent",
-        "4. Place dans un endroit extérieur dégagé",
-        "5. Note les mesures quotidiennes de pluie"
+        "1. Coupez le haut d'une bouteille en plastique",
+        "2. Inversez le haut dans la base pour créer un entonnoir",
+        "3. Marquez des lignes de mesure avec un marqueur permanent",
+        "4. Posez-le dehors, dans un endroit dégagé",
+        "5. Notez chaque jour la hauteur d'eau"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -1775,12 +1775,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "spring|summer|fall",
-      "safetyNotes": "Un adulte doit couper la bouteille ; surveille l'utilisation du marqueur",
-      "parentTips": "Compare avec les bulletins météo ; crée des graphiques de données",
+      "safetyNotes": "Un adulte doit couper la bouteille ; surveillez l'utilisation du marqueur",
+      "parentTips": "Comparez avec la météo annoncée ; faites un petit graphique",
       "variations": [
-        "Construction d'un anémomètre",
-        "Tenue d'un journal météo",
-        "Identification des types de nuages"
+        "Fabriquer une manche à air",
+        "Tenir un carnet météo",
+        "Reconnaître les nuages"
       ],
       "source": "montessori",
       "tags": [
@@ -1793,13 +1793,13 @@
     {
       "id": "6039",
       "title": "Programme ta danse",
-      "description": "Chorégraphie programmée avec des cartes directionnelles",
+      "description": "Une danse « codée » avec des cartes flèches",
       "instructions": [
-        "1. Crée des cartes de commande avec des flèches (←→↑↓)",
-        "2. Ordonne 5 à 8 commandes",
-        "3. Exécute la séquence de mouvement",
-        "4. Corrige les erreurs",
-        "5. Compose des routines synchronisées en groupe"
+        "1. Faites des cartes avec des flèches (←→↑↓)",
+        "2. Alignez 5 à 8 cartes",
+        "3. Dansez la suite de mouvements",
+        "4. Corrigez les erreurs",
+        "5. Inventez une chorégraphie à plusieurs"
       ],
       "ageGroup": "6-8",
       "duration": 20,
@@ -1829,12 +1829,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Dégage un ample espace ; retire les objets fragiles",
-      "parentTips": "Commence par des mouvements de base ; ajoute des défis de tempo",
+      "safetyNotes": "Dégagez un grand espace ; retirez les objets fragiles",
+      "parentTips": "Commencez par des mouvements simples ; puis accélérez le rythme",
       "variations": [
-        "Navigation de parcours d'obstacles",
-        "Programmation en miroir avec un partenaire",
-        "Intégration de fonctions de boucle"
+        "Guider quelqu'un dans un parcours avec les cartes",
+        "À deux, en miroir",
+        "Ajouter une carte « répéter 3 fois »"
       ],
       "source": "original",
       "tags": [
@@ -1847,13 +1847,13 @@
     {
       "id": "6040",
       "title": "Mon folioscope",
-      "description": "Création d'animation dessinée à la main",
+      "description": "Un dessin animé en papier",
       "instructions": [
-        "1. Superpose des notes autocollantes bien alignées",
-        "2. Dessine des images séquentielles de bas en haut",
-        "3. Modifie légèrement chaque image",
-        "4. Feuillette pour tester l'animation",
-        "5. Relie avec un trombone pour une lecture continue"
+        "1. Prenez un bloc de petites feuilles autocollantes",
+        "2. Dessinez une image par page, en commençant par la dernière",
+        "3. Modifiez légèrement chaque image",
+        "4. Feuilletez pour tester l'animation",
+        "5. Tenez le bloc avec une pince pour le feuilleter facilement"
       ],
       "ageGroup": "6-8",
       "duration": 45,
@@ -1883,12 +1883,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Fournis des grips pour crayons pour plus de confort",
-      "parentTips": "Commence par une balle qui rebondit avant des figures complexes ; utilise une table lumineuse pour le tracé",
+      "safetyNotes": "Faites des pauses pour reposer la main",
+      "parentTips": "Commencez par une balle qui rebondit ; collez la feuille contre une vitre pour décalquer",
       "variations": [
-        "Création de phénakistiscope",
-        "Séquences en pâte à modeler",
-        "Applications d'animation numérique"
+        "Fabriquer un thaumatrope (disque tournant)",
+        "Personnages en pâte à modeler",
+        "Essayer une appli d'animation ensemble"
       ],
       "source": "original",
       "tags": [
@@ -1901,13 +1901,13 @@
     {
       "id": "6042",
       "title": "Théâtre d'ombres",
-      "description": "Histoires en silhouettes avec projection lumineuse",
+      "description": "Raconter des histoires en ombres chinoises",
       "instructions": [
-        "1. Découpe des formes de personnages dans du carton",
-        "2. Fixe-les à des baguettes",
-        "3. Accroche un drap blanc comme écran",
-        "4. Éclaire par derrière avec une lampe torche",
-        "5. Joue des histoires avec du mouvement et des dialogues"
+        "1. Découpez des formes de personnages dans du carton",
+        "2. Collez-les sur des pics à brochette ou des pailles",
+        "3. Accrochez un drap blanc comme écran",
+        "4. Éclairez par derrière avec une lampe torche",
+        "5. Jouez des histoires avec du mouvement et des dialogues"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -1936,12 +1936,12 @@
       "cost": "faible",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Émousse les extrémités pointues des baguettes ; surveille la manipulation de la source lumineuse",
-      "parentTips": "Crée des marionnettes à articulations simples ; utilise des gels colorés pour des effets",
+      "safetyNotes": "Coupez les pointes des pics ; surveillez la manipulation de la source lumineuse",
+      "parentTips": "Faites des bras qui bougent avec une attache parisienne ; du papier calque de couleur crée de jolis effets",
       "variations": [
-        "Reconstitutions historiques",
-        "Histoires d'habitats animaux",
-        "Récits avec des formes mathématiques"
+        "Une histoire de chevaliers",
+        "Les animaux de la forêt",
+        "Une histoire avec des formes géométriques"
       ],
       "source": "traditional",
       "tags": [
@@ -1954,20 +1954,20 @@
     {
       "id": "6043",
       "title": "Bâton de pluie",
-      "description": "Fabrication d'instrument inspiré des traditions autochtones",
+      "description": "Fabriquer un instrument qui imite la pluie",
       "instructions": [
-        "1. Tapisse un tube en carton avec une spirale en aluminium",
-        "2. Remplis au 1/3 avec du riz ou des haricots",
-        "3. Scelle les extrémités avec du tissu ou du carton",
-        "4. Décore l'extérieur",
-        "5. Expérimente avec les angles et vitesses d'inclinaison"
+        "1. Glissez une spirale de papier aluminium froissé dans un tube en carton",
+        "2. Remplissez au tiers de riz ou de lentilles",
+        "3. Scellez les extrémités avec du tissu ou du carton",
+        "4. Décorez l'extérieur",
+        "5. Penchez-le plus ou moins vite et écoutez"
       ],
       "ageGroup": "6-8",
       "duration": 30,
       "location": "à l'intérieur",
       "materials": [
         "tubes en carton",
-        "riz/haricots"
+        "riz ou lentilles"
       ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
@@ -1987,12 +1987,12 @@
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Ferme bien les extrémités avec du ruban adhésif solide ; attention aux risques d'étouffement avec les petits objets",
-      "parentTips": "Compare les matériaux de remplissage ; crée des échelles d'intensité de pluie",
+      "safetyNotes": "Fermez bien les extrémités avec du ruban adhésif solide ; attention aux risques d'étouffement avec les petits objets",
+      "parentTips": "Comparez riz, lentilles, pâtes ; de la petite bruine à l'averse",
       "variations": [
-        "Paysages sonores à thème",
-        "Compositions de rythmes",
-        "Ensembles multi-instruments"
+        "Raconter un orage en sons",
+        "Inventer des rythmes",
+        "Un orchestre d'instruments maison"
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -2006,13 +2006,13 @@
     {
       "id": "6044",
       "title": "Charades des émotions",
-      "description": "Jeu d'expression non verbale des sentiments",
+      "description": "Mimer des émotions sans parler",
       "instructions": [
-        "1. Crée des cartes d'émotions (enthousiaste, frustré)",
-        "2. Chacun son tour pour piocher une carte",
-        "3. Mime l'émotion sans parler",
+        "1. Écrivez des émotions sur des cartes (joyeux, déçu, fier)",
+        "2. Piochez une carte chacun son tour",
+        "3. Mimez l'émotion sans parler",
         "4. Les autres devinent l'émotion",
-        "5. Discute des signaux physiques pour chaque sentiment"
+        "5. Parlez de ce qui montre chaque émotion (sourcils, épaules)"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -2040,12 +2040,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Exclut les émotions trop intenses ; garde un ton positif",
-      "parentTips": "Montre des expressions subtiles ; fais le lien avec des expériences personnelles",
+      "safetyNotes": "Évitez les émotions trop fortes ; gardez un ton positif",
+      "parentTips": "Montrez des expressions subtiles ; faites le lien avec ce que vous vivez",
       "variations": [
-        "Démonstrations de stratégies d'adaptation",
-        "Sentiments basés sur des situations",
-        "Spectre d'intensité des émotions"
+        "Mimer ce qui aide à se calmer",
+        "Mimer une situation (on a perdu son doudou)",
+        "Du un peu au très (un peu fâché, très fâché)"
       ],
       "source": "original",
       "tags": [
@@ -2059,13 +2059,13 @@
     {
       "id": "6045",
       "title": "Défilé de mode en journal",
-      "description": "Création de vêtements en matériaux recyclés",
+      "description": "Créer des vêtements en papier journal",
       "instructions": [
-        "1. Crée des patrons de vêtements",
-        "2. Découpe le journal en panneaux",
-        "3. Assemble les sections avec du scotch",
-        "4. Ajoute des décorations durables",
-        "5. Organise un défilé de mode"
+        "1. Dessinez le vêtement que vous voulez",
+        "2. Découpez le journal en grands morceaux",
+        "3. Assemblez les sections avec du scotch",
+        "4. Ajoutez des décorations",
+        "5. Organisez un défilé de mode"
       ],
       "ageGroup": "6-8",
       "duration": 45,
@@ -2093,12 +2093,12 @@
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Utilise des ciseaux sécurité enfant ; évite les risques de trébuchement avec les designs longs",
-      "parentTips": "Prédécoupe les formes de base ; intègre des notions de génie structurel (STEM)",
+      "safetyNotes": "Ciseaux à bouts ronds ; évitez les traînes trop longues",
+      "parentTips": "Prédécoupez les grandes formes ; cherchez ensemble comment faire tenir",
       "variations": [
-        "Recréations de costumes historiques",
-        "Vêtements technologiques futuristes",
-        "Collections à thème"
+        "Costumes d'autrefois",
+        "Mode du futur",
+        "Défilé à thème"
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -2112,13 +2112,13 @@
     {
       "id": "6046",
       "title": "Carnet météo",
-      "description": "Observation et enregistrement des phénomènes météorologiques",
+      "description": "Observer et noter la météo chaque jour",
       "instructions": [
-        "1. Crée un modèle de tableau météo",
-        "2. Note la température et les conditions quotidiennes",
-        "3. Dessine les formations nuageuses",
-        "4. Note la direction du vent",
-        "5. Compare les tendances hebdomadaires"
+        "1. Préparez un tableau météo",
+        "2. Notez chaque jour la température et le temps",
+        "3. Dessinez les nuages",
+        "4. Notez la direction du vent",
+        "5. Comparez d'une semaine à l'autre"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2149,12 +2149,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Établis des espaces d'observation extérieurs sûrs",
-      "parentTips": "Plastifie les feuilles d'enregistrement ; fais le lien avec des discussions sur le climat",
+      "safetyNotes": "Observez depuis un endroit sûr (balcon, jardin)",
+      "parentTips": "Gardez le carnet près de la fenêtre ; parlez des saisons et du climat",
       "variations": [
-        "Suivi phénologique des saisons",
-        "Défis de prévision météo",
-        "Comparaisons de microclimats"
+        "Suivre un arbre au fil des saisons",
+        "Jouer à prévoir la météo du lendemain",
+        "Comparer le soleil et l'ombre"
       ],
       "source": "montessori",
       "tags": [
@@ -2168,13 +2168,13 @@
     {
       "id": "6047",
       "title": "Mon herbier",
-      "description": "Technique de préservation de végétaux",
+      "description": "Faire sécher des fleurs et des feuilles",
       "instructions": [
-        "1. Cueille des fleurs et des feuilles plates",
-        "2. Dispose-les entre du papier sulfurisé",
-        "3. Place sous de lourds livres",
-        "4. Attends 1 à 2 semaines",
-        "5. Crée des œuvres d'art avec les spécimens pressés"
+        "1. Ramassez des fleurs et des feuilles bien plates",
+        "2. Disposez-les entre du papier sulfurisé",
+        "3. Placez sous de lourds livres",
+        "4. Attendez 1 à 2 semaines",
+        "5. Faites des cartes ou des tableaux avec les fleurs séchées"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -2204,12 +2204,12 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "spring|summer|fall",
-      "safetyNotes": "Utilise uniquement des matériaux tombés au sol ; évite les plantes toxiques",
-      "parentTips": "Étiquette les spécimens pendant la collecte ; utilise ton téléphone pour identifier les plantes",
+      "safetyNotes": "Utilisez uniquement des matériaux tombés au sol ; évitez les plantes toxiques",
+      "parentTips": "Notez où vous avez trouvé chaque plante ; une appli sur le téléphone ou un petit guide des fleurs aide à les reconnaître",
       "variations": [
-        "Création d'herbier",
-        "Bougies avec fleurs pressées",
-        "Collections de comparaison saisonnière"
+        "Faire un vrai herbier dans un cahier",
+        "Marque-pages en fleurs séchées",
+        "Comparer les saisons"
       ],
       "source": "waldorf",
       "tags": [
@@ -2223,13 +2223,13 @@
     {
       "id": "sos6101",
       "title": "Dessin secret à plusieurs",
-      "description": "Jeu de dessin silencieux où l'on ajoute tour à tour des éléments à une œuvre cachée",
+      "description": "Le cadavre exquis dessiné : chacun dessine un morceau sans voir le reste",
       "instructions": [
-        "1. Plie la feuille en 4 sections",
-        "2. La première personne dessine dans la section 1 pendant 30 secondes",
-        "3. Plie pour cacher la section 1, passe à la personne suivante",
-        "4. La personne suivante continue dans la section 2 sans voir la précédente",
-        "5. Déplie pour révéler l'œuvre collaborative"
+        "1. Pliez la feuille en 4 parties",
+        "2. La première personne dessine dans la partie 1 pendant 30 secondes",
+        "3. Pliez pour cacher la partie 1, passez à la personne suivante",
+        "4. La personne suivante continue dans la partie 2 sans voir la précédente",
+        "5. Dépliez et découvrez le personnage complet"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2261,10 +2261,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Utilise des porte-bloc pour plus de stabilité",
+      "parentTips": "Un livre sous la feuille aide à dessiner",
       "variations": [
         "Dessins à thème (animaux, robots)",
-        "Utilise du papier coloré"
+        "Utilisez du papier coloré"
       ],
       "source": "original",
       "tags": [
@@ -2278,19 +2278,19 @@
     {
       "id": "sos6102",
       "title": "Les statues",
-      "description": "Jeu de mouvement où on se fige dans des poses créatives",
+      "description": "On danse, puis on se fige en statue",
       "instructions": [
-        "1. Mets de la musique douce en fond",
+        "1. Mettez de la musique douce en fond",
         "2. Tout le monde danse et bouge",
-        "3. Quand la musique s'arrête, fige-toi comme une statue",
-        "4. Maintiens la pose pendant 10 secondes",
-        "5. Reprends quand la musique recommence"
+        "3. Quand la musique s'arrête, figez-vous comme une statue",
+        "4. Tenez la pose 10 secondes",
+        "5. Reprenez quand la musique recommence"
       ],
       "ageGroup": "6-8",
       "duration": 10,
       "location": "à l'intérieur",
       "materials": [
-        "lecteur de musique (optionnel)"
+        "lecteur de musique (facultatif)"
       ],
       "prep": "none",
       "parentEnergy": "faible",
@@ -2313,8 +2313,8 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Dégage l'espace pour bouger",
-      "parentTips": "Fredonne au lieu de la musique si nécessaire",
+      "safetyNotes": "Dégagez l'espace pour bouger",
+      "parentTips": "Pas de musique ? Fredonnez",
       "variations": [
         "Statues à thème (animaux, super-héros)"
       ],
@@ -2329,12 +2329,12 @@
     {
       "id": "sos6103",
       "title": "Histoire de A à Z",
-      "description": "Histoire collaborative avec des amorces de lettres",
+      "description": "Une histoire où chaque phrase suit l'alphabet",
       "instructions": [
-        "1. Commence avec une phrase en 'A' (ex: 'Un ours...')",
-        "2. La personne suivante continue avec une phrase en 'B'",
-        "3. Continue à travers l'alphabet",
-        "4. Construis une histoire amusante ensemble"
+        "1. Commencez par une phrase en A (« Alors, un ours arriva… »)",
+        "2. La personne suivante continue avec une phrase en B",
+        "3. Continuez jusqu'au bout de l'alphabet",
+        "4. Construisez une histoire amusante ensemble"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2363,10 +2363,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Permets des mots inventés pour les lettres difficiles",
+      "parentTips": "Acceptez les mots inventés pour les lettres difficiles (K, W, Y)",
       "variations": [
-        "Utilise seulement des noms/adjectifs",
-        "Limite de temps par lettre"
+        "Un seul mot par lettre",
+        "Limitez le temps par lettre"
       ],
       "source": "original",
       "tags": [
@@ -2381,10 +2381,10 @@
       "title": "Chasse aux textures",
       "description": "Exploration sensorielle avec des objets du quotidien",
       "instructions": [
-        "1. Choisis une texture (bosselé, lisse, duveteux)",
-        "2. Programme un minuteur de 3 minutes",
-        "3. Trouve des objets correspondants dans la maison",
-        "4. Compare tes découvertes"
+        "1. Choisissez une matière à trouver (rugueux, lisse, tout doux)",
+        "2. Réglez un minuteur sur 3 minutes",
+        "3. Trouvez des objets correspondants dans la maison",
+        "4. Comparez vos découvertes"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2411,11 +2411,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Évite les objets fragiles/dangereux",
-      "parentTips": "Commence avec des textures faciles",
+      "safetyNotes": "Pas d'objets fragiles ou dangereux",
+      "parentTips": "Commencez par des matières faciles",
       "variations": [
-        "Chasse aux températures",
-        "Regroupement par couleurs"
+        "Chasse au chaud et au froid",
+        "Chasse aux couleurs"
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -2428,12 +2428,12 @@
     {
       "id": "sos6106",
       "title": "Respire avec ton doudou",
-      "description": "Exercice de respiration apaisant avec des peluches",
+      "description": "Respirer calmement avec une peluche sur le ventre",
       "instructions": [
-        "1. Allonge-toi avec une peluche sur le ventre",
-        "2. Respire lentement par le nez",
-        "3. Regarde la peluche monter et descendre",
-        "4. Compte les respirations ensemble"
+        "1. Allongez-vous avec une peluche sur le ventre",
+        "2. Respirez lentement par le nez",
+        "3. Regardez la peluche monter et descendre",
+        "4. Comptez les respirations ensemble"
       ],
       "ageGroup": "6-8",
       "duration": 5,
@@ -2462,10 +2462,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Montre d'abord des respirations lentes",
+      "parentTips": "Montrez d'abord comment respirer lentement",
       "variations": [
-        "Respiration fleur/bougie",
-        "Technique 4-7-8"
+        "Sentir la fleur, souffler la bougie",
+        "Inspirer en comptant jusqu'à 4, souffler en comptant jusqu'à 6"
       ],
       "source": "montessori",
       "tags": [
@@ -2478,18 +2478,18 @@
     {
       "id": "sos6107",
       "title": "Ombres avec les mains",
-      "description": "Crée des animaux/objets avec des ombres de mains",
+      "description": "Des animaux en ombres chinoises avec les mains",
       "instructions": [
-        "1. Éclaire un mur blanc",
-        "2. Fais des formes basiques avec tes mains",
-        "3. Devine les créations de chacun",
-        "4. Invente de nouvelles formes ensemble"
+        "1. Éclairez un mur blanc",
+        "2. Faites des formes simples avec vos mains",
+        "3. Devinez les créations de chacun",
+        "4. Inventez de nouvelles formes ensemble"
       ],
       "ageGroup": "6-8",
       "duration": 10,
       "location": "à l'intérieur",
       "materials": [
-        "lampe torche/lampe"
+        "lampe torche ou lampe"
       ],
       "prep": "none",
       "parentEnergy": "faible",
@@ -2512,11 +2512,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Évite les lumières vives dans les yeux",
-      "parentTips": "Commence avec des designs simples (chien, oiseau)",
+      "safetyNotes": "Évitez les lumières vives dans les yeux",
+      "parentTips": "Commencez par des formes simples (chien, oiseau)",
       "variations": [
-        "Crée des histoires d'ombres",
-        "Ajoute des accessoires"
+        "Inventez une histoire en ombres",
+        "Ajoutez des objets"
       ],
       "source": "traditional",
       "tags": [
@@ -2531,10 +2531,10 @@
       "title": "Plateau mémoire",
       "description": "Jeu d'observation et de mémoire avec des objets du quotidien",
       "instructions": [
-        "1. Place 7 à 10 petits objets sur un plateau",
-        "2. Observe pendant 1 minute",
-        "3. Couvre le plateau",
-        "4. Écris/dessine les objets dont tu te souviens"
+        "1. Placez 7 à 10 petits objets sur un plateau",
+        "2. Observez pendant 1 minute",
+        "3. Couvrez le plateau",
+        "4. Écrivez ou dessinez les objets dont vous vous souvenez"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2565,11 +2565,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Évite les risques d'étouffement",
-      "parentTips": "Utilise des objets à thème (cuisine, jouets)",
+      "safetyNotes": "Pas de petits objets si un tout-petit est là",
+      "parentTips": "Choisissez des objets sur un thème (cuisine, jouets)",
       "variations": [
-        "Retire un objet en secret",
-        "Ajoute un défi chronométré"
+        "Retirez un objet en secret",
+        "Ajoutez un défi chronométré"
       ],
       "source": "waldorf",
       "tags": [
@@ -2582,12 +2582,12 @@
     {
       "id": "sos6109",
       "title": "Gestes secrets",
-      "description": "Jeu de coordination silencieux avec des gestes de mains",
+      "description": "Inventer un langage secret avec les mains",
       "instructions": [
-        "1. Crée 5 signes silencieux de la main (ex: vague, pouce vers le haut)",
-        "2. Fais-toi face en reproduisant les gestes",
-        "3. Ajoute de nouveaux signes progressivement",
-        "4. Construis une séquence à répéter"
+        "1. Inventez 5 signes de la main (par exemple : coucou, pouce levé)",
+        "2. Face à face, reproduisez les gestes",
+        "3. Ajoutez de nouveaux signes progressivement",
+        "4. Enchaînez-les dans un ordre à retenir"
       ],
       "ageGroup": "6-8",
       "duration": 5,
@@ -2614,10 +2614,10 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Respecte l'espace personnel",
-      "parentTips": "Commence avec des gestes basiques",
+      "safetyNotes": "Respectez l'espace personnel",
+      "parentTips": "Commencez par des gestes simples",
       "variations": [
-        "Charades d'émotions",
+        "Mimer des émotions",
         "Défi de vitesse"
       ],
       "source": "original",
@@ -2633,10 +2633,10 @@
       "title": "Histoires de nuages",
       "description": "Jeu d'imagination en observant les nuages et les ombres",
       "instructions": [
-        "1. Trouve un endroit confortable pour observer",
-        "2. Observe les formes des nuages",
-        "3. Décris à tour de rôle ce que tu vois",
-        "4. Crée des histoires sur ces formes"
+        "1. Trouvez un endroit confortable pour observer",
+        "2. Observez les formes des nuages",
+        "3. Décrivez à tour de rôle ce que vous voyez",
+        "4. Inventez des histoires sur ces formes"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2663,11 +2663,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Utilise une protection solaire",
-      "parentTips": "Essaye à différents moments de la journée",
+      "safetyNotes": "Pensez à la crème solaire",
+      "parentTips": "Essayez à différents moments de la journée",
       "variations": [
         "Histoires d'ombres à l'intérieur",
-        "Dessine des créatures nuageuses"
+        "Dessiner les créatures des nuages"
       ],
       "source": "waldorf",
       "tags": [
@@ -2682,10 +2682,10 @@
       "title": "Jacques a dit muet",
       "description": "Version silencieuse du jeu Jacques a dit",
       "instructions": [
-        "1. Le mime des actions sans son",
-        "2. Les joueurs observent la bouche du meneur",
-        "3. Exécute l'action seulement si précédée par 'Jacques a dit'",
-        "4. Change de meneur à tour de rôle"
+        "1. Le meneur mime des actions sans un bruit",
+        "2. Les joueurs lisent sur ses lèvres",
+        "3. Faites l'action seulement s'il a articulé « Jacques a dit »",
+        "4. Changez de meneur à tour de rôle"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2712,11 +2712,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Évite les défis physiques complexes",
-      "parentTips": "Commence avec des actions simples (hochement de tête, clin d'œil)",
+      "safetyNotes": "Restez sur des gestes simples",
+      "parentTips": "Commencez avec des actions simples (hochement de tête, clin d'œil)",
       "variations": [
-        "Tours à thème (actions d'animaux)",
-        "Ajoute des récompenses rigolotes"
+        "Thème animaux",
+        "Ajoutez des récompenses rigolotes"
       ],
       "source": "original",
       "tags": [
@@ -2728,20 +2728,20 @@
     },
     {
       "id": "sos6113",
-      "title": "Toile de gratitude",
-      "description": "Activité de connexion silencieuse pour partager sa reconnaissance",
+      "title": "La toile des mercis",
+      "description": "Une toile de laine pour dire merci",
       "instructions": [
-        "1. Assieds-toi en cercle en tenant une pelote de laine",
-        "2. La première personne partage sa gratitude",
-        "3. Garde le bout de laine, lance la pelote à une autre",
-        "4. Continue jusqu'à former une toile",
-        "5. Tire doucement la toile en partageant"
+        "1. Asseyez-vous en cercle en tenant une pelote de laine",
+        "2. La première personne dit ce qui lui a fait plaisir aujourd'hui",
+        "3. Gardez le bout de laine, lancez la pelote à quelqu'un d'autre",
+        "4. Continuez jusqu'à former une toile",
+        "5. Tirez doucement pour sentir que tout est relié"
       ],
       "ageGroup": "6-8",
       "duration": 10,
       "location": "à l'intérieur",
       "materials": [
-        "pelote de laine/ficelle"
+        "pelote de laine ou ficelle"
       ],
       "prep": "none",
       "parentEnergy": "faible",
@@ -2765,10 +2765,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Attention aux risques de trébuchement avec la laine",
-      "parentTips": "Montre l'exemple avec des appreciations spécifiques",
+      "parentTips": "Montrez l'exemple avec un merci précis",
       "variations": [
-        "Tours à thème (famille, nature)",
-        "Gratitude en un mot"
+        "Un thème par tour (famille, nature)",
+        "Un seul mot chacun"
       ],
       "source": "original",
       "tags": [
@@ -2781,12 +2781,12 @@
     {
       "id": "sos6114",
       "title": "Miroir, mon beau miroir",
-      "description": "Jeu de coordination en imitant les mouvements",
+      "description": "Copier les gestes de l'autre comme dans un miroir",
       "instructions": [
-        "1. Forme des paires face à face",
-        "2. Une personne guide avec des mouvements lents",
-        "3. Le partenaire imite exactement",
-        "4. Change les rôles après 2 minutes"
+        "1. Mettez-vous par deux, face à face",
+        "2. L'un guide avec des mouvements lents",
+        "3. L'autre imite exactement",
+        "4. Changez les rôles après 2 minutes"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2814,11 +2814,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Dégage l'espace pour bouger",
-      "parentTips": "Commence avec des expressions faciales",
+      "safetyNotes": "Dégagez l'espace pour bouger",
+      "parentTips": "Commencez avec des expressions faciales",
       "variations": [
-        "Miroirs d'émotions",
-        "Ajoute des éléments de narration"
+        "Imiter des émotions",
+        "Racontez une histoire en même temps"
       ],
       "source": "traditional",
       "tags": [
@@ -2831,12 +2831,12 @@
     {
       "id": "sos6115",
       "title": "Relais des chaussettes",
-      "description": "Jeu de tri silencieux qui transforme une corvée en jeu",
+      "description": "Trier les chaussettes devient une course",
       "instructions": [
-        "1. Place des chaussettes mélangées dans un panier",
-        "2. Programme un minuteur de 3 minutes",
-        "3. Course pour assembler les paires",
-        "4. Empile les paires assorties soigneusement"
+        "1. Placez des chaussettes mélangées dans un panier",
+        "2. Réglez un minuteur sur 3 minutes",
+        "3. Faites la course pour retrouver les paires",
+        "4. Empilez les paires bien rangées"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2866,10 +2866,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Utilise des chaussettes avec des motifs distinctifs",
+      "parentTips": "Choisissez des chaussettes aux motifs bien différents",
       "variations": [
-        "Défi les yeux bandés",
-        "Trie par membre de la famille"
+        "Défi les yeux fermés, au toucher",
+        "Triez par membre de la famille"
       ],
       "source": "original",
       "tags": [
@@ -2882,12 +2882,12 @@
     {
       "id": "bday6006",
       "title": "Dés à histoires",
-      "description": "Crée des histoires spontanées et collaboratives basées sur des dés images.",
+      "description": "Inventez une histoire ensemble grâce à des dés à images.",
       "instructions": [
-        "1. Dessine des symboles simples (animal, véhicule, météo, nourriture) sur six petits carrés de papier pour faire des dés.",
-        "2. Lance les dés.",
+        "1. Dessinez des symboles simples (animal, véhicule, météo, nourriture) sur six petits carrés de papier (ce seront les faces de vos dés).",
+        "2. Tirez les images au hasard.",
         "3. Le premier joueur commence une histoire en utilisant une des images.",
-        "4. Le joueur suivant continue, en incorporant une autre image. Continue jusqu'à ce qu'elles soient toutes utilisées !"
+        "4. Le joueur suivant continue, en ajoutant une autre image. Continuez jusqu'à ce qu'elles soient toutes utilisées !"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -2922,10 +2922,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Prépare les dés à l'avance pour zéro préparation. Encourage les rebondissements d'intrigue absurdes et drôles.",
+      "parentTips": "Préparez les images à l'avance. Plus les rebondissements sont absurdes, plus on rit.",
       "variations": [
-        "Utilise des dés à histoires achetés en magasin.",
-        "Joue l'histoire terminée."
+        "Utilisez un jeu de dés à histoires du commerce.",
+        "Jouez l'histoire terminée."
       ],
       "source": "traditional",
       "tags": [
@@ -2938,12 +2938,12 @@
     {
       "id": "bday6008",
       "title": "Bracelets nature",
-      "description": "Transforme du scotch de masquage en une toile portable pour des trésors naturels trouvés.",
+      "description": "Un bracelet collant pour garder les petits trésors de la promenade.",
       "instructions": [
-        "1. Enroule un morceau de scotch de masquage autour du poignet de chaque enfant, côté collant vers l'extérieur, pour faire un bracelet.",
-        "2. Pars en promenade dans le jardin ou le parc.",
-        "3. Trouve de petits éléments naturels intéressants : pétales, feuilles, brins d'herbe, petites plumes.",
-        "4. Colle-les sur le bracelet pour créer une belle œuvre d'art temporaire."
+        "1. Enroulez un morceau de scotch de masquage autour du poignet de chaque enfant, côté collant vers l'extérieur, pour faire un bracelet.",
+        "2. Partez en promenade dans le jardin ou le parc.",
+        "3. Trouvez de petits éléments naturels intéressants : pétales, feuilles, brins d'herbe, petites plumes.",
+        "4. Collez-les sur le bracelet pour faire un joli bracelet nature."
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -2973,11 +2973,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "printemps,été,automne",
-      "safetyNotes": "Apprends aux enfants à ne ramasser que des objets sûrs et à éviter les plantes/baies inconnues.",
-      "parentTips": "Une activité parfaite pour passer d'un jeu énergique à un plus calme.",
+      "safetyNotes": "Apprenez aux enfants à ne ramasser que ce qui est sans danger et à ne pas toucher les plantes ou baies inconnues.",
+      "parentTips": "Parfait pour passer d'un jeu agité à un moment plus calme.",
       "variations": [
-        "Fais de même avec du papier contact scotché sur une table pour un collage.",
-        "Fabrique des couronnes nature."
+        "Faites un tableau avec du papier adhésif transparent scotché sur la table.",
+        "Fabriquez des couronnes nature."
       ],
       "source": "original",
       "tags": [
@@ -2991,12 +2991,12 @@
     {
       "id": "bday6011",
       "title": "Instruments maison",
-      "description": "Crée des shakers et des tambours simples à partir de contenants du quotidien.",
+      "description": "Fabriquez des maracas et des tambours avec des pots et des boîtes.",
       "instructions": [
-        "1. Trouve des contenants vides avec couvercles (bouteilles en plastique, pots de yaourt, boîtes à avoine).",
-        "2. Remplis les bouteilles avec du riz, des haricots ou des pâtes secs pour faire des shakers.",
-        "3. Étire un ballon sur une boîte ouverte et fixe-le avec un élastique pour faire un tambour.",
-        "4. Décore avec des autocollants et des feutres, puis fais une parade !"
+        "1. Trouvez des contenants vides avec couvercles (bouteilles en plastique, pots de yaourt, boîtes de céréales).",
+        "2. Remplissez les bouteilles avec du riz, des haricots ou des pâtes secs pour faire des maracas.",
+        "3. Étirez un ballon sur une boîte ouverte et fixez-le avec un élastique pour faire un tambour.",
+        "4. Décorez avec des autocollants et des feutres, puis faites une parade !"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -3031,11 +3031,11 @@
       "cost": "gratuit",
       "repeatability": "once",
       "seasonality": "any",
-      "safetyNotes": "Surveille de près si tu utilises de petits objets comme des haricots qui pourraient être un risque d'étouffement pour les frères et sœurs plus jeunes.",
-      "parentTips": "Fais ça sur un plateau ou une nappe pour contenir le désordre. L'artisanat est la moitié du plaisir !",
+      "safetyNotes": "Si vous utilisez de petits objets comme des haricots, surveillez de près : ils sont dangereux pour les tout-petits qui pourraient être là.",
+      "parentTips": "Installez-vous sur un plateau ou une vieille nappe. Fabriquer, c'est déjà la moitié du plaisir !",
       "variations": [
-        "Fabrique des guitares avec des élastiques tendus sur des boîtes.",
-        "Utilise des casseroles et des poêles comme tambours."
+        "Fabriquez des guitares avec des élastiques tendus sur des boîtes.",
+        "Utilisez des casseroles et des poêles comme tambours."
       ],
       "source": "traditional",
       "tags": [
@@ -3049,12 +3049,12 @@
     {
       "id": "bday6015",
       "title": "Bowling d'intérieur",
-      "description": "Installe une piste de bowling avec des bouteilles d'eau recyclées et une balle.",
+      "description": "Un bowling maison avec des bouteilles vides et une balle.",
       "instructions": [
-        "1. Dispose 10 bouteilles d'eau en plastique vides comme des quilles de bowling.",
-        "2. Utilise une balle molle (balle de tennis, petite balle en mousse) comme boule de bowling.",
-        "3. Marque une ligne de départ avec du scotch.",
-        "4. Lance la balle à tour de rôle pour faire tomber les quilles."
+        "1. Disposez 10 bouteilles en plastique vides comme des quilles.",
+        "2. Utilisez une balle molle (balle de tennis, petite balle en mousse) comme boule.",
+        "3. Marquez une ligne de départ avec du scotch.",
+        "4. Lancez la balle à tour de rôle pour faire tomber les quilles."
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -3082,11 +3082,11 @@
       "cost": "gratuit",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Assure-toi que la balle est molle pour éviter d'abîmer les murs ou les meubles.",
-      "parentTips": "Mets un peu de sable ou d'eau dans les bouteilles pour les alourdir et les rendre plus stables.",
+      "safetyNotes": "Assurez-vous que la balle est molle pour éviter d'abîmer les murs ou les meubles.",
+      "parentTips": "Mettez un peu de sable ou d'eau dans les bouteilles pour les alourdir et les rendre plus stables.",
       "variations": [
-        "Décore les bouteilles comme des personnages d'abord.",
-        "Note les scores pour une vraie partie."
+        "Décorez les bouteilles comme des personnages d'abord.",
+        "Notez les scores pour une vraie partie."
       ],
       "source": "traditional",
       "tags": [
@@ -3099,12 +3099,12 @@
     {
       "id": "bday6016",
       "title": "Grande fresque",
-      "description": "Un projet artistique géant et partagé qui encourage la collaboration plutôt que la compétition.",
+      "description": "Un dessin géant, fait tous ensemble, sans gagnant ni perdant.",
       "instructions": [
-        "1. Scotche une grande feuille de papier kraft ou le dos de papier cadeau sur un mur ou une table.",
-        "2. Sors des feutres, des crayons de couleur et des autocollants.",
-        "3. Donne un thème simple : 'Notre Monde Magique', 'Aventure Sous-Marine', 'Célébration d'Anniversaire'.",
-        "4. Laisse tous les enfants dessiner ensemble pour créer un chef-d'œuvre géant."
+        "1. Scotchez une grande feuille de papier kraft ou l'envers d'un rouleau de papier cadeau sur un mur ou une table.",
+        "2. Sortez des feutres, des crayons de couleur et des autocollants.",
+        "3. Donnez un thème simple : « Notre monde magique », « Sous la mer », « La fête d'anniversaire ».",
+        "4. Laissez tous les enfants dessiner ensemble pour créer un chef-d'œuvre géant."
       ],
       "ageGroup": "6-8",
       "duration": 20,
@@ -3139,10 +3139,10 @@
       "repeatability": "once",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "C'est une excellente activité pour un temps calme. La fresque peut aussi servir de décoration de fête amusante.",
+      "parentTips": "Idéal pour un moment calme. La fresque peut ensuite décorer la fête.",
       "variations": [
-        "Utilise de la peinture pour plus de désordre et de plaisir.",
-        "Fais-en un cadeau d'anniversaire pour l'enfant fêté."
+        "Prenez de la peinture : plus salissant, et encore plus drôle.",
+        "Faites-en un cadeau d'anniversaire pour l'enfant fêté."
       ],
       "source": "reggio-emilia",
       "tags": [
@@ -3155,19 +3155,19 @@
     {
       "id": "bday6017",
       "title": "Passe-cadeau",
-      "description": "Un jeu classique de fête avec une petite surprise pour chacun.",
+      "description": "Le paquet qui passe de main en main, avec une surprise pour chacun.",
       "instructions": [
-        "1. Emballes une petite friandise (autocollant, bonbon) dans plusieurs couches de papier (journal, papier cadeau réutilisé).",
-        "2. Entre chaque couche, ajoutes une autre petite friandise identique.",
+        "1. Emballez une petite surprise (autocollant, bonbon) dans plusieurs couches de papier (journal, papier cadeau réutilisé).",
+        "2. Entre chaque couche, ajoutez une autre petite surprise identique.",
         "3. Les joueurs s'assoient en cercle et se passent le paquet pendant que la musique joue.",
-        "4. Quand la musique s'arrête, le joueur qui le tient déchire une couche et garde la friandise à l'intérieur. Continue jusqu'à ce qu'il n'y ait plus de couches."
+        "4. Quand la musique s'arrête, le joueur qui le tient déchire une couche et garde la surprise qui s'y trouve. Continuez jusqu'à ce qu'il n'y ait plus de couches."
       ],
       "ageGroup": "6-8",
       "duration": 10,
       "location": "à l'intérieur",
       "materials": [
         "papier cadeau",
-        "petites friandises identiques (ex: autocollants)"
+        "petites surprises identiques (par exemple des autocollants)"
       ],
       "prep": "extended",
       "parentEnergy": "moyenne",
@@ -3187,10 +3187,10 @@
       "repeatability": "once",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Prépare ce paquet avant la fête. Cette version garantit que personne ne se sente exclu.",
+      "parentTips": "Préparez le paquet avant la fête. Avec une surprise par couche, personne n'est oublié.",
       "variations": [
-        "Mets un plus gros prix tout au centre.",
-        "Écris des actions rigolotes sur certaines couches au lieu de friandises."
+        "Mettez un plus gros prix tout au centre.",
+        "Écrivez des actions rigolotes sur certaines couches à la place des surprises."
       ],
       "source": "traditional",
       "tags": [],
@@ -3201,12 +3201,12 @@
     {
       "id": "bday6019",
       "title": "Jacques a dit",
-      "description": "Le jeu ultime d'écoute et de suivi des consignes.",
+      "description": "Le grand classique pour écouter… et ne pas se faire piéger.",
       "instructions": [
-        "1. Choisis un joueur pour être 'Jacques'.",
-        "2. Jacques donne des ordres commençant par 'Jacques a dit...' (ex: 'Jacques a dit touche ton nez').",
-        "3. Les joueurs ne doivent suivre que les ordres qui commencent par 'Jacques a dit...'.",
-        "4. Si Jacques donne un ordre sans la phrase et qu'un joueur l'exécute, il est éliminé. Le dernier joueur gagne !"
+        "1. Choisissez qui fait « Jacques ».",
+        "2. Jacques donne des ordres commençant par « Jacques a dit… » (par exemple « Jacques a dit : touche ton nez »).",
+        "3. Les joueurs ne doivent suivre que les ordres qui commencent par « Jacques a dit… ».",
+        "4. Si Jacques donne un ordre sans la phrase et qu'un joueur l'exécute, il fait un gage rigolo et revient dans le jeu."
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -3233,10 +3233,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Sois le premier Jacques pour montrer l'exemple. Encourage des ordres absurdes pour garder le plaisir.",
+      "parentTips": "Soyez le premier Jacques pour montrer l'exemple. Des ordres absurdes rendent le jeu encore plus drôle.",
       "variations": [
-        "Joue à 'Capitaine dit' ou '[Prénom de l'enfant fêté] dit'.",
-        "Augmente la vitesse des ordres."
+        "Remplacez « Jacques » par le prénom de l'enfant fêté.",
+        "Augmentez la vitesse des ordres."
       ],
       "source": "traditional",
       "tags": [
@@ -3251,7 +3251,7 @@
       "title": "Montre-moi ton trésor",
       "description": "L'enfant montre un objet qu'il aime et raconte son histoire. Puis c'est au tour de l'adulte.",
       "instructions": [
-        "1. L'enfant choisit quelque chose qu'il aime : un dessin, un jouet, un livre, un caillou…",
+        "1. L'enfant choisit quelque chose qu'il aime : un dessin, un jouet, un livre, un caillou…",
         "2. Il le montre et raconte d'où il vient et pourquoi il l'aime",
         "3. L'adulte pose trois questions, pas plus",
         "4. Puis l'adulte montre un objet à lui et raconte son histoire"
@@ -3281,11 +3281,11 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Les objets anciens fascinent les enfants : une vieille photo, une montre, un outil.",
+      "parentTips": "Les objets anciens fascinent les enfants : une vieille photo, une montre, un outil.",
       "variations": [
-        "Thème du jour : quelque chose de rouge, de doux, de très vieux…",
+        "Thème du jour : quelque chose de rouge, de doux, de très vieux…",
         "Deviner l'objet en posant des questions avant de le voir",
-        "À distance : jouez-y en visio, chacun montre son objet à la caméra"
+        "À distance : jouez-y en visio, chacun montre son objet à la caméra"
       ],
       "source": "original",
       "tags": [
@@ -3300,12 +3300,12 @@
     {
       "id": "n6101",
       "title": "Le cheval sauvage",
-      "description": "Tu es le cheval à quatre pattes, l'enfant est le cavalier. Le cheval marche, trotte, puis se met à ruer… tiendra-t-il en selle ?",
+      "description": "Vous êtes le cheval, à quatre pattes, l'enfant est le cavalier. Le cheval marche, trotte, puis se met à ruer… tiendra-t-il en selle ?",
       "instructions": [
-        "1. Mets-toi à quatre pattes sur un tapis ou un matelas, loin des meubles",
-        "2. Il monte sur ton dos et se tient à tes épaules ou à ton t-shirt",
-        "3. Marche, puis trotte doucement dans la pièce",
-        "4. Annonce « Rodéo ! » et tangue doucement de gauche à droite pendant qu'il s'accroche",
+        "1. Mettez-vous à quatre pattes sur un tapis ou un matelas, loin des meubles",
+        "2. Il monte sur votre dos et se tient à vos épaules ou à votre t-shirt",
+        "3. Marchez, puis trottez doucement dans la pièce",
+        "4. Annoncez « Rodéo ! » et tanguez doucement de gauche à droite pendant qu'il s'accroche",
         "5. S'il glisse, le cheval hennit de victoire… puis demande un nouveau cavalier"
       ],
       "ageGroup": "6-8",
@@ -3334,8 +3334,8 @@
       "cost": "gratuit",
       "repeatability": "nombreuses",
       "seasonality": "toute",
-      "safetyNotes": "Sur un tapis ou un matelas, loin des meubles. Tangue doucement : le but est de faire vaciller, pas de faire tomber.",
-      "parentTips": "Laisse-le choisir le nom du cheval et poser les règles (« pas de rodéo près du canapé »). Lui laisser le contrôle garde le jeu amusant pour vous deux.",
+      "safetyNotes": "Sur un tapis ou un matelas, loin des meubles. Tanguez doucement : le but est de faire vaciller, pas de faire tomber.",
+      "parentTips": "Laissez-le choisir le nom du cheval et poser les règles (« pas de rodéo près du canapé »). Lui laisser le contrôle garde le jeu amusant pour vous deux.",
       "variations": [
         "Le cheval n'obéit qu'à des mots de passe",
         "Un cheval tout lent pour se calmer à la fin"
@@ -3352,12 +3352,12 @@
     {
       "id": "n6102",
       "title": "Tu chauffes, tu refroidis",
-      "description": "L'un cache un petit objet, l'autre le cherche, guidé seulement par « froid », « tiède », « chaud », « tu brûles ! ». Parfait quand tu es fatigué : tu peux jouer depuis le canapé.",
+      "description": "L'un cache un petit objet, l'autre le cherche, guidé seulement par « froid », « tiède », « chaud », « tu brûles ! ». Parfait quand vous êtes fatigué : vous pouvez jouer depuis le canapé.",
       "instructions": [
-        "1. Choisis un petit objet et envoie l'enfant hors de la pièce",
-        "2. Cache-le à un endroit qu'il peut atteindre",
-        "3. Rappelle-le : pendant qu'il cherche, dis « froid », « tiède », « chaud »… et « tu brûles ! » quand il est tout près",
-        "4. Quand il l'a trouvé, c'est lui qui cache et toi qui cherches"
+        "1. Choisissez un petit objet et envoyez l'enfant hors de la pièce",
+        "2. Cachez-le à un endroit qu'il peut atteindre",
+        "3. Rappelez-le : pendant qu'il cherche, dites « froid », « tiède », « chaud »… et « tu brûles ! » quand il est tout près",
+        "4. Quand il l'a trouvé, c'est lui qui cache et vous qui cherchez"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -3387,7 +3387,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Laisse-le cacher l'objet pour toi, même si la cachette est évidente. Le plaisir, c'est d'être celui qui sait.",
+      "parentTips": "Laissez-le cacher l'objet pour vous, même si la cachette est évidente. Le plaisir, c'est d'être celui qui sait.",
       "variations": [
         "Glaçon, soupe, volcan à la place de froid, tiède, chaud",
         "Donner les indices en fredonnant plus ou moins fort"
@@ -3407,8 +3407,8 @@
       "instructions": [
         "1. Mettez-vous à genoux sur un tapis ou un matelas, face à face",
         "2. Chacun tient un bout de la serviette roulée à deux mains",
-        "3. Au « Partez ! », tirez. Le premier qui pose une main par terre a perdu",
-        "4. Tire fort, cède un tout petit peu, puis tire de nouveau : que le match soit serré",
+        "3. Au « Partez ! », tirez. Le premier qui pose une main par terre a perdu",
+        "4. Tirez fort, cédez un tout petit peu, puis tirez de nouveau : que le match soit serré",
         "5. En trois manches, puis serrez-vous la main comme des champions"
       ],
       "ageGroup": "6-8",
@@ -3439,8 +3439,8 @@
       "cost": "gratuit",
       "repeatability": "nombreuses",
       "seasonality": "toute",
-      "safetyNotes": "À genoux sur une surface molle. On se met d'accord : personne ne lâche d'un coup.",
-      "parentTips": "Sors le grand jeu : grogne, souffle, glisse lentement. Plus le match a l'air serré, plus il est fier quand il gagne.",
+      "safetyNotes": "À genoux sur une surface molle. On se met d'accord : personne ne lâche d'un coup.",
+      "parentTips": "Sortez le grand jeu : grognez, soufflez, glissez lentement. Plus le match a l'air serré, plus il est fier quand il gagne.",
       "variations": [
         "Sur un pied (sur un matelas)",
         "Tirer d'une seule main"
@@ -3460,10 +3460,10 @@
       "description": "L'enfant devient guide touristique et vous fait visiter une pièce comme si c'était un musée célèbre. Vous jouez le touriste curieux.",
       "instructions": [
         "1. L'enfant choisit une pièce et devient le guide",
-        "2. Vous êtes le touriste : « Et ça, qu'est-ce que c'est, s'il vous plaît ? »",
-        "3. Le guide invente une histoire pour chaque objet (« Cette chaussette a appartenu à un roi… »)",
-        "4. Prenez des photos imaginaires et dites souvent « Oh ! »",
-        "5. À la fin, le touriste donne un pourboire au guide : un câlin ou un check"
+        "2. Vous êtes le touriste : « Et ça, qu'est-ce que c'est, s'il vous plaît ? »",
+        "3. Le guide invente une histoire pour chaque objet (« Cette chaussette a appartenu à un roi… »)",
+        "4. Prenez des photos imaginaires et dites souvent « Oh ! »",
+        "5. À la fin, le touriste donne un pourboire au guide : un câlin ou un check"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -3492,7 +3492,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Ça se joue même fatigué : il suffit de suivre et de poser des questions. Plus ses histoires sont farfelues, mieux c'est.",
+      "parentTips": "Ça se joue même fatigué : il suffit de suivre et de poser des questions. Plus ses histoires sont farfelues, mieux c'est.",
       "variations": [
         "Une visite dans une langue inventée",
         "Le guide vend des billets imaginaires à l'entrée"
@@ -3514,7 +3514,7 @@
         "1. Découpez une fente dans le couvercle et décorez la boîte ensemble",
         "2. Posez-la dans un endroit de passage, avec du papier et un crayon à côté",
         "3. Pendant la semaine, chacun peut poster un mot gentil ou un dessin pour quelqu'un",
-        "4. Choisissez un « jour du facteur » (le dimanche soir, par exemple)",
+        "4. Choisissez un « jour du facteur » (le dimanche soir, par exemple)",
         "5. Ouvrez la boîte ensemble et distribuez le courrier"
       ],
       "ageGroup": "6-8",
@@ -3548,7 +3548,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Un adulte découpe la fente.",
-      "parentTips": "Écrivez les premiers mots vous-même, simples et précis : « Merci de m'avoir aidé à porter les courses. » Les enfants copient ce qu'ils voient.",
+      "parentTips": "Écrivez les premiers mots vous-même, simples et précis : « Merci de m'avoir aidé à porter les courses. » Les enfants copient ce qu'ils voient.",
       "variations": [
         "Une boîte par personne",
         "Que des dessins, pour ceux qui n'écrivent pas encore"
@@ -3565,9 +3565,9 @@
     {
       "id": "d6003",
       "title": "Les bateaux en papier",
-      "description": "Pliez ensemble des bateaux en papier et faites-les flotter dans une bassine, la baignoire ou une flaque après la pluie. Lequel tiendra le plus longtemps ?",
+      "description": "Pliez ensemble des bateaux en papier et faites-les flotter dans une bassine, la baignoire ou une flaque après la pluie. Lequel tiendra le plus longtemps ?",
       "instructions": [
-        "1. Pliez chacun un bateau dans une feuille rectangulaire (cherchez « pliage bateau en papier » si besoin)",
+        "1. Pliez chacun un bateau dans une feuille rectangulaire (cherchez « pliage bateau en papier » si besoin)",
         "2. Décorez-les et donnez-leur un nom",
         "3. Remplissez une bassine ou la baignoire, ou trouvez une flaque dehors",
         "4. Mettez les bateaux à l'eau et soufflez doucement pour les faire avancer",
@@ -3603,9 +3603,9 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Restez toujours à côté d'un enfant près de l'eau, même peu profonde.",
-      "parentTips": "Votre premier bateau sera bancal, et ce n'est pas grave : c'est le pliage ensemble qui compte. Un vieux magazine flotte plus longtemps que du papier d'imprimante.",
+      "parentTips": "Votre premier bateau sera bancal, et ce n'est pas grave : c'est le pliage ensemble qui compte. Un vieux magazine flotte plus longtemps que du papier d'imprimante.",
       "variations": [
-        "Ajouter un petit passager (une pièce, un petit jouet) : combien peut-il porter ?",
+        "Ajouter un petit passager (une pièce, un petit jouet) : combien peut-il porter ?",
         "Une course en soufflant avec une paille"
       ],
       "source": "traditional",
@@ -3620,7 +3620,7 @@
     {
       "id": "d6004",
       "title": "Le bingo nature",
-      "description": "Dessinez une grille de 3×3 cases avec des choses à trouver dehors : une plume, un caillou rond, une feuille rouge… Le premier qui coche une ligne crie « Bingo ! »",
+      "description": "Dessinez une grille de 3×3 cases avec des choses à trouver dehors : une plume, un caillou rond, une feuille rouge… Le premier qui coche une ligne crie « Bingo ! »",
       "instructions": [
         "1. Avant de partir, dessinez ensemble une grille de 3×3 cases",
         "2. Dans chaque case, dessinez ou écrivez une chose à trouver (plume, caillou lisse, fleur, coquille d'escargot, pomme de pin…)",
@@ -3659,10 +3659,10 @@
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "On regarde sans toucher les champignons, les baies et les crottes d'animaux.",
-      "parentTips": "Laissez l'enfant choisir la moitié des cases : il aura deux fois plus envie de les trouver.",
+      "parentTips": "Laissez l'enfant choisir la moitié des cases : il aura deux fois plus envie de les trouver.",
       "variations": [
-        "Un bingo des couleurs : quelque chose de jaune, de violet…",
-        "Un bingo des sons : un oiseau, une cloche, le vent"
+        "Un bingo des couleurs : quelque chose de jaune, de violet…",
+        "Un bingo des sons : un oiseau, une cloche, le vent"
       ],
       "source": "original",
       "tags": [
@@ -3675,11 +3675,11 @@
     {
       "id": "d6005",
       "title": "La balade des lumières d'hiver",
-      "description": "En hiver, il fait nuit tôt : bien couverts, partez pour une petite balade à la chasse aux lumières. Fenêtres, étoiles, décorations, la lune… qui en trouve le plus ?",
+      "description": "En hiver, il fait nuit tôt : bien couverts, partez pour une petite balade à la chasse aux lumières. Fenêtres, étoiles, décorations, la lune… qui en trouve le plus ?",
       "instructions": [
         "1. À la nuit tombée, enfilez manteaux, bonnets et gants",
         "2. Choisissez un petit tour près de chez vous",
-        "3. Cherchez des lumières : une fenêtre allumée, une étoile, une décoration, un lampadaire, un phare de vélo",
+        "3. Cherchez des lumières : une fenêtre allumée, une étoile, une décoration, un lampadaire, un phare de vélo",
         "4. Chaque lumière trouvée vaut un point, une spéciale (une étoile, la lune) en vaut trois",
         "5. De retour, racontez votre lumière préférée autour d'une boisson chaude"
       ],
@@ -3716,7 +3716,7 @@
       "parentTips": "En marchant côte à côte dans le noir, les enfants se mettent souvent à raconter leur journée. Laissez les silences exister.",
       "variations": [
         "Depuis la voiture, un soir d'hiver",
-        "Donner un nom à chaque lumière : « la fenêtre jaune », « l'étoile timide »"
+        "Donner un nom à chaque lumière : « la fenêtre jaune », « l'étoile timide »"
       ],
       "source": "original",
       "tags": [
@@ -3732,10 +3732,10 @@
       "title": "La maison des lutins",
       "description": "Construisez une toute petite maison pour des lutins au pied d'un arbre, avec des brindilles, de la mousse, de l'écorce et des cailloux.",
       "instructions": [
-        "1. Trouvez un coin abrité : le pied d'un arbre, entre des racines, un coin du jardin",
-        "2. Ramassez des matériaux au sol : brindilles, mousse, écorce, cailloux, cupules de gland",
+        "1. Trouvez un coin abrité : le pied d'un arbre, entre des racines, un coin du jardin",
+        "2. Ramassez des matériaux au sol : brindilles, mousse, écorce, cailloux, cupules de gland",
         "3. Montez des murs et un toit avec des brindilles et de l'écorce",
-        "4. Ajoutez des détails : un chemin de cailloux, un lit de mousse, un bol en cupule",
+        "4. Ajoutez des détails : un chemin de cailloux, un lit de mousse, un bol en cupule",
         "5. Donnez un nom à la maison et imaginez qui y habite"
       ],
       "ageGroup": "6-8",
@@ -3764,8 +3764,8 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
-      "safetyNotes": "Utilisez seulement ce qui est déjà par terre : on n'arrache ni plantes ni mousse.",
-      "parentTips": "Posez des questions plutôt que de donner des idées : « Où dorment-ils ? Qu'est-ce qu'ils mangent ? » L'histoire compte plus que la construction.",
+      "safetyNotes": "Utilisez seulement ce qui est déjà par terre : on n'arrache ni plantes ni mousse.",
+      "parentTips": "Posez des questions plutôt que de donner des idées : « Où dorment-ils ? Qu'est-ce qu'ils mangent ? » L'histoire compte plus que la construction.",
       "variations": [
         "Revenir une semaine plus tard voir si elle est toujours là",
         "Construire tout un village avec plusieurs familles"
@@ -3783,12 +3783,12 @@
     {
       "id": "d6007",
       "title": "Le morpion nature",
-      "description": "Tracez une grille au sol avec un bâton et jouez au morpion : l'un avec des bâtons, l'autre avec des cailloux.",
+      "description": "Tracez une grille au sol avec un bâton et jouez au morpion : l'un avec des bâtons, l'autre avec des cailloux.",
       "instructions": [
         "1. Trouvez un coin de terre ou de sable (ou faites la grille avec quatre longs bâtons)",
         "2. Tracez la grille de 3×3",
-        "3. Chacun ramasse cinq pions : cinq petits bâtons ou cinq cailloux",
-        "4. Posez un pion chacun votre tour ; trois alignés, c'est gagné",
+        "3. Chacun ramasse cinq pions : cinq petits bâtons ou cinq cailloux",
+        "4. Posez un pion chacun son tour ; trois alignés, c'est gagné",
         "5. En cinq manches, puis échangez les pions"
       ],
       "ageGroup": "6-8",
@@ -3819,7 +3819,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Laissez-le gagner parfois et perdre parfois : perdre calmement dans un jeu doux, c'est un bon entraînement.",
+      "parentTips": "Laissez-le gagner parfois et perdre parfois : perdre calmement dans un jeu doux, c'est un bon entraînement.",
       "variations": [
         "Pommes de pin contre feuilles",
         "À la plage, dans le sable mouillé"
@@ -3835,12 +3835,12 @@
     {
       "id": "d6008",
       "title": "Le memory nature",
-      "description": "Ramassez des paires de trésors naturels (deux feuilles pareilles, deux cailloux semblables…) et jouez au memory sous des « cartes » en feuille.",
+      "description": "Ramassez des paires de trésors naturels (deux feuilles pareilles, deux cailloux semblables…) et jouez au memory sous des « cartes » en feuille.",
       "instructions": [
-        "1. En promenade, ramassez 6 paires de choses semblables : 2 feuilles de chêne, 2 cailloux ronds, 2 glands…",
+        "1. En promenade, ramassez 6 paires de choses semblables : 2 feuilles de chêne, 2 cailloux ronds, 2 glands…",
         "2. Posez-les en rangées sur le sol",
         "3. Couvrez chacune avec une grande feuille ou un morceau d'écorce",
-        "4. Chacun son tour, soulevez deux caches : une paire, on la garde",
+        "4. Chacun son tour, soulevez deux caches : une paire, on la garde",
         "5. Quand tout est trouvé, remettez les trésors là où vous les avez pris"
       ],
       "ageGroup": "6-8",
@@ -3871,9 +3871,9 @@
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "Pas de champignons ni de baies dans les paires.",
-      "parentTips": "Choisir des paires qui se ressemblent, c'est la moitié du jeu : laissez-le décider ce qui est « pareil ».",
+      "parentTips": "Choisir des paires qui se ressemblent, c'est la moitié du jeu : laissez-le décider ce qui est « pareil ».",
       "variations": [
-        "Les yeux fermés : retrouver les paires au toucher",
+        "Les yeux fermés : retrouver les paires au toucher",
         "Nommer le trésor avant de soulever la cache"
       ],
       "source": "original",
@@ -3927,7 +3927,7 @@
       "safetyNotes": "Dégagez l'espace et prévoyez un sol doux (tapis).",
       "parentTips": "Vous pouvez tenir l'écharpe assis sur une chaise. Applaudissez chaque passage, même les plus maladroits.",
       "variations": [
-        "Limbo des animaux : passer en crabe, en serpent, en chat",
+        "Limbo des animaux : passer en crabe, en serpent, en chat",
         "Passer sur le ventre quand c'est tout bas"
       ],
       "source": "traditional",
@@ -3982,8 +3982,8 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Ciseaux à bouts ronds ; un adulte aide pour le carton épais.",
-      "parentTips": "Peu de grosses pièces pour commencer. Votre dessin n'a pas besoin d'être réussi : un dessin rigolo, c'est encore mieux.",
+      "safetyNotes": "Ciseaux à bouts ronds ; un adulte aide pour le carton épais.",
+      "parentTips": "Peu de grosses pièces pour commencer. Votre dessin n'a pas besoin d'être réussi : un dessin rigolo, c'est encore mieux.",
       "variations": [
         "Un puzzle à offrir à un grand-parent",
         "Avec une vieille carte postale ou une image de magazine"
@@ -4000,7 +4000,7 @@
     {
       "id": "d6011",
       "title": "Les galets peints",
-      "description": "Ramassez des galets lisses en promenade, puis peignez-les à la maison : visages, coccinelles, motifs, petits messages.",
+      "description": "Ramassez des galets lisses en promenade, puis peignez-les à la maison : visages, coccinelles, motifs, petits messages.",
       "instructions": [
         "1. En promenade ou à la plage, choisissez quelques galets lisses et plats",
         "2. À la maison, lavez-les et laissez-les sécher",
@@ -4040,10 +4040,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilisez une peinture adaptée aux enfants.",
-      "parentTips": "Peignez-en un aussi, côte à côte : c'est un moment calme où les conversations viennent toutes seules.",
+      "parentTips": "Peignez-en un aussi, côte à côte : c'est un moment calme où les conversations viennent toutes seules.",
       "variations": [
         "Une famille de galets, un par personne",
-        "Des galets à histoires : chaque galet est un personnage, puis on invente une histoire avec"
+        "Des galets à histoires : chaque galet est un personnage, puis on invente une histoire avec"
       ],
       "source": "original",
       "tags": [
@@ -4057,13 +4057,13 @@
     {
       "id": "d6012",
       "title": "La station de lavage",
-      "description": "Installez une petite station de lavage dehors : vélos, trottinettes et jouets en plastique passent au savon, au rinçage puis au séchage. Un vrai travail, fait ensemble, que les enfants adorent.",
+      "description": "Installez une petite station de lavage dehors : vélos, trottinettes et jouets en plastique passent au savon, au rinçage puis au séchage. Un vrai travail, fait ensemble, que les enfants adorent.",
       "instructions": [
         "1. Remplissez un seau d'eau avec quelques gouttes de liquide vaisselle",
         "2. Alignez les vélos, trottinettes et jouets d'extérieur",
-        "3. Poste 1 : on frotte à l'éponge",
-        "4. Poste 2 : on rince à l'arrosoir ou au pichet",
-        "5. Poste 3 : on sèche avec de vieilles serviettes, puis on admire"
+        "3. Poste 1 : on frotte à l'éponge",
+        "4. Poste 2 : on rince à l'arrosoir ou au pichet",
+        "5. Poste 3 : on sèche avec de vieilles serviettes, puis on admire"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -4095,7 +4095,7 @@
       "repeatability": "many",
       "seasonality": "spring,summer",
       "safetyNotes": "Gardez le savon loin des yeux et séchez bien les mains avant de remonter en selle.",
-      "parentTips": "Laissez l'enfant être le chef de la station : il décide de l'ordre et contrôle le résultat.",
+      "parentTips": "Laissez l'enfant être le chef de la station : il décide de l'ordre et contrôle le résultat.",
       "variations": [
         "Faire une pancarte avec des prix en fausse monnaie",
         "Laver la dînette ou les jouets du bac à sable"
@@ -4117,9 +4117,9 @@
       "instructions": [
         "1. Installez-vous près d'une fenêtre, au jardin ou sur un banc",
         "2. Lancez 15 minutes et restez silencieux",
-        "3. Comptez chaque sorte d'oiseau : pigeons, moineaux, merles, pies…",
+        "3. Comptez chaque sorte d'oiseau : pigeons, moineaux, merles, pies…",
         "4. Notez-les avec des bâtons ou un petit dessin",
-        "5. Regardez la liste ensemble : quel oiseau a gagné aujourd'hui ?"
+        "5. Regardez la liste ensemble : quel oiseau a gagné aujourd'hui ?"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -4148,7 +4148,7 @@
       "repeatability": "many",
       "seasonality": "all",
       "safetyNotes": "Au parc, restez sur les allées.",
-      "parentTips": "Pas besoin de connaître les noms : « le petit marron », ça marche. Après, vous pouvez chercher ensemble dans un guide.",
+      "parentTips": "Pas besoin de connaître les noms : « le petit marron », ça marche. Après, vous pouvez chercher ensemble dans un guide.",
       "variations": [
         "En hiver, poser quelques graines ou morceaux de pomme",
         "Recompter à une autre saison et comparer"
@@ -4204,7 +4204,7 @@
       "repeatability": "some",
       "seasonality": "fall,winter",
       "safetyNotes": "Évitez le beurre de cacahuète si quelqu'un à la maison est allergique. Suspendez-la hors de portée des chats.",
-      "parentTips": "Placez-la visible depuis une fenêtre : regarder qui est passé devient un petit rituel du matin.",
+      "parentTips": "Placez-la visible depuis une fenêtre : regarder qui est passé devient un petit rituel du matin.",
       "variations": [
         "Utiliser une demi-écorce d'orange comme coupelle",
         "Tenir la liste des oiseaux qui viennent"
@@ -4227,7 +4227,7 @@
         "1. Posez une petite bouteille ou un verre sur un plateau, dehors ou dans l'évier",
         "2. Modelez un volcan autour avec de la pâte à modeler, du sable ou du papier alu froissé",
         "3. Mettez dedans 2 cuillères de bicarbonate, une goutte de liquide vaisselle et de colorant",
-        "4. Demandez : « À ton avis, qu'est-ce qui va se passer ? »",
+        "4. Demandez : « À ton avis, qu'est-ce qui va se passer ? »",
         "5. Versez du vinaigre et regardez l'éruption. Puis essayez avec plus ou moins de vinaigre"
       ],
       "ageGroup": "6-8",
@@ -4262,9 +4262,9 @@
       "repeatability": "some",
       "seasonality": "all",
       "safetyNotes": "Gardez le vinaigre loin des yeux. Faites-le sur un plateau ou dehors.",
-      "parentTips": "Laissez l'enfant faire les hypothèses et changer une seule chose à la fois : c'est de la vraie science.",
+      "parentTips": "Laissez l'enfant faire les hypothèses et changer une seule chose à la fois : c'est de la vraie science.",
       "variations": [
-        "Vinaigre tiède ou froid : lequel fait la plus grosse éruption ?",
+        "Vinaigre tiède ou froid : lequel fait la plus grosse éruption ?",
         "En hiver, un volcan dans un bol de neige"
       ],
       "source": "traditional",
@@ -4278,14 +4278,14 @@
     },
     {
       "id": "d6016",
-      "title": "Le parent robot",
-      "description": "Vous devenez un robot qui n'obéit qu'à des ordres précis. L'enfant vous « programme » pas à pas pour atteindre une cible. Du code sans écran, et beaucoup de rires.",
+      "title": "Le grand robot",
+      "description": "Vous devenez un robot qui n'obéit qu'à des ordres précis. L'enfant vous « programme » pas à pas pour atteindre une cible. Du code sans écran, et beaucoup de rires.",
       "instructions": [
-        "1. Choisissez une cible : rapporter un coussin, s'asseoir sur le canapé, toucher la porte",
-        "2. Expliquez : « Je suis un robot. Je fais exactement ce que tu dis. »",
-        "3. L'enfant donne un ordre à la fois : « 2 pas en avant », « tourne à droite », « lève le bras »",
+        "1. Choisissez une cible : rapporter un coussin, s'asseoir sur le canapé, toucher la porte",
+        "2. Expliquez : « Je suis un robot. Je fais exactement ce que tu dis. »",
+        "3. L'enfant donne un ordre à la fois : « 2 pas en avant », « tourne à droite », « lève le bras »",
         "4. Exécutez chaque ordre à la lettre, même s'il vous envoie dans le mur (doucement)",
-        "5. Quand vous atteignez la cible, on échange : l'enfant devient le robot"
+        "5. Quand vous atteignez la cible, on échange : l'enfant devient le robot"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -4311,10 +4311,10 @@
       "repeatability": "many",
       "seasonality": "all",
       "safetyNotes": "Dégagez le passage et bougez lentement.",
-      "parentTips": "Prendre les ordres trop au pied de la lettre, c'est tout le jeu : « Ramasse le coussin » alors que vous êtes tourné dans le mauvais sens.",
+      "parentTips": "Prendre les ordres trop au pied de la lettre, c'est tout le jeu : « Ramasse le coussin » alors que vous êtes tourné dans le mauvais sens.",
       "variations": [
         "Écrire d'abord le programme avec des flèches sur un papier, puis le lancer",
-        "Ajouter un ordre « répète 3 fois »"
+        "Ajouter un ordre « répète 3 fois »"
       ],
       "source": "traditional",
       "tags": [
