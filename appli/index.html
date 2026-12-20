@@ -198,6 +198,7 @@ details.stuck summary::-webkit-details-marker{display:none}
 details.stuck summary .e{font-size:1.6rem;flex-shrink:0}
 details.stuck summary small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
 details.stuck h3{font-size:.95rem;margin:12px 0 4px;color:var(--primary-dark)}
+details.stuck.calm{background:var(--warm)}details.stuck.calm ol{padding-left:1.3em;margin:12px 0}details.stuck.calm li{margin-bottom:8px}
 details.stuck .stuckgo{width:100%;margin-top:14px}
 .morelist .planbtn{width:100%}
 .morelist select{margin-left:auto;font-size:1rem;padding:8px 12px}
@@ -549,6 +550,14 @@ var V={
  es:{plan:"📅 Planificar",planWhen:"¿Cuándo?",planHint:"Añádelo a tu calendario, con la lista de lo que hay que preparar.",planIcs:"📅 Añadir a mi calendario",planMat:"Para preparar: ",plansAdd:{waiting:["⏳","Esperando","3 juegos sin material para el coche, una cola o un restaurante"]}}
 };
 Object.keys(V).forEach(function(k){Object.keys(V[k]).forEach(function(n){if(n==='plansAdd')Object.keys(V[k].plansAdd).forEach(function(q){T[k].plansAdd[q]=V[k].plansAdd[q];});else T[k][n]=V[k][n];});});
+var U={
+ fr:{calmT:"D'abord vous",calmW:"30 secondes pour vous, avant d'aider l'enfant",calmS:["Soufflez lentement, une fois, juste pour vous. Rien n'est cassé : ces moments arrivent dans toutes les maisons.","Le reste peut attendre. Approchez-vous, mettez-vous à sa hauteur, baissez la voix.","Nommez doucement : « C'est une grosse émotion. Je suis là. » Proposez un câlin, ou restez simplement à côté."],calmEnd:"Ça passe. Vous êtes là, et c'est ce qui compte."},
+ en:{calmT:"You first",calmW:"30 seconds for you, before helping the child",calmS:["Breathe out slowly, once, just for you. Nothing is broken: these moments happen in every home.","Everything else can wait. Come close, get down to their level, soften your voice.","Name it gently: \u201cThat's a big feeling. I'm right here.\u201d Offer a cuddle, or just stay close."],calmEnd:"It passes. You're here, and that's what counts."},
+ ja:{calmT:"まずは自分から",calmW:"子どもを助ける前に、自分のための30秒",calmS:["ゆっくり息をはく。1回だけ、自分のために。何もこわれていません。どの家にもある時間です。","ほかのことは後でいい。近くに行って、目の高さになり、声をやわらかく。","やさしく言葉にする：「大きな気持ちだね。ここにいるよ。」 だっこをしてもいいし、そばにいるだけでも。"],calmEnd:"この時間は過ぎていきます。あなたがそばにいる、それが大事です。"},
+ de:{calmT:"Zuerst du",calmW:"30 Sekunden für dich, bevor du deinem Kind hilfst",calmS:["Atme einmal langsam aus, nur für dich. Nichts ist kaputt: Solche Momente gibt es in jeder Familie.","Alles andere kann warten. Geh näher, auf Augenhöhe, und sprich leiser.","Benenne es sanft: „Das ist ein großes Gefühl. Ich bin da.“ Biete eine Umarmung an oder bleib einfach nah."],calmEnd:"Es geht vorbei. Du bist da, und das zählt."},
+ es:{calmT:"Primero tú",calmW:"30 segundos para ti, antes de ayudar al niño",calmS:["Suelta el aire despacio, una vez, solo para ti. No se ha roto nada: estos momentos pasan en todas las casas.","Lo demás puede esperar. Acércate, ponte a su altura, baja la voz.","Ponle nombre con calma: «Es una emoción muy grande. Estoy aquí.» Ofrece un abrazo o quédate a su lado."],calmEnd:"Pasa. Estás aquí, y eso es lo que cuenta."}
+};
+Object.keys(U).forEach(function(k){Object.keys(U[k]).forEach(function(n){T[k][n]=U[k][n];});});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -952,6 +961,10 @@ function stuckGame(x){var ks=Object.keys(x.games||{});if(!ks.length)return null;
   var a=AGES.indexOf(S.ages[0]||'3-5');ks.sort(function(p,q){return Math.abs(AGES.indexOf(p)-a)-Math.abs(AGES.indexOf(q)-a);});return ks[0]+':'+x.games[ks[0]];}
 function renderStuck(){var box=$('stuck-list');
   getStuck().then(function(all){var l=L();box.innerHTML='';
+    // "You first": a 3-step calm reset for the adult, before any of the moments below
+    var c=el('details','card stuck calm'),cs=el('summary'),ce=el('span','e','💛');ce.setAttribute('aria-hidden','true');cs.appendChild(ce);
+    var ch=el('span');ch.appendChild(el('b',null,l.calmT));ch.appendChild(el('small',null,l.calmW));cs.appendChild(ch);c.appendChild(cs);
+    c.appendChild(listNode('ol',l.calmS));c.appendChild(el('p','box tip',l.calmEnd));box.appendChild(c);
     all.forEach(function(x){var t=x.tx[S.lang]||x.tx.en,d=el('details','card stuck'),sm=el('summary');
       var e=el('span','e',x.e);e.setAttribute('aria-hidden','true');sm.appendChild(e);
       var h=el('span');h.appendChild(el('b',null,t.t));h.appendChild(el('small',null,t.w));sm.appendChild(h);d.appendChild(sm);

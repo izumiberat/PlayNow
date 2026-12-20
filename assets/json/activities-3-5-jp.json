@@ -4000,6 +4000,57 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3014",
+      "title": "ゴリラたんけんたい",
+      "description": "リビングがジャングルに。子どもはたんけんたいの隊長です。隊長が場所を見つけたら、みんなでゴリラ歩きで向かいます。子どもが決めて、大人はついていきます。",
+      "instructions": [
+        "1. 子どもが隊長。リビングは隊長のジャングル",
+        "2. 隊長が場所を見つける：「ソファのうしろに滝がある！」",
+        "3. みんなでゴリラ歩きで向かう：こぶしをついて、またはひくくしゃがんで",
+        "4. 着いたら胸をたたいて「ウホウホ」。隊長が次の場所を決める",
+        "5. 3か所行ったら交代して、ほかの人が隊長に"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "つまずくものを床からどけて、とがった角に気をつけます。",
+      "parentTips": "大人も本気でなりきって、「隊長、あっちに何が見える？」と聞いてみましょう。ぜんぶ子どもに考えてもらいます。",
+      "variations": [
+        "とちゅうで動物に出会う：ねむっているヘビ、オウム",
+        "しずかバージョン：ねているライオンの前を、そっと音を立てずに通るゴリラ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play",
+        "child-led"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }
