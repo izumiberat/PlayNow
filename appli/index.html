@@ -588,6 +588,14 @@ var G={
  es:{stuckTeen:"Estos momentos son sobre todo de niños más pequeños. Con un adolescente, prueba mejor «Un rato a solas» en la pestaña Juntos."}
 };
 Object.keys(G).forEach(function(k){Object.keys(G[k]).forEach(function(n){T[k][n]=G[k][n];});});
+var G2={
+ fr:{calmWOld:"30 secondes pour vous, avant d'aller le voir",calmSOld:["Soufflez lentement, une fois, juste pour vous. Rien n'est cassé : ces moments arrivent dans toutes les familles.","Le reste peut attendre. Baissez la voix, et laissez-lui un peu d'espace s'il en a besoin.","Dites simplement : « Je vois que c'est dur. Je suis là quand tu veux. » Pas besoin de régler ça tout de suite : on peut en reparler plus tard, au calme."],calmEndOld:"Ça passe. Rester disponible, sans insister, c'est déjà beaucoup."},
+ en:{calmWOld:"30 seconds for you, before going to them",calmSOld:["Breathe out slowly, once, just for you. Nothing is broken: these moments happen in every family.","Everything else can wait. Lower your voice, and give them a little space if they need it.","Simply say: \u201cI can see this is hard. I'm here when you want.\u201d No need to sort it out now: you can talk again later, when things are calm."],calmEndOld:"It passes. Staying available, without pushing, already means a lot."},
+ ja:{calmWOld:"声をかける前に、自分のための30秒",calmSOld:["ゆっくり息をはく。1回だけ、自分のために。何もこわれていません。どの家族にもある時間です。","ほかのことは後でいい。声を落として、必要なら少し距離をあげましょう。","ひとことだけ：「つらいのはわかるよ。話したくなったら、いつでもいるからね」。今すぐ解決しなくて大丈夫。落ち着いてから、また話せます。"],calmEndOld:"この時間は過ぎていきます。せかさずにそばにいる、それだけで十分です。"},
+ de:{calmWOld:"30 Sekunden für dich, bevor du zu ihm gehst",calmSOld:["Atme einmal langsam aus, nur für dich. Nichts ist kaputt: Solche Momente gibt es in jeder Familie.","Alles andere kann warten. Sprich leiser und lass ihm etwas Raum, wenn es den braucht.","Sag einfach: „Ich sehe, dass es gerade schwer ist. Ich bin da, wenn du willst.“ Es muss nicht sofort geklärt werden: Ihr könnt später in Ruhe darüber reden."],calmEndOld:"Es geht vorbei. Da sein, ohne zu drängen, ist schon viel."},
+ es:{calmWOld:"30 segundos para ti, antes de ir a hablar con él",calmSOld:["Suelta el aire despacio, una vez, solo para ti. No se ha roto nada: estos momentos pasan en todas las familias.","Lo demás puede esperar. Baja la voz y dale un poco de espacio si lo necesita.","Dile simplemente: «Veo que es difícil. Estoy aquí cuando quieras.» No hace falta resolverlo ahora: podéis hablarlo más tarde, con calma."],calmEndOld:"Pasa. Estar disponible, sin insistir, ya es mucho."}
+};
+Object.keys(G2).forEach(function(k){Object.keys(G2[k]).forEach(function(n){T[k][n]=G2[k][n];});});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -1012,8 +1020,9 @@ function renderStuck(){var box=$('stuck-list');
   getStuck().then(function(all){var l=L();box.innerHTML='';
     // "You first": a 3-step calm reset for the adult, before any of the moments below
     var c=el('details','card stuck calm'),cs=el('summary'),ce=el('span','e','💛');ce.setAttribute('aria-hidden','true');cs.appendChild(ce);
-    var ch=el('span');ch.appendChild(el('b',null,l.calmT));ch.appendChild(el('small',null,l.calmW));cs.appendChild(ch);c.appendChild(cs);
-    c.appendChild(listNode('ol',l.calmS));c.appendChild(el('p','box tip',l.calmEnd));box.appendChild(c);
+    var ch=el('span');var old=S.ages.every(function(a){return a==='9-12'||a==='13-16';});// tweens/teens: space and availability rather than a cuddle
+    ch.appendChild(el('b',null,l.calmT));ch.appendChild(el('small',null,old?l.calmWOld:l.calmW));cs.appendChild(ch);c.appendChild(cs);
+    c.appendChild(listNode('ol',old?l.calmSOld:l.calmS));c.appendChild(el('p','box tip',old?l.calmEndOld:l.calmEnd));box.appendChild(c);
     // Only the moments that fit the chosen ages (e.g. no "leaving the park" for teens)
     var fit=all.filter(function(x){return !x.ages||x.ages.some(function(a){return S.ages.indexOf(a)>=0;});});
     if(!fit.length)box.appendChild(el('p','note',l.stuckTeen));
