@@ -5,8 +5,7 @@
    "e": "📺",
    "ages": [
     "3-5",
-    "6-8",
-    "9-12"
+    "6-8"
    ],
    "games": {
     "3-5": "d3011",
@@ -399,6 +398,250 @@
      "say": "«Dos toboganes más y nos vamos a casa. ¿Cuentas conmigo? ¡Y de vuelta, tú vas delante guiando!»",
      "no": "«¡Nos vamos YA!»",
      "why": "Avisar un poco antes y contar juntos hace que el final sea previsible. Darle un papel en el camino de vuelta (ir delante) convierte la salida en un juego."
+    }
+   }
+  },
+  {
+   "id": "phone",
+   "e": "📱",
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "games": {
+    "9-12": "n9109",
+    "13-16": "t13003"
+   },
+   "tx": {
+    "fr": {
+     "t": "Lâcher le téléphone ou la console",
+     "w": "Le dîner est prêt, et la partie ou la vidéo « se termine dans deux minutes » depuis vingt minutes.",
+     "say": "« Tu en es où ? On mange dans 10 minutes : trouve un moment pour sauvegarder. » Et, à froid, un autre jour : « On se met d'accord ensemble sur les règles des écrans ? »",
+     "no": "« Lâche ce téléphone, tu es accro ! » en le lui arrachant des mains.",
+     "why": "Une partie en ligne ne se met pas toujours en pause : prévenir à l'avance respecte ce qu'il ou elle fait. Les règles décidées ensemble, au calme (pas de téléphone à table, chargeurs hors des chambres la nuit, pour tout le monde, parents compris), tiennent bien mieux que celles posées dans la colère."
+    },
+    "en": {
+     "t": "Putting down the phone or console",
+     "w": "Dinner's ready, and the game or video has been \"ending in two minutes\" for twenty minutes.",
+     "say": "\"Where are you up to? We eat in 10 minutes: find a moment to save.\" And another day, when things are calm: \"Shall we agree on screen rules together?\"",
+     "no": "\"Put that phone down, you're addicted!\" while grabbing it out of their hands.",
+     "why": "An online game can't always be paused: a heads-up shows respect for what they're doing. Rules agreed together when things are calm (no phones at the table, chargers out of bedrooms at night, for everyone, parents included) hold far better than rules set in anger."
+    },
+    "ja": {
+     "t": "スマホやゲームをやめる",
+     "w": "ごはんができたのに、ゲームや動画が「あと2分」のまま20分。",
+     "say": "「今どのへん？ 10分後にごはんだから、セーブできるところで止めてね」。そして別の落ち着いた日に「画面のルール、いっしょに決めない？」",
+     "no": "「スマホばっかり、依存症だよ！」と言って取り上げる。",
+     "why": "オンラインゲームはいつでも止められるわけではありません。前もって声をかけることは、本人がしていることへの敬意になります。落ち着いたときにいっしょに決めたルール（食卓にスマホを置かない、夜は充電器を部屋の外に。親もふくめて全員）は、怒って決めたルールよりずっと守られます。"
+    },
+    "de": {
+     "t": "Handy oder Konsole weglegen",
+     "w": "Das Essen ist fertig, und das Spiel oder Video „ist in zwei Minuten vorbei“ – seit zwanzig Minuten.",
+     "say": "„Wo bist du gerade? In 10 Minuten essen wir: Such dir eine Stelle zum Speichern.“ Und an einem ruhigen anderen Tag: „Wollen wir die Bildschirmregeln zusammen festlegen?“",
+     "no": "„Leg sofort das Handy weg, du bist süchtig!“ und es ihm aus der Hand reißen.",
+     "why": "Ein Online-Spiel lässt sich nicht immer pausieren: Eine Vorwarnung respektiert, was das Kind gerade tut. Gemeinsam und in Ruhe beschlossene Regeln (kein Handy am Tisch, Ladegeräte nachts außerhalb der Zimmer, für alle, Eltern inklusive) halten viel besser als Regeln aus dem Ärger heraus."
+    },
+    "es": {
+     "t": "Dejar el móvil o la consola",
+     "w": "La cena está lista y la partida o el vídeo lleva veinte minutos «acabando en dos minutos».",
+     "say": "«¿Por dónde vas? Cenamos en 10 minutos: busca un momento para guardar.» Y otro día, con calma: «¿Acordamos juntos las normas de pantallas?»",
+     "no": "«¡Suelta ese móvil, estás enganchado!» mientras se lo quitas de las manos.",
+     "why": "Una partida en línea no siempre se puede pausar: avisar con tiempo respeta lo que está haciendo. Las normas acordadas juntos y con calma (nada de móviles en la mesa, cargadores fuera de los dormitorios por la noche, para todos, padres incluidos) funcionan mucho mejor que las que se ponen enfadado."
+    }
+   }
+  },
+  {
+   "id": "room",
+   "e": "🛏️",
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "games": {
+    "9-12": "n9113"
+   },
+   "tx": {
+    "fr": {
+     "t": "Ranger sa chambre",
+     "w": "On ne voit plus le sol, et « je rangerai plus tard » dure depuis une semaine.",
+     "say": "« D'ici samedi midi : le sol dégagé et le linge sale au panier. Tu choisis quand. » Et si besoin : « Tu veux de la musique ? Je t'aide dix minutes. »",
+     "no": "« C'est une porcherie, tu ne ranges jamais rien ! »",
+     "why": "Une demande précise, avec un minimum clair et le choix du moment, laisse de l'autonomie sans lâcher l'essentiel. Décrire ce qu'on voit plutôt que coller une étiquette (« porcherie », « paresseux ») évite qu'il ou elle se braque. Sa chambre est aussi son espace : on peut accepter un peu de désordre."
+    },
+    "en": {
+     "t": "Tidying their room",
+     "w": "You can't see the floor any more, and \"I'll do it later\" has lasted a week.",
+     "say": "\"By Saturday noon: a clear floor and dirty clothes in the basket. You choose when.\" And if needed: \"Want some music? I'll help for ten minutes.\"",
+     "no": "\"It's a pigsty, you never tidy anything!\"",
+     "why": "A precise request, with a clear minimum and a choice of when, gives autonomy without giving up on what matters. Describing what you see instead of using a label (\"pigsty\", \"lazy\") keeps them from shutting down. Their room is also their space: a bit of mess can be fine."
+    },
+    "ja": {
+     "t": "自分の部屋の片づけ",
+     "w": "床が見えない。「あとでやる」がもう1週間。",
+     "say": "「土曜のお昼までに、床をあけて、洗たく物はかごへ。いつやるかは自分で決めて」。必要なら「音楽かける？ 10分だけ手伝うよ」",
+     "no": "「ブタ小屋みたい。いつも片づけないんだから！」",
+     "why": "具体的なお願いで、最低限をはっきりさせ、時間は本人が選ぶ。大事なことはゆずらずに、自分で決める余地を残せます。「ブタ小屋」「なまけ者」といったレッテルではなく、見たことをそのまま言うと、心を閉ざしにくくなります。部屋は本人の場所でもあるので、少しの散らかりは受け入れても大丈夫。"
+    },
+    "de": {
+     "t": "Das eigene Zimmer aufräumen",
+     "w": "Man sieht den Boden nicht mehr, und „ich räume später auf“ dauert schon eine Woche.",
+     "say": "„Bis Samstagmittag: Boden frei und Schmutzwäsche in den Korb. Wann, entscheidest du.“ Und wenn nötig: „Willst du Musik? Ich helfe dir zehn Minuten.“",
+     "no": "„Das ist ein Saustall, du räumst nie etwas auf!“",
+     "why": "Eine genaue Bitte mit einem klaren Minimum und freier Zeitwahl lässt Selbstständigkeit, ohne das Wichtige aufzugeben. Beschreiben, was man sieht, statt ein Etikett zu verteilen („Saustall“, „faul“), verhindert, dass das Kind dichtmacht. Sein Zimmer ist auch sein Raum: Ein bisschen Unordnung ist in Ordnung."
+    },
+    "es": {
+     "t": "Ordenar su habitación",
+     "w": "Ya no se ve el suelo y el «luego lo ordeno» dura desde hace una semana.",
+     "say": "«Antes del sábado a mediodía: el suelo despejado y la ropa sucia en el cesto. Tú eliges cuándo.» Y si hace falta: «¿Quieres música? Te ayudo diez minutos.»",
+     "no": "«¡Esto es una pocilga, nunca ordenas nada!»",
+     "why": "Una petición concreta, con un mínimo claro y libertad para elegir cuándo, da autonomía sin renunciar a lo importante. Describir lo que ves en lugar de poner etiquetas («pocilga», «vago») evita que se cierre. Su habitación también es su espacio: un poco de desorden se puede aceptar."
+    }
+   }
+  },
+  {
+   "id": "morning",
+   "e": "⏰",
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "games": {
+    "9-12": "n9105",
+    "13-16": "t13027"
+   },
+   "tx": {
+    "fr": {
+     "t": "Se lever le matin",
+     "w": "Troisième passage dans la chambre, et toujours rien.",
+     "say": "« Tu préfères que je repasse dans 10 minutes, ou tu règles ton propre réveil ? » Et le soir : « Qu'est-ce qui t'aiderait à te lever plus facilement ? »",
+     "no": "« Debout ! Ça fait trois fois que je te le dis ! »",
+     "why": "À l'adolescence, l'horloge du sommeil se décale vraiment vers le soir : ce n'est pas que de la paresse. Lui confier son propre réveil, et chercher ensemble des solutions (écrans éteints plus tôt, sac prêt la veille), marche mieux que de répéter chaque matin."
+    },
+    "en": {
+     "t": "Getting up in the morning",
+     "w": "Your third trip into their room, and still nothing.",
+     "say": "\"Would you like me to come back in 10 minutes, or will you set your own alarm?\" And in the evening: \"What would help you get up more easily?\"",
+     "no": "\"Get up! That's the third time I've told you!\"",
+     "why": "In adolescence the body clock really does shift later: it isn't just laziness. Handing over their own alarm, and looking for solutions together (screens off earlier, bag packed the night before), works better than repeating yourself every morning."
+    },
+    "ja": {
+     "t": "朝起きる",
+     "w": "部屋に起こしに行くのは3回目。まだ起きない。",
+     "say": "「10分後にもう一回来ようか？ それとも自分で目覚ましをかける？」。そして夜に「どうしたら起きやすくなると思う？」",
+     "no": "「起きなさい！ もう3回目だよ！」",
+     "why": "思春期には、体内時計が本当に夜型にずれます。なまけているだけではありません。目覚ましを本人にまかせ、いっしょに工夫を考える（画面を早めに消す、前の晩にかばんを用意する）ほうが、毎朝くり返すよりうまくいきます。"
+    },
+    "de": {
+     "t": "Morgens aufstehen",
+     "w": "Zum dritten Mal im Zimmer, und immer noch nichts.",
+     "say": "„Soll ich in 10 Minuten nochmal kommen, oder stellst du dir deinen eigenen Wecker?“ Und am Abend: „Was würde dir helfen, leichter aufzustehen?“",
+     "no": "„Aufstehen! Ich sag's jetzt zum dritten Mal!“",
+     "why": "In der Pubertät verschiebt sich die innere Uhr wirklich nach hinten: Das ist nicht nur Faulheit. Den eigenen Wecker zu übergeben und gemeinsam Lösungen zu suchen (Bildschirme früher aus, Tasche am Vorabend packen), wirkt besser, als jeden Morgen dasselbe zu sagen."
+    },
+    "es": {
+     "t": "Levantarse por la mañana",
+     "w": "Tercera vez que entras en su habitación, y nada.",
+     "say": "«¿Prefieres que vuelva en 10 minutos o te pones tu propio despertador?» Y por la noche: «¿Qué te ayudaría a levantarte más fácilmente?»",
+     "no": "«¡Arriba! ¡Es la tercera vez que te lo digo!»",
+     "why": "En la adolescencia, el reloj del sueño se retrasa de verdad: no es solo pereza. Dejarle su propio despertador y buscar soluciones juntos (pantallas apagadas antes, la mochila preparada la noche anterior) funciona mejor que repetirlo cada mañana."
+    }
+   }
+  },
+  {
+   "id": "homework",
+   "e": "📚",
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "games": {
+    "9-12": "sos9002",
+    "13-16": "t13014"
+   },
+   "tx": {
+    "fr": {
+     "t": "Les devoirs qui coincent",
+     "w": "Le cahier est ouvert depuis une heure, et rien n'avance.",
+     "say": "« Qu'est-ce qui bloque ? On regarde juste le premier exercice ensemble, et après tu continues seul. »",
+     "no": "« Si tu t'y étais mis plus tôt, tu n'en serais pas là. »",
+     "why": "Commencer par un tout petit morceau débloque souvent tout le reste. Être le coach plutôt que le surveillant, et demander ce qui coince avant de proposer une solution, l'aide à devenir autonome. Une pause de 10 minutes qui bouge vaut mieux qu'une heure de face-à-face tendu."
+    },
+    "en": {
+     "t": "Homework that won't budge",
+     "w": "The exercise book has been open for an hour and nothing's moving.",
+     "say": "\"What's getting in the way? Let's just look at the first exercise together, then you carry on alone.\"",
+     "no": "\"If you'd started earlier, you wouldn't be in this mess.\"",
+     "why": "Starting with one tiny piece often unblocks the rest. Being the coach rather than the supervisor, and asking what's hard before suggesting a fix, helps them become independent. A 10-minute moving break beats an hour of tense face-off."
+    },
+    "ja": {
+     "t": "宿題が進まない",
+     "w": "ノートを開いて1時間。ぜんぜん進まない。",
+     "say": "「どこでつまってる？ 最初の1問だけいっしょに見て、そのあとは自分でやってみよう」",
+     "no": "「もっと早く始めていれば、こんなことにならなかったのに」",
+     "why": "ほんの小さな一歩から始めると、あとが進むことがよくあります。見はり役ではなくコーチになって、解決策を言う前に何がむずかしいかを聞くと、自分でできる力が育ちます。ピリピリした1時間より、体を動かす10分の休けいのほうが効果的です。"
+    },
+    "de": {
+     "t": "Hausaufgaben, die festhängen",
+     "w": "Das Heft ist seit einer Stunde offen, und nichts geht voran.",
+     "say": "„Was hält dich auf? Wir schauen nur die erste Aufgabe zusammen an, dann machst du allein weiter.“",
+     "no": "„Hättest du früher angefangen, wärst du jetzt nicht in dieser Lage.“",
+     "why": "Mit einem winzigen Stück anzufangen, löst oft den Rest. Coach statt Aufpasser zu sein und zuerst zu fragen, was schwer ist, bevor man eine Lösung vorschlägt, macht das Kind selbstständiger. Eine 10-minütige Bewegungspause bringt mehr als eine Stunde angespanntes Gegenübersitzen."
+    },
+    "es": {
+     "t": "Los deberes que se atascan",
+     "w": "El cuaderno lleva una hora abierto y no avanza nada.",
+     "say": "«¿Qué es lo que te bloquea? Miramos juntos solo el primer ejercicio y luego sigues tú solo.»",
+     "no": "«Si hubieras empezado antes, no estarías así.»",
+     "why": "Empezar por un trocito muy pequeño suele desbloquear el resto. Ser el entrenador y no el vigilante, y preguntar qué cuesta antes de proponer una solución, le ayuda a ser autónomo. Una pausa de 10 minutos moviéndose vale más que una hora de tensión cara a cara."
+    }
+   }
+  },
+  {
+   "id": "closed",
+   "e": "🚪",
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "games": {
+    "9-12": "n9110",
+    "13-16": "t13022"
+   },
+   "tx": {
+    "fr": {
+     "t": "Quand votre ado se ferme",
+     "w": "« Ça va. » « Rien. » Et la porte de la chambre se referme.",
+     "say": "« Je vais chercher du pain, tu m'accompagnes ? » Puis, en marchant, sans insister : « Je suis là si un jour tu as envie d'en parler. »",
+     "no": "« Pourquoi tu ne me racontes jamais rien ? »",
+     "why": "Beaucoup d'ados parlent plus facilement côte à côte (en voiture, en marchant, en cuisinant) que face à face. Un moment sans enjeu, sans questions en rafale, garde la porte ouverte. Se replier un peu fait partie de grandir ; si le repli dure ou vous inquiète, parlez-en à un professionnel."
+    },
+    "en": {
+     "t": "When your teen shuts down",
+     "w": "\"Fine.\" \"Nothing.\" And the bedroom door closes.",
+     "say": "\"I'm going to get bread, want to come?\" Then, while walking, without pushing: \"I'm here if you ever want to talk about it.\"",
+     "no": "\"Why do you never tell me anything?\"",
+     "why": "Many teens talk more easily side by side (in the car, walking, cooking) than face to face. A low-stakes moment, without a barrage of questions, keeps the door open. Pulling back a little is part of growing up; if it lasts or worries you, talk to a professional."
+    },
+    "ja": {
+     "t": "ティーンが心を閉ざすとき",
+     "w": "「べつに」「なにも」。そして部屋のドアがしまる。",
+     "say": "「パン買いに行くけど、いっしょに来る？」。歩きながら、しつこくせずに「話したくなったら、いつでも聞くよ」",
+     "no": "「どうして何も話してくれないの？」",
+     "why": "多くのティーンは、向かい合うより、となりに並んで（車の中、散歩、料理しながら）のほうが話しやすいものです。質問ぜめにしない気楽な時間が、心のドアを開けておきます。少し距離をとるのは成長の一部です。長く続いたり心配なときは、専門家に相談しましょう。"
+    },
+    "de": {
+     "t": "Wenn dein Teenager dichtmacht",
+     "w": "„Passt schon.“ „Nichts.“ Und die Zimmertür geht zu.",
+     "say": "„Ich hole Brot, kommst du mit?“ Und dann beim Gehen, ohne zu drängen: „Ich bin da, falls du mal darüber reden willst.“",
+     "no": "„Warum erzählst du mir nie etwas?“",
+     "why": "Viele Teenager reden leichter nebeneinander (im Auto, beim Gehen, beim Kochen) als von Angesicht zu Angesicht. Ein Moment ohne Druck und ohne Fragenhagel hält die Tür offen. Sich etwas zurückzuziehen gehört zum Großwerden; wenn es lange anhält oder dich beunruhigt, sprich mit einer Fachperson."
+    },
+    "es": {
+     "t": "Cuando tu adolescente se cierra",
+     "w": "«Bien.» «Nada.» Y la puerta de su habitación se cierra.",
+     "say": "«Voy a por pan, ¿me acompañas?» Y luego, caminando, sin insistir: «Estoy aquí si algún día te apetece hablarlo.»",
+     "no": "«¿Por qué nunca me cuentas nada?»",
+     "why": "Muchos adolescentes hablan más fácilmente uno al lado del otro (en el coche, caminando, cocinando) que cara a cara. Un rato sin presión, sin preguntas en ráfaga, mantiene la puerta abierta. Replegarse un poco forma parte de crecer; si dura o te preocupa, habla con un profesional."
     }
    }
   }
