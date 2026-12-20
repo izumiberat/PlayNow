@@ -8,14 +8,14 @@
     "en": "I'm exhausted",
     "ja": "くたくたです",
     "de": "Ich bin platt",
-    "es": "Estoy agotado"
+    "es": "Estoy sin fuerzas"
    },
    "hint": {
-    "fr": "Des jeux où tu peux rester assis ou allongé. L'enfant bouge, toi tu te reposes.",
+    "fr": "Des jeux où vous pouvez rester assis ou allongé. L'enfant bouge, vous, vous vous reposez.",
     "en": "Games where you can stay sitting or lying down. Your child moves, you rest.",
     "ja": "座ったまま、寝転んだままでできる遊び。動くのは子ども、大人は休めます。",
     "de": "Spiele, bei denen du sitzen oder liegen bleiben kannst. Dein Kind bewegt sich, du ruhst dich aus.",
-    "es": "Juegos en los que puedes quedarte sentado o tumbado. Tu hijo se mueve, tú descansas."
+    "es": "Juegos en los que no hace falta levantarse. El niño se mueve, tú descansas."
    },
    "items": [
     {
@@ -23,31 +23,31 @@
       "0-2",
       "3-5"
      ],
-     "fr": "Le tapis-montagne : allonge-toi sur le dos, ton enfant grimpe sur toi, passe dessous, s'y endort parfois. Tu n'as qu'à respirer.",
+     "fr": "Le tapis-montagne : allongez-vous sur le dos, l'enfant grimpe sur vous, passe dessous, s'y endort parfois. Vous n'avez qu'à respirer.",
      "en": "Mountain mat: lie on your back and let your child climb over you, crawl under your legs, maybe even doze off on you. All you do is breathe.",
      "ja": "お山ごっこ：大人があおむけに寝転び、子どもが上に登ったり、足の下をくぐったり。大人は呼吸しているだけでOK。",
      "de": "Matratzenberg: Leg dich auf den Rücken und lass dein Kind über dich klettern, unter deinen Beinen durchkrabbeln, vielleicht sogar auf dir einschlafen. Du musst nur atmen.",
-     "es": "La montaña: túmbate boca arriba y deja que tu hijo trepe por encima de ti, pase gateando bajo tus piernas, incluso que se quede dormido encima. Tú solo respiras."
+     "es": "La montaña: túmbate boca arriba y deja que el niño trepe por encima de ti, pase gateando bajo tus piernas, incluso que se quede dormido encima. Tú solo respiras."
     },
     {
      "ages": [
       "0-2"
      ],
-     "fr": "Coucou-couverture : allongé, cache ton visage sous un plaid, puis « Coucou ! ». Recommence aussi longtemps qu'il rit.",
+     "fr": "Coucou-couverture : allongé, cachez votre visage sous un plaid, puis « Coucou ! ». Recommencez tant qu'il rit.",
      "en": "Blanket peekaboo: lying down, hide your face under a throw, then \"Peekaboo!\". Repeat for as long as they laugh.",
      "ja": "ブランケットいないいないばあ：寝転んだままブランケットで顔をかくして「ばあ！」。笑っているあいだ、何度でも。",
      "de": "Decken-Kuckuck: Im Liegen versteckst du dein Gesicht unter einer Decke, dann „Kuckuck!“. Wiederholen, solange es lacht.",
-     "es": "Cucú con la manta: tumbado, tápate la cara con una manta y luego «¡cucú!». Repite mientras se ría."
+     "es": "Cucú con la manta: desde el sofá o el suelo, tápate la cara con una manta y luego «¡cucú!». Repite mientras se ría."
     },
     {
      "ages": [
       "3-5",
       "6-8"
      ],
-     "fr": "Le massage-météo : dessine dans son dos le soleil (cercles), la pluie (pianoter), le vent (glisser), l'orage (petits tapotements). Puis on échange.",
+     "fr": "Le massage-météo : dessinez dans son dos le soleil (des cercles), la pluie (pianoter), le vent (glisser), l'orage (petits tapotements). Puis on échange.",
      "en": "Weather massage: draw the weather on their back: sun (circles), rain (tapping fingers), wind (long strokes), thunder (little pats). Then swap.",
      "ja": "お天気マッサージ：背中に、お日さま（ぐるぐる）、雨（指でトントン）、風（スーッ）、かみなり（ポンポン）。次は交代。",
-     "de": "Wetter-Massage: Mal das Wetter auf seinen Rücken: Sonne (Kreise), Regen (trommelnde Finger), Wind (lange Striche), Donner (kleine Klapse). Dann wird getauscht.",
+     "de": "Wetter-Massage: Mal das Wetter auf seinen Rücken: Sonne (Kreise), Regen (trommelnde Finger), Wind (lange Striche), Donner (sanftes Klopfen mit der flachen Hand). Dann wird getauscht.",
      "es": "Masaje del tiempo: dibuja el tiempo en su espalda: sol (círculos), lluvia (dedos que tamborilean), viento (pasadas largas), trueno (palmaditas). Luego cambiáis."
     },
     {
@@ -57,22 +57,22 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Le restaurant : tu es le client, bien installé dans le canapé. Ton enfant prend la commande, cuisine pour de faux et t'apporte les plats. Tu n'as qu'à goûter et dire merci.",
+     "fr": "Le restaurant : vous êtes le client, bien installé dans le canapé. L'enfant prend la commande, cuisine pour de faux et vous apporte les plats. Vous n'avez qu'à goûter et dire merci.",
      "en": "The restaurant: you're the customer, comfy on the sofa. Your child takes your order, cooks pretend dishes and brings them over. All you do is taste and say thank you.",
      "ja": "レストランごっこ：大人はソファでくつろぐお客さん。子どもが注文をとって、料理をつくるふりをして運んできます。大人は味見して「ありがとう」と言うだけ。",
      "de": "Restaurant: Du bist der Gast und machst es dir auf dem Sofa bequem. Dein Kind nimmt die Bestellung auf, kocht zum Schein und bringt dir die Gerichte. Du musst nur probieren und Danke sagen.",
-     "es": "El restaurante: tú eres el cliente, cómodo en el sofá. Tu hijo toma nota, cocina de mentira y te trae los platos. Tú solo pruebas y das las gracias."
+     "es": "El restaurante: tú eres el cliente, cómodamente en el sofá. Tu peque toma nota, cocina de mentira y te trae los platos. Tú solo pruebas y das las gracias."
     },
     {
      "ages": [
       "3-5",
       "6-8"
      ],
-     "fr": "Le chef d'orchestre : allongé, tu fais « bouger » ton enfant avec des mots : « saute comme une grenouille », « marche comme un géant », « fige-toi ! ».",
+     "fr": "Le chef d'orchestre : allongé, vous faites « bouger » l'enfant avec des mots : « saute comme une grenouille », « marche comme un géant », « statue ! ».",
      "en": "Remote control: lying down, you steer your child with words: \"hop like a frog\", \"walk like a giant\", \"freeze!\".",
      "ja": "リモコンあそび：大人は寝転んだまま「カエルみたいにジャンプ」「巨人みたいに歩いて」「ストップ！」と声だけで動かします。",
      "de": "Fernbedienung: Im Liegen steuerst du dein Kind mit Worten: „Hüpf wie ein Frosch“, „Geh wie ein Riese“, „Stopp, einfrieren!“.",
-     "es": "El mando a distancia: tumbado, diriges a tu hijo con palabras: «salta como una rana», «camina como un gigante», «¡estatua!»."
+     "es": "El mando a distancia: sin moverte del sofá, diriges al niño con palabras: «salta como una rana», «camina como un gigante», «¡estatua!»."
     },
     {
      "ages": [
@@ -81,7 +81,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "L'histoire à deux voix : tu commences une phrase (« Il était une fois un chat qui… »), il la finit. Chacun son tour, les yeux fermés si vous voulez.",
+     "fr": "L'histoire à deux voix : vous commencez une phrase (« Il était une fois un chat qui… »), il la finit. Chacun son tour, les yeux fermés si vous voulez.",
      "en": "Two-voice story: you start a sentence (\"Once upon a time there was a cat who…\"), they finish it. Take turns, eyes closed if you like.",
      "ja": "ふたりでお話づくり：大人が「むかしむかし、ネコがいて…」と始め、子どもが続きを。交代で。目を閉じてもOK。",
      "de": "Geschichte mit zwei Stimmen: Du fängst einen Satz an („Es war einmal eine Katze, die…“), dein Kind beendet ihn. Abwechselnd, gern mit geschlossenen Augen.",
@@ -92,7 +92,7 @@
       "6-8",
       "9-12"
      ],
-     "fr": "Devine ce que je dessine : avec ton doigt dans son dos, dessine un objet ou une lettre. Il devine, puis c'est son tour.",
+     "fr": "Devine ce que je dessine : du bout du doigt, dessinez dans son dos un objet ou une lettre. Il devine, puis c'est son tour.",
      "en": "Back drawing: with your finger, draw an object or a letter on their back. They guess, then it's their turn.",
      "ja": "背中おえかき：指で背中に物や文字をかいて、当ててもらいます。次は交代。",
      "de": "Rücken-Malen: Mal mit dem Finger einen Gegenstand oder einen Buchstaben auf seinen Rücken. Es rät, dann ist es dran.",
@@ -105,7 +105,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Le jeu du « Qui suis-je ? » : il pense à un animal ou un personnage, tu poses des questions auxquelles il répond par oui ou non.",
+     "fr": "Le jeu du « Qui suis-je ? » : il pense à un animal ou à un personnage, vous posez des questions auxquelles il répond par oui ou non.",
      "en": "Who am I?: they think of an animal or a character, you ask yes-or-no questions until you guess.",
      "ja": "だれでしょうゲーム：子どもが動物やキャラクターを思いうかべ、大人が「はい・いいえ」で答えられる質問をして当てます。",
      "de": "Wer bin ich?: Dein Kind denkt an ein Tier oder eine Figur, du stellst Ja-Nein-Fragen, bis du es errätst.",
@@ -116,17 +116,17 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Montre-moi ta musique : il te fait écouter 3 morceaux qu'il aime et te dit pourquoi. Toi, tu écoutes, allongé, sans juger.",
+     "fr": "Montre-moi ta musique : il vous fait écouter 3 morceaux qu'il aime et vous dit pourquoi. Vous, vous écoutez, allongé, sans juger.",
      "en": "Show me your music: they play you 3 songs they love and tell you why. You just listen, lying down, without judging.",
      "ja": "好きな音楽を教えて：子どもが好きな曲を3つ聞かせて、理由を話してくれます。大人は寝転んで、口をはさまずに聞くだけ。",
      "de": "Zeig mir deine Musik: Dein Kind spielt dir 3 Lieder vor, die es liebt, und sagt, warum. Du hörst nur zu, im Liegen, ohne zu urteilen.",
-     "es": "Enséñame tu música: te pone 3 canciones que le encantan y te cuenta por qué. Tú solo escuchas, tumbado, sin juzgar."
+     "es": "Enséñame tu música: te pone 3 canciones que le encantan y te cuenta por qué. Tú solo escuchas, sin moverte y sin juzgar."
     },
     {
      "ages": [
       "13-16"
      ],
-     "fr": "Le conseil de l'expert : demande-lui de t'apprendre quelque chose qu'il maîtrise (un jeu, une appli, une astuce). Les ados adorent être le prof.",
+     "fr": "Le conseil de l'expert : demandez-lui de vous apprendre quelque chose qu'il maîtrise (un jeu, une appli, une astuce). Les ados adorent jouer les profs.",
      "en": "Ask the expert: ask them to teach you something they're good at (a game, a trick, a skill). Teens love being the teacher.",
      "ja": "先生になってもらう：子どもが得意なこと（ゲーム、ちょっとしたコツなど）を教えてもらいます。ティーンは先生役が大好き。",
      "de": "Frag den Experten: Bitte dein Kind, dir etwas beizubringen, das es gut kann (ein Spiel, einen Trick, eine Fähigkeit). Teenager lieben es, der Lehrer zu sein.",
@@ -136,7 +136,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Ventre-tambour : allonge-toi, il s'assoit sur ton ventre. Tape un petit rythme sur ton ventre, il le refait sur le sien.",
+     "fr": "Ventre-tambour : allongez-vous, il s'assoit sur votre ventre. Tapez un petit rythme sur votre ventre, il le refait sur le sien.",
      "en": "Belly drum: lie down and let them sit on your tummy. Tap a little rhythm on your belly, they copy it on theirs.",
      "ja": "おなかたいこ：大人があおむけになり、子どもはおなかの上にすわる。大人が自分のおなかでリズムをたたき、子どもは自分のおなかでまねっこ。",
      "de": "Bauchtrommel: Leg dich hin, dein Kind sitzt auf deinem Bauch. Klopf einen kleinen Rhythmus auf deinen Bauch, es klopft ihn auf seinem nach.",
@@ -167,7 +167,7 @@
       "0-2",
       "3-5"
      ],
-     "fr": "Chante son prénom sur l'air d'une comptine qu'il connaît, puis le tien, puis celui du chien ou du doudou.",
+     "fr": "Chantez son prénom sur l'air d'une comptine qu'il connaît, puis le vôtre, puis celui du chien ou du doudou.",
      "en": "Sing their name to the tune of a nursery rhyme they know, then yours, then the dog's or their teddy's.",
      "ja": "知っている童謡のメロディーで、子どもの名前を歌います。次は大人の名前、ペットやぬいぐるみの名前も。",
      "de": "Sing seinen Namen auf die Melodie eines Kinderlieds, das es kennt, dann deinen, dann den des Hundes oder seines Kuscheltiers.",
@@ -178,7 +178,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Je vois, je vois… quelque chose de rouge ! Il cherche ce que tu as vu. Puis c'est lui qui fait deviner.",
+     "fr": "Je vois, je vois… quelque chose de rouge ! Il cherche ce que vous avez vu. Puis c'est lui qui fait deviner.",
      "en": "I spy with my little eye… something red! They look for it. Then it's their turn to choose.",
      "ja": "「赤いもの、見つけた！」何を見たか当ててもらいます。次は子どもが出題。",
      "de": "Ich sehe was, was du nicht siehst, und das ist… rot! Es sucht. Dann darf es aussuchen.",
@@ -189,10 +189,10 @@
       "6-8",
       "9-12"
      ],
-     "fr": "Le jeu des catégories : à tour de rôle, citez un animal (ou un fruit, un pays…) jusqu'à ce que quelqu'un sèche.",
+     "fr": "Le jeu des catégories : à tour de rôle, citez un animal (ou un fruit, un pays…) jusqu'à ce que quelqu'un sèche.",
      "en": "Categories: take turns naming an animal (or a fruit, a country…) until someone runs out.",
      "ja": "カテゴリーゲーム：動物（果物、国など）を順番に言っていき、出てこなくなったら終わり。",
-     "de": "Stadt, Land, Fluss mündlich: Abwechselnd ein Tier (oder Obst, ein Land…) nennen, bis einem nichts mehr einfällt.",
+     "de": "Kategorien-Spiel: Abwechselnd ein Tier (oder Obst, ein Land…) nennen, bis einem nichts mehr einfällt.",
      "es": "Categorías: por turnos, decid un animal (o una fruta, un país…) hasta que a alguien no se le ocurra nada."
     },
     {
@@ -200,7 +200,7 @@
       "6-8",
       "9-12"
      ],
-     "fr": "L'histoire en route : chacun ajoute une phrase à l'histoire, en y glissant quelque chose qu'il voit par la fenêtre.",
+     "fr": "L'histoire en route : chacun ajoute une phrase à l'histoire, en y glissant quelque chose qu'il voit par la fenêtre.",
      "en": "Road story: each of you adds a sentence to a story, including something you can see out of the window.",
      "ja": "車窓ストーリー：ひとり一文ずつお話をつなげます。窓から見えたものを必ず入れるのがルール。",
      "de": "Reisegeschichte: Jeder fügt einer Geschichte einen Satz hinzu, mit etwas, das man aus dem Fenster sieht.",
@@ -213,7 +213,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Plutôt ceci ou cela ? « Plutôt voler ou être invisible ? », « Plutôt vivre dans la mer ou dans la forêt ? ». Chacun explique son choix.",
+     "fr": "Plutôt ceci ou cela ? « Plutôt voler ou être invisible ? », « Plutôt vivre dans la mer ou dans la forêt ? ». Chacun explique son choix.",
      "en": "Would you rather? \"Fly or be invisible?\", \"Live under the sea or in the forest?\". Each of you explains why.",
      "ja": "どっちがいい？「空を飛べる？透明になれる？」「海で暮らす？森で暮らす？」それぞれ理由も話します。",
      "de": "Was wäre dir lieber? „Fliegen oder unsichtbar sein?“, „Unter dem Meer oder im Wald wohnen?“. Jeder erklärt, warum.",
@@ -224,7 +224,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "La playlist à deux : chacun choisit une chanson à tour de rôle et raconte un souvenir qui va avec.",
+     "fr": "La playlist à deux : chacun son tour choisit une chanson et raconte un souvenir qui va avec.",
      "en": "Shared playlist: take turns choosing a song and tell a memory that goes with it.",
      "ja": "ふたりのプレイリスト：交代で1曲ずつ選び、その曲にまつわる思い出を話します。",
      "de": "Gemeinsame Playlist: Abwechselnd ein Lied aussuchen und eine Erinnerung dazu erzählen.",
@@ -234,7 +234,7 @@
      "ages": [
       "13-16"
      ],
-     "fr": "Sans écran pour toi non plus : pose une vraie question (« Qu'est-ce qui t'a fait rire cette semaine ? ») et laisse le silence faire, il finira souvent par parler.",
+     "fr": "Sans écran pour vous non plus : posez une vraie question (« Qu'est-ce qui t'a fait rire cette semaine ? ») et laissez le silence faire : il finira souvent par parler.",
      "en": "No screen for you either: ask a real question (\"What made you laugh this week?\") and let the silence work; they'll often end up talking.",
      "ja": "大人もスマホを置いて：「今週いちばん笑ったことは？」と聞いて、あとは待つだけ。沈黙のあとに話してくれることも多いです。",
      "de": "Auch für dich kein Bildschirm: Stell eine echte Frage („Worüber hast du diese Woche gelacht?“) und lass die Stille wirken; oft fängt es dann von selbst an zu erzählen.",
@@ -245,7 +245,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "À pied : marchez comme des animaux sur 10 pas (pingouin, éléphant, souris), puis à lui de choisir.",
+     "fr": "À pied : marchez comme des animaux sur 10 pas (pingouin, éléphant, souris), puis à lui de choisir.",
      "en": "Walking: walk like animals for 10 steps (penguin, elephant, mouse), then let them choose the next one.",
      "ja": "歩きながら：10歩ずつ動物になって歩きます（ペンギン、ゾウ、ネズミ）。次は子どもが選んで。",
      "de": "Zu Fuß: 10 Schritte wie Tiere gehen (Pinguin, Elefant, Maus), dann sucht dein Kind das nächste aus.",
@@ -255,7 +255,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Raconte la balade : à pied ou en poussette, nomme ce que tu vois : « un chien… un gros bus rouge… un arbre ! ». Fais une pause et laisse-le montrer du doigt.",
+     "fr": "Racontez la balade : à pied ou en poussette, nommez ce que vous voyez : « un chien… un gros bus rouge… un arbre ! ». Faites une pause et laissez-le montrer du doigt.",
      "en": "Narrate the walk: on foot or in the pram, name what you see: 'a dog… a big red bus… a tree!'. Pause and let them point.",
      "ja": "おさんぽ実況：歩きながら、ベビーカーで、見えるものを声に出す。「わんちゃん…大きな赤いバス…木！」。ひと呼吸おいて、子どもに指さしてもらう。",
      "de": "Erzähl den Spaziergang: Zu Fuß oder im Kinderwagen sagst du, was du siehst: „ein Hund … ein großer roter Bus … ein Baum!“. Mach eine Pause und lass es zeigen.",
@@ -265,7 +265,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Le jeu de l'écho : fais un son (brrr, pop, la-la) et attends. Quand il répond par un son, refais le sien : c'est une vraie conversation.",
+     "fr": "Le jeu de l'écho : faites un son (brrr, pop, la-la) et attendez. Quand il répond par un son, refaites le sien : c'est une vraie conversation.",
      "en": "Echo game: make a sound (brrr, pop, la-la) and wait. When they answer with a sound, copy theirs: it's a real conversation.",
      "ja": "こだまあそび：「ブルル」「ポン」「ラララ」と音を出して待つ。子どもが声を出したら、それをまねする。これも立派な会話です。",
      "de": "Echo-Spiel: Mach ein Geräusch (brrr, plopp, la-la) und warte. Antwortet es mit einem Laut, mach seinen nach: ein richtiges Gespräch.",
@@ -284,10 +284,10 @@
     "es": "A la hora del baño"
    },
    "hint": {
-    "fr": "Tu es là de toute façon : quelques minutes de jeu, et le bain devient un rendez-vous.",
-    "en": "You're there anyway: a few minutes of play and bath time becomes a little date.",
+    "fr": "Vous êtes là de toute façon : quelques minutes de jeu, et le bain devient un rendez-vous.",
+    "en": "You're there anyway: a few minutes of play and bath time becomes a little moment together.",
     "ja": "どうせいっしょにいる時間。少し遊ぶだけで、おふろが楽しみな時間に。",
-    "de": "Du bist sowieso dabei: Ein paar Minuten Spiel, und das Bad wird zu einem kleinen Rendezvous.",
+    "de": "Du bist sowieso dabei: Ein paar Minuten Spiel, und das Baden wird zu einer kleinen gemeinsamen Auszeit.",
     "es": "Ya estás ahí: unos minutos de juego y el baño se convierte en una pequeña cita."
    },
    "items": [
@@ -295,7 +295,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Verse l'eau doucement sur sa main, son pied, son ventre, en nommant chaque partie du corps.",
+     "fr": "Versez l'eau doucement sur sa main, son pied, son ventre, en nommant chaque partie du corps.",
      "en": "Pour water gently over their hand, foot, tummy, naming each part of the body.",
      "ja": "手、足、おなかと、やさしくお湯をかけながら、体の名前を言ってあげます。",
      "de": "Gieß sanft Wasser über seine Hand, seinen Fuß, seinen Bauch und nenne dabei jeden Körperteil.",
@@ -306,7 +306,7 @@
       "0-2",
       "3-5"
      ],
-     "fr": "Coule ou flotte ? Avant de lâcher un objet dans l'eau (bouchon, cuillère, canard), demandez-vous s'il va couler.",
+     "fr": "Coule ou flotte ? Avant de lâcher un objet dans l'eau (bouchon, cuillère, canard), demandez-vous s'il va couler.",
      "en": "Sink or float? Before dropping a toy in the water (cork, spoon, duck), guess together whether it will sink.",
      "ja": "しずむ？うく？おもちゃ（コルク、スプーン、アヒル）を入れる前に、どっちになるか予想します。",
      "de": "Schwimmt es oder geht es unter? Bevor ein Spielzeug ins Wasser kommt (Korken, Löffel, Ente), ratet gemeinsam, ob es untergeht.",
@@ -317,7 +317,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Le salon de coiffure : avec la mousse du shampoing, fais-lui des coiffures folles et montre-les dans un miroir.",
+     "fr": "Le salon de coiffure : avec la mousse du shampoing, faites-lui des coiffures folles et montrez-les-lui dans un miroir.",
      "en": "Hair salon: use shampoo foam to make crazy hairstyles and show them in a mirror.",
      "ja": "美容院ごっこ：シャンプーのあわでおもしろい髪型をつくって、鏡で見せます。",
      "de": "Friseursalon: Mit Shampooschaum verrückte Frisuren machen und sie im Spiegel zeigen.",
@@ -328,7 +328,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Dessins sur le carrelage : avec un doigt mouillé ou de la mousse, dessinez chacun votre tour un soleil, une maison, une lettre.",
+     "fr": "Dessins sur le carrelage : avec un doigt mouillé ou de la mousse, dessinez chacun son tour un soleil, une maison, une lettre.",
      "en": "Tile drawings: with a wet finger or foam, take turns drawing a sun, a house, a letter on the tiles.",
      "ja": "タイルにおえかき：ぬれた指やあわで、交代でお日さまや家、文字をかきます。",
      "de": "Fliesenbilder: Mit nassem Finger oder Schaum abwechselnd eine Sonne, ein Haus, einen Buchstaben auf die Fliesen malen.",
@@ -339,7 +339,7 @@
       "6-8",
       "9-12"
      ],
-     "fr": "Le jeu des bulles : souffle des bulles, il doit les attraper avant qu'elles touchent l'eau, ou les compter.",
+     "fr": "Le jeu des bulles : soufflez des bulles, il doit les attraper avant qu'elles touchent l'eau, ou les compter.",
      "en": "Bubble catch: blow bubbles, they try to catch them before they touch the water, or count them.",
      "ja": "シャボン玉キャッチ：大人がシャボン玉をふき、水につく前につかまえたり、数えたり。",
      "de": "Seifenblasen fangen: Du pustest Blasen, dein Kind versucht sie zu fangen, bevor sie das Wasser berühren, oder zählt sie.",
@@ -350,8 +350,8 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Le bain des animaux : chaque jouet raconte sa journée avec une petite voix. Tu commences, il continue.",
-     "en": "Animal bath party: each toy tells about its day in a funny voice. You start, they carry on.",
+     "fr": "Le bain des animaux : chaque jouet raconte sa journée avec une petite voix. Vous commencez, il continue.",
+     "en": "Animal bath party: each toy talks about its day in a funny voice. You start, they carry on.",
      "ja": "おもちゃのおしゃべり：おもちゃがおかしな声で今日のできごとを話します。大人が始めて、子どもが続けます。",
      "de": "Tierparty in der Wanne: Jedes Spielzeug erzählt mit lustiger Stimme von seinem Tag. Du fängst an, dein Kind macht weiter.",
      "es": "Fiesta de animales en la bañera: cada juguete cuenta su día con una voz graciosa. Tú empiezas, él sigue."
@@ -361,7 +361,7 @@
       "0-2",
       "3-5"
      ],
-     "fr": "La barbe de mousse : mets de la mousse sur ton menton, fais une drôle de tête et laisse-le la faire éclater.",
+     "fr": "La barbe de mousse : mettez de la mousse sur votre menton, faites une drôle de tête et laissez-le la faire éclater.",
      "en": "Bubble beard: put foam on your chin, pull a funny face and let them pop it.",
      "ja": "あわのおひげ：あわをあごにつけて、へんな顔。子どもにパチンとこわしてもらう。",
      "de": "Schaumbart: Mach dir Schaum ans Kinn, schneide eine lustige Grimasse und lass es ihn wegpusten.",
@@ -380,7 +380,7 @@
     "es": "A la hora de comer"
    },
    "hint": {
-    "fr": "Une seule question par repas suffit. Réponds aussi : il a envie de te connaître.",
+    "fr": "Une seule question par repas suffit. Répondez aussi : il a envie de vous connaître.",
     "en": "One question per meal is enough. Answer it too: they want to know you as well.",
     "ja": "1回のごはんに質問ひとつで十分。大人も答えましょう。子どもも大人のことを知りたいのです。",
     "de": "Eine Frage pro Mahlzeit reicht. Antworte auch selbst: Kinder wollen dich auch kennenlernen.",
@@ -392,7 +392,7 @@
       "0-2",
       "3-5"
      ],
-     "fr": "Miam ou beurk ? Goûte chaque aliment en faisant une grimace exagérée de « miam » ou de « beurk ». Il t'imite.",
+     "fr": "Miam ou beurk ? Goûtez chaque aliment en faisant une grimace exagérée de « miam » ou de « beurk ». Il vous imite.",
      "en": "Yum or yuck? Taste each food with an over-the-top \"yum\" or \"yuck\" face. They copy you.",
      "ja": "おいしい？まずい？食べるたびに大げさな顔をして見せると、子どもがまねします。",
      "de": "Lecker oder bäh? Jedes Essen mit einem übertriebenen „Mmmh“- oder „Bäh“-Gesicht probieren. Dein Kind macht es nach.",
@@ -402,7 +402,7 @@
      "ages": [
       "3-5"
      ],
-     "fr": "Quelle couleur dans ton assiette ? Cherchez ensemble quelque chose de vert, de rouge, de jaune.",
+     "fr": "Quelle couleur dans ton assiette ? Cherchez ensemble quelque chose de vert, de rouge, de jaune.",
      "en": "What colours are on your plate? Look together for something green, red, yellow.",
      "ja": "お皿の上に何色がある？緑、赤、黄色をいっしょに探します。",
      "de": "Welche Farben sind auf deinem Teller? Sucht zusammen etwas Grünes, Rotes, Gelbes.",
@@ -415,7 +415,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Qu'est-ce qui t'a fait rire aujourd'hui ?",
+     "fr": "Qu'est-ce qui t'a fait rire aujourd'hui ?",
      "en": "What made you laugh today?",
      "ja": "今日いちばん笑ったことは？",
      "de": "Worüber hast du heute gelacht?",
@@ -428,7 +428,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Le meilleur moment et le moins bien de ta journée ? Toi aussi tu racontes les deux.",
+     "fr": "Le meilleur moment et le moins bien de ta journée ? (Vous aussi, racontez les deux.)",
      "en": "Best and not-so-good moment of your day? You share both too.",
      "ja": "今日のいちばんよかったことと、いまいちだったことは？大人もふたつ話します。",
      "de": "Der schönste und der nicht so schöne Moment deines Tages? Du erzählst auch beides.",
@@ -440,7 +440,7 @@
       "6-8",
       "9-12"
      ],
-     "fr": "Si tu avais un super-pouvoir pour une journée, ce serait lequel ?",
+     "fr": "Si tu avais un super-pouvoir pour une journée, ce serait lequel ?",
      "en": "If you had a superpower for one day, what would it be?",
      "ja": "1日だけ超能力が使えたら、何にする？",
      "de": "Wenn du einen Tag lang eine Superkraft hättest, welche wäre es?",
@@ -453,9 +453,9 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Qu'est-ce que tu as appris aujourd'hui que je ne sais peut-être pas ?",
+     "fr": "Qu'est-ce que tu as appris aujourd'hui que je ne sais peut-être pas ?",
      "en": "What did you learn today that I might not know?",
-     "ja": "今日知ったことで、お父さん・お母さんが知らなそうなことは？",
+     "ja": "今日知ったことで、大人が知らなそうなことは？",
      "de": "Was hast du heute gelernt, das ich vielleicht nicht weiß?",
      "es": "¿Qué has aprendido hoy que yo quizá no sepa?"
     },
@@ -464,7 +464,7 @@
       "6-8",
       "9-12"
      ],
-     "fr": "Si on partait tous en voyage demain, où irais-tu et pourquoi ?",
+     "fr": "Si on partait tous en voyage demain, où irais-tu et pourquoi ?",
      "en": "If we all went on a trip tomorrow, where would you go and why?",
      "ja": "明日みんなで旅行に行けるなら、どこに行きたい？どうして？",
      "de": "Wenn wir morgen alle verreisen würden, wohin würdest du fahren und warum?",
@@ -477,9 +477,9 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Qui a été gentil avec toi aujourd'hui ? Et toi, avec qui ?",
+     "fr": "Qui a été gentil avec toi aujourd'hui ? Et toi, avec qui ?",
      "en": "Who was kind to you today? And who were you kind to?",
-     "ja": "今日やさしくしてくれたのはだれ？あなたはだれにやさしくした？",
+     "ja": "今日やさしくしてくれたのはだれ？きみはだれにやさしくした？",
      "de": "Wer war heute nett zu dir? Und zu wem warst du nett?",
      "es": "¿Quién ha sido amable contigo hoy? ¿Y con quién has sido amable tú?"
     },
@@ -488,7 +488,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Qu'est-ce qui te stresse un peu en ce moment ? (Écoute, sans chercher à résoudre tout de suite.)",
+     "fr": "Qu'est-ce qui te stresse un peu en ce moment ? (Écoutez, sans chercher à tout résoudre tout de suite.)",
      "en": "What's stressing you out a bit at the moment? (Just listen, no need to fix it straight away.)",
      "ja": "最近ちょっと気になっていることはある？（すぐに解決しようとせず、聞くだけでOK）",
      "de": "Was stresst dich im Moment ein bisschen? (Einfach zuhören, du musst es nicht gleich lösen.)",
@@ -499,7 +499,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Si tu pouvais changer une règle à la maison, laquelle ? On en discute vraiment.",
+     "fr": "Si tu pouvais changer une règle à la maison, laquelle ? (Et on en discute vraiment.)",
      "en": "If you could change one house rule, which one? Discuss it for real.",
      "ja": "家のルールをひとつ変えられるなら、どれ？本気で話し合ってみましょう。",
      "de": "Wenn du eine Regel zu Hause ändern könntest, welche wäre es? Sprecht ernsthaft darüber.",
@@ -509,7 +509,7 @@
      "ages": [
       "13-16"
      ],
-     "fr": "Qu'est-ce que tu aimerais que je comprenne mieux sur ta vie ?",
+     "fr": "Qu'est-ce que tu aimerais que je comprenne mieux sur ta vie ?",
      "en": "What would you like me to understand better about your life?",
      "ja": "自分のことで、もっとわかってほしいことはある？",
      "de": "Was soll ich an deinem Leben besser verstehen?",
@@ -519,7 +519,7 @@
      "ages": [
       "13-16"
      ],
-     "fr": "Quelle est la chose que tu as faite récemment dont tu es fier ?",
+     "fr": "Quelle est la chose que tu as faite récemment et dont tu es fier ?",
      "en": "What have you done lately that you're proud of?",
      "ja": "最近、自分でがんばったなと思うことは？",
      "de": "Was hast du in letzter Zeit gemacht, worauf du stolz bist?",
@@ -529,7 +529,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Les mots du goût : donne un mot à chaque bouchée : « croquant », « froid », « tout doux ». Il apprend les mots en mangeant.",
+     "fr": "Les mots du goût : donnez un mot à chaque bouchée : « croquant », « froid », « tout doux ». Il apprend les mots en mangeant.",
      "en": "Taste words: give each mouthful a word: 'crunchy', 'cold', 'soft'. They learn the words while they eat.",
      "ja": "味のことば：ひと口ごとに言葉をそえる。「カリカリ」「つめたい」「やわらかい」。食べながら言葉をおぼえます。",
      "de": "Geschmackswörter: Gib jedem Bissen ein Wort: „knusprig“, „kalt“, „ganz weich“. So lernt es die Wörter beim Essen.",
@@ -539,7 +539,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Coucou le morceau : cache un morceau sous un gobelet, puis soulève-le : « Le voilà ! ». À son tour de le cacher.",
+     "fr": "Coucou le morceau : cachez un morceau sous un gobelet, puis soulevez-le : « Le voilà ! ». À son tour de le cacher.",
      "en": "Where did it go?: hide a piece of food under a cup, then lift it: 'There it is!'. Their turn to hide it.",
      "ja": "いないいないパクッ：食べものをひと切れコップの下にかくして、「あった！」。次は子どもがかくす番。",
      "de": "Wo ist es hin?: Versteck ein Stück Essen unter einem Becher und heb ihn hoch: „Da ist es!“. Dann versteckt es dein Kind.",
@@ -558,7 +558,7 @@
     "es": "Antes de dormir"
    },
    "hint": {
-    "fr": "5 minutes, toujours le même petit rituel : c'est ce dont ils se souviennent.",
+    "fr": "5 minutes, toujours le même petit rituel : c'est ce dont ils se souviennent.",
     "en": "5 minutes, always the same little ritual: that's what they remember.",
     "ja": "5分だけ、毎晩同じ小さな習慣を。それが心に残ります。",
     "de": "5 Minuten, immer dasselbe kleine Ritual: Daran erinnern sich Kinder.",
@@ -569,9 +569,9 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Le bonne nuit à tout : « Bonne nuit la lampe, bonne nuit le doudou, bonne nuit la fenêtre… » en chuchotant de plus en plus bas.",
+     "fr": "Le bonne nuit à tout : « Bonne nuit la lampe, bonne nuit le doudou, bonne nuit la fenêtre… » en chuchotant de plus en plus bas.",
      "en": "Goodnight everything: \"Goodnight lamp, goodnight teddy, goodnight window…\", whispering quieter and quieter.",
-     "ja": "おやすみなさいの儀式：「電気さん、おやすみ。くまさん、おやすみ。窓さん、おやすみ」と、だんだん小さな声で。",
+     "ja": "おやすみのごあいさつ：「電気さん、おやすみ。くまさん、おやすみ。窓さん、おやすみ」と、だんだん小さな声で。",
      "de": "Gute Nacht an alles: „Gute Nacht, Lampe, gute Nacht, Teddy, gute Nacht, Fenster…“, immer leiser flüsternd.",
      "es": "Buenas noches a todo: «Buenas noches, lámpara, buenas noches, osito, buenas noches, ventana…», susurrando cada vez más bajito."
     },
@@ -580,7 +580,7 @@
       "0-2",
       "3-5"
      ],
-     "fr": "Les trois bisous : un sur le front pour les beaux rêves, un sur la joue pour le courage, un sur la main pour demain.",
+     "fr": "Les trois bisous : un sur le front pour les beaux rêves, un sur la joue pour le courage, un sur la main pour demain.",
      "en": "Three kisses: one on the forehead for sweet dreams, one on the cheek for courage, one on the hand for tomorrow.",
      "ja": "3つのキス：おでこに「いい夢」、ほっぺに「勇気」、手に「明日のぶん」。",
      "de": "Drei Küsse: einen auf die Stirn für schöne Träume, einen auf die Wange für Mut, einen auf die Hand für morgen.",
@@ -593,7 +593,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Trois mercis : chacun dit trois petites choses chouettes de sa journée.",
+     "fr": "Trois mercis : chacun dit trois petites choses chouettes de sa journée.",
      "en": "Three thank-yous: each of you says three nice little things from your day.",
      "ja": "3つのありがとう：今日よかった小さなことを、それぞれ3つずつ言います。",
      "de": "Drei Mal Danke: Jeder nennt drei schöne Kleinigkeiten aus seinem Tag.",
@@ -604,9 +604,9 @@
       "3-5",
       "6-8"
      ],
-     "fr": "L'histoire dont il est le héros : invente 3 minutes d'histoire où il sauve son doudou ou son école.",
+     "fr": "L'histoire dont il est le héros : inventez 3 minutes d'histoire où il sauve son doudou ou son école.",
      "en": "A story where they are the hero: make up a 3-minute story in which they save their teddy or their school.",
-     "ja": "主人公はあなた：子どもがぬいぐるみや学校を助ける3分間のお話をつくって聞かせます。",
+     "ja": "主人公はきみ：子どもがぬいぐるみや学校を助ける3分間のお話をつくって聞かせます。",
      "de": "Eine Geschichte mit deinem Kind als Held: Erfinde eine 3-Minuten-Geschichte, in der es seinen Teddy oder seine Schule rettet.",
      "es": "Un cuento en el que él es el héroe: inventa una historia de 3 minutos en la que salva a su peluche o a su cole."
     },
@@ -615,7 +615,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "La respiration du ballon : posez un doudou sur son ventre, il le fait monter et descendre en respirant lentement.",
+     "fr": "La respiration du ballon : posez un doudou sur son ventre, il le fait monter et descendre en respirant lentement.",
      "en": "Balloon breathing: put a soft toy on their tummy, they make it rise and fall by breathing slowly.",
      "ja": "風船の呼吸：おなかにぬいぐるみをのせて、ゆっくり息をしながら上下させます。",
      "de": "Ballon-Atmung: Leg ein Kuscheltier auf seinen Bauch, es lässt es durch langsames Atmen steigen und sinken.",
@@ -626,7 +626,7 @@
       "6-8",
       "9-12"
      ],
-     "fr": "Le souvenir du jour : « Si tu devais garder une seule image de ta journée dans une boîte, ce serait laquelle ? »",
+     "fr": "Le souvenir du jour : « Si tu devais garder une seule image de ta journée dans une boîte, ce serait laquelle ? »",
      "en": "Memory of the day: \"If you could keep one picture from today in a box, which one would it be?\"",
      "ja": "今日の思い出：「今日のひとこまを箱にしまっておけるなら、どの場面？」",
      "de": "Erinnerung des Tages: „Wenn du ein Bild von heute in eine Schachtel legen könntest, welches wäre es?“",
@@ -637,7 +637,7 @@
       "6-8",
       "9-12"
      ],
-     "fr": "Le dos-message : écris un mot avec ton doigt dans son dos (« je t'aime », « bravo »). Il devine.",
+     "fr": "Le dos-message : écrivez un mot avec votre doigt dans son dos (« je t'aime », « bravo »). Il devine.",
      "en": "Back message: write a word with your finger on their back (\"love you\", \"well done\"). They guess.",
      "ja": "背中メッセージ：指で背中に「だいすき」「がんばったね」と書いて、当ててもらいます。",
      "de": "Rücken-Nachricht: Schreib mit dem Finger ein Wort auf seinen Rücken („hab dich lieb“, „gut gemacht“). Es rät.",
@@ -648,7 +648,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Assieds-toi 5 minutes au bord du lit, sans rien demander. Beaucoup d'enfants parlent le plus au moment où la lumière s'éteint.",
+     "fr": "Asseyez-vous 5 minutes au bord du lit, sans rien demander. Beaucoup d'enfants parlent le plus au moment où la lumière s'éteint.",
      "en": "Sit on the edge of the bed for 5 minutes without asking anything. Many kids talk most just as the light goes out.",
      "ja": "何も聞かずに、5分だけベッドのはしに座ります。電気を消すころに、いちばん話してくれる子も多いです。",
      "de": "Setz dich 5 Minuten auf die Bettkante, ohne etwas zu fragen. Viele Kinder erzählen am meisten genau dann, wenn das Licht ausgeht.",
@@ -658,7 +658,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "La berceuse fredonnée : joue contre joue, fredonne toujours le même air pour qu'il sente la vibration de ta voix.",
+     "fr": "La berceuse fredonnée : joue contre joue, fredonnez toujours le même air pour qu'il sente la vibration de votre voix.",
      "en": "Hummed lullaby: cheek to cheek, hum the same tune every night so they feel your voice vibrate.",
      "ja": "ハミングの子守歌：ほっぺをくっつけて、毎晩同じメロディーをハミング。声のふるえが伝わります。",
      "de": "Gesummtes Schlaflied: Wange an Wange summst du jeden Abend dieselbe Melodie, damit es deine Stimme spürt.",
@@ -669,9 +669,9 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Et demain ? : demande ce qu'il attend (ou redoute) pour demain, et propose une petite chose pour l'aider.",
+     "fr": "Et demain ? : demandez-lui ce qu'il attend (ou redoute) pour demain, et proposez une petite chose pour l'aider.",
      "en": "And tomorrow?: ask what they're looking forward to (or dreading) tomorrow, and offer one small thing to help.",
-     "ja": "明日はどう？：明日たのしみなこと（または不安なこと）を聞いて、大人にできる小さな手助けをひとつ申し出る。",
+     "ja": "明日はどう？：明日たのしみなこと（または不安なこと）を聞いて、大人にできる小さな手助けをひとつ伝えます。",
      "de": "Und morgen?: Frag, worauf es sich morgen freut (oder wovor es Angst hat), und biete eine kleine Hilfe an.",
      "es": "¿Y mañana?: pregúntale qué le hace ilusión (o qué le preocupa) de mañana, y ofrécele una pequeña ayuda."
     }
@@ -688,7 +688,7 @@
     "es": "Mientras esperáis"
    },
    "hint": {
-    "fr": "Salle d'attente, file, restaurant : des jeux avec rien du tout.",
+    "fr": "Salle d'attente, file, restaurant : des jeux avec rien du tout.",
     "en": "Waiting room, queue, restaurant: games with nothing at all.",
     "ja": "病院の待合室、行列、レストランで。道具なしでできる遊び。",
     "de": "Wartezimmer, Schlange, Restaurant: Spiele mit gar nichts.",
@@ -700,7 +700,7 @@
       "0-2",
       "3-5"
      ],
-     "fr": "La petite bête qui monte : fais grimper tes doigts sur son bras jusqu'au cou… et chatouille !",
+     "fr": "La petite bête qui monte : faites grimper vos doigts sur son bras jusqu'au cou… et chatouillez !",
      "en": "Creepy-crawly: walk your fingers up their arm towards their neck… and tickle!",
      "ja": "いっぽんばしこちょこちょ：指で腕をのぼっていって、首のところでこちょこちょ！",
      "de": "Krabbelkäfer: Lass deine Finger seinen Arm hinauf zum Hals laufen… und kitzeln!",
@@ -711,7 +711,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Le miroir : fais une grimace ou un geste lent, il doit l'imiter exactement. Puis on échange.",
+     "fr": "Le miroir : faites une grimace ou un geste lent, il doit l'imiter exactement. Puis on échange.",
      "en": "Mirror: make a face or a slow gesture, they have to copy it exactly. Then swap.",
      "ja": "かがみあそび：大人が変な顔やゆっくりした動きをして、子どもがそっくりまねします。次は交代。",
      "de": "Spiegel: Mach eine Grimasse oder eine langsame Bewegung, dein Kind muss sie genau nachmachen. Dann wird getauscht.",
@@ -722,7 +722,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Pierre-feuille-ciseaux, version animaux : le perdant fait le cri d'un animal.",
+     "fr": "Pierre-feuille-ciseaux, version animaux : le perdant fait le cri d'un animal.",
      "en": "Rock-paper-scissors, animal version: the loser makes an animal noise.",
      "ja": "動物じゃんけん：負けた人が動物の鳴きまねをします。",
      "de": "Schere, Stein, Papier in der Tier-Version: Wer verliert, macht ein Tiergeräusch.",
@@ -735,7 +735,7 @@
      ],
      "fr": "Le pendu sur un ticket ou un bout de papier, ou au doigt sur la table.",
      "en": "Hangman on a receipt or scrap of paper, or with a finger on the table.",
-     "ja": "ハングマン（単語当て）：レシートの裏や紙のはしで。テーブルに指でかいてもOK。",
+     "ja": "ことば当てゲーム：言葉の文字数だけ線を引いて、1文字ずつ当てていきます。レシートの裏や紙のはしで。テーブルに指でかいてもOK。",
      "de": "Galgenmännchen auf einem Kassenzettel, einem Stück Papier oder mit dem Finger auf dem Tisch.",
      "es": "El ahorcado en un tique, un trozo de papel o con el dedo en la mesa."
     },
@@ -746,18 +746,18 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Raconte-moi quand j'étais petit : à lui de poser des questions sur ton enfance, tu réponds en vrai.",
+     "fr": "Raconte-moi quand tu étais petit : à lui de vous poser des questions sur votre enfance, vous répondez pour de vrai.",
      "en": "Tell me about when you were little: they ask questions about your childhood, you answer for real.",
      "ja": "子どものころの話：子どもが大人の子ども時代について質問し、大人は本当のことを答えます。",
      "de": "Erzähl mir, wie du klein warst: Dein Kind stellt Fragen zu deiner Kindheit, du antwortest ehrlich.",
-     "es": "Cuéntame cuando eras pequeño: te hace preguntas sobre tu infancia y tú contestas de verdad."
+     "es": "Cuéntame tu infancia: te hace preguntas sobre cuando tenías su edad y tú contestas de verdad."
     },
     {
      "ages": [
       "9-12",
       "13-16"
      ],
-     "fr": "Deux vérités, un mensonge : chacun dit trois choses sur lui, l'autre devine laquelle est fausse.",
+     "fr": "Deux vérités, un mensonge : chacun dit trois choses sur lui, l'autre devine laquelle est fausse.",
      "en": "Two truths and a lie: each of you says three things about yourself, the other guesses which one is false.",
      "ja": "ふたつの本当とひとつのうそ：自分について3つ言い、どれがうそか当ててもらいます。",
      "de": "Zwei Wahrheiten und eine Lüge: Jeder sagt drei Dinge über sich, der andere rät, welches falsch ist.",
@@ -767,7 +767,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "La petite bête de la manche : ta main devient un petit animal qui se cache dans ta manche et sort dire bonjour.",
+     "fr": "La petite bête de la manche : votre main devient un petit animal qui se cache dans votre manche et sort dire bonjour.",
      "en": "Sleeve creature: your hand becomes a little animal that hides in your sleeve and pops out to say hello.",
      "ja": "そでの中の小さな動物：手が小さな動物になって、そでの中にかくれては「こんにちは」と顔を出す。",
      "de": "Ärmeltierchen: Deine Hand wird ein kleines Tier, das sich im Ärmel versteckt und herauskommt, um Hallo zu sagen.",
@@ -777,7 +777,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Où est… ? : « Où est la lumière ? Où est la porte ? » Il montre du doigt, tu applaudis à chaque fois.",
+     "fr": "Où est… ? : « Où est la lumière ? Où est la porte ? » Il montre du doigt, vous applaudissez à chaque fois.",
      "en": "Where's the…?: 'Where's the light? Where's the door?' They point, you cheer every time.",
      "ja": "どこかな？：「電気はどこ？ドアはどこ？」子どもが指さしたら、そのたびに拍手。",
      "de": "Wo ist …?: „Wo ist das Licht? Wo ist die Tür?“ Es zeigt darauf, du jubelst jedes Mal.",
@@ -788,10 +788,10 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Leur histoire : choisissez discrètement quelqu'un autour de vous et inventez sa vie ensemble : où il va, ce qu'il y a dans son sac.",
+     "fr": "Leur histoire : choisissez discrètement quelqu'un autour de vous et inventez sa vie ensemble : où il va, ce qu'il y a dans son sac.",
      "en": "Their story: discreetly pick someone nearby and invent their life together: where they're going, what's in their bag.",
      "ja": "あの人の物語：まわりのだれかをこっそりえらび、その人の人生をいっしょに想像する。どこへ行くの？かばんの中身は？",
-     "de": "Ihre Geschichte: Sucht euch unauffällig jemanden in der Nähe aus und erfindet zusammen sein Leben: wohin er geht, was in seiner Tasche ist.",
+     "de": "Erfundene Leben: Sucht euch unauffällig jemanden in der Nähe aus und erfindet zusammen sein Leben: wohin die Person geht, was in ihrer Tasche ist.",
      "es": "Su historia: elegid con disimulo a alguien cerca y inventad juntos su vida: adónde va, qué lleva en la bolsa."
     }
    ]
@@ -807,7 +807,7 @@
     "es": "Mientras cocinas"
    },
    "hint": {
-    "fr": "Il ne t'aide pas « vraiment »… et c'est très bien. Donne-lui une vraie petite mission.",
+    "fr": "Il ne vous aide pas « vraiment »… et c'est très bien. Donnez-lui une vraie petite mission.",
     "en": "They won't really \"help\"… and that's fine. Give them a real little job.",
     "ja": "本当に役立つかは気にしなくてOK。小さな本物の仕事をまかせましょう。",
     "de": "Es wird nicht wirklich „helfen“… und das ist in Ordnung. Gib ihm eine echte kleine Aufgabe.",
@@ -818,7 +818,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Donne-lui une casserole et une cuillère en bois : il fait la musique, tu chantes par-dessus.",
+     "fr": "Donnez-lui une casserole et une cuillère en bois : il fait la musique, vous chantez par-dessus.",
      "en": "Give them a saucepan and a wooden spoon: they play the drums, you sing along.",
      "ja": "おなべと木のスプーンをわたして、子どもは太鼓、大人は歌でセッション。",
      "de": "Gib ihm einen Topf und einen Holzlöffel: Es trommelt, du singst dazu.",
@@ -829,10 +829,10 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Le goûteur officiel : il goûte, donne une note sur 5 et dit s'il faut « plus de quelque chose ».",
+     "fr": "Le goûteur officiel : il goûte, donne une note sur 5 et dit s'il faut « plus de quelque chose ».",
      "en": "Official taster: they taste, give a score out of 5 and say if it needs \"more of something\".",
      "ja": "味見係：味見をして5点満点で採点、「もっと〇〇がいる？」とアドバイス。",
-     "de": "Offizieller Vorkoster: Es probiert, gibt eine Note von 1 bis 5 und sagt, ob noch „mehr von etwas“ fehlt.",
+     "de": "Offizieller Vorkoster: Es probiert, vergibt 1 bis 5 Sterne und sagt, ob noch „mehr von etwas“ fehlt.",
      "es": "Catador oficial: prueba, pone una nota del 1 al 5 y dice si falta «un poco más de algo»."
     },
     {
@@ -840,7 +840,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Laver les légumes, déchirer la salade, mélanger : une vraie mission, et dis merci à voix haute.",
+     "fr": "Laver les légumes, déchirer la salade, mélanger : une vraie mission, et dites merci à voix haute.",
      "en": "Washing vegetables, tearing lettuce, stirring: a real job, and say thank you out loud.",
      "ja": "野菜を洗う、レタスをちぎる、まぜる。本物の仕事をまかせて、声に出して「ありがとう」。",
      "de": "Gemüse waschen, Salat zupfen, umrühren: eine echte Aufgabe, und sag laut Danke.",
@@ -851,7 +851,7 @@
       "6-8",
       "9-12"
      ],
-     "fr": "Le chef du jour : il lit la recette à voix haute et te donne les ordres. Toi, tu obéis.",
+     "fr": "Le chef du jour : il lit la recette à voix haute et vous donne les ordres. Vous, vous obéissez.",
      "en": "Head chef: they read the recipe out loud and give you orders. You follow them.",
      "ja": "今日のシェフ：子どもがレシピを読み上げて指示を出し、大人はそれに従います。",
      "de": "Chefkoch: Es liest das Rezept laut vor und gibt dir Anweisungen. Du führst sie aus.",
@@ -862,7 +862,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Il choisit et cuisine un plat une fois par semaine, tu es son commis. Laisse-le décider, même du dessert.",
+     "fr": "Il choisit et cuisine un plat une fois par semaine, vous êtes son commis. Laissez-le décider, même du dessert.",
      "en": "Once a week they choose and cook a dish, and you're the kitchen assistant. Let them decide, even the dessert.",
      "ja": "週に一度、子どもがメニューを決めて料理、大人はアシスタント。デザートも子どもにおまかせ。",
      "de": "Einmal pro Woche wählt und kocht dein Kind ein Gericht, und du bist Küchenhilfe. Lass es entscheiden, sogar beim Nachtisch.",
@@ -872,7 +872,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "Le jeu des odeurs : fais-lui sentir ce que tu cuisines (une herbe, un citron, la cannelle) et dis son nom.",
+     "fr": "Le jeu des odeurs : faites-lui sentir ce que vous cuisinez (une herbe, un citron, la cannelle) et dites son nom.",
      "en": "Smell game: let them smell what you're cooking (a herb, a lemon, cinnamon) and say its name.",
      "ja": "においあそび：料理に使うもの（ハーブ、レモン、シナモン）のにおいをかがせて、名前を言う。",
      "de": "Riechspiel: Lass es an dem riechen, was du kochst (ein Kraut, eine Zitrone, Zimt), und sag den Namen.",
@@ -882,7 +882,7 @@
      "ages": [
       "0-2"
      ],
-     "fr": "La visite de la cuisine : avant d'allumer le feu, promène-le dans tes bras et fais-lui toucher une tomate froide, un paquet de pâtes, une cuillère en bois. Nomme chaque chose.",
+     "fr": "La visite de la cuisine : avant d'allumer le feu, promenez-le dans vos bras et faites-lui toucher une tomate froide, un paquet de pâtes, une cuillère en bois. Nommez chaque chose.",
      "en": "Kitchen tour: before you turn on the hob, carry them round and let them touch a cold tomato, a bag of pasta, a wooden spoon. Name each thing.",
      "ja": "キッチンツアー：火をつける前に、だっこしてまわり、つめたいトマト、パスタの袋、木のスプーンをさわらせる。ひとつずつ名前を言う。",
      "de": "Küchenrundgang: Bevor du den Herd anmachst, trag es herum und lass es eine kalte Tomate, eine Nudelpackung, einen Holzlöffel anfassen. Nenn jedes Ding.",
@@ -893,7 +893,7 @@
       "3-5",
       "6-8"
      ],
-     "fr": "Un vrai petit travail : laver les légumes dans un saladier, déchirer la salade, mélanger une sauce froide. Il aide pour de vrai.",
+     "fr": "Un vrai petit travail : laver les légumes dans un saladier, déchirer la salade, mélanger une sauce froide. Il aide pour de vrai.",
      "en": "A real little job: washing vegetables in a bowl, tearing lettuce, stirring a cold sauce. They're really helping.",
      "ja": "ほんとうのお手伝い：ボウルで野菜をあらう、レタスをちぎる、冷たいソースをまぜる。ほんとうに役に立っています。",
      "de": "Eine echte kleine Aufgabe: Gemüse in einer Schüssel waschen, Salat zupfen, eine kalte Soße rühren. Es hilft wirklich.",
@@ -904,7 +904,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Le choix du chef : il décide d'un ingrédient ou d'une épice du dîner de ce soir, et vous donnez au plat un nom grandiose.",
+     "fr": "Le choix du chef : il décide d'un ingrédient ou d'une épice du dîner de ce soir, et vous donnez au plat un nom grandiose.",
      "en": "Chef's choice: they pick one ingredient or spice for tonight's dinner, and together you give the dish a grand name.",
      "ja": "シェフのおまかせ：今夜の夕食の材料かスパイスをひとつ子どもが決めて、いっしょに料理にかっこいい名前をつける。",
      "de": "Wahl des Chefs: Es bestimmt eine Zutat oder ein Gewürz fürs heutige Abendessen, und ihr gebt dem Gericht einen großartigen Namen.",
@@ -915,7 +915,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Dégustation à l'aveugle : yeux fermés, il devine 5 ingrédients au goût ou à l'odeur (une épice, une herbe, un fromage). Puis c'est ton tour.",
+     "fr": "Dégustation à l'aveugle : les yeux fermés, il devine 5 ingrédients au goût ou à l'odeur (une épice, une herbe, un fromage). Puis c'est votre tour.",
      "en": "Blind tasting: eyes closed, they guess 5 ingredients by taste or smell (a spice, a herb, a cheese). Then it's your turn.",
      "ja": "目かくし試食：目を閉じて、味かにおいで材料を5つ当てる（スパイス、ハーブ、チーズ）。次は大人の番。",
      "de": "Blindverkostung: Mit geschlossenen Augen errät es 5 Zutaten am Geschmack oder Geruch (ein Gewürz, ein Kraut, ein Käse). Dann bist du dran.",
@@ -926,70 +926,70 @@
  ],
  "challenges": [
   {
-   "fr": "Cette semaine : trois fois 10 minutes où c'est votre enfant qui décide du jeu. Vous suivez, sans corriger.",
+   "fr": "Cette semaine : trois fois 10 minutes où c'est l'enfant qui décide du jeu. Vous suivez, sans corriger.",
    "en": "This week: three times 10 minutes where your child decides the game. You follow, no correcting.",
    "ja": "子どもが遊びを決める10分間を3回。大人はついていくだけ、口出しなし。",
    "de": "Diese Woche: dreimal 10 Minuten, in denen dein Kind das Spiel bestimmt. Du machst mit, ohne zu korrigieren.",
-   "es": "Esta semana: tres veces 10 minutos en los que tu hijo decide el juego. Tú le sigues, sin corregir."
+   "es": "Esta semana: tres veces 10 minutos en los que el niño decide el juego. Tú le sigues, sin corregir."
   },
   {
-   "fr": "Cette semaine : un repas où chacun pose une question aux autres (vous en trouverez dans « À table »).",
+   "fr": "Cette semaine : un repas où chacun pose une question aux autres (vous en trouverez dans « À table »).",
    "en": "This week: one meal where everyone asks the others a question (there are some under \"At mealtime\").",
    "ja": "食事のとき、ひとりひとつずつ質問をしよう（「ごはんの時間」にヒントがあります）。",
    "de": "Diese Woche: eine Mahlzeit, bei der jeder den anderen eine Frage stellt (Ideen unter „Beim Essen“).",
    "es": "Esta semana: una comida en la que cada uno hace una pregunta a los demás (hay algunas en «A la hora de comer»)."
   },
   {
-   "fr": "Cette semaine : un petit rituel du coucher, le même trois soirs de suite.",
+   "fr": "Cette semaine : un petit rituel du coucher, le même trois soirs de suite.",
    "en": "This week: one small bedtime ritual, the same one three nights in a row.",
    "ja": "寝る前の小さな習慣を、3晩続けて同じものを。",
    "de": "Diese Woche: ein kleines Ritual vor dem Schlafen, dreimal hintereinander dasselbe.",
    "es": "Esta semana: un pequeño ritual antes de dormir, el mismo tres noches seguidas."
   },
   {
-   "fr": "Cette semaine : dites une fois par jour à votre enfant une chose précise que vous avez aimée chez lui ou elle.",
+   "fr": "Cette semaine : dites une fois par jour à l'enfant une chose précise que vous avez aimée chez lui ou chez elle.",
    "en": "This week: once a day, tell your child one specific thing you liked about them.",
    "ja": "1日1回、子どもの「よかったところ」を具体的に伝えよう。",
    "de": "Diese Woche: Sag deinem Kind einmal am Tag eine konkrete Sache, die dir an ihm gefallen hat.",
-   "es": "Esta semana: una vez al día, dile a tu hijo una cosa concreta que te haya gustado de él."
+   "es": "Esta semana: una vez al día, dile al niño una cosa concreta que te haya gustado de lo que ha hecho."
   },
   {
-   "fr": "Cette semaine : un trajet (voiture, bus, à pied) sans téléphone, avec un jeu de « En voiture ou à pied ».",
+   "fr": "Cette semaine : un trajet (voiture, bus, à pied) sans téléphone, avec un jeu de « En voiture ou à pied ».",
    "en": "This week: one trip (car, bus, walking) without phones, with a game from \"In the car or walking\".",
    "ja": "移動のとき1回はスマホなしで、「車・おさんぽ中」の遊びをしよう。",
    "de": "Diese Woche: eine Fahrt (Auto, Bus, zu Fuß) ohne Handys, mit einem Spiel aus „Im Auto oder zu Fuß“.",
    "es": "Esta semana: un trayecto (coche, autobús, andando) sin teléfonos, con un juego de «En el coche o andando»."
   },
   {
-   "fr": "Cette semaine : laissez votre enfant vous apprendre quelque chose (un jeu, un dessin, un mot…).",
+   "fr": "Cette semaine : laissez l'enfant vous apprendre quelque chose (un jeu, un dessin, un mot…).",
    "en": "This week: let your child teach you something (a game, a drawing, a word…).",
    "ja": "子どもに何かを教えてもらおう（遊び、絵、言葉など）。",
    "de": "Diese Woche: Lass dir von deinem Kind etwas beibringen (ein Spiel, eine Zeichnung, ein Wort…).",
-   "es": "Esta semana: deja que tu hijo te enseñe algo (un juego, un dibujo, una palabra…)."
+   "es": "Esta semana: deja que el niño te enseñe algo (un juego, un dibujo, una palabra…)."
   },
   {
-   "fr": "Cette semaine : cuisinez une fois ensemble, même quelque chose de tout simple.",
+   "fr": "Cette semaine : cuisinez une fois ensemble, même quelque chose de tout simple.",
    "en": "This week: cook together once, even something very simple.",
    "ja": "簡単なものでいいので、1回いっしょに料理しよう。",
    "de": "Diese Woche: einmal zusammen kochen, auch etwas ganz Einfaches.",
    "es": "Esta semana: cocinad juntos una vez, aunque sea algo muy sencillo."
   },
   {
-   "fr": "Cette semaine : 10 minutes dehors ensemble, juste pour regarder (nuages, oiseaux, flaques, étoiles).",
+   "fr": "Cette semaine : 10 minutes dehors ensemble, juste pour regarder (nuages, oiseaux, flaques, étoiles).",
    "en": "This week: 10 minutes outside together, just looking (clouds, birds, puddles, stars).",
    "ja": "外で10分、いっしょに眺めるだけ（雲、鳥、水たまり、星）。",
    "de": "Diese Woche: 10 Minuten zusammen draußen, nur schauen (Wolken, Vögel, Pfützen, Sterne).",
    "es": "Esta semana: 10 minutos fuera juntos, solo mirando (nubes, pájaros, charcos, estrellas)."
   },
   {
-   "fr": "Cette semaine : un fou rire. Grimaces, chatouilles, blagues : tous les moyens sont bons.",
+   "fr": "Cette semaine : un fou rire. Grimaces, chatouilles, blagues : tous les moyens sont bons.",
    "en": "This week: one big laugh together. Silly faces, tickles, jokes: anything goes.",
    "ja": "いっしょに大笑いしよう。変顔、くすぐり、ダジャレ、なんでもOK。",
    "de": "Diese Woche: einmal zusammen richtig lachen. Grimassen, Kitzeln, Witze: Alles ist erlaubt.",
    "es": "Esta semana: una buena carcajada juntos. Muecas, cosquillas, chistes: todo vale."
   },
   {
-   "fr": "Cette semaine : notez trois moments partagés dans « Nos moments ». Petits ou grands, ils comptent tous.",
+   "fr": "Cette semaine : notez trois moments partagés dans « Nos moments ». Petits ou grands, ils comptent tous.",
    "en": "This week: note three shared moments in \"Our moments\". Big or small, they all count.",
    "ja": "「わたしたちの思い出」に、いっしょに過ごした時間を3つ記録しよう。小さなことでも大切です。",
    "de": "Diese Woche: drei gemeinsame Momente in „Unsere Momente“ notieren. Groß oder klein, sie zählen alle.",

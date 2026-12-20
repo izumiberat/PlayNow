@@ -3,11 +3,11 @@
     {
       "id": "t13001",
       "title": "Ado aux fourneaux",
-      "description": "Ton ado prévoit, fait les courses et cuisine un vrai repas pour la famille. Tu es son commis, pas le chef.",
+      "description": "L'ado prévoit, fait les courses et cuisine un vrai repas pour la famille. Vous êtes son commis, pas le chef.",
       "instructions": [
         "1. Choisissez ensemble une recette simple (gratin de pâtes, curry, omelette et salade)",
         "2. Il écrit la liste de courses et vérifie ce qu'il y a déjà à la maison",
-        "3. Il cuisine, tu aides seulement s'il te le demande",
+        "3. Il cuisine ; vous n'aidez que s'il vous le demande",
         "4. Tout le monde mange ensemble et lui fait un compliment",
         "5. Il choisit le menu de la semaine suivante"
       ],
@@ -39,10 +39,10 @@
       "cost": "moyen",
       "repeatability": "nombreuses",
       "seasonality": "toute",
-      "safetyNotes": "Revoyez d'abord les règles avec les couteaux et le four. Reste à la maison tant que le feu est allumé.",
-      "parentTips": "Retiens-toi de corriger chaque geste. À la fin, demande-lui « qu'est-ce que tu ferais autrement la prochaine fois ? ».",
+      "safetyNotes": "Revoyez d'abord les règles avec les couteaux et le four. Restez à la maison tant que le feu est allumé.",
+      "parentTips": "Retenez-vous de corriger chaque geste. À la fin, demandez-lui « qu'est-ce que tu ferais autrement la prochaine fois ? ».",
       "variations": [
-        "Une soirée « cuisine du monde » avec une recette d'un autre pays",
+        "Une soirée « cuisine du monde » avec une recette d'un autre pays",
         "Cuisiner avec ce qui reste dans le frigo"
       ],
       "source": "original",
@@ -56,12 +56,12 @@
     {
       "id": "t13002",
       "title": "Soirée débat en famille",
-      "description": "Choisissez un sujet rigolo, tirez votre camp au sort (même si tu n'es pas d'accord) et débattez avec des règles simples.",
+      "description": "Choisissez un sujet rigolo, tirez votre camp au sort (même si vous n'êtes pas d'accord) et débattez avec des règles simples.",
       "instructions": [
-        "1. Choisissez un sujet léger : « Un hot-dog, c'est un sandwich ? », « Faut-il supprimer les devoirs ? »",
+        "1. Choisissez un sujet léger : « Les chats sont-ils plus malins que les chiens ? », « Faut-il supprimer les devoirs ? »",
         "2. Tirez les camps au sort, pas selon vos avis",
         "3. Chaque camp a 2 minutes pour argumenter, puis 1 minute pour répondre",
-        "4. Personne ne coupe la parole ; celui qui écoute doit répéter le meilleur argument de l'autre",
+        "4. Personne ne coupe la parole ; celui qui écoute doit répéter le meilleur argument de l'autre",
         "5. Votez, puis changez de camp et recommencez"
       ],
       "ageGroup": "13-16",
@@ -92,10 +92,10 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Défendre un avis qui n'est pas le sien apprend à se mettre à la place de l'autre. Garde un ton joueur et laisse-le gagner parfois.",
+      "parentTips": "Défendre un avis qui n'est pas le sien apprend à se mettre à la place de l'autre. Gardez un ton joueur et laissez-le gagner parfois.",
       "variations": [
         "Laisser l'ado choisir les sujets",
-        "Un chrono et un « juge » qui donne des points"
+        "Un chrono et un « juge » qui donne des points"
       ],
       "source": "original",
       "tags": [
@@ -108,7 +108,7 @@
     {
       "id": "t13003",
       "title": "Tournoi de cartes",
-      "description": "Apprenez ensemble un jeu de cartes « de grands » (Rami, Président, Speed) et organisez un mini-tournoi sur la semaine.",
+      "description": "Apprenez ensemble un jeu de cartes « de grands » (Rami, Président, Speed) et organisez un mini-tournoi sur la semaine.",
       "instructions": [
         "1. Choisissez un jeu que personne ne connaît encore bien",
         "2. Lisez les règles ensemble et faites une partie d'essai cartes visibles",
@@ -144,7 +144,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Les ados adorent battre leurs parents à la loyale. Laisse-le expliquer les règles aux plus jeunes.",
+      "parentTips": "Les ados adorent battre les adultes à la loyale. Laissez-le expliquer les règles aux plus jeunes.",
       "variations": [
         "Apprendre un jeu d'un grand-parent",
         "Jouer au Speed pour se défouler"
@@ -160,9 +160,9 @@
     {
       "id": "t13004",
       "title": "L'ado organise la sortie",
-      "description": "Donne à ton ado un budget et une date : il organise toute la sortie familiale, du trajet au pique-nique.",
+      "description": "Donnez à l'ado un budget et une date : il organise toute la sortie familiale, du trajet au pique-nique.",
       "instructions": [
-        "1. Fixez les règles : budget, date, temps de trajet maximum",
+        "1. Fixez les règles : budget, date, temps de trajet maximum",
         "2. Il cherche des lieux et vérifie horaires et prix",
         "3. Il présente un programme avec horaires, transport et repas",
         "4. Le jour J, c'est lui le guide et le gardien du planning"
@@ -196,9 +196,9 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Accepte son programme même si ce n'est pas ton choix. Se sentir en confiance compte plus qu'une sortie parfaite.",
+      "parentTips": "Acceptez son programme même si ce n'est pas votre choix. Se sentir en confiance compte plus qu'une sortie parfaite.",
       "variations": [
-        "Une sortie « zéro euro »",
+        "Une sortie « zéro euro »",
         "Chacun organise une journée des vacances"
       ],
       "source": "original",
@@ -212,12 +212,12 @@
     {
       "id": "t13005",
       "title": "Escape game à la maison",
-      "description": "Ton ado crée un escape game à la maison avec énigmes et boîtes fermées. La famille a 30 minutes pour s'en sortir.",
+      "description": "L'ado crée un escape game à la maison avec énigmes et boîtes fermées. La famille a 30 minutes pour s'en sortir.",
       "instructions": [
         "1. Il choisit une histoire (trésor perdu, mission d'agent secret)",
-        "2. Il crée 4 ou 5 énigmes : un code, une devinette, un objet caché, un message chiffré",
-        "3. Chaque énigme donne l'indice de la suivante ; la dernière ouvre la « sortie »",
-        "4. Lance un chrono de 30 minutes : la famille joue et lui fait le maître du jeu"
+        "2. Il crée 4 ou 5 énigmes : un code, une devinette, un objet caché, un message chiffré",
+        "3. Chaque énigme donne l'indice de la suivante ; la dernière ouvre la « sortie »",
+        "4. Lancez un chrono de 30 minutes : la famille joue et lui fait le maître du jeu"
       ],
       "ageGroup": "13-16",
       "duration": 90,
@@ -250,8 +250,8 @@
       "cost": "gratuit",
       "repeatability": "une fois",
       "seasonality": "toute",
-      "safetyNotes": "N'enferme personne dans une vraie pièce.",
-      "parentTips": "Ton rôle : jouer et galérer un peu. Voir ses parents bloqués sur son énigme est sa meilleure récompense.",
+      "safetyNotes": "N'enfermez personne dans une vraie pièce.",
+      "parentTips": "Votre rôle : jouer et sécher un peu. Voir les adultes bloqués sur son énigme est sa meilleure récompense.",
       "variations": [
         "En faire un pour un anniversaire entre copains",
         "Jouer en deux équipes avec deux jeux d'énigmes"
@@ -270,7 +270,7 @@
       "description": "Partez vers un café, un parc ou un coin de rue et dessinez tous les deux la même vue en 15 minutes.",
       "instructions": [
         "1. Prenez chacun un petit carnet et un stylo",
-        "2. Marchez jusqu'à ce que quelque chose attire l'œil : un bâtiment, un arbre, des gens sur un banc",
+        "2. Marchez jusqu'à ce que quelque chose attire l'œil : un bâtiment, un arbre, des gens sur un banc",
         "3. Lancez un chrono de 15 minutes et dessinez la même scène",
         "4. Comparez sans juger, puis choisissez le prochain endroit"
       ],
@@ -305,7 +305,7 @@
       "repeatability": "nombreuses",
       "seasonality": "printemps,été,automne",
       "safetyNotes": "",
-      "parentTips": "Dessine aussi, même mal. Ça montre que le but est de bien regarder, pas d'avoir du talent.",
+      "parentTips": "Dessinez aussi, même mal. Ça montre que le but est de bien regarder, pas d'avoir du talent.",
       "variations": [
         "5 minutes par croquis, 4 croquis d'affilée",
         "Ajouter une petite légende sur ce que vous avez entendu"
@@ -323,10 +323,10 @@
       "title": "Révision du vélo",
       "description": "Apprenez ensemble à vérifier un vélo, gonfler les pneus, régler les freins et réparer une crevaison.",
       "instructions": [
-        "1. Retourne le vélo sur un tapis ou dans l'herbe",
-        "2. Vérifie pneus, freins, chaîne et éclairage un par un",
-        "3. Gonfle les pneus à la pression écrite sur le flanc",
-        "4. Entraîne-toi à démonter une roue et à réparer une vieille chambre à air",
+        "1. Retournez le vélo sur un tapis ou dans l'herbe",
+        "2. Vérifiez pneus, freins, chaîne et éclairage un par un",
+        "3. Gonflez les pneus à la pression écrite sur le flanc",
+        "4. Entraînez-vous à démonter une roue et à réparer une vieille chambre à air",
         "5. Terminez par un petit tour d'essai ensemble"
       ],
       "ageGroup": "13-16",
@@ -358,8 +358,8 @@
       "cost": "gratuit",
       "repeatability": "nombreuses",
       "seasonality": "printemps,été,automne",
-      "safetyNotes": "Casque pour le tour d'essai. Vérifie les freins avant de rouler.",
-      "parentTips": "Si aucun de vous ne sait faire, regardez d'abord une courte vidéo ensemble. Apprendre côte à côte fait partie du plaisir.",
+      "safetyNotes": "Casque pour le tour d'essai. Vérifiez les freins avant de rouler.",
+      "parentTips": "Si aucun de vous ne sait faire, suivez ensemble la notice du kit de réparation. Apprendre côte à côte fait partie du plaisir.",
       "variations": [
         "Nettoyer et huiler la chaîne",
         "Prévoir une balade à vélo en famille"
@@ -375,13 +375,13 @@
     {
       "id": "t13008",
       "title": "Faire son pain",
-      "description": "Fais un vrai pain avec juste de la farine, de l'eau, du sel et de la levure. Le plus long, c'est d'attendre.",
+      "description": "Faites un vrai pain avec juste de la farine, de l'eau, du sel et de la levure. Le plus long, c'est d'attendre.",
       "instructions": [
-        "1. Mélange 500 g de farine, 1 c. à café de sel, 1 sachet de levure sèche et 32 cl d'eau tiède",
-        "2. Pétris 10 minutes (à tour de rôle, ça muscle)",
-        "3. Couvre et laisse lever 1 heure, jusqu'à ce que la pâte double",
-        "4. Façonne le pain, laisse lever 30 minutes et fais une entaille dessus",
-        "5. Cuis 30 à 35 minutes à 220 °C, puis laisse refroidir avant de couper"
+        "1. Mélangez 500 g de farine, 1 c. à café de sel, 1 sachet de levure sèche et 32 cl d'eau tiède",
+        "2. Pétrissez 10 minutes (à tour de rôle, ça muscle)",
+        "3. Couvrez et laissez lever 1 heure, jusqu'à ce que la pâte double",
+        "4. Façonnez le pain, laissez lever 30 minutes et faites une entaille dessus",
+        "5. Faites cuire 30 à 35 minutes à 220 °C, puis laissez refroidir avant de couper"
       ],
       "ageGroup": "13-16",
       "duration": 180,
@@ -430,11 +430,11 @@
     {
       "id": "t13009",
       "title": "Nuit à regarder les étoiles",
-      "description": "Veillez un peu plus tard que d'habitude et allongez-vous dehors pour observer le ciel : planètes, satellites, étoiles filantes.",
+      "description": "Veillez un peu plus tard que d'habitude et allongez-vous dehors pour observer le ciel : planètes, satellites, étoiles filantes.",
       "instructions": [
-        "1. Regarde la météo et choisis si possible une nuit claire, sans lune",
+        "1. Regardez la météo et choisissez si possible une nuit claire, sans lune",
         "2. Prenez des couvertures, une boisson chaude et allongez-vous loin des lumières",
-        "3. Repérez une planète (l'« étoile » la plus brillante qui ne scintille pas)",
+        "3. Repérez une planète (l'« étoile » la plus brillante qui ne scintille pas)",
         "4. Cherchez les satellites qui traversent le ciel à vitesse régulière",
         "5. Parlez des grandes questions en regardant le ciel"
       ],
@@ -469,7 +469,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "Choisissez un endroit sûr et restez ensemble.",
-      "parentTips": "Le noir et les étoiles font souvent parler les ados plus qu'une discussion en face à face. Écoute, simplement.",
+      "parentTips": "Le noir et les étoiles font souvent parler les ados plus qu'une discussion en face à face. Écoutez, simplement.",
       "variations": [
         "Le prévoir un soir d'étoiles filantes (Perséides en août, Géminides en décembre)",
         "Regarder les cratères de la Lune aux jumelles"
@@ -486,7 +486,7 @@
     {
       "id": "t13010",
       "title": "Quiz maison préparé par l'ado",
-      "description": "Ton ado écrit un quiz sur la famille, la musique, les films ou ses passions, et l'anime comme une émission de télé.",
+      "description": "L'ado écrit un quiz sur la famille, la musique, les films ou ses passions, et l'anime comme une émission de télé.",
       "instructions": [
         "1. Il écrit 20 questions réparties en 4 thèmes",
         "2. Au moins un thème où il en sait bien plus que les adultes",
@@ -523,7 +523,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Les thèmes qu'il choisit en disent long sur son monde. Pose-lui des questions ensuite, avec une vraie curiosité.",
+      "parentTips": "Les thèmes qu'il choisit en disent long sur son monde. Posez-lui des questions ensuite, avec une vraie curiosité.",
       "variations": [
         "Une manche en images avec des dessins ou des photos de famille",
         "Chaque membre de la famille prépare une manche"
@@ -544,7 +544,7 @@
         "1. Choisissez un alphabet ensemble",
         "2. Recopiez 5 caractères sur des cartes, avec le son au dos",
         "3. Inventez une image rigolote pour retenir chacun",
-        "4. Interrogez-vous au dîner ; le gagnant choisit les 5 du lendemain",
+        "4. Interrogez-vous au dîner ; le gagnant choisit les 5 du lendemain",
         "5. Au bout d'une semaine, écrivez vos prénoms dans le nouvel alphabet"
       ],
       "ageGroup": "13-16",
@@ -578,7 +578,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Apprendre une chose nouvelle au même rythme vous met à égalité. Les ados vont souvent plus vite : laisse-le gagner.",
+      "parentTips": "Apprendre une chose nouvelle au même rythme vous met à égalité. Les ados vont souvent plus vite : laissez-le gagner.",
       "variations": [
         "S'écrire des mots secrets dans le nouvel alphabet",
         "Apprendre à dire bonjour et merci dans cette langue"
@@ -598,10 +598,10 @@
       "description": "Prenez des gants et des sacs et nettoyez ensemble une rue, un parc ou une plage, puis comptez vos trouvailles.",
       "instructions": [
         "1. Choisissez un endroit proche qui en a besoin",
-        "2. Mettez des gants et prenez deux sacs : déchets et recyclage",
+        "2. Mettez des gants et prenez deux sacs : déchets et recyclage",
         "3. Lancez un chrono de 30 minutes et ramassez",
         "4. Triez, comptez et notez la trouvaille la plus bizarre",
-        "5. Prenez une photo avant/après si vous voulez"
+        "5. Comparez l'endroit avant et après"
       ],
       "ageGroup": "13-16",
       "duration": 45,
@@ -632,7 +632,7 @@
       "cost": "gratuit",
       "repeatability": "nombreuses",
       "seasonality": "printemps,été,automne",
-      "safetyNotes": "Ne touche pas aux seringues, au verre cassé ni aux objets coupants : signale-les à un adulte. Lavez-vous les mains après.",
+      "safetyNotes": "Ne touchez pas aux seringues, au verre cassé ni aux objets coupants : laissez-les et signalez-les. Lavez-vous les mains après.",
       "parentTips": "Les ados tiennent à la planète. Agir concrètement ensemble transforme l'inquiétude en quelque chose de positif.",
       "variations": [
         "Participer à une journée de nettoyage locale",
@@ -652,7 +652,7 @@
       "description": "Choisissez un air que vous connaissez tous les deux et écrivez de nouvelles paroles drôles sur la vie de famille. Puis chantez-la.",
       "instructions": [
         "1. Choisissez un air connu (un tube ou un classique)",
-        "2. Choisissez un sujet : le chien, les lundis matin, les chaussettes perdues",
+        "2. Choisissez un sujet : le chien, les lundis matin, les chaussettes perdues",
         "3. Écrivez un couplet chacun et le refrain ensemble",
         "4. Répétez, puis chantez-la pour la famille (ou enregistrez-la juste pour vous)"
       ],
@@ -684,7 +684,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Commence par rire de toi-même. S'il joue d'un instrument, laisse-le mener la musique.",
+      "parentTips": "Commencez par rire de vous-même. S'il joue d'un instrument, laissez-le mener la musique.",
       "variations": [
         "Une chanson d'anniversaire pour un proche",
         "Mettre une leçon en chanson pour la retenir"
@@ -700,12 +700,12 @@
     {
       "id": "t13014",
       "title": "L'ado devient le prof",
-      "description": "Ton ado choisit quelque chose qu'il sait bien faire (un jeu, une danse, un style de dessin, une figure en skate) et te l'apprend.",
+      "description": "L'ado choisit quelque chose qu'il sait bien faire (un jeu, une danse, un style de dessin, une figure en skate) et vous l'apprend.",
       "instructions": [
-        "1. Demande : « Qu'est-ce que tu pourrais m'apprendre en 30 minutes ? »",
-        "2. Il prépare les étapes et te montre",
-        "3. Tu t'entraînes sérieusement, tu poses des questions et tu te trompes",
-        "4. À la fin, montre ce que tu as appris et remercie ton « prof »"
+        "1. Demandez : « Qu'est-ce que tu pourrais m'apprendre en 30 minutes ? »",
+        "2. Il prépare les étapes et vous montre",
+        "3. Vous vous entraînez sérieusement, vous posez des questions et vous vous trompez",
+        "4. À la fin, montrez ce que vous avez appris et remerciez votre « prof »"
       ],
       "ageGroup": "13-16",
       "duration": 30,
@@ -736,9 +736,9 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Être le débutant, c'est ça le cadeau. Ça lui montre que son monde compte pour toi.",
+      "parentTips": "Être le débutant, c'est ça le cadeau. Ça lui montre que son monde compte pour vous.",
       "variations": [
-        "La semaine suivante, on inverse : tu lui apprends un truc de ta jeunesse",
+        "La semaine suivante, on inverse : vous lui apprenez un truc de votre jeunesse",
         "Apprendre ensemble quelque chose à un grand-parent"
       ],
       "source": "original",
@@ -757,7 +757,7 @@
       "instructions": [
         "1. Asseyez-vous face à face avec papier et stylo",
         "2. Lancez un chrono d'1 minute",
-        "3. Dessine le visage de l'autre en le regardant lui, jamais la feuille",
+        "3. Dessinez le visage de l'autre en le regardant lui, jamais la feuille",
         "4. Découvrez les dessins ensemble et donnez-leur un titre"
       ],
       "ageGroup": "13-16",
@@ -789,10 +789,10 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Personne ne peut être doué pour ça : c'est un fou rire sans pression, même avec un ado réticent.",
+      "parentTips": "Personne ne peut être doué pour ça : c'est un fou rire sans pression, même avec un ado réticent.",
       "variations": [
         "Dessiner avec l'autre main",
-        "Garder tous les portraits dans une « galerie » familiale"
+        "Garder tous les portraits dans une « galerie » familiale"
       ],
       "source": "original",
       "tags": [
@@ -807,10 +807,10 @@
       "title": "Course d'orientation carte et boussole",
       "description": "Trouvez votre chemin avec seulement une carte papier et une boussole, dans un parc ou en forêt.",
       "instructions": [
-        "1. Imprime ou dessine le plan d'un parc et marque 5 balises",
-        "2. Apprends à orienter la carte avec la boussole pour que le nord corresponde au nord",
-        "3. Ton ado mène la marche jusqu'à chaque balise",
-        "4. Note le temps et essayez de le battre la prochaine fois"
+        "1. Imprimez ou dessinez le plan d'un parc et marquez 5 balises",
+        "2. Apprenez à orienter la carte avec la boussole pour que le nord corresponde au nord",
+        "3. L'ado mène la marche jusqu'à chaque balise",
+        "4. Notez le temps et essayez de le battre la prochaine fois"
       ],
       "ageGroup": "13-16",
       "duration": 60,
@@ -843,7 +843,7 @@
       "repeatability": "nombreuses",
       "seasonality": "printemps,été,automne",
       "safetyNotes": "Choisissez un lieu connu, convenez d'un point de rendez-vous et gardez un téléphone pour les urgences.",
-      "parentTips": "Laisse-le se tromper de chemin et se corriger. Retrouver sa route, c'est là qu'on apprend vraiment.",
+      "parentTips": "Laissez-le se tromper de chemin et se corriger. Retrouver sa route, c'est là qu'on apprend vraiment.",
       "variations": [
         "Faire un parcours d'un club d'orientation local (souvent gratuit)",
         "Cacher de petits objets aux balises pour un plus jeune"
@@ -860,12 +860,12 @@
     {
       "id": "t13017",
       "title": "Défi budget courses",
-      "description": "Donne à ton ado un budget fixe pour acheter de quoi faire un dîner familial. Saura-t-il faire bon sans dépasser ?",
+      "description": "Donnez à l'ado un budget fixe pour acheter de quoi faire un dîner familial. Saura-t-il faire bon sans dépasser ?",
       "instructions": [
         "1. Mettez-vous d'accord sur le budget et le nombre de personnes",
         "2. Il prévoit un menu et estime les prix",
         "3. Au magasin, il compare les prix et tient le total à jour",
-        "4. Cuisinez ensemble et vérifiez le ticket : combien reste-t-il ?"
+        "4. Cuisinez ensemble et vérifiez le ticket : combien reste-t-il ?"
       ],
       "ageGroup": "13-16",
       "duration": 60,
@@ -895,7 +895,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Laisse-le voir les vrais prix. C'est une des compétences les plus utiles dans la vie, et il se montre souvent étonnamment malin.",
+      "parentTips": "Laissez-le voir les vrais prix. C'est une des compétences les plus utiles dans la vie, et il se montre souvent étonnamment malin.",
       "variations": [
         "Même budget, mais tout doit être de saison",
         "Prévoir les petits-déjeuners de la semaine"
@@ -913,11 +913,11 @@
       "title": "Apprendre à jongler",
       "description": "Apprenez à jongler avec trois balles, étape par étape, et voyez qui atteint 10 rattrapages en premier.",
       "instructions": [
-        "1. Fabrique 3 balles : du riz dans un ballon de baudruche ou une chaussette nouée",
-        "2. Commence avec une balle, d'une main à l'autre, à hauteur des yeux",
-        "3. Puis deux balles : lance la deuxième quand la première est en haut",
+        "1. Fabriquez 3 balles : du riz dans un ballon de baudruche ou une chaussette nouée",
+        "2. Commencez avec une balle, d'une main à l'autre, à hauteur des yeux",
+        "3. Puis deux balles : lancez la deuxième quand la première est en haut",
         "4. Puis trois balles, debout devant un lit pour que les balles ne roulent pas loin",
-        "5. Compte tes rattrapages chaque jour et note ton record"
+        "5. Comptez vos rattrapages chaque jour et notez votre record"
       ],
       "ageGroup": "13-16",
       "duration": 20,
@@ -963,10 +963,10 @@
     {
       "id": "t13019",
       "title": "Interviewer un aîné de la famille",
-      "description": "Ton ado prépare des questions et interviewe un grand-parent ou un proche âgé sur sa vie au même âge.",
+      "description": "L'ado prépare des questions et interviewe un grand-parent ou un proche âgé sur sa vie au même âge.",
       "instructions": [
-        "1. Listez ensemble 10 questions : premier travail, l'école, la musique, le prix des choses",
-        "2. Appelez ou rendez visite ; il pose les questions, prend des notes ou enregistre (avec accord)",
+        "1. Listez ensemble 10 questions : premier travail, l'école, la musique, le prix des choses",
+        "2. Appelez ou rendez visite ; il pose les questions, prend des notes ou enregistre (avec accord)",
         "3. Demandez un objet ou une photo qui a une histoire",
         "4. Il écrit un petit portrait ou fait un livret à offrir"
       ],
@@ -1001,9 +1001,9 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Cela crée un souvenir familial précieux. Laisse-le mener ; tu peux juste glisser « raconte-lui la fois où... ».",
+      "parentTips": "Cela crée un souvenir familial précieux. Laissez-le mener ; vous pouvez juste glisser « raconte-lui la fois où… ».",
       "variations": [
-        "Comparer les réponses avec les tiennes au même âge",
+        "Comparer les réponses avec les vôtres au même âge",
         "Faire une frise familiale sur une grande bande de papier"
       ],
       "source": "original",
@@ -1018,13 +1018,13 @@
     {
       "id": "t13020",
       "title": "Sac en T-shirt sans couture",
-      "description": "Transforme un vieux T-shirt en sac de courses réutilisable avec juste des ciseaux. Pas besoin de coudre.",
+      "description": "Transformez un vieux T-shirt en sac de courses réutilisable avec juste des ciseaux. Pas besoin de coudre.",
       "instructions": [
-        "1. Coupe les manches et agrandis l'encolure : ce seront les anses",
-        "2. Retourne le T-shirt sur l'envers",
-        "3. Le long du bas, coupe à travers les deux épaisseurs des franges de 2 cm de large et 8 cm de haut",
-        "4. Noue chaque frange de devant avec celle de derrière par un double nœud",
-        "5. Remets-le à l'endroit et emporte-le pour les courses"
+        "1. Coupez les manches et agrandissez l'encolure : ce seront les anses",
+        "2. Retournez le T-shirt sur l'envers",
+        "3. Le long du bas, coupez à travers les deux épaisseurs des franges de 2 cm de large et 8 cm de haut",
+        "4. Nouez chaque frange de devant avec celle de derrière par un double nœud",
+        "5. Remettez-le à l'endroit et emportez-le pour les courses"
       ],
       "ageGroup": "13-16",
       "duration": 30,
@@ -1057,7 +1057,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Propose-lui de choisir un T-shirt qui a une histoire. Chaque fois que vous utiliserez le sac, il vous la rappellera.",
+      "parentTips": "Proposez-lui de choisir un T-shirt qui a une histoire. Chaque fois que vous utiliserez le sac, il vous la rappellera.",
       "variations": [
         "Le décorer avec des feutres pour tissu",
         "En faire plusieurs pour les offrir"
@@ -1077,7 +1077,7 @@
       "instructions": [
         "1. Debout face à face, à une longueur de bras, pieds joints",
         "2. Mains levées, paumes face aux paumes de l'autre",
-        "3. Seules les paumes peuvent se toucher : pousse, ou retire les tiennes pour le faire basculer en avant",
+        "3. Seules les paumes peuvent se toucher : poussez, ou retirez les vôtres pour le faire basculer en avant",
         "4. Le premier qui bouge un pied perd la manche",
         "5. En cinq points, puis essayez sur un pied"
       ],
@@ -1122,10 +1122,10 @@
     {
       "id": "t13022",
       "title": "La balade pile ou face",
-      "description": "Une balade sans destination : à chaque croisement, une pièce décide si vous tournez à gauche ou à droite. Vous finissez quelque part où vous n'étiez jamais allés, côte à côte.",
+      "description": "Une balade sans destination : à chaque croisement, une pièce décide si vous tournez à gauche ou à droite. Vous finissez quelque part où vous n'étiez jamais allés, côte à côte.",
       "instructions": [
         "1. Partez de la maison avec une pièce et aucun plan",
-        "2. À chaque croisement, l'ado lance la pièce : pile à gauche, face à droite",
+        "2. À chaque croisement, l'ado lance la pièce : pile à gauche, face à droite",
         "3. Dans chaque rue, repérez une chose que vous n'aviez jamais remarquée",
         "4. Après 15–20 minutes, retrouvez ensemble le chemin du retour sans carte, puis vérifiez",
         "5. Arrêtez-vous boire ou grignoter quelque chose si vous trouvez un endroit"
@@ -1159,7 +1159,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "Restez sur des rues et des chemins où l'on marche en sécurité, et gardez un téléphone pour rentrer.",
-      "parentTips": "Marcher côte à côte aide beaucoup d'ados à parler. Ne remplis pas le silence : les discussions viennent souvent au retour.",
+      "parentTips": "Marcher côte à côte aide beaucoup d'ados à parler. Ne remplissez pas le silence : les discussions viennent souvent au retour.",
       "variations": [
         "Pareil à vélo",
         "Dans une ville que vous visitez"
@@ -1176,13 +1176,13 @@
     {
       "id": "t13023",
       "title": "Des vraies questions",
-      "description": "Chacun son tour, posez-vous des questions qu'on ne se pose pas d'habitude. Chacun peut passer, et toi aussi tu réponds.",
+      "description": "Chacun son tour, posez-vous des questions qu'on ne se pose pas d'habitude. Chacun peut passer, et l'adulte répond aussi.",
       "instructions": [
-        "1. Chacun son tour, choisissez une question. Quelques idées :",
-        "2. « Sur quoi as-tu changé d'avis cette année ? »",
-        "3. « Si tu pouvais maîtriser une compétence du jour au lendemain, laquelle ? »",
-        "4. « Qu'est-ce que les adultes comprennent mal chez les gens de ton âge ? »",
-        "5. « Quel petit truc a rendu ta semaine meilleure ? » Chacun peut dire « je passe », sans se justifier"
+        "1. Chacun son tour, choisissez une question. Quelques idées :",
+        "2. « Sur quoi as-tu changé d'avis cette année ? »",
+        "3. « Si tu pouvais maîtriser une compétence du jour au lendemain, laquelle ? »",
+        "4. « Qu'est-ce que les adultes comprennent mal chez les gens de ton âge ? »",
+        "5. « Quel petit truc a rendu ta semaine meilleure ? » Chacun peut dire « je passe », sans se justifier"
       ],
       "ageGroup": "13-16",
       "duration": 10,
@@ -1215,7 +1215,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Réponds toi aussi honnêtement à tes propres questions, même aux plus gênantes. Les ados s'ouvrent davantage quand l'adulte partage aussi.",
+      "parentTips": "Répondez vous aussi honnêtement à vos propres questions, même aux plus gênantes. Les ados s'ouvrent davantage quand l'adulte partage aussi.",
       "variations": [
         "Chacun écrit 5 questions sur des papiers dans un bocal",
         "Seulement des questions sur l'avenir"
@@ -1232,12 +1232,12 @@
     {
       "id": "t13024",
       "title": "Le foot en papier",
-      "description": "Plie une feuille en petit triangle et fais-la glisser d'une pichenette sur la table. S'il dépasse du bord d'en face, c'est un essai, puis on tire entre les doigts de l'adversaire.",
+      "description": "Pliez une feuille en petit triangle et faites-la glisser d'une pichenette sur la table. S'il dépasse du bord d'en face, c'est un essai, puis on tire entre les doigts de l'adversaire.",
       "instructions": [
         "1. Pliez une bande de papier en un triangle bien serré, comme un drapeau",
-        "2. Asseyez-vous aux deux bouts d'une table et lancez le triangle chacun votre tour d'une pichenette",
-        "3. S'il s'arrête en dépassant du bord adverse sans tomber : essai, 6 points",
-        "4. Après un essai, tentez la « transformation » : faites-le passer entre les doigts de l'autre, levés comme des poteaux",
+        "2. Asseyez-vous aux deux bouts d'une table et lancez le triangle chacun son tour d'une pichenette",
+        "3. S'il s'arrête en dépassant du bord adverse sans tomber : essai, 6 points",
+        "4. Après un essai, tentez la « transformation » : faites-le passer entre les doigts de l'autre, levés comme des poteaux",
         "5. Le premier à 30 points gagne"
       ],
       "ageGroup": "13-16",
@@ -1271,7 +1271,7 @@
       "parentTips": "Parfait en attendant les plats au restaurant. Inventez vos règles maison ensemble, et disputez-les avec le plus grand sérieux.",
       "variations": [
         "Pichenette avec l'autre main",
-        "Ajouter des obstacles : un verre, la salière"
+        "Ajouter des obstacles : un verre, la salière"
       ],
       "source": "traditionnel",
       "tags": [
@@ -1287,7 +1287,7 @@
       "description": "Choisissez un petit objet cassé à la maison (une chaise bancale, une poignée qui bouge, une lampe de poche qui ne marche plus) et réparez-le ensemble, avec l'ado aux commandes.",
       "instructions": [
         "1. Faites le tour de la maison et listez 3 petites choses cassées",
-        "2. L'ado en choisit une et devient le « chef technicien » ; tu es l'assistant",
+        "2. L'ado en choisit une et devient le « chef technicien » ; vous êtes l'assistant",
         "3. Regardez comment c'est fait et trouvez le problème avant de toucher à quoi que ce soit",
         "4. Cherchez comment réparer si besoin (une vidéo, c'est très bien), sortez les outils, réparez",
         "5. Testez, et donnez-lui un nom dont vous êtes fiers"
@@ -1319,8 +1319,8 @@
       "cost": "gratuit",
       "repeatability": "nombreuses",
       "seasonality": "toute",
-      "safetyNotes": "Débranche tout appareil électrique avant de l'ouvrir. L'installation électrique de la maison, c'est pour un professionnel.",
-      "parentTips": "Résiste à l'envie de reprendre le tournevis. Si ça ne marche pas du premier coup, comprendre pourquoi ensemble vaut plus que la réparation.",
+      "safetyNotes": "Débranchez tout appareil électrique avant de l'ouvrir. On ne touche jamais à l'installation électrique de la maison.",
+      "parentTips": "Résistez à l'envie de reprendre le tournevis. Si ça ne marche pas du premier coup, comprendre pourquoi ensemble vaut plus que la réparation.",
       "variations": [
         "Démonter un objet déjà cassé juste pour voir dedans",
         "Le transformer en autre chose"
@@ -1336,12 +1336,12 @@
     {
       "id": "t13026",
       "title": "Des visages partout",
-      "description": "Partez à la chasse aux visages cachés dans les objets du quotidien : une prise électrique qui a l'air surprise, une maison qui semble grognon. Prenez-les en photo et comparez vos trouvailles.",
+      "description": "Partez à la chasse aux visages cachés dans les objets du quotidien : une prise électrique qui a l'air surprise, une maison qui semble grognon. Prenez-les en photo et comparez vos trouvailles.",
       "instructions": [
         "1. Mettez un minuteur de 15 minutes, à la maison ou en balade",
         "2. Chacun cherche des objets qui semblent avoir un visage (prises, voitures, robinets, nuages)",
         "3. Photographiez-les et donnez à chacun un nom et une humeur",
-        "4. Réunis, montrez-vous vos trois meilleurs",
+        "4. Retrouvez-vous et montrez-vous vos trois meilleurs",
         "5. Votez pour le plus drôle, le plus triste et le plus étonné"
       ],
       "ageGroup": "13-16",
@@ -1391,7 +1391,7 @@
       "description": "Levez-vous avant l'aube, emportez une boisson chaude dans un endroit avec vue et regardez le soleil se lever ensemble. Tôt, un peu fou, et souvent un souvenir pour des années.",
       "instructions": [
         "1. Vérifiez l'heure du lever du soleil et choisissez un endroit avec vue vers l'est (une colline, un champ, un balcon)",
-        "2. Mettez-vous d'accord la veille ; l'ado choisit le petit-déjeuner",
+        "2. Mettez-vous d'accord la veille ; l'ado choisit le petit-déjeuner",
         "3. Partez 20 minutes avant le lever avec le thermos et une couverture",
         "4. Asseyez-vous, buvez, et regardez le ciel changer de couleur, sans photo les premières minutes",
         "5. Rentrez faire une sieste ou un grand petit-déjeuner"
@@ -1427,7 +1427,7 @@
       "repeatability": "quelques",
       "seasonality": "toute",
       "safetyNotes": "Habillez-vous chaudement et prenez une lampe pour marcher dans le noir.",
-      "parentTips": "Présente-le comme une aventure unique, pas comme une leçon sur le lever tôt. C'est l'heure inhabituelle qui le rend mémorable.",
+      "parentTips": "Présentez-le comme une aventure unique, pas comme une leçon sur le lever tôt. C'est l'heure inhabituelle qui le rend mémorable.",
       "variations": [
         "Version coucher de soleil un soir de semaine",
         "Emporter un carnet et écrire chacun une phrase"
@@ -1482,7 +1482,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "Choisissez un trajet connu, loin de la circulation, et gardez la lampe à portée de main.",
-      "parentTips": "Dans le noir, personne ne voit ton visage, et ça aide certains ados à parler. Marche, simplement, et laisse-le choisir le sujet.",
+      "parentTips": "Dans le noir, personne ne voit votre visage, et ça aide certains ados à parler. Marchez, simplement, et laissez-le choisir le sujet.",
       "variations": [
         "Emporter une boisson chaude",
         "Marcher en silence complet les cinq premières minutes"
@@ -1499,12 +1499,12 @@
     {
       "id": "t13029",
       "title": "Une minute pile",
-      "description": "Tirez un sujet au hasard et parlez-en une minute sans vous arrêter, sans vous répéter et sans « euh ». Les sujets absurdes sont les bienvenus.",
+      "description": "Tirez un sujet au hasard et parlez-en une minute sans vous arrêter, sans vous répéter et sans « euh ». Les sujets absurdes sont les bienvenus.",
       "instructions": [
-        "1. Chacun écrit 5 sujets sur des papiers : « les chaussettes », « le petit-déjeuner parfait », « pourquoi les chats dirigent le monde »",
+        "1. Chacun écrit 5 sujets sur des papiers : « les chaussettes », « le petit-déjeuner parfait », « pourquoi les chats dirigent le monde »",
         "2. Pliez-les dans un bol. Le premier orateur en tire un",
-        "3. Lancez le minuteur : parlez une minute sans vous arrêter, sans vous répéter et sans dire « euh »",
-        "4. L'autre dit « Stop ! » à la moindre faute et reprend le sujet pour le temps restant",
+        "3. Lancez le minuteur : parlez une minute sans vous arrêter, sans vous répéter et sans dire « euh »",
+        "4. L'autre dit « Stop ! » à la moindre faute et reprend le sujet pour le temps restant",
         "5. Celui qui parle quand la minute se termine gagne le point"
       ],
       "ageGroup": "13-16",
@@ -1538,9 +1538,9 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Commence et sois très mauvais. Voir l'adulte bafouiller et en rire rend la prise de parole beaucoup moins intimidante.",
+      "parentTips": "Commencez et soyez très mauvais. Voir l'adulte bafouiller et en rire rend la prise de parole beaucoup moins intimidante.",
       "variations": [
-        "En voiture : l'autre donne le sujet à voix haute",
+        "En voiture : l'autre donne le sujet à voix haute",
         "Dans une langue étrangère, 30 secondes"
       ],
       "source": "original",
