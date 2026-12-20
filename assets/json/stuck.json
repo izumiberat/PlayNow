@@ -584,6 +584,102 @@
    }
   },
   {
+   "id": "big",
+   "e": "🌧️",
+   "ages": [
+    "0-2",
+    "3-5",
+    "6-8"
+   ],
+   "games": {},
+   "tx": {
+    "fr": {
+     "t": "Une grosse colère, de gros pleurs",
+     "w": "Pour une broutille (le mauvais gobelet), il pleure ou crie, et rien ne le calme.",
+     "say": "« Tu voulais le gobelet bleu. C'est dur. Je reste là. » Puis peu de mots : restez près de lui, calme, et laissez les larmes couler.",
+     "no": "« C'est rien, arrête, ce n'est qu'un gobelet. »",
+     "why": "Souvent, la broutille n'est que la goutte d'eau : l'enfant laisse sortir une tension accumulée. Rester près de lui, calme et chaleureux, sans chercher à arrêter les pleurs, l'aide à aller jusqu'au bout. Vous pouvez garder la limite (le gobelet reste vert) tout en accueillant l'émotion. S'il tape, arrêtez doucement sa main : « Je ne te laisse pas taper. » Après, il est souvent plus détendu."
+    },
+    "en": {
+     "t": "A big meltdown",
+     "w": "Over something small (the wrong cup), they cry or scream, and nothing calms them.",
+     "say": "“You wanted the blue cup. That's hard. I'm staying right here.” Then few words: stay close, calm, and let the tears come.",
+     "no": "“It's nothing, stop it, it's just a cup.”",
+     "why": "Often the small thing is just the last drop: the child is letting out tension that built up. Staying close, calm and warm, without trying to stop the crying, helps them get through it. You can keep the limit (the cup stays green) while welcoming the feeling. If they hit, gently stop their hand: “I won't let you hit.” Afterwards they're often more relaxed."
+    },
+    "ja": {
+     "t": "大泣き、かんしゃく",
+     "w": "ささいなこと（コップの色がちがう）で泣いたりさけんだりして、何をしてもおさまらない。",
+     "say": "「青いコップがよかったんだね。つらいね。ここにいるよ」。あとは言葉は少なく。そばにいて、落ち着いて、涙が出るままにしておきます。",
+     "no": "「なんでもないでしょ、やめなさい。ただのコップじゃない」",
+     "why": "ささいなことは最後のひとしずくにすぎないことが多く、子どもはたまっていた気持ちを外に出しています。泣きやませようとせず、落ち着いてあたたかくそばにいると、最後まで出しきれます。気持ちは受けとめながら、決めたこと（コップは緑のまま）は守ってかまいません。たたこうとしたら、そっと手を止めて「たたくのはだめだよ」。そのあとは、すっきりしていることが多いです。"
+    },
+    "de": {
+     "t": "Ein großer Wutanfall, viele Tränen",
+     "w": "Wegen einer Kleinigkeit (der falsche Becher) weint oder schreit es, und nichts beruhigt es.",
+     "say": "„Du wolltest den blauen Becher. Das ist schwer. Ich bleibe hier.“ Dann wenig Worte: Bleib nah, ruhig, und lass die Tränen kommen.",
+     "no": "„Ist doch nichts, hör auf, das ist nur ein Becher.“",
+     "why": "Oft ist die Kleinigkeit nur der letzte Tropfen: Das Kind lässt angestaute Spannung raus. Ruhig und warm in der Nähe zu bleiben, ohne das Weinen stoppen zu wollen, hilft ihm, da durchzugehen. Du kannst die Grenze halten (der Becher bleibt grün) und trotzdem das Gefühl annehmen. Wenn es haut, halte sanft seine Hand: „Ich lasse dich nicht hauen.“ Danach ist es oft entspannter."
+    },
+    "es": {
+     "t": "Una gran rabieta, mucho llanto",
+     "w": "Por una tontería (el vaso equivocado) llora o grita, y nada lo calma.",
+     "say": "«Querías el vaso azul. Es difícil. Me quedo aquí.» Luego pocas palabras: quédate cerca, con calma, y deja que salgan las lágrimas.",
+     "no": "«No es nada, para ya, solo es un vaso.»",
+     "why": "A menudo la tontería es solo la última gota: el niño deja salir una tensión acumulada. Quedarte cerca, tranquilo y cariñoso, sin intentar parar el llanto, le ayuda a llegar hasta el final. Puedes mantener el límite (el vaso sigue siendo el verde) y a la vez acoger la emoción. Si pega, detén su mano con suavidad: «No te dejo pegar.» Después suele estar más relajado."
+    }
+   }
+  },
+  {
+   "id": "laugh",
+   "e": "😂",
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "games": {
+    "3-5": "d3014",
+    "6-8": "d6016"
+   },
+   "tx": {
+    "fr": {
+     "t": "Il fait tout de travers",
+     "w": "Il traîne, provoque un peu, dit non à tout : souvent, il cherche le contact.",
+     "say": "Prenez le rôle du plus faible : « Oh non, pas toi ! Tu ne vas quand même pas m'attraper ? » Laissez-le gagner, ratez exprès, tombez de façon comique. Refaites tant qu'il rit.",
+     "no": "« Ça suffit maintenant, va dans ta chambre. »",
+     "why": "Rire ensemble fait retomber les petites frustrations et recrée le lien, souvent plus vite qu'une remarque. Quand vous jouez le perdant, il se sent fort, et il a moins besoin de s'opposer ensuite. Pas de chatouilles : c'est son rire qui guide, pas vos doigts."
+    },
+    "en": {
+     "t": "Everything goes sideways",
+     "w": "They dawdle, push a bit, say no to everything: often they're looking for connection.",
+     "say": "Take the weaker role: “Oh no, not you! You're not going to catch me, are you?” Let them win, miss on purpose, fall over comically. Keep going as long as they laugh.",
+     "no": "“That's enough now, go to your room.”",
+     "why": "Laughing together lets small frustrations drain away and rebuilds the connection, often faster than a telling-off. When you play the loser, they feel strong, and need to push back less afterwards. No tickling: their laughter leads, not your fingers."
+    },
+    "ja": {
+     "t": "何をやってもうまくいかない",
+     "w": "ぐずぐずしたり、わざと逆らったり、何でも「いや」。つながりを求めていることが多いです。",
+     "say": "大人が弱い役になります：「えっ、きみ？まさかつかまえる気じゃないよね？」 わざと負けたり、失敗したり、大げさにころんだり。笑っているあいだは、くり返しましょう。",
+     "no": "「もういいかげんにして。部屋に行きなさい」",
+     "why": "いっしょに笑うと、小さなイライラが消えて、つながりがもどります。注意するより早いことも多いです。大人が負け役をすると、子どもは自分が強いと感じて、そのあと逆らう必要が少なくなります。くすぐりはなし。リードするのは子どもの笑いで、大人の指ではありません。"
+    },
+    "de": {
+     "t": "Alles läuft schief",
+     "w": "Es trödelt, provoziert ein bisschen, sagt zu allem Nein: Oft sucht es Verbindung.",
+     "say": "Übernimm die schwächere Rolle: „Oh nein, nicht du! Du willst mich doch nicht etwa fangen?“ Lass es gewinnen, verfehle absichtlich, fall komisch hin. Mach weiter, solange es lacht.",
+     "no": "„Jetzt reicht's, geh in dein Zimmer.“",
+     "why": "Gemeinsames Lachen lässt kleinen Frust abfließen und stellt die Verbindung wieder her, oft schneller als eine Ermahnung. Wenn du den Verlierer spielst, fühlt es sich stark und muss sich danach weniger widersetzen. Kein Kitzeln: Sein Lachen führt, nicht deine Finger."
+    },
+    "es": {
+     "t": "Todo sale al revés",
+     "w": "Se entretiene, provoca un poco, dice que no a todo: a menudo busca conexión.",
+     "say": "Hazte el más débil: «¡Oh no, tú no! ¿No me irás a atrapar, verdad?» Déjale ganar, falla a propósito, cáete de forma cómica. Sigue mientras se ría.",
+     "no": "«Ya basta, vete a tu cuarto.»",
+     "why": "Reír juntos hace que bajen las pequeñas frustraciones y reconstruye el vínculo, a menudo más rápido que un reproche. Cuando haces de perdedor, se siente fuerte y luego necesita oponerse menos. Nada de cosquillas: guía su risa, no tus dedos."
+    }
+   }
+  },
+  {
    "id": "leave",
    "e": "🛝",
    "ages": [
