@@ -3726,6 +3726,333 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6006",
+      "title": "こびとのおうち",
+      "description": "木の根もとに、小枝やこけ、木の皮、石で、こびとのための小さな家を作ります。",
+      "instructions": [
+        "1. 風がよけられる場所を見つける：木の根もと、根っこのあいだ、庭のすみ",
+        "2. 地面に落ちているものを集める：小枝、こけ、木の皮、小石、どんぐりのぼうし",
+        "3. 小枝と木の皮でかべと屋根を作る",
+        "4. 細かいところを足す：小石の道、こけのベッド、どんぐりのぼうしのおわん",
+        "5. 家に名前をつけて、だれが住んでいるか想像する"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "使うのは地面に落ちているものだけ。植物やこけはぬきません。",
+      "parentTips": "アイデアを出すより、質問をしてみて。「どこでねるの？何を食べるの？」作ることより、お話のほうが大切です。",
+      "variations": [
+        "1週間後に、まだあるか見にくる",
+        "いくつもの家族が住む村を作る"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "nature",
+        "building",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6007",
+      "title": "しぜんの三目ならべ",
+      "description": "棒で地面にマスをかいて三目ならべ。1人は小枝、もう1人は石を使います。",
+      "instructions": [
+        "1. 土や砂の場所を見つける（長い棒4本でマスを作ってもいい）",
+        "2. 3×3のマスをかく",
+        "3. それぞれ5こずつコマを集める：小枝5本か、石5こ",
+        "4. 順番にコマを置く。3つならんだら勝ち",
+        "5. 5回勝負。そのあとコマを交換"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal",
+        "beach"
+      ],
+      "skills": [
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "勝ったり負けたりでいいのです。おだやかなゲームで落ち着いて負けるのは、いい練習になります。",
+      "variations": [
+        "まつぼっくり対葉っぱ",
+        "海辺で、ぬれた砂にかいて"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6008",
+      "title": "しぜん神経すいじゃく",
+      "description": "散歩で、自然のたからものをペアで集めて（同じ葉っぱ2まい、にた石2こ…）、葉っぱの「カード」でかくして神経すいじゃく。",
+      "instructions": [
+        "1. 散歩中に、にたものを6ペア集める：かしわの葉2まい、まるい石2こ、どんぐり2こ…",
+        "2. 地面に何列かにならべる",
+        "3. 1つずつ大きな葉っぱや木の皮でかくす",
+        "4. 順番に2つずつめくる。ペアがそろったらもらえる",
+        "5. 全部見つかったら、たからものを元の場所にもどす"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "きのこや木の実はペアに入れません。",
+      "parentTips": "にたものを選ぶのもゲームの半分。何を「同じ」にするかは子どもに決めてもらって。",
+      "variations": [
+        "目をつぶって：さわってペアを見つける",
+        "めくる前に、たからものの名前を言う"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6009",
+      "title": "リンボーダンス",
+      "description": "2人でスカーフやロープを持ち、みんなが体を後ろにそらして下をくぐります…回ごとに低くなっていきます。",
+      "instructions": [
+        "1. 2人でスカーフ、ロープ、ほうきの柄を胸の高さで持つ（はしをいすに結んでも）",
+        "2. よければ音楽をかける",
+        "3. みんなが体を後ろにそらして、さわらずに下をくぐる",
+        "4. 1回ごとに少し低くする",
+        "5. さわったり、手をついたりした人は持つ役になる"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "スカーフ、ロープ、またはほうきの柄"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "まわりを片づけて、下はやわらかく（ラグやじゅうたん）。",
+      "parentTips": "大人はいすに座ってスカーフを持ってもOK。うまくいかなくても、毎回拍手を。",
+      "variations": [
+        "動物リンボー：かに、へび、ねこになってくぐる",
+        "とても低くなったら、おなかではってくぐる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6010",
+      "title": "手作りパズル",
+      "description": "それぞれ絵をかいて、ピースに切り分けたら、交換して相手のパズルを完成させます。",
+      "instructions": [
+        "1. それぞれ厚紙を1まい用意（シリアルの箱がちょうどいい）",
+        "2. 紙いっぱいに絵をかいて色をぬる",
+        "3. うらに、かんたんな線で6〜10ピースをかく",
+        "4. 線にそって切る",
+        "5. パズルを交換して完成させたら、ふうとうにしまう"
+      ],
+      "ageGroup": "6-8",
+      "duration": 25,
+      "location": "indoor",
+      "materials": [
+        "厚紙",
+        "色えんぴつやペン",
+        "はさみ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "sick-day",
+        "video-call"
+      ],
+      "skills": [
+        "creative",
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "子ども用のはさみで。厚い紙は大人が手伝います。",
+      "parentTips": "最初はピースを少なく大きく。上手な絵でなくて大丈夫。おもしろい絵のほうが楽しいです。",
+      "variations": [
+        "おじいちゃんおばあちゃんへのプレゼントに",
+        "古い絵はがきや雑誌の写真で"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "crafts"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6011",
+      "title": "石にペイント",
+      "description": "散歩でつるつるの石を集めて、家で絵をかきます：顔、てんとう虫、もよう、短いメッセージ。",
+      "instructions": [
+        "1. 散歩や海辺で、つるつるの平たい石をいくつか選ぶ",
+        "2. 家であらって、かわかす",
+        "3. テーブルに新聞紙をしく",
+        "4. 顔、動物、もよう、短い言葉をかく",
+        "5. かわいたら、ならべたり、プレゼントしたり、だれかが見つけるようにかくしたり"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "つるつるの石",
+        "絵の具またはペン",
+        "新聞紙"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "beach",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "子ども向けの絵の具を使います。",
+      "parentTips": "大人もとなりで1つかいて。静かな時間で、会話が自然に生まれます。",
+      "variations": [
+        "家族の石：1人1こずつ",
+        "お話の石：石を登場人物にして、お話を作る"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

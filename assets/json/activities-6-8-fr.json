@@ -3726,6 +3726,333 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6006",
+      "title": "La maison des lutins",
+      "description": "Construisez une toute petite maison pour des lutins au pied d'un arbre, avec des brindilles, de la mousse, de l'écorce et des cailloux.",
+      "instructions": [
+        "1. Trouvez un coin abrité : le pied d'un arbre, entre des racines, un coin du jardin",
+        "2. Ramassez des matériaux au sol : brindilles, mousse, écorce, cailloux, cupules de gland",
+        "3. Montez des murs et un toit avec des brindilles et de l'écorce",
+        "4. Ajoutez des détails : un chemin de cailloux, un lit de mousse, un bol en cupule",
+        "5. Donnez un nom à la maison et imaginez qui y habite"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Utilisez seulement ce qui est déjà par terre : on n'arrache ni plantes ni mousse.",
+      "parentTips": "Posez des questions plutôt que de donner des idées : « Où dorment-ils ? Qu'est-ce qu'ils mangent ? » L'histoire compte plus que la construction.",
+      "variations": [
+        "Revenir une semaine plus tard voir si elle est toujours là",
+        "Construire tout un village avec plusieurs familles"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "nature",
+        "building",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6007",
+      "title": "Le morpion nature",
+      "description": "Tracez une grille au sol avec un bâton et jouez au morpion : l'un avec des bâtons, l'autre avec des cailloux.",
+      "instructions": [
+        "1. Trouvez un coin de terre ou de sable (ou faites la grille avec quatre longs bâtons)",
+        "2. Tracez la grille de 3×3",
+        "3. Chacun ramasse cinq pions : cinq petits bâtons ou cinq cailloux",
+        "4. Posez un pion chacun votre tour ; trois alignés, c'est gagné",
+        "5. En cinq manches, puis échangez les pions"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal",
+        "beach"
+      ],
+      "skills": [
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Laissez-le gagner parfois et perdre parfois : perdre calmement dans un jeu doux, c'est un bon entraînement.",
+      "variations": [
+        "Pommes de pin contre feuilles",
+        "À la plage, dans le sable mouillé"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6008",
+      "title": "Le memory nature",
+      "description": "Ramassez des paires de trésors naturels (deux feuilles pareilles, deux cailloux semblables…) et jouez au memory sous des « cartes » en feuille.",
+      "instructions": [
+        "1. En promenade, ramassez 6 paires de choses semblables : 2 feuilles de chêne, 2 cailloux ronds, 2 glands…",
+        "2. Posez-les en rangées sur le sol",
+        "3. Couvrez chacune avec une grande feuille ou un morceau d'écorce",
+        "4. Chacun son tour, soulevez deux caches : une paire, on la garde",
+        "5. Quand tout est trouvé, remettez les trésors là où vous les avez pris"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Pas de champignons ni de baies dans les paires.",
+      "parentTips": "Choisir des paires qui se ressemblent, c'est la moitié du jeu : laissez-le décider ce qui est « pareil ».",
+      "variations": [
+        "Les yeux fermés : retrouver les paires au toucher",
+        "Nommer le trésor avant de soulever la cache"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6009",
+      "title": "Le limbo",
+      "description": "Deux personnes tiennent une écharpe ou une corde, chacun passe dessous en se penchant en arrière… et c'est plus bas à chaque tour.",
+      "instructions": [
+        "1. Deux personnes tiennent une écharpe, une corde ou un manche à balai à hauteur de poitrine (ou attachez un bout à une chaise)",
+        "2. Mettez de la musique si vous voulez",
+        "3. Chacun passe dessous en se penchant en arrière, sans toucher",
+        "4. Baissez un peu après chaque tour",
+        "5. Celui qui touche ou pose une main devient porteur"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "une écharpe, une corde ou un manche à balai"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Dégagez l'espace et prévoyez un sol doux (tapis).",
+      "parentTips": "Vous pouvez tenir l'écharpe assis sur une chaise. Applaudissez chaque passage, même les plus maladroits.",
+      "variations": [
+        "Limbo des animaux : passer en crabe, en serpent, en chat",
+        "Passer sur le ventre quand c'est tout bas"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6010",
+      "title": "Mon puzzle maison",
+      "description": "Chacun dessine une image, la découpe en morceaux, puis vous échangez et reconstituez le puzzle de l'autre.",
+      "instructions": [
+        "1. Prenez chacun une feuille épaisse ou du carton (une boîte de céréales, c'est parfait)",
+        "2. Dessinez et coloriez une image qui remplit toute la feuille",
+        "3. Au dos, tracez 6 à 10 pièces avec des lignes simples",
+        "4. Découpez le long des lignes",
+        "5. Échangez les puzzles et reconstituez-les, puis rangez-les dans une enveloppe"
+      ],
+      "ageGroup": "6-8",
+      "duration": 25,
+      "location": "indoor",
+      "materials": [
+        "du papier épais ou du carton",
+        "des crayons ou feutres",
+        "des ciseaux"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "sick-day",
+        "video-call"
+      ],
+      "skills": [
+        "creative",
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Ciseaux à bouts ronds ; un adulte aide pour le carton épais.",
+      "parentTips": "Peu de grosses pièces pour commencer. Votre dessin n'a pas besoin d'être réussi : un dessin rigolo, c'est encore mieux.",
+      "variations": [
+        "Un puzzle à offrir à un grand-parent",
+        "Avec une vieille carte postale ou une image de magazine"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "crafts"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6011",
+      "title": "Les galets peints",
+      "description": "Ramassez des galets lisses en promenade, puis peignez-les à la maison : visages, coccinelles, motifs, petits messages.",
+      "instructions": [
+        "1. En promenade ou à la plage, choisissez quelques galets lisses et plats",
+        "2. À la maison, lavez-les et laissez-les sécher",
+        "3. Couvrez la table de papier journal",
+        "4. Peignez des visages, des animaux, des motifs ou un petit mot",
+        "5. Laissez sécher, puis alignez-les, offrez-les ou cachez-en un pour que quelqu'un le trouve"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "des galets lisses",
+        "de la peinture ou des feutres",
+        "du papier journal"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "beach",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Utilisez une peinture adaptée aux enfants.",
+      "parentTips": "Peignez-en un aussi, côte à côte : c'est un moment calme où les conversations viennent toutes seules.",
+      "variations": [
+        "Une famille de galets, un par personne",
+        "Des galets à histoires : chaque galet est un personnage, puis on invente une histoire avec"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

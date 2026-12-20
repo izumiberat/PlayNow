@@ -3726,6 +3726,333 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6006",
+      "title": "A House for the Little Folk",
+      "description": "Build a tiny house for elves or fairies at the foot of a tree, with twigs, moss, bark and stones.",
+      "instructions": [
+        "1. Find a sheltered spot: the foot of a tree, between roots, a corner of the garden",
+        "2. Collect materials from the ground: twigs, moss, bark, pebbles, acorn cups",
+        "3. Build walls and a roof with twigs and bark",
+        "4. Add details: a pebble path, a moss bed, an acorn-cup bowl",
+        "5. Give the house a name and imagine who lives there"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Use only what is already on the ground: no pulling up plants or moss.",
+      "parentTips": "Ask questions rather than giving ideas: 'Where will they sleep? What do they eat?' The story matters more than the building.",
+      "variations": [
+        "Come back a week later to see if it's still there",
+        "Build a whole village with several families"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "nature",
+        "building",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6007",
+      "title": "Nature Noughts and Crosses",
+      "description": "Draw a grid on the ground with a stick and play noughts and crosses: one player uses sticks, the other uses stones.",
+      "instructions": [
+        "1. Find a patch of earth or sand (or make a grid with four long sticks)",
+        "2. Draw the 3×3 grid",
+        "3. Each player collects five pieces: five small sticks or five stones",
+        "4. Take turns placing a piece; three in a row wins",
+        "5. Best of five, then swap pieces"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal",
+        "beach"
+      ],
+      "skills": [
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Let them win some and lose some: losing calmly in a gentle game is good practice.",
+      "variations": [
+        "Pine cones against leaves",
+        "On the beach, drawn in the wet sand"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6008",
+      "title": "Nature Memory",
+      "description": "Collect pairs of natural treasures (two matching leaves, two similar stones…) and play memory under leaf 'cards'.",
+      "instructions": [
+        "1. On a walk, collect 6 pairs of similar things: 2 oak leaves, 2 round stones, 2 acorns…",
+        "2. Lay them out on the ground in rows",
+        "3. Cover each one with a large leaf or a piece of bark",
+        "4. Take turns lifting two covers: a matching pair, you keep it",
+        "5. When all are found, put them back where they came from"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "No mushrooms or berries in the pairs.",
+      "parentTips": "Choosing pairs that look alike is half the game: let them decide what counts as 'the same'.",
+      "variations": [
+        "Play with eyes closed: find pairs by touch",
+        "Ask the other to name the treasure before lifting"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6009",
+      "title": "Limbo",
+      "description": "Two people hold a scarf or a rope, everyone passes underneath leaning backwards… and it goes lower each round.",
+      "instructions": [
+        "1. Two people hold a scarf, a rope or a broom handle at chest height (or tie one end to a chair)",
+        "2. Put on some music if you like",
+        "3. Everyone passes under it leaning backwards, without touching it",
+        "4. Lower it a little after each round",
+        "5. If you touch it or put a hand down, you become a holder"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "a scarf, a rope or a broom handle"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Clear the space and keep it soft underneath (a rug or carpet).",
+      "parentTips": "You can hold the scarf sitting on a chair. Cheer every pass, even the clumsy ones.",
+      "variations": [
+        "Animal limbo: pass like a crab, a snake, a cat",
+        "Go under on your tummy when it's very low"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6010",
+      "title": "Homemade Puzzle",
+      "description": "Each of you draws a picture, cuts it into pieces, and then you swap and solve each other's puzzle.",
+      "instructions": [
+        "1. Each take a sheet of thick paper or card (a cereal box works well)",
+        "2. Draw and colour a picture that fills the whole sheet",
+        "3. On the back, draw 6 to 10 pieces with simple lines",
+        "4. Cut along the lines",
+        "5. Swap puzzles and put them together, then keep them in an envelope"
+      ],
+      "ageGroup": "6-8",
+      "duration": 25,
+      "location": "indoor",
+      "materials": [
+        "thick paper or card",
+        "pencils or felt pens",
+        "scissors"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "sick-day",
+        "video-call"
+      ],
+      "skills": [
+        "creative",
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Child-safe scissors; an adult helps with thick card.",
+      "parentTips": "Fewer, bigger pieces for a first try. Your drawing doesn't need to be good: a funny one is even better.",
+      "variations": [
+        "Make a puzzle as a present for a grandparent",
+        "Use an old greetings card or a magazine picture"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "crafts"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6011",
+      "title": "Painted Pebbles",
+      "description": "Collect smooth stones on a walk, then paint them at home: faces, ladybirds, patterns, little messages.",
+      "instructions": [
+        "1. On a walk or at the beach, choose a few smooth, flat stones",
+        "2. At home, wash them and let them dry",
+        "3. Cover the table with newspaper",
+        "4. Paint faces, animals, patterns or a short word",
+        "5. Let them dry, then line them up, give them away or hide one for someone to find"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "smooth stones",
+        "paint or felt pens",
+        "newspaper"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "beach",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Use child-safe paint.",
+      "parentTips": "Paint one too, side by side: it's a calm moment where conversations come easily.",
+      "variations": [
+        "A family of stones, one for each person",
+        "Story stones: each stone is a character, then tell a story with them"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

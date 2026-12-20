@@ -3615,6 +3615,339 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3007",
+      "title": "La peinture à l'eau",
+      "description": "Donnez à l'enfant un pinceau et un pot d'eau, et laissez-le « peindre » un mur, une clôture ou le trottoir. Les dessins s'effacent en séchant : rien à nettoyer.",
+      "instructions": [
+        "1. Remplissez un petit pot ou un seau d'eau",
+        "2. Prenez un gros pinceau (ou une éponge)",
+        "3. Sortez et choisissez un mur, une marche ou le trottoir",
+        "4. Peignez des formes, des lettres, des visages géants",
+        "5. Regardez-les disparaître au soleil, et recommencez"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "un pot d'eau",
+        "un pinceau ou une éponge"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "sunny",
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor",
+        "creative"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Restez loin des routes et des surfaces glissantes.",
+      "parentTips": "Peignez aussi avec votre propre pinceau : un grand cœur mouillé sur le mur fait toujours sourire.",
+      "variations": [
+        "Repasser sur des dessins à la craie",
+        "Écrire un mot secret et le deviner avant qu'il sèche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3008",
+      "title": "Les olympiades des flaques",
+      "description": "Bottes aux pieds après la pluie : trouvez des flaques et organisez vos propres olympiades. Le plus gros plouf, le plus long saut, l'atterrissage le plus discret.",
+      "instructions": [
+        "1. Enfilez bottes et vêtements de pluie",
+        "2. Trouvez quelques flaques sur un chemin ou au parc",
+        "3. Épreuve 1 : le plus gros plouf",
+        "4. Épreuve 2 : sauter par-dessus une flaque sans toucher l'eau",
+        "5. Épreuve 3 : la traverser sur la pointe des pieds sans un bruit, puis remettez des médailles imaginaires"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [
+        "des bottes de pluie",
+        "des vêtements imperméables"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "walking",
+        "park"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Choisissez des flaques peu profondes, loin des routes, et vérifiez qu'il n'y a pas de verre cassé.",
+      "parentTips": "Acceptez qu'il se mouille : des vêtements secs l'attendent à la maison, et il s'en souviendra.",
+      "variations": [
+        "Mesurer le plouf : qui arrose la feuille la plus haute ?",
+        "Faire flotter un bateau-feuille dans la plus grande flaque"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3009",
+      "title": "La pâtisserie de boue",
+      "description": "Ouvrez une pâtisserie en plein air : tartes et gâteaux de boue décorés de feuilles, de pétales et de cailloux. Vous êtes le premier client.",
+      "instructions": [
+        "1. Trouvez un coin de jardin ou de parc où l'on peut creuser",
+        "2. Rassemblez de vieux récipients : pots de yaourt, boîte de conserve, cuillère",
+        "3. Mélangez de la terre et un peu d'eau pour faire la « pâte »",
+        "4. Décorez les gâteaux avec des pétales, des feuilles, des petits cailloux",
+        "5. Commandez un gâteau et payez en feuilles : « Combien coûte celui au chocolat ? »"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "de vieux récipients",
+        "une cuillère",
+        "de la terre et de l'eau"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Lavez-vous les mains après. Rien ne va à la bouche.",
+      "parentTips": "Habillez-le avec de vieux vêtements et oubliez la propreté : le jeu salissant est formidable pour les petites mains et l'imagination.",
+      "variations": [
+        "Un gâteau d'anniversaire avec des bougies en brindilles",
+        "Un café de boue avec des pizzas de feuilles"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "nature",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3010",
+      "title": "Le tas de feuilles",
+      "description": "Ratissez un grand tas de feuilles mortes, prenez de l'élan et sautez dedans. Puis refaites-le, encore plus gros.",
+      "instructions": [
+        "1. Trouvez un endroit plein de feuilles sèches (jardin ou parc, là où c'est permis)",
+        "2. Rassemblez ensemble les feuilles en un grand tas, au râteau ou à la main",
+        "3. Vérifiez qu'il n'y a ni bâtons ni cailloux dedans",
+        "4. Chacun son tour, courez et sautez dedans, ou laissez-vous tomber en arrière",
+        "5. Lancez des feuilles en l'air, puis refaites le tas"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "des feuilles sèches",
+        "un râteau (ou vos mains)"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "loud",
+      "situations": [
+        "park",
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "Vérifiez d'abord le tas : pas de bâtons, de cailloux ni d'objets cachés.",
+      "parentTips": "Sautez aussi. Les enfants voient rarement les adultes se lâcher comme ça, et c'est un souvenir pour vous deux.",
+      "variations": [
+        "Cacher une peluche dans le tas et la retrouver",
+        "S'allonger dans les feuilles et les écouter craquer"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3011",
+      "title": "Le dé qui bouge",
+      "description": "Lancez un dé et faites autant de sauts, de tours, de clap ou de pas de lapin. Parfait pour se dépenser et apprendre à compter.",
+      "instructions": [
+        "1. Choisissez ensemble trois mouvements : sauts, tours sur soi, clap",
+        "2. Lancez le dé et comptez les points ensemble",
+        "3. Faites autant du premier mouvement, en comptant à voix haute",
+        "4. Relancez pour le mouvement suivant",
+        "5. Laissez l'enfant inventer un nouveau mouvement à chaque tour (sauts de grenouille, bisous sur la joue)"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "un dé (ou dites simplement un chiffre)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "playdate",
+        "tired"
+      ],
+      "skills": [
+        "motor",
+        "cognitive",
+        "academic"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Tournez doucement et dégagez l'espace autour de vous.",
+      "parentTips": "Vous pouvez lancer depuis le canapé et compter pendant qu'il bouge. Ajoutez un mouvement « repos » pour souffler.",
+      "variations": [
+        "Deux dés pour les plus grands : on additionne",
+        "Dessiner un mouvement sur chaque face d'un grand dé en carton"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3012",
+      "title": "Le surf sur serviette",
+      "description": "L'enfant s'assoit sur une serviette et vous le tirez doucement sur un sol lisse : un surfeur sur les vagues du salon.",
+      "instructions": [
+        "1. Trouvez un sol lisse (carrelage, parquet, sans tapis)",
+        "2. L'enfant s'assoit sur une grande serviette et tient les bords",
+        "3. Tirez doucement la serviette par un bout",
+        "4. Faites des vagues : virages doux, petit tortillement, « grosse vague » (un peu plus vite)",
+        "5. Échangez : peut-il tirer une peluche sur la serviette ?"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "une grande serviette",
+        "un sol lisse"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "playdate"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Allez doucement, loin des coins de meubles et des escaliers.",
+      "parentTips": "De courtes balades suffisent : trois ou quatre vagues et vous riez tous les deux. Mettez-vous à genoux pour épargner votre dos.",
+      "variations": [
+        "Le tirer jusqu'à une « plage » de coussins",
+        "À genoux sur la serviette, en avançant avec les mains"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

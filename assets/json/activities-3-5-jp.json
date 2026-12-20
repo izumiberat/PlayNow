@@ -3616,6 +3616,339 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3007",
+      "title": "水でおえかき",
+      "description": "子どもに筆と水の入った入れ物をわたして、かべやへい、歩道に「ペンキぬり」。かわくと消えるので、片づけはいりません。",
+      "instructions": [
+        "1. 小さな入れ物かバケツに水を入れる",
+        "2. 大きな筆（またはスポンジ）を用意",
+        "3. 外に出て、かべ、階段、歩道などを選ぶ",
+        "4. 形、文字、大きな顔をかく",
+        "5. 日なたで消えていくのをながめて、またかく"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "水の入った入れ物",
+        "筆またはスポンジ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "sunny",
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor",
+        "creative"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "道路やすべりやすい場所からははなれます。",
+      "parentTips": "大人も筆を持っていっしょに。かべに大きなハートをかくと、いつも笑顔になります。",
+      "variations": [
+        "チョークの絵の上をなぞる",
+        "ひみつの言葉を書いて、かわく前に当てる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3008",
+      "title": "水たまりオリンピック",
+      "description": "雨あがりに長ぐつをはいて、水たまりでオリンピック。いちばん大きなしぶき、いちばん長いジャンプ、いちばん静かな着地。",
+      "instructions": [
+        "1. 長ぐつと雨用の服を着る",
+        "2. 道や公園で水たまりをいくつか見つける",
+        "3. 種目1：いちばん大きなしぶき",
+        "4. 種目2：水にふれずに水たまりをとびこえる",
+        "5. 種目3：音を立てずにつま先でわたる。最後は見えないメダルをわたす"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [
+        "長ぐつ",
+        "ぬれてもいい服"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "walking",
+        "park"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "浅くて道路からはなれた水たまりを選び、ガラスなどが落ちていないか確かめます。",
+      "parentTips": "ぬれてもOKにしましょう。家にはかわいた服があるし、きっと思い出に残ります。",
+      "variations": [
+        "しぶきの高さくらべ：いちばん高い葉っぱをぬらせるのはだれ？",
+        "いちばん大きな水たまりに葉っぱのふねをうかべる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3009",
+      "title": "どろんこケーキやさん",
+      "description": "外でケーキやさんを開店。葉っぱや花びら、小石でかざった、どろのパイやケーキ。大人は最初のお客さん。",
+      "instructions": [
+        "1. 庭や公園で、土をほってもいい場所を見つける",
+        "2. 古い入れ物を集める：ヨーグルトのカップ、空きかん、スプーン",
+        "3. 土に少し水をまぜて「生地」を作る",
+        "4. 花びら、葉っぱ、小石でケーキをかざる",
+        "5. ケーキを注文して、葉っぱでお支払い：「チョコケーキはいくらですか？」"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "古い入れ物",
+        "スプーン",
+        "土と水"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "終わったら手をあらいます。口には入れません。",
+      "parentTips": "よごれてもいい服を着せて、きれいさは気にしないで。どろんこ遊びは、小さな手と想像力にすばらしい時間です。",
+      "variations": [
+        "小枝のろうそくをさしたお誕生日ケーキ",
+        "葉っぱのピザがあるどろんこカフェ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "nature",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3010",
+      "title": "落ち葉の山",
+      "description": "かれ葉を集めて大きな山を作り、助走をつけてとびこみます。そしてもう一度、もっと大きく。",
+      "instructions": [
+        "1. かれ葉がたくさんある場所を見つける（してもいい庭や公園で）",
+        "2. いっしょに熊手や手で葉っぱを集めて、大きな山にする",
+        "3. 枝や石が入っていないか確かめる",
+        "4. 順番に走ってとびこむ。後ろ向きにたおれこんでもいい",
+        "5. 葉っぱを空になげて、また山を作る"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "かれ葉",
+        "熊手（または手）"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "loud",
+      "situations": [
+        "park",
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "先に山の中に枝や石、ほかの物がないか確かめます。",
+      "parentTips": "大人もとびこんで。大人がこんなふうにはじけるのを見ることはめったになく、ふたりの思い出になります。",
+      "variations": [
+        "山の中にぬいぐるみをかくして見つける",
+        "葉っぱの上にねころんで、カサカサという音を聞く"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3011",
+      "title": "うごくサイコロ",
+      "description": "サイコロをふって、出た数だけジャンプ、くるくる、手をたたく、うさぎとび。体を動かしながら数の練習にも。",
+      "instructions": [
+        "1. いっしょに3つの動きを決める：ジャンプ、くるくる回る、手をたたく",
+        "2. サイコロをふって、いっしょに点を数える",
+        "3. その数だけ1つ目の動きを、声に出して数えながら",
+        "4. もう一度ふって、次の動き",
+        "5. 毎回、子どもに新しい動きを考えてもらう（かえるとび、ほっぺにチュー）"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "サイコロ（なければ数を言うだけでも）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "playdate",
+        "tired"
+      ],
+      "skills": [
+        "motor",
+        "cognitive",
+        "academic"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "回るときはゆっくり、まわりの物を片づけておきます。",
+      "parentTips": "大人はソファからふって、子どもが動くあいだ数えるだけでもOK。ひと休みしたいときは「おやすみ」の動きを入れて。",
+      "variations": [
+        "大きい子はサイコロ2つで、たし算",
+        "大きな段ボールのサイコロの面に動きをかく"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3012",
+      "title": "タオルでサーフィン",
+      "description": "子どもがタオルに座り、大人がつるつるの床の上をゆっくり引っぱります。リビングの波にのるサーファー。",
+      "instructions": [
+        "1. つるつるの床を選ぶ（タイルやフローリング、ラグなし）",
+        "2. 子どもが大きなタオルに座って、はしを持つ",
+        "3. タオルのはしを持って、ゆっくり引く",
+        "4. 波を作る：ゆるいカーブ、くねくね、「大波」（少しだけ速く）",
+        "5. 交代：子どもがぬいぐるみをのせたタオルを引けるかな？"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "大きなタオル",
+        "つるつるの床"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "playdate"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ゆっくりと。家具の角や階段からはなれて。",
+      "parentTips": "短くて十分。3〜4回波にのれば、ふたりとも笑っています。腰を守るため、ひざをついて引きましょう。",
+      "variations": [
+        "クッションの「ビーチ」まで引っぱる",
+        "タオルの上にひざで立って、手でこいで進む"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }
