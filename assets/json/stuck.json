@@ -680,6 +680,102 @@
    }
   },
   {
+   "id": "home",
+   "e": "🏠",
+   "ages": [
+    "0-2",
+    "3-5",
+    "6-8",
+    "9-12"
+   ],
+   "games": {
+    "0-2": "d0001"
+   },
+   "tx": {
+    "fr": {
+     "t": "Les retrouvailles du soir",
+     "w": "Vous le récupérez après la crèche ou l'école, et c'est là que tout explose.",
+     "say": "« Tu m'as manqué. » Puis 5 minutes rien que pour lui avant le reste : un câlin, s'asseoir ensemble, l'écouter s'il a envie de parler.",
+     "no": "« Tu as été sage ? » ou « Allez, vite, on a plein de choses à faire. »",
+     "why": "Il a tenu toute la journée, et c'est avec vous qu'il se sent assez en sécurité pour lâcher. Les pleurs du soir sont souvent un signe de confiance. Quelques minutes de lien au retour remplissent son réservoir, et la suite de la soirée se passe souvent mieux."
+    },
+    "en": {
+     "t": "Reunion at the end of the day",
+     "w": "You pick them up from nursery or school, and that's when it all falls apart.",
+     "say": "“I missed you.” Then 5 minutes just for them before anything else: a hug, sitting together, listening if they feel like talking.",
+     "no": "“Were you good?” or “Come on, quick, we've got lots to do.”",
+     "why": "They held it together all day, and you're the one they feel safe enough with to let go. Evening tears are often a sign of trust. A few minutes of connection when you meet again fills their tank, and the rest of the evening often goes better."
+    },
+    "ja": {
+     "t": "夕方のお迎え",
+     "w": "保育園や学校にお迎えに行くと、そこで一気にくずれる。",
+     "say": "「会いたかったよ」。そのあと、ほかのことの前に5分だけ子どもの時間を：だっこ、いっしょにすわる、話したければ聞く。",
+     "no": "「いい子にしてた？」や「ほら早く、やることがいっぱいあるんだから」",
+     "why": "一日中がんばってきて、安心できるあなたの前だから気がゆるむのです。夕方の涙は、信頼のしるしであることも多いです。会えたときに少しつながる時間をとると、心のタンクが満たされて、そのあとの夜がうまくいきやすくなります。"
+    },
+    "de": {
+     "t": "Wiedersehen am Abend",
+     "w": "Du holst es von der Kita oder der Schule ab, und genau dann bricht alles zusammen.",
+     "say": "„Du hast mir gefehlt.“ Dann 5 Minuten nur für dein Kind, bevor alles andere kommt: eine Umarmung, zusammen sitzen, zuhören, wenn es erzählen mag.",
+     "no": "„Warst du brav?“ oder „Los, schnell, wir haben viel zu tun.“",
+     "why": "Es hat sich den ganzen Tag zusammengerissen, und bei dir fühlt es sich sicher genug, um loszulassen. Tränen am Abend sind oft ein Zeichen von Vertrauen. Ein paar Minuten Verbindung beim Wiedersehen füllen seinen Tank, und der restliche Abend läuft oft besser."
+    },
+    "es": {
+     "t": "El reencuentro de la tarde",
+     "w": "Lo recoges de la guardería o del colegio, y justo entonces todo estalla.",
+     "say": "«Te he echado de menos.» Luego 5 minutos solo para él antes de lo demás: un abrazo, sentaros juntos, escucharle si quiere hablar.",
+     "no": "«¿Te has portado bien?» o «Venga, rápido, que tenemos mucho que hacer.»",
+     "why": "Ha aguantado todo el día, y contigo se siente lo bastante seguro para soltarlo. Las lágrimas de la tarde suelen ser una señal de confianza. Unos minutos de conexión al reencontraros llenan su depósito, y el resto de la tarde suele ir mejor."
+    }
+   }
+  },
+  {
+   "id": "listen",
+   "e": "🎲",
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "games": {},
+   "tx": {
+    "fr": {
+     "t": "Il n'écoute pas",
+     "w": "Vous l'avez dit trois fois, et rien ne bouge.",
+     "say": "Approchez-vous, touchez son épaule, puis faites-en un jeu ou un choix : « Tu mets tes chaussures en sautant comme un kangourou ou en marchant comme un robot ? »",
+     "no": "« Combien de fois il faut te le dire ?! »",
+     "why": "À cet âge, le cerveau a du mal à passer d'une activité à une autre sur commande, surtout de loin. Un contact, puis un jeu ou un choix entre deux options qui vous vont, lui donnent un peu de pouvoir et l'envie de coopérer."
+    },
+    "en": {
+     "t": "They don't listen",
+     "w": "You've said it three times, and nothing happens.",
+     "say": "Go close, touch their shoulder, then turn it into a game or a choice: “Are you putting your shoes on hopping like a kangaroo or walking like a robot?”",
+     "no": "“How many times do I have to tell you?!”",
+     "why": "At this age the brain struggles to switch from one activity to another on command, especially from across the room. Contact first, then a game or a choice between two options you're fine with, gives them a bit of power and the wish to cooperate."
+    },
+    "ja": {
+     "t": "言うことを聞かない",
+     "w": "3回言っても、何も変わらない。",
+     "say": "近くに行って、肩にふれてから、遊びか選択にします：「くつをはくの、カンガルーみたいにぴょんぴょん？それともロボットみたいに歩く？」",
+     "no": "「何回言ったらわかるの！」",
+     "why": "この年ごろの脳は、言われてすぐに次のことに切りかえるのが苦手です。遠くから言われるとなおさら。まずふれて、それから遊びか、大人がどちらでもいい2つの選択にすると、子どもは自分で決められる気持ちになり、協力しやすくなります。"
+    },
+    "de": {
+     "t": "Es hört nicht",
+     "w": "Du hast es dreimal gesagt, und nichts passiert.",
+     "say": "Geh hin, berühr seine Schulter, und mach dann ein Spiel oder eine Wahl daraus: „Ziehst du die Schuhe an und hüpfst wie ein Känguru, oder läufst du wie ein Roboter?“",
+     "no": "„Wie oft muss ich dir das noch sagen?!“",
+     "why": "In diesem Alter fällt es dem Gehirn schwer, auf Kommando von einer Sache zur nächsten zu wechseln, vor allem aus der Ferne. Erst Kontakt, dann ein Spiel oder eine Wahl zwischen zwei Möglichkeiten, die für dich passen: Das gibt ihm ein bisschen Macht und Lust mitzumachen."
+    },
+    "es": {
+     "t": "No escucha",
+     "w": "Lo has dicho tres veces y nada cambia.",
+     "say": "Acércate, tócale el hombro y conviértelo en un juego o una elección: «¿Te pones los zapatos saltando como un canguro o andando como un robot?»",
+     "no": "«¡¿Cuántas veces te lo tengo que decir?!»",
+     "why": "A esta edad al cerebro le cuesta pasar de una actividad a otra cuando se lo mandan, sobre todo de lejos. Primero el contacto, luego un juego o una elección entre dos opciones que te parezcan bien: le da un poco de poder y ganas de cooperar."
+    }
+   }
+  },
+  {
    "id": "leave",
    "e": "🛝",
    "ages": [
@@ -1009,6 +1105,55 @@
      "say": "«Voy a por pan, ¿me acompañas?» Y luego, caminando, sin insistir: «Estoy aquí si algún día te apetece hablarlo.»",
      "no": "«¿Por qué nunca me cuentas nada?»",
      "why": "Muchos adolescentes hablan más fácilmente uno al lado del otro (en el coche, caminando, cocinando) que cara a cara. Un rato sin presión, sin preguntas en ráfaga, mantiene la puerta abierta. Replegarse un poco forma parte de crecer."
+    }
+   }
+  },
+  {
+   "id": "shout",
+   "e": "💬",
+   "ages": [
+    "0-2",
+    "3-5",
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "games": {},
+   "tx": {
+    "fr": {
+     "t": "J'ai crié",
+     "w": "C'est parti trop fort, et vous vous en voulez.",
+     "say": "Une fois calmé : « Je suis désolé d'avoir crié. J'étais très fatigué, ce n'est pas ta faute. On recommence ? »",
+     "no": "« Tu vois ce que tu me fais faire ? »",
+     "why": "Tous les parents crient parfois. Ce qui compte, c'est de réparer : en vous excusant, vous lui montrez que le lien tient, et vous lui apprenez à réparer à son tour. Inutile de vous justifier longtemps. Et soyez aussi doux avec vous qu'avec lui."
+    },
+    "en": {
+     "t": "I shouted",
+     "w": "It came out too loud, and you feel bad.",
+     "say": "Once you've calmed down: “I'm sorry I shouted. I was really tired, it's not your fault. Shall we start again?”",
+     "no": "“See what you made me do?”",
+     "why": "Every parent shouts sometimes. What matters is the repair: by apologising, you show them the bond holds, and you teach them how to repair too. No need for a long justification. And be as gentle with yourself as with them."
+    },
+    "ja": {
+     "t": "どなってしまった",
+     "w": "つい大きな声が出て、自分を責めている。",
+     "say": "落ち着いてから：「どなってごめんね。すごく疲れてたの。きみのせいじゃないよ。もう一回やり直そうか？」",
+     "no": "「ほら、あなたのせいでこうなったのよ」",
+     "why": "どの親もときにはどなってしまいます。大事なのは、そのあとの仲直り。あやまることで、関係はこわれていないと伝わり、子ども自身も仲直りのしかたを学びます。長い言い訳はいりません。子どもにやさしくするのと同じくらい、自分にもやさしく。"
+    },
+    "de": {
+     "t": "Ich habe geschrien",
+     "w": "Es war zu laut, und du machst dir Vorwürfe.",
+     "say": "Wenn du dich beruhigt hast: „Es tut mir leid, dass ich geschrien habe. Ich war sehr müde, es ist nicht deine Schuld. Fangen wir nochmal an?“",
+     "no": "„Siehst du, wozu du mich bringst?“",
+     "why": "Alle Eltern schreien manchmal. Wichtig ist die Reparatur: Wenn du dich entschuldigst, zeigst du, dass die Verbindung hält, und bringst ihm bei, selbst etwas wiedergutzumachen. Lange Rechtfertigungen braucht es nicht. Und sei so sanft mit dir wie mit deinem Kind."
+    },
+    "es": {
+     "t": "He gritado",
+     "w": "Se te ha ido de las manos y te sientes mal.",
+     "say": "Cuando te hayas calmado: «Siento haber gritado. Estaba muy cansado, no es culpa tuya. ¿Empezamos de nuevo?»",
+     "no": "«¿Ves lo que me haces hacer?»",
+     "why": "Todos los padres gritan alguna vez. Lo que cuenta es reparar: al pedir perdón, le muestras que el vínculo sigue ahí y le enseñas a reparar también. No hace falta justificarse mucho. Y sé tan amable contigo como con él."
     }
    }
   }
