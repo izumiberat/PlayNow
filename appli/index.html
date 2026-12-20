@@ -159,6 +159,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .pick{border:0;border-radius:16px;aspect-ratio:3/4;font-size:2.6rem;color:#fff;cursor:pointer;box-shadow:0 6px 14px rgba(0,0,0,.12)}
 .pick:active{transform:scale(.95)}
 .planbox{margin-top:12px}.planbox label{display:block;font-weight:600;margin-bottom:6px}.planbox input{font:inherit;padding:8px 10px;border:1px solid var(--border);border-radius:10px;max-width:100%}.planbox .acts{border-top:0;margin-top:8px;padding-top:0}
+.qbox{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--border);border-radius:14px;background:var(--card);color:var(--text);margin:4px 0 12px;min-height:48px}
 .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:12px;border-top:1px dashed var(--border)}
 .acts .btn{min-height:42px;padding:8px 14px;font-size:.95rem}
 .jform{display:grid;gap:8px;margin-top:10px}
@@ -356,6 +357,8 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
   <section id="p-favs" role="tabpanel" hidden>
     <h2 data-t="favTitle"></h2>
     <p class="note" data-t="favNote"></p>
+    <input type="search" id="q" class="qbox" autocomplete="off" enterkeyhint="search">
+    <div id="q-list" class="list" style="margin-bottom:12px"></div>
     <div id="fav-plans" class="list" style="margin-bottom:12px"></div>
     <div id="fav-list" class="list"></div>
     <div class="empty" id="fav-empty"><span class="e">💛</span><span data-t="favEmpty"></span></div>
@@ -558,6 +561,14 @@ var U={
  es:{calmT:"Primero tú",calmW:"30 segundos para ti, antes de ayudar al niño",calmS:["Suelta el aire despacio, una vez, solo para ti. No se ha roto nada: estos momentos pasan en todas las casas.","Lo demás puede esperar. Acércate, ponte a su altura, baja la voz.","Ponle nombre con calma: «Es una emoción muy grande. Estoy aquí.» Ofrece un abrazo o quédate a su lado."],calmEnd:"Pasa. Estás aquí, y eso es lo que cuenta."}
 };
 Object.keys(U).forEach(function(k){Object.keys(U[k]).forEach(function(n){T[k][n]=U[k][n];});});
+var X={
+ fr:{qPh:"🔍 Retrouver un jeu (ex. : gorille)",qNone:"Aucun jeu trouvé. Essayez un autre mot.",qMore:"Et {n} autres : précisez votre recherche."},
+ en:{qPh:"🔍 Find a game (e.g. gorilla)",qNone:"No game found. Try another word.",qMore:"And {n} more: try a more precise word."},
+ ja:{qPh:"🔍 遊びをさがす（例：ゴリラ）",qNone:"見つかりませんでした。ほかの言葉でためしてください。",qMore:"ほかに{n}件。言葉をしぼってください。"},
+ de:{qPh:"🔍 Ein Spiel finden (z. B. Gorilla)",qNone:"Kein Spiel gefunden. Versuch ein anderes Wort.",qMore:"Und {n} weitere: Versuch ein genaueres Wort."},
+ es:{qPh:"🔍 Buscar un juego (p. ej. gorila)",qNone:"No hemos encontrado ningún juego. Prueba con otra palabra.",qMore:"Y {n} más: prueba con una palabra más precisa."}
+};
+Object.keys(X).forEach(function(k){Object.keys(X[k]).forEach(function(n){T[k][n]=X[k][n];});});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -667,6 +678,7 @@ function applyLang(){
   $('plan-again').textContent=l.again;$('s-next').textContent=l.next;
   $('site-link').href='../?lang='+S.lang;$('more-site').href='../?lang='+S.lang;$('more-idea').href=$('foot-idea').href='../submit-activity.html?from=app&lang='+S.lang;
   document.querySelector('[data-sl="all"]').textContent=l.slAll;
+  $('q').placeholder=l.qPh;$('q').setAttribute('aria-label',l.qPh.replace(/^🔍\s*/,''));if($('q').value)runSearch();
   $('jtext').placeholder=l.jPh;if(S.tab==='together')renderTogether();
   renderPlanBtns();showInstall();
 }
@@ -897,6 +909,23 @@ function showPlan(p){
 function syncPlan(){var b=$('plan-save'),on=plan&&getList('play.plans').indexOf(pkey(plan))>=0;b.hidden=!plan||plan.items.length<2;b.setAttribute('aria-pressed',!!on);b.textContent=on?L().psaved:L().psave;}
 function togglePlan(){var l=getList('play.plans'),k=pkey(plan),i=l.indexOf(k);if(i>=0)l.splice(i,1);else l.unshift(k);store('play.plans',JSON.stringify(l.slice(0,20)));syncPlan();renderFavs();}
 
+// Find a game by a word in its title or description, across all ages (chosen ages first). Accents and case ignored.
+function norm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[-'’_.,!?«»“”]+/g,' ').replace(/\s+/g,' ');}
+function runSearch(){
+  var q=norm($('q').value.trim()),box=$('q-list');box.innerHTML='';if(q.length<2)return;
+  var lang=S.lang;
+  Promise.all(AGES.map(function(a){return getAge(a).catch(function(){return [];});})).then(function(r){
+    if(S.lang!==lang||norm($('q').value.trim())!==q)return;
+    var mine=[],other=[];
+    r.forEach(function(li){li.forEach(function(a){var t=norm(a.x.title),d=norm(a.x.description);
+      if(t.indexOf(q)<0&&d.indexOf(q)<0)return;a.qs=t.indexOf(q)>=0?0:1;(S.ages.indexOf(a.age)>=0?mine:other).push(a);});});
+    var by=function(x,y){return x.qs-y.qs;},all=mine.sort(by).concat(other.sort(by)),l=L();box.innerHTML='';
+    if(!all.length){box.appendChild(el('p','muted',l.qNone));return;}
+    all.slice(0,15).forEach(function(a){box.appendChild(card(a));});
+    if(all.length>15)box.appendChild(el('p','muted',l.qMore.replace('{n}',all.length-15)));
+  });
+}
+$('q').addEventListener('input',function(){clearTimeout(runSearch.t);runSearch.t=setTimeout(runSearch,250);});
 function renderFavs(){
   var f=getList('play.favs'),pl=getList('play.plans'),hs=getList('play.hist'),ages={};
   f.concat(hs).forEach(function(k){ages[k.split(':')[0]]=1;});pl.forEach(function(k){String(k.split('|')[1]).split('+').forEach(function(a){ages[a]=1;});});

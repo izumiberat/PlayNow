@@ -4162,6 +4162,169 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6014",
+      "title": "まつぼっくりのえさ台",
+      "description": "まつぼっくりに油と種をつけて、外につるします。次の日から、どんな鳥が食べに来るか観察。冬にぴったりの工作です。",
+      "instructions": [
+        "1. かわいたまつぼっくりの上にひもを結ぶ",
+        "2. 植物性の油脂かラードをやわらかくする（とかさなくてOK）",
+        "3. スプーンや指で、かさのすき間にぬる",
+        "4. お皿の上で、鳥のえさの種をまぶす",
+        "5. 枝やベランダにつるして、窓から観察"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "まつぼっくり",
+        "ひも",
+        "植物性の油脂かラード",
+        "鳥のえさの種",
+        "お皿"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "fall,winter",
+      "safetyNotes": "家族にナッツアレルギーがある場合はピーナッツバターは使わないでください。ねこがとどかない場所につるします。",
+      "parentTips": "窓から見える場所に。だれが来たかを見るのが、朝の小さな習慣になります。",
+      "variations": [
+        "半分のオレンジの皮をカップにする",
+        "来た鳥のリストをつくる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "craft",
+        "birds"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6015",
+      "title": "重そうの火山",
+      "description": "小さな火山をつくって、重そうとお酢でふん火させます。どうなるかいっしょに予想して、1つだけ変えてもう一度。",
+      "instructions": [
+        "1. 小さなびんかコップをトレーにのせる（外か流しで）",
+        "2. まわりに粘土、砂、丸めたアルミホイルで火山をつくる",
+        "3. 中に重そうスプーン2はい、食器用洗剤1てき、食紅を入れる",
+        "4. 「どうなると思う？」と聞く",
+        "5. お酢を注いでふん火を見る。次はお酢を多め・少なめで"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "小さなびんかコップ",
+        "トレー",
+        "重そう",
+        "お酢",
+        "食器用洗剤",
+        "食紅（なくてもOK）",
+        "粘土、砂、アルミホイル"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "sunny"
+      ],
+      "skills": [
+        "science",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "all",
+      "safetyNotes": "お酢が目に入らないように。トレーの上か外で。",
+      "parentTips": "予想するのも、1つずつ変えるのも子どもに。それが本物の実験です。",
+      "variations": [
+        "温かいお酢と冷たいお酢、どちらがよくふき出す？",
+        "冬は雪の中に火山をつくる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "science",
+        "experiment"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6016",
+      "title": "ロボットのおとうさん・おかあさん",
+      "description": "大人が、言われたとおりにしか動かないロボットに。子どもが1歩ずつ「プログラム」して、ゴールまで連れていきます。画面なしのプログラミングで、大わらい。",
+      "instructions": [
+        "1. ゴールを決める：クッションを取ってくる、ソファにすわる、ドアにさわる",
+        "2. 「ぼく・わたしはロボット。言われたとおりにしか動かないよ」と説明",
+        "3. 子どもが1つずつ命令：「2歩前」「右を向いて」「うでを上げて」",
+        "4. 命令どおりに正確に動く。かべに向かっても（そっと）",
+        "5. ゴールに着いたら交代。子どもがロボットに"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "language"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "通り道を片づけて、ゆっくり動きます。",
+      "parentTips": "言葉どおりすぎるのが楽しいところ。反対を向いたまま「クッションをひろって」など。",
+      "variations": [
+        "先に紙に矢印でプログラムを書いてから動く",
+        "「3回くりかえす」命令を加える"
+      ],
+      "source": "traditional",
+      "tags": [
+        "coding",
+        "logic",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

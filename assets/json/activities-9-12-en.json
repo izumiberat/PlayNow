@@ -3650,6 +3650,176 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9003",
+      "title": "Garden in a Jar",
+      "description": "Build a tiny garden in a glass jar: layers of gravel and soil, small plants or moss. Then look after it together over the following weeks.",
+      "instructions": [
+        "1. Clean a big glass jar with a wide opening",
+        "2. Add a layer of small gravel, then a layer of potting soil",
+        "3. Plant 2 or 3 small plants (succulents, fern, moss) with a spoon",
+        "4. Add decorations: a pebble, a twig, a small figurine",
+        "5. Water lightly and place it in the light, but not in direct sun"
+      ],
+      "ageGroup": "9-12",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "a big glass jar",
+        "small gravel",
+        "potting soil",
+        "2 or 3 small plants or moss",
+        "a spoon"
+      ],
+      "prep": "extended",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "science",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "all",
+      "safetyNotes": "Wash hands after handling soil. Only take moss from your own garden.",
+      "parentTips": "Let your child design the landscape; you can be the assistant who hands things over.",
+      "variations": [
+        "Add a tiny path of sand",
+        "Keep a drawing journal of how it changes each week"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "plants",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9004",
+      "title": "Make a Kite",
+      "description": "Build a simple kite from a bin bag and two sticks, then fly it together on a windy day. Building it is half the fun.",
+      "instructions": [
+        "1. Cross two light sticks (one longer) and tie them tightly in the middle",
+        "2. Cut a diamond from a bin bag a little bigger than the frame",
+        "3. Fold the edges over the sticks and tape them down",
+        "4. Tie a long string where the sticks cross, and add a tail of ribbon",
+        "5. Go to an open space on a windy day: one holds the kite, the other runs with the string"
+      ],
+      "ageGroup": "9-12",
+      "duration": 60,
+      "location": "any",
+      "materials": [
+        "2 light sticks or garden canes",
+        "a bin bag",
+        "strong tape",
+        "scissors",
+        "a long string",
+        "ribbon for the tail"
+      ],
+      "prep": "extended",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "sunny"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Fly it in an open space, far from roads, trees and power lines.",
+      "parentTips": "If it won't fly, try a longer tail: testing and adjusting together is part of the project.",
+      "variations": [
+        "Decorate it with marker before flying",
+        "Make two and compare designs"
+      ],
+      "source": "traditional",
+      "tags": [
+        "craft",
+        "wind",
+        "outdoor",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9005",
+      "title": "Back in Time",
+      "description": "Pick a moment in history your child is curious about and act it out at home, with costumes made from what you have. Learn a little, laugh a lot.",
+      "instructions": [
+        "1. Choose a moment together: a castle siege, the first Moon landing, a Roman market…",
+        "2. Look up 3 facts about it (a book, an encyclopedia, a quick search together)",
+        "3. Make costumes and props from what's at home: sheets, cardboard, hats",
+        "4. Write a short scene: who's there, what happens, one line each",
+        "5. Perform it for the family, then swap roles"
+      ],
+      "ageGroup": "9-12",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "sheets, scarves, hats",
+        "cardboard",
+        "a book or encyclopedia (optional)"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "Follow their curiosity: a moment they choose themselves sticks far better than a school topic.",
+      "variations": [
+        "Interview a historical figure played by the other person",
+        "Film the scene and watch it together"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "history",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }
