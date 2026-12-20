@@ -776,6 +776,53 @@
    }
   },
   {
+   "id": "praise",
+   "e": "🖍️",
+   "ages": [
+    "3-5",
+    "6-8",
+    "9-12"
+   ],
+   "games": {},
+   "tx": {
+    "fr": {
+     "t": "Il me montre son dessin",
+     "w": "« Regarde ! » Et vous répondez « C'est beau ! » sans vraiment regarder.",
+     "say": "Regardez vraiment, puis décrivez ce que vous voyez : « Tu as mis beaucoup de bleu. Et là, c'est qui ? » Ou dites ce que vous ressentez : « Ce soleil me donne le sourire. »",
+     "no": "« Bravo, c'est magnifique, tu es un vrai artiste ! » (à chaque fois)",
+     "why": "Un « c'est beau » automatique lui dit peu de choses. Décrire montre que vous avez vraiment regardé, et l'invite à raconter. Il apprend à juger son travail lui-même, sans dépendre des compliments. Ça marche aussi pour une tour, un saut, un devoir."
+    },
+    "en": {
+     "t": "They show me their drawing",
+     "w": "“Look!” And you say “That's lovely!” without really looking.",
+     "say": "Really look, then describe what you see: “You used lots of blue. And who's this?” Or say how it makes you feel: “This sun makes me smile.”",
+     "no": "“Well done, it's amazing, you're a real artist!” (every time)",
+     "why": "An automatic “lovely” tells them little. Describing shows you really looked, and invites them to tell you more. They learn to judge their own work without depending on compliments. It works for a tower, a jump or homework too."
+    },
+    "ja": {
+     "t": "絵を見せてくれた",
+     "w": "「見て！」と言われて、ちゃんと見ないまま「じょうずだね！」と答えてしまう。",
+     "say": "しっかり見てから、見えたことを言葉にします：「青をたくさん使ったね。ここにいるのはだれ？」 または感じたことを：「この太陽を見ると、にこにこしちゃう」",
+     "no": "「すごい、天才だね！」（毎回）",
+     "why": "決まり文句の「じょうず」は、あまり伝わりません。見えたことを言うと、ちゃんと見てくれたとわかり、子どもはもっと話したくなります。ほめ言葉にたよらずに、自分で自分の作品を感じられるようになります。積み木の塔や、ジャンプや、宿題にも使えます。"
+    },
+    "de": {
+     "t": "Es zeigt mir sein Bild",
+     "w": "„Schau mal!“ Und du sagst „Schön!“, ohne richtig hinzusehen.",
+     "say": "Schau wirklich hin und beschreib, was du siehst: „Du hast viel Blau genommen. Und wer ist das?“ Oder sag, was es in dir auslöst: „Diese Sonne bringt mich zum Lächeln.“",
+     "no": "„Super, wunderschön, du bist ein echter Künstler!“ (jedes Mal)",
+     "why": "Ein automatisches „schön“ sagt ihm wenig. Beschreiben zeigt, dass du wirklich hingesehen hast, und lädt zum Erzählen ein. So lernt es, seine Arbeit selbst einzuschätzen, ohne von Lob abhängig zu sein. Das klappt auch bei einem Turm, einem Sprung oder Hausaufgaben."
+    },
+    "es": {
+     "t": "Me enseña su dibujo",
+     "w": "«¡Mira!» Y respondes «¡Qué bonito!» sin mirar de verdad.",
+     "say": "Mira de verdad y luego describe lo que ves: «Has usado mucho azul. ¿Y quién es este?» O di lo que sientes: «Este sol me hace sonreír.»",
+     "no": "«¡Bravo, precioso, eres todo un artista!» (cada vez)",
+     "why": "Un «qué bonito» automático le dice poco. Describir demuestra que has mirado de verdad y le invita a contar más. Aprende a valorar su trabajo por sí mismo, sin depender de los elogios. También sirve para una torre, un salto o los deberes."
+    }
+   }
+  },
+  {
    "id": "leave",
    "e": "🛝",
    "ages": [
