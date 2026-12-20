@@ -3160,6 +3160,221 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "d0001",
+      "title": "Fredonner sur l'épaule",
+      "description": "Tenez bébé sur votre épaule et fredonnez un air doux avec de petites pauses. Dans les pauses, bébé bouge, regarde ou fait un son : une toute petite conversation.",
+      "instructions": [
+        "1. Tenez bébé bien calé sur votre épaule ou contre vous",
+        "2. Fredonnez un air simple et doux",
+        "3. Arrêtez-vous une ou deux secondes",
+        "4. Reprenez, et regardez s'il se calme, lève les yeux ou fait un son",
+        "5. Arrêtez après quelques tours, quand il est apaisé"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "bedtime",
+        "tired"
+      ],
+      "skills": [
+        "emotional",
+        "language"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Soutenez toujours la tête et la nuque. Des pauses douces, jamais brusques.",
+      "parentTips": "Gardez le même air à chaque fois : bébé aime ce qu'il reconnaît, et ça peut devenir votre chanson pour apaiser.",
+      "variations": [
+        "Chuchoter au lieu de fredonner",
+        "Se balancer doucement au rythme"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music",
+        "calm",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d0002",
+      "title": "La chanson des chaussettes",
+      "description": "Bébé sur le dos, chantez une petite chanson sur ses pieds pendant qu'il gigote en chaussettes. Le temps au sol devient un jeu.",
+      "instructions": [
+        "1. Allongez bébé sur le dos sur une couverture, en chaussettes",
+        "2. Touchez doucement un pied, puis l'autre",
+        "3. Chantez une phrase simple : « Tape, tape, petits pieds, tape en rythme ! »",
+        "4. Faites une pause et attendez un coup de pied, puis applaudissez et rechantez",
+        "5. Arrêtez quand il se lasse"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "des chaussettes douces"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "diaper-change"
+      ],
+      "skills": [
+        "motor",
+        "language"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Restez juste à côté de bébé, sur une surface plate et sûre.",
+      "parentTips": "Reprenez la même phrase à chaque fois : bébé apprend à relier ses coups de pied à votre voix.",
+      "variations": [
+        "Sans chaussettes, chanter pour les orteils",
+        "Taper le rythme doucement sur la couverture au lieu de chanter"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d0003",
+      "title": "Regarde ma main",
+      "description": "Pour un tout-petit : ouvrez et fermez lentement la main devant son visage et laissez-le la suivre des yeux. Pas besoin de jouet, votre main le fascine.",
+      "instructions": [
+        "1. Choisissez un moment calme où bébé est bien réveillé",
+        "2. Placez votre main à environ 25 cm de son visage",
+        "3. Ouvrez lentement les doigts, puis refermez-les",
+        "4. Déplacez doucement la main de gauche à droite pour qu'il la suive",
+        "5. Arrêtez quand il détourne le regard : c'est qu'il en a assez"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "diaper-change"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Bougez lentement et restez à une distance confortable.",
+      "parentTips": "Les bébés voient le mieux à 20–30 cm : juste la distance jusqu'à votre visage quand vous le portez.",
+      "variations": [
+        "Faire bouger un doigt à la fois",
+        "Avec les deux mains, comme une petite danse"
+      ],
+      "source": "traditional",
+      "tags": [
+        "visual",
+        "calm"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d0004",
+      "title": "On attache Nounours !",
+      "description": "Avant un trajet, l'enfant attache son nounours dans un siège auto pour de faux. Jouer la routine rend le vrai moment de la ceinture plus facile.",
+      "instructions": [
+        "1. Faites un « siège auto » avec une boîte, une chaise ou une poussette de poupée",
+        "2. L'enfant y installe son nounours",
+        "3. Ensemble, attachez les « sangles » (un foulard, un ruban) : « Clic ! Nounours est en sécurité »",
+        "4. Faites semblant de conduire : « Vroum, on part chez Mamie ! »",
+        "5. Puis c'est son tour dans le vrai siège : « Clic, comme Nounours ! »"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "un nounours ou une poupée",
+        "une boîte, une chaise ou une poussette jouet",
+        "un foulard ou un ruban"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "travel",
+        "car-ride"
+      ],
+      "skills": [
+        "social",
+        "language",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Utilisez un foulard doux, jamais de cordelette, et restez à côté.",
+      "parentTips": "Laissez-le vérifier que Nounours est bien attaché : souvent, il voudra vérifier sa propre ceinture aussi.",
+      "variations": [
+        "Nounours a peur : l'enfant le rassure",
+        "Faire pareil pour le bain ou le change"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "routine"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

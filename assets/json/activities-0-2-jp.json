@@ -3160,6 +3160,221 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-20T10:30:00Z"
+    },
+    {
+      "id": "d0001",
+      "title": "かたの上でハミング",
+      "description": "赤ちゃんをかたに抱いて、小さな休みを入れながらやさしくハミング。休みの間に、赤ちゃんが動いたり、見たり、声を出したり。小さな会話です。",
+      "instructions": [
+        "1. 赤ちゃんをかたか胸にしっかり抱く",
+        "2. かんたんでやさしいメロディーをハミング",
+        "3. 1〜2秒止まる",
+        "4. また始めて、落ち着くか、見上げるか、声を出すか見る",
+        "5. 何回かして、落ち着いたらおしまい"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "bedtime",
+        "tired"
+      ],
+      "skills": [
+        "emotional",
+        "language"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "頭と首をいつも支えます。休みはやさしく、びっくりさせないように。",
+      "parentTips": "毎回同じメロディーで。赤ちゃんは知っているものが大好き。落ち着くための歌になります。",
+      "variations": [
+        "ハミングのかわりにささやく",
+        "リズムに合わせてゆっくりゆれる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music",
+        "calm",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d0002",
+      "title": "くつしたキックのうた",
+      "description": "赤ちゃんをあお向けにして、くつしたの足をバタバタさせている間に、足の歌をうたいます。ふだんのねんねの時間があそびに。",
+      "instructions": [
+        "1. くつしたをはいた赤ちゃんを、ブランケットの上にあお向けにねかせる",
+        "2. 片方の足、もう片方の足に、そっとさわる",
+        "3. かんたんな歌を：「キック キック ちいさなあし、リズムにあわせて キック！」",
+        "4. 止まってキックを待ち、できたらほめて、またうたう",
+        "5. あきたらおしまい"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "やわらかいくつした"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "diaper-change"
+      ],
+      "skills": [
+        "motor",
+        "language"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "安全で平らな場所で、赤ちゃんのすぐそばにいます。",
+      "parentTips": "毎回同じフレーズで。キックと声がつながることを、赤ちゃんが覚えます。",
+      "variations": [
+        "くつしたをぬいで、足の指の歌",
+        "うたうかわりに、ブランケットをやさしくトントン"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d0003",
+      "title": "手を見てね",
+      "description": "生まれたばかりの赤ちゃんに：顔の前で手をゆっくり開いたりとじたりして、目で追ってもらいます。おもちゃはいりません。あなたの手がいちばんのおもちゃ。",
+      "instructions": [
+        "1. 赤ちゃんが起きていて、落ち着いている時間を選ぶ",
+        "2. 顔から25cmくらいのところに手を出す",
+        "3. ゆっくり指を開いて、とじる",
+        "4. 手を左右にそっと動かして、目で追ってもらう",
+        "5. 目をそらしたらおしまい。もう十分のサインです"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "diaper-change"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ゆっくり動かし、ちょうどいい距離を保ちます。",
+      "parentTips": "赤ちゃんがいちばんよく見えるのは20〜30cm。抱っこしたときのあなたの顔までの距離です。",
+      "variations": [
+        "指を1本ずつ動かす",
+        "両手で小さなダンスのように"
+      ],
+      "source": "traditional",
+      "tags": [
+        "visual",
+        "calm"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d0004",
+      "title": "くまさん、シートベルト！",
+      "description": "おでかけの前に、子どもがぬいぐるみを「チャイルドシート」にのせてベルトをしめるごっこ遊び。くり返し遊ぶと、本物のベルトもスムーズに。",
+      "instructions": [
+        "1. 箱、いす、人形のベビーカーで「チャイルドシート」をつくる",
+        "2. 子どもがくまさんをすわらせる",
+        "3. いっしょに「ベルト」（スカーフ、リボン）をしめる：「カチッ！くまさん、安全だね」",
+        "4. 運転するまね：「ブーン、おばあちゃんちに出発！」",
+        "5. 次は本物のシートで：「カチッ、くまさんといっしょ！」"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "ぬいぐるみか人形",
+        "箱、いす、おもちゃのベビーカー",
+        "スカーフかリボン"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "travel",
+        "car-ride"
+      ],
+      "skills": [
+        "social",
+        "language",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "やわらかいスカーフを使い、ひもは使わないで。そばにいてください。",
+      "parentTips": "くまさんのベルトの確認役を子どもに。自分のベルトも確かめたくなります。",
+      "variations": [
+        "くまさんがこわがっている：子どもがはげます",
+        "おふろやおむつがえでも同じように"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "routine"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }
