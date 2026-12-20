@@ -4162,6 +4162,169 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6014",
+      "title": "La mangeoire pomme de pin",
+      "description": "Enrobez une pomme de pin de graisse et de graines, puis suspendez-la dehors. Les jours suivants, regardez quels oiseaux viennent manger. Un joli projet d'hiver.",
+      "instructions": [
+        "1. Nouez une ficelle en haut d'une pomme de pin bien sèche",
+        "2. Ramollissez de la graisse végétale ou du saindoux (pas besoin de faire fondre)",
+        "3. Étalez-la dans les écailles avec une cuillère ou les doigts",
+        "4. Roulez la pomme de pin dans des graines sur une assiette",
+        "5. Suspendez-la à une branche ou au balcon, et observez depuis la fenêtre"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "une pomme de pin",
+        "de la ficelle",
+        "de la graisse végétale ou du saindoux",
+        "des graines pour oiseaux",
+        "une assiette"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "fall,winter",
+      "safetyNotes": "Évitez le beurre de cacahuète si quelqu'un à la maison est allergique. Suspendez-la hors de portée des chats.",
+      "parentTips": "Placez-la visible depuis une fenêtre : regarder qui est passé devient un petit rituel du matin.",
+      "variations": [
+        "Utiliser une demi-écorce d'orange comme coupelle",
+        "Tenir la liste des oiseaux qui viennent"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "craft",
+        "birds"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6015",
+      "title": "Le volcan au bicarbonate",
+      "description": "Construisez un petit volcan et faites-le entrer en éruption avec du bicarbonate et du vinaigre. Devinez ensemble ce qui va se passer, puis recommencez en changeant une seule chose.",
+      "instructions": [
+        "1. Posez une petite bouteille ou un verre sur un plateau, dehors ou dans l'évier",
+        "2. Modelez un volcan autour avec de la pâte à modeler, du sable ou du papier alu froissé",
+        "3. Mettez dedans 2 cuillères de bicarbonate, une goutte de liquide vaisselle et de colorant",
+        "4. Demandez : « À ton avis, qu'est-ce qui va se passer ? »",
+        "5. Versez du vinaigre et regardez l'éruption. Puis essayez avec plus ou moins de vinaigre"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "une petite bouteille ou un verre",
+        "un plateau",
+        "du bicarbonate de soude",
+        "du vinaigre",
+        "du liquide vaisselle",
+        "du colorant (facultatif)",
+        "de la pâte à modeler, du sable ou du papier alu"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "sunny"
+      ],
+      "skills": [
+        "science",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "all",
+      "safetyNotes": "Gardez le vinaigre loin des yeux. Faites-le sur un plateau ou dehors.",
+      "parentTips": "Laissez l'enfant faire les hypothèses et changer une seule chose à la fois : c'est de la vraie science.",
+      "variations": [
+        "Vinaigre tiède ou froid : lequel fait la plus grosse éruption ?",
+        "En hiver, un volcan dans un bol de neige"
+      ],
+      "source": "traditional",
+      "tags": [
+        "science",
+        "experiment"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6016",
+      "title": "Le parent robot",
+      "description": "Vous devenez un robot qui n'obéit qu'à des ordres précis. L'enfant vous « programme » pas à pas pour atteindre une cible. Du code sans écran, et beaucoup de rires.",
+      "instructions": [
+        "1. Choisissez une cible : rapporter un coussin, s'asseoir sur le canapé, toucher la porte",
+        "2. Expliquez : « Je suis un robot. Je fais exactement ce que tu dis. »",
+        "3. L'enfant donne un ordre à la fois : « 2 pas en avant », « tourne à droite », « lève le bras »",
+        "4. Exécutez chaque ordre à la lettre, même s'il vous envoie dans le mur (doucement)",
+        "5. Quand vous atteignez la cible, on échange : l'enfant devient le robot"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "language"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "Dégagez le passage et bougez lentement.",
+      "parentTips": "Prendre les ordres trop au pied de la lettre, c'est tout le jeu : « Ramasse le coussin » alors que vous êtes tourné dans le mauvais sens.",
+      "variations": [
+        "Écrire d'abord le programme avec des flèches sur un papier, puis le lancer",
+        "Ajouter un ordre « répète 3 fois »"
+      ],
+      "source": "traditional",
+      "tags": [
+        "coding",
+        "logic",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

@@ -3650,6 +3650,176 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9003",
+      "title": "Le jardin en bocal",
+      "description": "Créez un mini-jardin dans un bocal en verre : couches de graviers et de terre, petites plantes ou mousse. Puis prenez-en soin ensemble les semaines suivantes.",
+      "instructions": [
+        "1. Lavez un grand bocal en verre à large ouverture",
+        "2. Mettez une couche de petits graviers, puis une couche de terreau",
+        "3. Plantez 2 ou 3 petites plantes (plantes grasses, fougère, mousse) avec une cuillère",
+        "4. Ajoutez des décors : un galet, une brindille, une petite figurine",
+        "5. Arrosez un peu et posez-le à la lumière, mais pas en plein soleil"
+      ],
+      "ageGroup": "9-12",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "un grand bocal en verre",
+        "des petits graviers",
+        "du terreau",
+        "2 ou 3 petites plantes ou de la mousse",
+        "une cuillère"
+      ],
+      "prep": "extended",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "science",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "all",
+      "safetyNotes": "Lavez-vous les mains après avoir touché la terre. Prenez la mousse uniquement dans votre propre jardin.",
+      "parentTips": "Laissez l'enfant imaginer le paysage ; vous pouvez être l'assistant qui tend les choses.",
+      "variations": [
+        "Ajouter un petit chemin de sable",
+        "Tenir un carnet de dessins de son évolution chaque semaine"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "plants",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9004",
+      "title": "Fabriquer un cerf-volant",
+      "description": "Construisez un cerf-volant simple avec un sac poubelle et deux baguettes, puis faites-le voler ensemble un jour de vent. La fabrication, c'est déjà la moitié du plaisir.",
+      "instructions": [
+        "1. Croisez deux baguettes légères (une plus longue) et attachez-les bien serrées au milieu",
+        "2. Découpez dans un sac poubelle un losange un peu plus grand que l'armature",
+        "3. Repliez les bords sur les baguettes et scotchez-les",
+        "4. Attachez une longue ficelle au croisement et ajoutez une queue en ruban",
+        "5. Allez dans un grand espace un jour de vent : l'un tient le cerf-volant, l'autre court avec la ficelle"
+      ],
+      "ageGroup": "9-12",
+      "duration": 60,
+      "location": "any",
+      "materials": [
+        "2 baguettes légères ou tuteurs",
+        "un sac poubelle",
+        "du scotch solide",
+        "des ciseaux",
+        "une longue ficelle",
+        "du ruban pour la queue"
+      ],
+      "prep": "extended",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "sunny"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Faites-le voler dans un grand espace dégagé, loin des routes, des arbres et des lignes électriques.",
+      "parentTips": "S'il ne vole pas, essayez une queue plus longue : tester et ajuster ensemble fait partie du projet.",
+      "variations": [
+        "Le décorer au feutre avant de le faire voler",
+        "En fabriquer deux et comparer"
+      ],
+      "source": "traditional",
+      "tags": [
+        "craft",
+        "wind",
+        "outdoor",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9005",
+      "title": "Remonter le temps",
+      "description": "Choisissez un moment de l'histoire qui intrigue l'enfant et jouez-le à la maison, avec des costumes faits de ce que vous avez. On apprend un peu, on rit beaucoup.",
+      "instructions": [
+        "1. Choisissez ensemble un moment : un siège de château, les premiers pas sur la Lune, un marché romain…",
+        "2. Trouvez 3 faits à son sujet (un livre, une encyclopédie, une petite recherche ensemble)",
+        "3. Faites costumes et accessoires avec ce qu'il y a à la maison : draps, carton, chapeaux",
+        "4. Écrivez une courte scène : qui est là, ce qui se passe, une réplique chacun",
+        "5. Jouez-la devant la famille, puis échangez les rôles"
+      ],
+      "ageGroup": "9-12",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "draps, foulards, chapeaux",
+        "du carton",
+        "un livre ou une encyclopédie (facultatif)"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "Suivez sa curiosité : un moment qu'il a choisi lui-même marque bien plus qu'un sujet d'école.",
+      "variations": [
+        "Interviewer un personnage historique joué par l'autre",
+        "Filmer la scène et la regarder ensemble"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "history",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

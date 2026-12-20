@@ -3650,6 +3650,176 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9003",
+      "title": "びんの中の庭",
+      "description": "ガラスびんの中に小さな庭をつくります。小石と土を重ねて、小さな植物やこけを植えます。その後は何週間か、いっしょにお世話を。",
+      "instructions": [
+        "1. 口の広い大きなガラスびんを洗う",
+        "2. 小石を一層、その上に培養土を一層",
+        "3. スプーンで小さな植物（多肉植物、シダ、こけ）を2〜3本植える",
+        "4. かざりを置く：小石、小枝、小さな人形",
+        "5. 少し水をやって、明るい場所に（直射日光はさける）"
+      ],
+      "ageGroup": "9-12",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "大きなガラスびん",
+        "小石",
+        "培養土",
+        "小さな植物かこけ2〜3本",
+        "スプーン"
+      ],
+      "prep": "extended",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "science",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "all",
+      "safetyNotes": "土をさわったら手を洗います。こけは自分の家の庭のものだけを使いましょう。",
+      "parentTips": "景色を考えるのは子どもに。大人は道具をわたすアシスタント役で。",
+      "variations": [
+        "砂で小道をつくる",
+        "毎週の変化を絵日記にする"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "plants",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9004",
+      "title": "たこをつくろう",
+      "description": "ごみぶくろと2本の棒で、かんたんなたこをつくり、風の日にいっしょにあげます。つくるところから、もう楽しい。",
+      "instructions": [
+        "1. 軽い棒を2本（1本は長め）十字にして、まん中をしっかり結ぶ",
+        "2. ごみぶくろを、骨組みより少し大きいひし形に切る",
+        "3. はしを棒にかぶせて折り、テープでとめる",
+        "4. 十字のところに長い糸を結び、リボンでしっぽをつける",
+        "5. 風の日に広い場所へ。1人がたこを持ち、もう1人が糸を持って走る"
+      ],
+      "ageGroup": "9-12",
+      "duration": 60,
+      "location": "any",
+      "materials": [
+        "軽い棒か園芸用の支柱2本",
+        "ごみぶくろ",
+        "強いテープ",
+        "はさみ",
+        "長い糸",
+        "しっぽ用のリボン"
+      ],
+      "prep": "extended",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "sunny"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "広い場所で。道路、木、電線からはなれてあげます。",
+      "parentTips": "あがらなければ、しっぽを長くしてみて。いっしょにためして直すのも、このあそびの一部です。",
+      "variations": [
+        "あげる前にマーカーでかざる",
+        "2つつくって、くらべる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "craft",
+        "wind",
+        "outdoor",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9005",
+      "title": "タイムスリップ劇場",
+      "description": "子どもが気になる歴史の場面を1つ選んで、家にあるもので衣装をつくって演じます。少し学んで、たくさん笑う。",
+      "instructions": [
+        "1. いっしょに場面を選ぶ：お城のこうげき、月への着陸、ローマの市場…",
+        "2. それについて3つ調べる（本、図鑑、いっしょにかんたんに検索）",
+        "3. 家にあるもので衣装と小道具を：シーツ、だんボール、ぼうし",
+        "4. 短い場面を書く：だれがいて、何が起きるか、1人1せりふ",
+        "5. 家族の前で演じて、役を交代"
+      ],
+      "ageGroup": "9-12",
+      "duration": 45,
+      "location": "indoor",
+      "materials": [
+        "シーツ、スカーフ、ぼうし",
+        "だんボール",
+        "本か図鑑（なくてもOK）"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "some",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "子どもの好奇心について行きましょう。自分で選んだ場面は、学校の題材よりずっと心に残ります。",
+      "variations": [
+        "相手が演じる歴史上の人物にインタビュー",
+        "場面を撮影して、いっしょに見る"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "history",
+        "project"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }
