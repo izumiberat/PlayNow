@@ -3453,6 +3453,606 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d6001",
+      "title": "Tour Guide of the House",
+      "description": "Your child becomes a tour guide and shows you one room as if it were a famous museum. You play the curious tourist.",
+      "instructions": [
+        "1. Your child picks a room and becomes the guide",
+        "2. You are the tourist: ask 'And what is this, please?'",
+        "3. The guide invents a story for each object ('This sock belonged to a king…')",
+        "4. Take pretend photos and say 'Ooh!' a lot",
+        "5. At the end, the tourist gives the guide a tip: a hug or a high five"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "video-call",
+        "tired"
+      ],
+      "skills": [
+        "language",
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "You can do this one tired: just follow and ask questions. The sillier their stories, the better.",
+      "variations": [
+        "A guided tour in a made-up language",
+        "The guide sells pretend tickets at the door"
+      ],
+      "source": "original",
+      "tags": [
+        "pretend-play",
+        "storytelling"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6002",
+      "title": "Kind Notes Mailbox",
+      "description": "Turn a shoebox into a family mailbox. All week, everyone slips in kind notes or little drawings for each other.",
+      "instructions": [
+        "1. Cut a slot in a shoebox lid and decorate the box together",
+        "2. Put it somewhere everyone passes, with paper and a pencil next to it",
+        "3. During the week, anyone can post a kind word or a drawing for someone",
+        "4. Choose a 'post day' (Sunday evening, for example)",
+        "5. Open the box together and hand out the mail"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "a shoebox",
+        "paper",
+        "pencils"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "emotional",
+        "language",
+        "creative"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "An adult cuts the slot.",
+      "parentTips": "Write the first notes yourself, simple and specific: 'Thank you for helping me carry the shopping.' Children copy what they see.",
+      "variations": [
+        "One mailbox per person",
+        "A drawing-only mailbox for children who can't write yet"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "art"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6003",
+      "title": "Paper Boats",
+      "description": "Fold paper boats together and float them in a basin, the bath or a puddle after the rain. Which one floats longest?",
+      "instructions": [
+        "1. Fold a boat each from a rectangle of paper (look up 'paper boat' folding steps if you need them)",
+        "2. Decorate them and give them names",
+        "3. Fill a basin or the bath, or find a puddle outside",
+        "4. Float the boats and blow gently to make them sail",
+        "5. Count how long each one stays afloat before it gets soggy"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "paper (A4 or newspaper)",
+        "a basin, the bath or a puddle"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Always stay next to a child near water, even a little.",
+      "parentTips": "Your first boat will be wonky, and that's fine: folding together is the moment. Old magazines float longer than printer paper.",
+      "variations": [
+        "Add a tiny passenger (a coin, a small toy): how much can it carry?",
+        "Race them by blowing through a straw"
+      ],
+      "source": "traditional",
+      "tags": [
+        "crafts",
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6004",
+      "title": "Nature Bingo",
+      "description": "Draw a 3×3 grid of things to find outside: a feather, a round stone, a red leaf… The first to tick a full line shouts 'Bingo!'",
+      "instructions": [
+        "1. Before you go, draw a 3×3 grid on paper together",
+        "2. In each square, draw or write something to find (feather, smooth stone, flower, snail shell, pine cone…)",
+        "3. Go for a walk in the park or the garden",
+        "4. Tick a square when you spot the thing (look, no need to pick)",
+        "5. A full line wins, the whole grid is a super-bingo"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "paper",
+        "a pencil"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "park",
+        "walking",
+        "normal",
+        "playdate"
+      ],
+      "skills": [
+        "cognitive",
+        "science"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Look without touching mushrooms, berries or animal droppings.",
+      "parentTips": "Let your child choose half the squares: they'll be twice as keen to find them.",
+      "variations": [
+        "A colour bingo: something yellow, something purple…",
+        "A sound bingo: a bird, a bell, the wind"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6005",
+      "title": "Winter Lights Walk",
+      "description": "In winter it gets dark early: wrap up warm and go for a short walk to spot lights. Windows, stars, decorations, the moon… who finds the most?",
+      "instructions": [
+        "1. After dark, put on coats, hats and gloves",
+        "2. Agree on a short loop near home",
+        "3. Look for lights: a lit window, a star, a decoration, a streetlamp, a bike light",
+        "4. Each light found earns a point, a special one (a star or the moon) earns three",
+        "5. Back home, share your favourite light over a warm drink"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "warm clothes"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "walking",
+        "family",
+        "normal",
+        "car-ride"
+      ],
+      "skills": [
+        "cognitive",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "winter",
+      "safetyNotes": "Hold hands near roads and wear something light-coloured or reflective.",
+      "parentTips": "Walking side by side in the dark, children often start talking about their day. Let the silences be.",
+      "variations": [
+        "From the car on a winter evening",
+        "Name each light: 'the yellow window', 'the shy star'"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6006",
+      "title": "A House for the Little Folk",
+      "description": "Build a tiny house for elves or fairies at the foot of a tree, with twigs, moss, bark and stones.",
+      "instructions": [
+        "1. Find a sheltered spot: the foot of a tree, between roots, a corner of the garden",
+        "2. Collect materials from the ground: twigs, moss, bark, pebbles, acorn cups",
+        "3. Build walls and a roof with twigs and bark",
+        "4. Add details: a pebble path, a moss bed, an acorn-cup bowl",
+        "5. Give the house a name and imagine who lives there"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Use only what is already on the ground: no pulling up plants or moss.",
+      "parentTips": "Ask questions rather than giving ideas: 'Where will they sleep? What do they eat?' The story matters more than the building.",
+      "variations": [
+        "Come back a week later to see if it's still there",
+        "Build a whole village with several families"
+      ],
+      "source": "waldorf",
+      "tags": [
+        "nature",
+        "building",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6007",
+      "title": "Nature Noughts and Crosses",
+      "description": "Draw a grid on the ground with a stick and play noughts and crosses: one player uses sticks, the other uses stones.",
+      "instructions": [
+        "1. Find a patch of earth or sand (or make a grid with four long sticks)",
+        "2. Draw the 3×3 grid",
+        "3. Each player collects five pieces: five small sticks or five stones",
+        "4. Take turns placing a piece; three in a row wins",
+        "5. Best of five, then swap pieces"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal",
+        "beach"
+      ],
+      "skills": [
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Let them win some and lose some: losing calmly in a gentle game is good practice.",
+      "variations": [
+        "Pine cones against leaves",
+        "On the beach, drawn in the wet sand"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6008",
+      "title": "Nature Memory",
+      "description": "Collect pairs of natural treasures (two matching leaves, two similar stones…) and play memory under leaf 'cards'.",
+      "instructions": [
+        "1. On a walk, collect 6 pairs of similar things: 2 oak leaves, 2 round stones, 2 acorns…",
+        "2. Lay them out on the ground in rows",
+        "3. Cover each one with a large leaf or a piece of bark",
+        "4. Take turns lifting two covers: a matching pair, you keep it",
+        "5. When all are found, put them back where they came from"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "autism-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "No mushrooms or berries in the pairs.",
+      "parentTips": "Choosing pairs that look alike is half the game: let them decide what counts as 'the same'.",
+      "variations": [
+        "Play with eyes closed: find pairs by touch",
+        "Ask the other to name the treasure before lifting"
+      ],
+      "source": "original",
+      "tags": [
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6009",
+      "title": "Limbo",
+      "description": "Two people hold a scarf or a rope, everyone passes underneath leaning backwards… and it goes lower each round.",
+      "instructions": [
+        "1. Two people hold a scarf, a rope or a broom handle at chest height (or tie one end to a chair)",
+        "2. Put on some music if you like",
+        "3. Everyone passes under it leaning backwards, without touching it",
+        "4. Lower it a little after each round",
+        "5. If you touch it or put a hand down, you become a holder"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "a scarf, a rope or a broom handle"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Clear the space and keep it soft underneath (a rug or carpet).",
+      "parentTips": "You can hold the scarf sitting on a chair. Cheer every pass, even the clumsy ones.",
+      "variations": [
+        "Animal limbo: pass like a crab, a snake, a cat",
+        "Go under on your tummy when it's very low"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6010",
+      "title": "Homemade Puzzle",
+      "description": "Each of you draws a picture, cuts it into pieces, and then you swap and solve each other's puzzle.",
+      "instructions": [
+        "1. Each take a sheet of thick paper or card (a cereal box works well)",
+        "2. Draw and colour a picture that fills the whole sheet",
+        "3. On the back, draw 6 to 10 pieces with simple lines",
+        "4. Cut along the lines",
+        "5. Swap puzzles and put them together, then keep them in an envelope"
+      ],
+      "ageGroup": "6-8",
+      "duration": 25,
+      "location": "indoor",
+      "materials": [
+        "thick paper or card",
+        "pencils or felt pens",
+        "scissors"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "sick-day",
+        "video-call"
+      ],
+      "skills": [
+        "creative",
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Child-safe scissors; an adult helps with thick card.",
+      "parentTips": "Fewer, bigger pieces for a first try. Your drawing doesn't need to be good: a funny one is even better.",
+      "variations": [
+        "Make a puzzle as a present for a grandparent",
+        "Use an old greetings card or a magazine picture"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "crafts"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6011",
+      "title": "Painted Pebbles",
+      "description": "Collect smooth stones on a walk, then paint them at home: faces, ladybirds, patterns, little messages.",
+      "instructions": [
+        "1. On a walk or at the beach, choose a few smooth, flat stones",
+        "2. At home, wash them and let them dry",
+        "3. Cover the table with newspaper",
+        "4. Paint faces, animals, patterns or a short word",
+        "5. Let them dry, then line them up, give them away or hide one for someone to find"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "smooth stones",
+        "paint or felt pens",
+        "newspaper"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "beach",
+        "family"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Use child-safe paint.",
+      "parentTips": "Paint one too, side by side: it's a calm moment where conversations come easily.",
+      "variations": [
+        "A family of stones, one for each person",
+        "Story stones: each stone is a character, then tell a story with them"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

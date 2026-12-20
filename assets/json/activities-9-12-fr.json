@@ -3546,6 +3546,57 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d9001",
+      "title": "Qui mène la danse ?",
+      "description": "Un joueur sort de la pièce. Les autres choisissent en secret un chef qui fait de petits gestes que tout le monde copie. Celui qui revient doit trouver qui mène.",
+      "instructions": [
+        "1. Il faut au moins 4 personnes. Un joueur sort de la pièce",
+        "2. Les autres s'assoient en cercle et choisissent un chef en silence",
+        "3. Le chef commence un geste (taper des mains, tapoter les genoux, se gratter le nez) et tout le monde le copie",
+        "4. Le joueur revient au milieu. Le chef change de geste de temps en temps, sans se faire repérer",
+        "5. Le joueur a trois essais pour trouver le chef. Puis on échange les rôles"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "playdate",
+        "family",
+        "birthday-party",
+        "rainy-day"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Génial avec des cousins ou des grands-parents, à tout âge. L'astuce pour ceux qui copient : ne regardez pas tous le chef en même temps !",
+      "variations": [
+        "Le chef fait des sons au lieu de gestes",
+        "Assis à table, après un repas"
+      ],
+      "source": "traditional",
+      "tags": [
+        "social",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

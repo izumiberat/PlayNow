@@ -3294,6 +3294,660 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "d3001",
+      "title": "La télécommande magique",
+      "description": "Vous tenez une télécommande invisible et votre enfant est le film : pause, retour, avance rapide, ralenti. Ça se joue assis sur le canapé.",
+      "instructions": [
+        "1. Montrez votre télécommande invisible et ses boutons : lecture, pause, retour, avance rapide, ralenti",
+        "2. Appuyez sur lecture : l'enfant marche, danse ou saute dans la pièce",
+        "3. Pause : il se fige. Retour : il recule",
+        "4. Essayez l'avance rapide et le ralenti, puis inventez des boutons rigolos (muet, mode robot)",
+        "5. Échangez : il prend la télécommande et c'est vous le film"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "tired",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Dégagez le sol pour le « retour » : en reculant, on se cogne facilement.",
+      "parentTips": "Idéal un soir de fatigue : vous restez assis, il se dépense. Riez au moment du retour en arrière, c'est toujours le plus drôle.",
+      "variations": [
+        "Des boutons animaux (mode chat, mode éléphant)",
+        "Au moment du pyjama : on s'habille au ralenti"
+      ],
+      "source": "original",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3002",
+      "title": "Le plus lent gagne",
+      "description": "Une course où c'est le plus lent qui gagne. Il faut avancer tout le temps, mais le plus doucement possible.",
+      "instructions": [
+        "1. Choisissez un départ et une arrivée à quelques pas",
+        "2. La règle : interdit de s'arrêter, mais on avance le plus lentement possible",
+        "3. « À vos marques, prêts… doucement ! » et partez ensemble",
+        "4. Celui qui s'arrête ou accélère retourne au départ",
+        "5. Le dernier à franchir la ligne a gagné"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "park",
+        "waiting-room"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Ça calme un enfant excité en quelques minutes. Faites des grimaces et des bruits au ralenti : difficile de ne pas rire.",
+      "variations": [
+        "À quatre pattes ou sur la pointe des pieds",
+        "Avec une peluche posée sur la tête"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3003",
+      "title": "Copie mon rythme",
+      "description": "Tapez un petit rythme dans vos mains, l'enfant le recopie, puis c'est lui qui mène. Il suffit de vos mains.",
+      "instructions": [
+        "1. Tapez un rythme très court (3 ou 4 coups)",
+        "2. L'enfant le reproduit",
+        "3. Allongez un peu, ou ajoutez une tape sur les genoux, un claquement de doigts",
+        "4. Échangez : il invente un rythme et vous le copiez",
+        "5. Trompez-vous exprès de temps en temps : il adorera vous corriger"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "waiting-room",
+        "car-ride",
+        "restaurant",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "autism-friendly",
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Parfait en salle d'attente ou au restaurant : ça reste discret si vous tapotez doucement sur les genoux.",
+      "variations": [
+        "Sur la table, un livre ou une boîte",
+        "Version chuchotée : avec un seul doigt"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3004",
+      "title": "Rangement en musique",
+      "description": "Lancez une chanson et essayez de ranger les jouets avant la fin. Le rangement devient une course, pas une bataille.",
+      "instructions": [
+        "1. Choisissez une chanson courte et entraînante (ou comptez à rebours depuis 60 ensemble)",
+        "2. Dites ce qu'il faut ranger : « toutes les voitures dans la caisse »",
+        "3. Lancez la chanson et rangez ensemble le plus vite possible",
+        "4. Applaudissez à la fin, que ce soit fini ou pas",
+        "5. La prochaine fois, c'est l'enfant qui choisit la chanson"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "une chanson (ou un compte à rebours)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "playdate",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Rangez avec lui plutôt que de diriger depuis le canapé : il copie ce que vous faites. Une consigne claire à la fois.",
+      "variations": [
+        "Par couleur : d'abord tout ce qui est rouge",
+        "Ranger en marchant comme un animal (un crabe, un lapin)"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3005",
+      "title": "La course des gouttes",
+      "description": "Un jour de pluie, chacun choisit une goutte en haut de la fenêtre. Laquelle arrivera en bas la première ?",
+      "instructions": [
+        "1. Installez-vous ensemble devant une fenêtre (ou en voiture) un jour de pluie",
+        "2. Chacun choisit une goutte près du haut et lui donne un nom",
+        "3. Encouragez-les pendant qu'elles glissent",
+        "4. Si deux gouttes se rejoignent, décidez à qui elle appartient",
+        "5. Rejouez : en cinq manches"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "car-ride",
+        "tired",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Un jeu calme pour un jour gris : on est assis côte à côte, tout près, et personne n'a besoin de bouger.",
+      "variations": [
+        "Parier sur la plus grosse goutte ou la plus fine",
+        "Tracer le chemin de sa goutte du doigt sur la buée"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3006",
+      "title": "La course des feuilles",
+      "description": "Chacun choisit une grande feuille sèche, s'agenouille et la pousse en soufflant jusqu'à l'arrivée. Seul moteur autorisé : le souffle.",
+      "instructions": [
+        "1. Trouvez une allée plate ou un sol bien lisse",
+        "2. Chacun choisit une grande feuille sèche",
+        "3. Marquez une arrivée à deux ou trois mètres",
+        "4. À genoux, soufflez sur votre feuille jusqu'à la ligne, sans les mains",
+        "5. Échangez les feuilles et recommencez"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "des feuilles sèches"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "Restez loin des routes et choisissez des feuilles propres.",
+      "parentTips": "Beaucoup de rires et un bon exercice de souffle. Mettez-vous à sa hauteur : la course, c'est la moitié du plaisir, être par terre ensemble, c'est l'autre moitié.",
+      "variations": [
+        "Souffler avec un tube en papier",
+        "À l'intérieur : une boule de papier sur la table"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3007",
+      "title": "La peinture à l'eau",
+      "description": "Donnez à l'enfant un pinceau et un pot d'eau, et laissez-le « peindre » un mur, une clôture ou le trottoir. Les dessins s'effacent en séchant : rien à nettoyer.",
+      "instructions": [
+        "1. Remplissez un petit pot ou un seau d'eau",
+        "2. Prenez un gros pinceau (ou une éponge)",
+        "3. Sortez et choisissez un mur, une marche ou le trottoir",
+        "4. Peignez des formes, des lettres, des visages géants",
+        "5. Regardez-les disparaître au soleil, et recommencez"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "un pot d'eau",
+        "un pinceau ou une éponge"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "sunny",
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor",
+        "creative"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Restez loin des routes et des surfaces glissantes.",
+      "parentTips": "Peignez aussi avec votre propre pinceau : un grand cœur mouillé sur le mur fait toujours sourire.",
+      "variations": [
+        "Repasser sur des dessins à la craie",
+        "Écrire un mot secret et le deviner avant qu'il sèche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3008",
+      "title": "Les olympiades des flaques",
+      "description": "Bottes aux pieds après la pluie : trouvez des flaques et organisez vos propres olympiades. Le plus gros plouf, le plus long saut, l'atterrissage le plus discret.",
+      "instructions": [
+        "1. Enfilez bottes et vêtements de pluie",
+        "2. Trouvez quelques flaques sur un chemin ou au parc",
+        "3. Épreuve 1 : le plus gros plouf",
+        "4. Épreuve 2 : sauter par-dessus une flaque sans toucher l'eau",
+        "5. Épreuve 3 : la traverser sur la pointe des pieds sans un bruit, puis remettez des médailles imaginaires"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [
+        "des bottes de pluie",
+        "des vêtements imperméables"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "walking",
+        "park"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Choisissez des flaques peu profondes, loin des routes, et vérifiez qu'il n'y a pas de verre cassé.",
+      "parentTips": "Acceptez qu'il se mouille : des vêtements secs l'attendent à la maison, et il s'en souviendra.",
+      "variations": [
+        "Mesurer le plouf : qui arrose la feuille la plus haute ?",
+        "Faire flotter un bateau-feuille dans la plus grande flaque"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3009",
+      "title": "La pâtisserie de boue",
+      "description": "Ouvrez une pâtisserie en plein air : tartes et gâteaux de boue décorés de feuilles, de pétales et de cailloux. Vous êtes le premier client.",
+      "instructions": [
+        "1. Trouvez un coin de jardin ou de parc où l'on peut creuser",
+        "2. Rassemblez de vieux récipients : pots de yaourt, boîte de conserve, cuillère",
+        "3. Mélangez de la terre et un peu d'eau pour faire la « pâte »",
+        "4. Décorez les gâteaux avec des pétales, des feuilles, des petits cailloux",
+        "5. Commandez un gâteau et payez en feuilles : « Combien coûte celui au chocolat ? »"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "de vieux récipients",
+        "une cuillère",
+        "de la terre et de l'eau"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Lavez-vous les mains après. Rien ne va à la bouche.",
+      "parentTips": "Habillez-le avec de vieux vêtements et oubliez la propreté : le jeu salissant est formidable pour les petites mains et l'imagination.",
+      "variations": [
+        "Un gâteau d'anniversaire avec des bougies en brindilles",
+        "Un café de boue avec des pizzas de feuilles"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "nature",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3010",
+      "title": "Le tas de feuilles",
+      "description": "Ratissez un grand tas de feuilles mortes, prenez de l'élan et sautez dedans. Puis refaites-le, encore plus gros.",
+      "instructions": [
+        "1. Trouvez un endroit plein de feuilles sèches (jardin ou parc, là où c'est permis)",
+        "2. Rassemblez ensemble les feuilles en un grand tas, au râteau ou à la main",
+        "3. Vérifiez qu'il n'y a ni bâtons ni cailloux dedans",
+        "4. Chacun son tour, courez et sautez dedans, ou laissez-vous tomber en arrière",
+        "5. Lancez des feuilles en l'air, puis refaites le tas"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "des feuilles sèches",
+        "un râteau (ou vos mains)"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "loud",
+      "situations": [
+        "park",
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "Vérifiez d'abord le tas : pas de bâtons, de cailloux ni d'objets cachés.",
+      "parentTips": "Sautez aussi. Les enfants voient rarement les adultes se lâcher comme ça, et c'est un souvenir pour vous deux.",
+      "variations": [
+        "Cacher une peluche dans le tas et la retrouver",
+        "S'allonger dans les feuilles et les écouter craquer"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3011",
+      "title": "Le dé qui bouge",
+      "description": "Lancez un dé et faites autant de sauts, de tours, de clap ou de pas de lapin. Parfait pour se dépenser et apprendre à compter.",
+      "instructions": [
+        "1. Choisissez ensemble trois mouvements : sauts, tours sur soi, clap",
+        "2. Lancez le dé et comptez les points ensemble",
+        "3. Faites autant du premier mouvement, en comptant à voix haute",
+        "4. Relancez pour le mouvement suivant",
+        "5. Laissez l'enfant inventer un nouveau mouvement à chaque tour (sauts de grenouille, bisous sur la joue)"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "un dé (ou dites simplement un chiffre)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "playdate",
+        "tired"
+      ],
+      "skills": [
+        "motor",
+        "cognitive",
+        "academic"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Tournez doucement et dégagez l'espace autour de vous.",
+      "parentTips": "Vous pouvez lancer depuis le canapé et compter pendant qu'il bouge. Ajoutez un mouvement « repos » pour souffler.",
+      "variations": [
+        "Deux dés pour les plus grands : on additionne",
+        "Dessiner un mouvement sur chaque face d'un grand dé en carton"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3012",
+      "title": "Le surf sur serviette",
+      "description": "L'enfant s'assoit sur une serviette et vous le tirez doucement sur un sol lisse : un surfeur sur les vagues du salon.",
+      "instructions": [
+        "1. Trouvez un sol lisse (carrelage, parquet, sans tapis)",
+        "2. L'enfant s'assoit sur une grande serviette et tient les bords",
+        "3. Tirez doucement la serviette par un bout",
+        "4. Faites des vagues : virages doux, petit tortillement, « grosse vague » (un peu plus vite)",
+        "5. Échangez : peut-il tirer une peluche sur la serviette ?"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "une grande serviette",
+        "un sol lisse"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "playdate"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Allez doucement, loin des coins de meubles et des escaliers.",
+      "parentTips": "De courtes balades suffisent : trois ou quatre vagues et vous riez tous les deux. Mettez-vous à genoux pour épargner votre dos.",
+      "variations": [
+        "Le tirer jusqu'à une « plage » de coussins",
+        "À genoux sur la serviette, en avançant avec les mains"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

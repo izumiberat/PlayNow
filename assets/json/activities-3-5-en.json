@@ -3297,6 +3297,660 @@
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z",
       "suggested": true
+    },
+    {
+      "id": "d3001",
+      "title": "Magic Remote Control",
+      "description": "You hold an invisible remote control and your child is the film: pause, rewind, fast-forward, slow motion. You can play it sitting on the sofa.",
+      "instructions": [
+        "1. Show your invisible remote and explain the buttons: play, pause, rewind, fast-forward, slow motion",
+        "2. Press play: your child walks, dances or jumps around the room",
+        "3. Press pause: they freeze. Rewind: they move backwards",
+        "4. Try fast-forward and slow motion, and add silly buttons (mute, robot mode)",
+        "5. Swap: they hold the remote and you are the film"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "tired",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Clear the floor for rewind: walking backwards can mean bumping into things.",
+      "parentTips": "Perfect for a tired evening: you stay seated and they spend their energy. Laugh at the rewind, it's always the funniest part.",
+      "variations": [
+        "Remote buttons for animals (cat mode, elephant mode)",
+        "Use it at bath or bedtime: slow-motion pyjamas"
+      ],
+      "source": "original",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3002",
+      "title": "Slowest Wins",
+      "description": "A race where the slowest one wins. You must keep moving all the time, but as slowly as you can.",
+      "instructions": [
+        "1. Mark a start and a finish a few steps apart",
+        "2. Rule: you must never stop, but move as slowly as possible",
+        "3. Say 'Ready, steady… slooow!' and set off together",
+        "4. Anyone who stops or speeds up goes back to the start",
+        "5. The last one to cross the finish line wins"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "park",
+        "waiting-room"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "It calms an excited child in a few minutes. Make slow-motion faces and noises: it's hard not to laugh.",
+      "variations": [
+        "Slow-motion crawling or tiptoeing",
+        "Carry a soft toy on your head"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3003",
+      "title": "Copy My Rhythm",
+      "description": "Clap a short rhythm, your child copies it, then it's their turn to lead. All you need is your hands.",
+      "instructions": [
+        "1. Clap a very short rhythm (3 or 4 claps)",
+        "2. Your child copies it",
+        "3. Make it a little longer or add a knee pat or a finger snap",
+        "4. Swap: they invent a rhythm and you copy it",
+        "5. Make a deliberate mistake now and then: they'll love correcting you"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "waiting-room",
+        "car-ride",
+        "restaurant",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "autism-friendly",
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Great for waiting rooms or the table at a restaurant: it's quiet if you tap softly on your knees.",
+      "variations": [
+        "Tap on the table, a book or a box",
+        "Whisper version: tap with one finger only"
+      ],
+      "source": "traditional",
+      "tags": [
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3004",
+      "title": "Beat the Song Tidy-Up",
+      "description": "Put on one song and try to tidy the toys before it ends. Tidying becomes a race, not a battle.",
+      "instructions": [
+        "1. Choose a short, lively song (or count down from 60 together)",
+        "2. Say what needs tidying: 'all the cars in the box'",
+        "3. Start the song and tidy together as fast as you can",
+        "4. Cheer at the end, finished or not",
+        "5. Next time, let your child pick the song"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "a song to play (or a countdown)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "playdate",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Tidy alongside them, don't direct from the sofa: they copy what you do. Give one clear task at a time.",
+      "variations": [
+        "Sort by colour: first everything red",
+        "Tidy like an animal (a crab, a rabbit)"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3005",
+      "title": "Raindrop Race",
+      "description": "On a rainy day, each of you picks a raindrop at the top of the window. Which one will reach the bottom first?",
+      "instructions": [
+        "1. Sit together at a window (or in the car) on a rainy day",
+        "2. Each choose a raindrop near the top and name it",
+        "3. Cheer them on as they slide down",
+        "4. If two drops join together, decide who it belongs to",
+        "5. Play again: best of five"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "rainy-day",
+        "car-ride",
+        "tired",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "A calm game for a grey day: you sit side by side, close together, and nobody needs to move.",
+      "variations": [
+        "Bet on the fattest drop or the thinnest one",
+        "Draw your drop's path with a finger on the steamy glass"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3006",
+      "title": "Leaf Blowing Race",
+      "description": "Each pick a big dry leaf, kneel down and blow it to a finish line. Breath is the only engine allowed.",
+      "instructions": [
+        "1. Find a flat path or a smooth patch of ground",
+        "2. Each choose a big dry leaf",
+        "3. Mark a finish line two or three metres away",
+        "4. Kneel and blow your leaf to the line, no hands",
+        "5. Swap leaves and race again"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "dry leaves"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "moderate",
+      "situations": [
+        "park",
+        "walking",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "science"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "Stay away from roads and choose clean leaves.",
+      "parentTips": "Lots of laughs and great breathing practice. Get down to their level: the race is half the fun, being on the ground together is the other half.",
+      "variations": [
+        "Blow through a paper tube",
+        "Indoors: blow a scrunched paper ball across the table"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3007",
+      "title": "Painting with Water",
+      "description": "Give your child a brush and a pot of water and let them 'paint' a wall, a fence or the pavement. The pictures vanish as they dry, so there's nothing to clean.",
+      "instructions": [
+        "1. Fill a small pot or bucket with water",
+        "2. Take a big brush (or a sponge)",
+        "3. Go outside and find a wall, a step or the pavement",
+        "4. Paint shapes, letters, giant faces",
+        "5. Watch them disappear in the sun and start again"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "a pot of water",
+        "a brush or a sponge"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "sunny",
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor",
+        "creative"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Stay away from roads and slippery surfaces.",
+      "parentTips": "Join in with your own brush: a giant wet heart on the wall always gets a smile.",
+      "variations": [
+        "Paint over chalk drawings",
+        "Write a secret word and guess it before it dries"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3008",
+      "title": "Puddle Olympics",
+      "description": "Boots on after the rain: find puddles and hold your own Olympics. Biggest splash, longest jump, quietest landing.",
+      "instructions": [
+        "1. Put on rain boots and waterproof clothes",
+        "2. Find a few puddles on a path or in the park",
+        "3. Event 1: the biggest splash",
+        "4. Event 2: jump over a puddle without touching the water",
+        "5. Event 3: tiptoe through without a sound, then hand out pretend medals"
+      ],
+      "ageGroup": "3-5",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [
+        "rain boots",
+        "waterproof clothes"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "walking",
+        "park"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Choose shallow puddles away from roads and check for broken glass.",
+      "parentTips": "Say yes to getting wet: dry clothes are waiting at home, and they will remember this.",
+      "variations": [
+        "Measure the splash: who wets the highest leaf?",
+        "Float a leaf boat in the biggest puddle"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3009",
+      "title": "Mud Pie Bakery",
+      "description": "Open an outdoor bakery: mud pies and cakes decorated with leaves, petals and pebbles. You are the first customer.",
+      "instructions": [
+        "1. Find a corner of the garden or park where digging is allowed",
+        "2. Gather old containers: yoghurt pots, a tin, a spoon",
+        "3. Mix soil and a little water to make 'dough'",
+        "4. Decorate the cakes with petals, leaves, small stones",
+        "5. Order a cake and pay with leaves: 'How much is the chocolate one?'"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "old containers",
+        "a spoon",
+        "soil and water"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "social"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer,fall",
+      "safetyNotes": "Wash hands afterwards. Nothing goes in the mouth.",
+      "parentTips": "Dress them in old clothes and let go of clean: messy play is wonderful for little hands and imaginations.",
+      "variations": [
+        "A birthday cake with twig candles",
+        "A mud café with leaf pizzas"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "nature",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3010",
+      "title": "The Leaf Pile",
+      "description": "Rake up a big pile of dry leaves, take a run-up and jump in. Then build it again, even bigger.",
+      "instructions": [
+        "1. Find a spot with lots of dry leaves (garden or park, where it's allowed)",
+        "2. Rake or scoop the leaves into one big pile together",
+        "3. Check the pile for sticks and stones",
+        "4. Take turns running and jumping in, or just fall backwards into it",
+        "5. Throw leaves in the air, then rebuild the pile"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "dry leaves",
+        "a rake (or your hands)"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "loud",
+      "situations": [
+        "park",
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "fall",
+      "safetyNotes": "Check the pile first for sticks, stones and hidden objects.",
+      "parentTips": "Jump in too. Children rarely see adults let go like this, and it's a memory for both of you.",
+      "variations": [
+        "Hide a soft toy in the pile and find it",
+        "Lie in the leaves and listen to them crunch"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3011",
+      "title": "The Moving Die",
+      "description": "Roll a die and do that many jumps, spins, claps or hops. A great way to burn off energy and practise counting.",
+      "instructions": [
+        "1. Choose three moves together: jumps, spins, claps",
+        "2. Roll the die and count the dots together",
+        "3. Do that many of the first move, counting out loud",
+        "4. Roll again for the next move",
+        "5. Let your child invent a new move each round (frog jumps, kisses on the cheek)"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "a die (or just say a number)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "playdate",
+        "tired"
+      ],
+      "skills": [
+        "motor",
+        "cognitive",
+        "academic"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Spin slowly and clear the space around you.",
+      "parentTips": "You can roll from the sofa and count while they move. Add a 'rest' move for when you need a break.",
+      "variations": [
+        "Two dice for bigger kids: add them up",
+        "Draw a move on each face of a big cardboard die"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3012",
+      "title": "Towel Surfing",
+      "description": "Your child sits on a towel and you pull them gently across a smooth floor: a surfer riding the waves of the living room.",
+      "instructions": [
+        "1. Find a smooth floor (tiles, wood, no rug)",
+        "2. Your child sits on a big towel and holds the edges",
+        "3. Pull the towel slowly by one end",
+        "4. Make waves: gentle turns, a slow wiggle, a 'big wave' (a bit faster)",
+        "5. Swap: can they pull a soft toy on the towel?"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "a big towel",
+        "a smooth floor"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal",
+        "playdate"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly",
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Go slowly, away from furniture corners and stairs.",
+      "parentTips": "Short rides are enough: three or four waves and you're both laughing. Kneel to save your back.",
+      "variations": [
+        "Pull them to a 'beach' made of cushions",
+        "Kneeling on the towel and pushing off with hands"
+      ],
+      "source": "original",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }
