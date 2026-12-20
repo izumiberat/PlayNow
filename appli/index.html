@@ -158,6 +158,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
 .pick{border:0;border-radius:16px;aspect-ratio:3/4;font-size:2.6rem;color:#fff;cursor:pointer;box-shadow:0 6px 14px rgba(0,0,0,.12)}
 .pick:active{transform:scale(.95)}
+.planbox{margin-top:12px}.planbox label{display:block;font-weight:600;margin-bottom:6px}.planbox input{font:inherit;padding:8px 10px;border:1px solid var(--border);border-radius:10px;max-width:100%}.planbox .acts{border-top:0;margin-top:8px;padding-top:0}
 .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:12px;border-top:1px dashed var(--border)}
 .acts .btn{min-height:42px;padding:8px 14px;font-size:.95rem}
 .jform{display:grid;gap:8px;margin-top:10px}
@@ -540,6 +541,14 @@ var W={
  es:{tabStuck:"Cuando se atasca",moreStuck:"Una frase para probar y un juego para salir del atasco",stuckTitle:"Cuando se atasca",stuckNote:"Apagar una pantalla, recoger, irse a la cama… Aquí no hay fórmulas mágicas: una frase para probar, otra para evitar y un juego de Play Now para darle la vuelta al momento.",sSay:"Prueba a decir",sNo:"En lugar de",sWhy:"Por qué ayuda",sGame:"🎲 El juego para este momento",plansAdd:{evening:["🌆","Final del día","3 juegos tranquilos y sin preparación para las 17–19 h"],winter:["❄️","Vacaciones de invierno","4 ideas acogedoras para los días fríos"]}}
 };
 Object.keys(W).forEach(function(k){Object.keys(W[k]).forEach(function(n){T[k][n]=W[k][n];});});
+var V={
+ fr:{plan:"📅 Prévoir",planWhen:"Quand ?",planHint:"Ajoutez-le à votre calendrier, avec la liste de ce qu'il faut préparer.",planIcs:"📅 Ajouter à mon calendrier",planMat:"À préparer : ",plansAdd:{waiting:["⏳","En attente","3 jeux sans matériel pour la voiture, une file ou le restaurant"]}},
+ en:{plan:"📅 Plan it",planWhen:"When?",planHint:"Add it to your calendar, with the list of things to get ready.",planIcs:"📅 Add to my calendar",planMat:"To get ready: ",plansAdd:{waiting:["⏳","Waiting around","3 no-kit games for the car, a queue or a restaurant"]}},
+ ja:{plan:"📅 予定に入れる",planWhen:"いつ？",planHint:"用意するもののリストといっしょに、カレンダーに追加します。",planIcs:"📅 カレンダーに追加",planMat:"用意するもの：",plansAdd:{waiting:["⏳","待ち時間","車の中、行列、レストランで、道具なしの遊び3つ"]}},
+ de:{plan:"📅 Einplanen",planWhen:"Wann?",planHint:"Trag es in deinen Kalender ein, mit der Liste, was vorzubereiten ist.",planIcs:"📅 In meinen Kalender",planMat:"Vorbereiten: ",plansAdd:{waiting:["⏳","Warten","3 Spiele ohne Material für Auto, Warteschlange oder Restaurant"]}},
+ es:{plan:"📅 Planificar",planWhen:"¿Cuándo?",planHint:"Añádelo a tu calendario, con la lista de lo que hay que preparar.",planIcs:"📅 Añadir a mi calendario",planMat:"Para preparar: ",plansAdd:{waiting:["⏳","Esperando","3 juegos sin material para el coche, una cola o un restaurante"]}}
+};
+Object.keys(V).forEach(function(k){Object.keys(V[k]).forEach(function(n){if(n==='plansAdd')Object.keys(V[k].plansAdd).forEach(function(q){T[k].plansAdd[q]=V[k].plansAdd[q];});else T[k][n]=V[k][n];});});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -576,6 +585,8 @@ var PLAN={
   evening:{n:3,ok:function(f){return f.kidEnergy!=='high'&&f.prep!=='extended'&&(f.messLevel==='none'||f.messLevel==='low')&&Number(f.duration)<=20;},prefer:function(f){return f.parentEnergy==='low';},down:true},
   rainy:{n:4,ok:function(f){return f.location!=='outdoor';},prefer:function(f){return has(f.situations,'rainy-day');}},
   quiet:{n:3,ok:function(f){return f.noiseLevel==='quiet'&&f.kidEnergy!=='high';}},
+  // In the car, a queue or a restaurant: short, no kit, no mess
+  waiting:{n:3,ok:function(f){return (has(f.situations,'car-ride')||has(f.situations,'waiting-room')||has(f.situations,'restaurant'))&&f.prep!=='extended'&&f.messLevel!=='high'&&f.messLevel!=='medium'&&f.location!=='outdoor'&&Number(f.duration)<=20&&!(f.materials||[]).length;},prefer:function(f){return f.prep==='none';},min:2},
   // Shown November to February only
   winter:{n:4,season:true,ok:function(f){return f.location!=='outdoor'||String(f.seasonality).indexOf('winter')>=0;},prefer:function(f){return String(f.seasonality).indexOf('winter')>=0||has(f.situations,'rainy-day')||has(f.tags,'bonding');}}
 };
@@ -618,7 +629,7 @@ function getAge(age){
   return Promise.all([getJSON(base+'-en.json'),getJSON(base+'-'+FILE_LANG[lang]+'.json').catch(function(){return [];})]).then(function(r){
     var t={};r[1].forEach(function(a){t[a.id]=a;});
     var l=r[0].map(function(a){return {f:a,x:t[a.id]||a,age:age};});
-    if(lang===S.lang)byAge[age]=l;return l;
+    if(lang===S.lang){byAge[age]=l;renderPlanBtns();}return l;
   });
 }
 function list(){var r=[];S.ages.forEach(function(a){r=r.concat(byAge[a]||[]);});return r;}
@@ -830,6 +841,7 @@ function open(a){
     if((x.variations||[]).length)sec(dm,l.variations,listNode('ul',x.variations));b.appendChild(dm);}
   if(mode)b.appendChild(el('p','best',l.best));
   actions(b,x.title,x.description,SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang,false,fkey(a));
+  planBtn(b,a);
   stopTimer();$('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
   showSheet();
 }
@@ -847,7 +859,10 @@ function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()
 function renderPlanBtns(){
   var g=$('planbtns');g.innerHTML='';
   var mo=new Date().getMonth();
-  Object.keys(PLAN).forEach(function(k){if(PLAN[k].season&&mo>1&&mo<10)return;var p=L().plans[k],b=el('button','planbtn');b.type='button';
+  var all=list();
+  Object.keys(PLAN).forEach(function(k){if(PLAN[k].season&&mo>1&&mo<10)return;
+    if(PLAN[k].min&&all.length&&all.filter(function(a){return PLAN[k].ok(a.f);}).length<PLAN[k].min)return;// not enough ideas for these ages
+    var p=L().plans[k],b=el('button','planbtn');b.type='button';
     var e=el('span','e',p[0]);e.setAttribute('aria-hidden','true');b.appendChild(e);
     var d=el('span');d.appendChild(el('b',null,p[1]));d.appendChild(el('small',null,p[2]));b.appendChild(d);
     b.addEventListener('click',function(){whenReady(function(){showPlan(makePlan(k));});});g.appendChild(b);});
@@ -1287,6 +1302,42 @@ function calGoogle(){
   window.open('https://calendar.google.com/calendar/render?'+q,'_blank','noopener');
 }
 $('cal-ics').addEventListener('click',calIcs);
+// "Plan it": only on bigger activities (long, prepared, or needing several things). One calendar event, no account, nothing stored.
+function bigAct(a){var f=a.f;return f.prep==='extended'||Number(f.duration)>=30||(a.x.materials||[]).length>=3;}
+function planBtn(b,a){
+  if(!bigAct(a))return;var l=L(),r=b.querySelector('.acts');if(!r)return;
+  var btn=el('button','btn btn-g',l.plan);btn.type='button';r.appendChild(btn);
+  btn.addEventListener('click',function(){
+    if(b.querySelector('.planbox'))return;btn.disabled=true;
+    var bx=el('div','box planbox'),lb=el('label',null,l.planWhen),inp=document.createElement('input');inp.type='datetime-local';inp.id='plan-when';lb.htmlFor='plan-when';
+    var d=new Date();d.setDate(d.getDate()+1);d.setHours(10,0,0,0);
+    inp.value=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T10:00';
+    bx.appendChild(lb);bx.appendChild(inp);bx.appendChild(el('p','muted',l.planHint));
+    var row=el('div','acts'),app=/PlayNow(Android|iOS)/.test(navigator.userAgent);
+    if(!app){var i=el('button','btn btn-p',l.planIcs);i.type='button';i.addEventListener('click',function(){planIcs(a,inp.value);});row.appendChild(i);}
+    var g=el('button','btn btn-g',l.calGoogle);g.type='button';g.addEventListener('click',function(){planGoogle(a,inp.value);});row.appendChild(g);
+    bx.appendChild(row);r.parentNode.insertBefore(bx,r.nextSibling);inp.focus();
+  });
+}
+function planWhen(v){var d=v?new Date(v):null;if(!d||isNaN(d)){d=new Date();d.setDate(d.getDate()+1);d.setHours(10,0,0,0);}return d;}
+function planInfo(a,v){var l=L(),x=a.x,m=x.materials||[],st=planWhen(v),mins=Math.max(15,Number(a.f.duration)||30),en=new Date(st.getTime()+mins*60000),
+  url=SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang;
+  return {t:'Play Now : '+x.title,d:x.description+(m.length?'\n\n'+l.planMat+m.join(', '):'')+'\n\n'+url,a:st,b:en,mat:m.length>0,url:url};}
+function planIcs(a,v){
+  var l=L(),p=planInfo(a,v),now=new Date();
+  var esc=function(x){return String(x).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');};
+  var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Play Now//play.izutech.fr//FR','CALSCALE:GREGORIAN','BEGIN:VEVENT',
+    'UID:playnow-plan-'+now.getTime()+'@play.izutech.fr','DTSTAMP:'+now.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,''),
+    'DTSTART:'+calStamp(p.a),'DTEND:'+calStamp(p.b),'SUMMARY:'+esc(p.t),'DESCRIPTION:'+esc(p.d),'URL:'+p.url,
+    'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+esc(p.t),'TRIGGER:'+(p.mat?'-P1D':'-PT30M'),'END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  var u=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'})),x=el('a');x.href=u;x.download='play-now.ics';
+  document.body.appendChild(x);x.click();x.remove();setTimeout(function(){URL.revokeObjectURL(u);},5000);toast(l.calDone);
+}
+function planGoogle(a,v){
+  var p=planInfo(a,v),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  var q='action=TEMPLATE&text='+encodeURIComponent(p.t)+'&details='+encodeURIComponent(p.d)+'&dates='+calStamp(p.a)+'/'+calStamp(p.b)+(tz?'&ctz='+encodeURIComponent(tz):'');
+  window.open('https://calendar.google.com/calendar/render?'+q,'_blank','noopener');
+}
 if(/PlayNow(Android|iOS)/.test(navigator.userAgent))$('foot').hidden=true;
 $('cal-google').addEventListener('click',calGoogle);
 

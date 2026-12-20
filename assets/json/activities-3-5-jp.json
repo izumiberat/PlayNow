@@ -3949,6 +3949,57 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3013",
+      "title": "どうぶつ当てっこ",
+      "description": "どうぶつを1つ思いうかべて、ヒントを1つずつ出します。すんでいる所、色、なき声。子どもが当てたら、こんどは子どもが選ぶ番。道具なしで、待ち時間にぴったり。",
+      "instructions": [
+        "1. どうぶつを1つ思いうかべる（言わない）",
+        "2. 最初のヒント：「牧場にすんでいるよ」",
+        "3. ヒントを1つずつふやす：色、大きさ、食べるもの",
+        "4. 最後のヒントはなき声でもOK",
+        "5. 当たったら交代。子どもが選んで、大人が当てる"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "car-ride",
+        "waiting-room",
+        "restaurant",
+        "normal"
+      ],
+      "skills": [
+        "language",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "小さい子には、よく知っているどうぶつから。なき声をヒントにしてもらいましょう。",
+      "variations": [
+        "大きい子は「はい・いいえ」で答える質問だけ",
+        "食べものや乗りものを当てる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "guessing",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

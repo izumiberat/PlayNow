@@ -3948,6 +3948,57 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3013",
+      "title": "Devine mon animal",
+      "description": "Pensez à un animal et donnez des indices un par un : où il vit, sa couleur, son cri. L'enfant devine, puis c'est à lui de choisir. Sans matériel, idéal pendant une attente.",
+      "instructions": [
+        "1. Pensez à un animal sans le dire",
+        "2. Donnez un premier indice : « Il vit à la ferme »",
+        "3. Ajoutez un indice à chaque fois : sa couleur, sa taille, ce qu'il mange",
+        "4. Le dernier indice peut être son cri",
+        "5. Quand l'enfant trouve, on échange : il choisit, vous devinez"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "car-ride",
+        "waiting-room",
+        "restaurant",
+        "normal"
+      ],
+      "skills": [
+        "language",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "Avec les petits, commencez par des animaux très connus, et laissez-les faire le cri comme indice.",
+      "variations": [
+        "Pour les plus grands : seulement des questions oui/non",
+        "Deviner un aliment ou un véhicule"
+      ],
+      "source": "traditional",
+      "tags": [
+        "guessing",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

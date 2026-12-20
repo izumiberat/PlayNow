@@ -3951,6 +3951,57 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3013",
+      "title": "Guess My Animal",
+      "description": "Think of an animal and give clues one by one: where it lives, its colour, its sound. Your child guesses, then it's their turn to choose. No kit, perfect while waiting.",
+      "instructions": [
+        "1. Think of an animal without saying it",
+        "2. Give a first clue: 'It lives on a farm'",
+        "3. Add a clue each time: its colour, its size, what it eats",
+        "4. The last clue can be its sound",
+        "5. When your child guesses, swap roles: they choose, you guess"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "car-ride",
+        "waiting-room",
+        "restaurant",
+        "normal"
+      ],
+      "skills": [
+        "language",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "With little ones, start with very well-known animals and let them make the sound as a clue.",
+      "variations": [
+        "Only yes/no questions for older kids",
+        "Guess a food or a vehicle instead"
+      ],
+      "source": "traditional",
+      "tags": [
+        "guessing",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }
