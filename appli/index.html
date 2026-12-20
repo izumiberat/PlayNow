@@ -932,7 +932,7 @@ function togglePlan(){var l=getList('play.plans'),k=pkey(plan),i=l.indexOf(k);if
 // Find a game by a word in its title or description, across all ages (chosen ages first). Accents and case ignored.
 function norm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[-'’_.,!?«»“”]+/g,' ').replace(/\s+/g,' ');}
 function runSearch(){
-  var q=norm($('q').value.trim()),box=$('q-list');box.innerHTML='';if(q.length<2)return;
+  var q=norm($('q').value.trim()),box=$('q-list');box.innerHTML='';if(q.length<2&&!/[\u3040-\u9fff]/.test(q))return;// one kana/kanji is a real word in Japanese
   var lang=S.lang;
   Promise.all(AGES.map(function(a){return getAge(a).catch(function(){return [];});})).then(function(r){
     if(S.lang!==lang||norm($('q').value.trim())!==q)return;
