@@ -155,7 +155,8 @@
     "6-8"
    ],
    "games": {
-    "3-5": "d3003"
+    "3-5": "d3003",
+    "0-2": "23"
    },
    "tx": {
     "fr": {
@@ -192,6 +193,45 @@
      "say": "«Estoy buscando migas de la merienda escondidas en tus dientes… ¡Oh, veo una ahí! ¿Y luego me lavas tú los míos?»",
      "no": "«¡Si no te lavas los dientes, te saldrán caries!»",
      "why": "Una historia o un ritmo hacen el momento más ligero que una amenaza. Dejar que luego te «lave» los dientes le da un papel."
+    }
+   },
+   "byAge": {
+    "0-2": {
+     "fr": {
+      "t": "Se brosser les dents",
+      "w": "Bébé serre les lèvres ou tourne la tête dès que la brosse arrive.",
+      "say": "Chantez une petite chanson pendant le brossage, et laissez-le tenir sa propre brosse pendant que vous brossez avec la vôtre : « À toi, à moi ! »",
+      "no": "Le tenir fermement pour forcer, en silence.",
+      "why": "À cet âge, explorer la brosse fait partie de l'apprentissage. Une routine courte, toujours la même, avec une chanson, rend le moment prévisible et moins inquiétant."
+     },
+     "en": {
+      "t": "Brushing teeth",
+      "w": "Your baby clamps their lips shut or turns away as soon as the brush appears.",
+      "say": "Sing a little song while you brush, and let them hold their own brush while you use yours: \"Your turn, my turn!\"",
+      "no": "Holding them down firmly to force it, in silence.",
+      "why": "At this age, exploring the brush is part of learning. A short routine, always the same, with a song, makes the moment predictable and less worrying."
+     },
+     "ja": {
+      "t": "歯みがき",
+      "w": "歯ブラシを見ると、赤ちゃんが口をとじたり、顔をそむけたりする。",
+      "say": "みがく間に短い歌をうたい、赤ちゃんにも自分の歯ブラシを持たせて「あなたの番、わたしの番！」",
+      "no": "だまったまま、強くおさえてむりやりみがく。",
+      "why": "この年齢では、歯ブラシをさわってみることも練習のうち。いつも同じ短い流れと歌があると、先がわかって安心できます。"
+     },
+     "de": {
+      "t": "Zähneputzen",
+      "w": "Dein Baby presst die Lippen zusammen oder dreht den Kopf weg, sobald die Bürste kommt.",
+      "say": "Sing beim Putzen ein kleines Lied und lass es seine eigene Bürste halten, während du mit deiner putzt: „Du bist dran, ich bin dran!“",
+      "no": "Es schweigend festhalten, um es zu erzwingen.",
+      "why": "In diesem Alter gehört das Erkunden der Bürste zum Lernen. Eine kurze, immer gleiche Routine mit einem Lied macht den Moment vorhersehbar und weniger beängstigend."
+     },
+     "es": {
+      "t": "Lavarse los dientes",
+      "w": "Tu bebé aprieta los labios o gira la cabeza en cuanto ve el cepillo.",
+      "say": "Canta una cancioncita mientras cepillas y deja que sujete su propio cepillo mientras usas el tuyo: «¡Te toca a ti, me toca a mí!»",
+      "no": "Sujetarlo con fuerza para obligarle, en silencio.",
+      "why": "A esta edad, explorar el cepillo forma parte del aprendizaje. Una rutina corta, siempre igual y con canción, hace que el momento sea previsible y menos inquietante."
+     }
     }
    }
   },
@@ -246,6 +286,82 @@
      "no": "«¡Si te levantas otra vez, mañana no hay cuento!»",
      "why": "La misma secuencia cada noche da seguridad, y una elección dentro del límite (qué cuento) le da su parte. Unos minutos de calma juntos ayudan a bajar el ritmo."
     }
+   },
+   "byAge": {
+    "0-2": {
+     "fr": {
+      "t": "Aller au lit",
+      "w": "Bébé pleure dès que vous quittez la chambre.",
+      "say": "Gardez les mêmes gestes chaque soir (bain, pyjama, chanson, câlin) et dites doucement : « C'est l'heure de dormir. Je suis juste à côté. »",
+      "no": "Changer de rituel tous les soirs pour trouver « le bon truc ».",
+      "why": "Les tout-petits se rassurent avec ce qui se répète. Une voix calme et un rituel court, toujours le même, annoncent le sommeil mieux que n'importe quelle astuce."
+     },
+     "en": {
+      "t": "Going to bed",
+      "w": "Your baby cries as soon as you leave the room.",
+      "say": "Keep the same steps every evening (bath, pyjamas, song, cuddle) and say softly: \"It's time to sleep. I'm right next door.\"",
+      "no": "Changing the routine every night to find \"the trick that works\".",
+      "why": "Little ones are reassured by what repeats. A calm voice and a short routine, always the same, signal sleep better than any trick."
+     },
+     "ja": {
+      "t": "ねる時間",
+      "w": "部屋を出たとたん、赤ちゃんが泣く。",
+      "say": "毎晩同じ流れで（おふろ、パジャマ、歌、だっこ）、やさしく「ねんねの時間だよ。すぐとなりにいるからね」",
+      "no": "「うまくいく方法」をさがして、毎晩やり方を変える。",
+      "why": "小さな子は、くり返しで安心します。落ち着いた声と、いつも同じ短い流れが、どんなコツよりも眠りの合図になります。"
+     },
+     "de": {
+      "t": "Ins Bett gehen",
+      "w": "Dein Baby weint, sobald du das Zimmer verlässt.",
+      "say": "Behalte jeden Abend dieselben Schritte bei (Baden, Schlafanzug, Lied, Kuscheln) und sag leise: „Jetzt ist Schlafenszeit. Ich bin gleich nebenan.“",
+      "no": "Jeden Abend das Ritual wechseln, um „den richtigen Trick“ zu finden.",
+      "why": "Kleine Kinder beruhigt, was sich wiederholt. Eine ruhige Stimme und ein kurzes, immer gleiches Ritual kündigen den Schlaf besser an als jeder Trick."
+     },
+     "es": {
+      "t": "Irse a la cama",
+      "w": "Tu bebé llora en cuanto sales de la habitación.",
+      "say": "Mantén los mismos pasos cada noche (baño, pijama, canción, abrazo) y dile bajito: «Es hora de dormir. Estoy aquí al lado.»",
+      "no": "Cambiar de rutina cada noche para encontrar «el truco que funciona».",
+      "why": "A los más pequeños les tranquiliza lo que se repite. Una voz tranquila y una rutina corta, siempre igual, anuncian el sueño mejor que cualquier truco."
+     }
+    },
+    "9-12": {
+     "fr": {
+      "t": "Aller au lit",
+      "w": "L'heure du coucher recule, et la lumière ou l'écran reste allumé tard.",
+      "say": "« On se met d'accord sur une heure d'extinction ? Avant, tu peux lire ou écouter de la musique dans ton lit. »",
+      "no": "« Au lit, tout de suite, et je ne veux plus t'entendre ! »",
+      "why": "Vers 10–12 ans, les enfants ont besoin de plus d'autonomie : une heure décidée ensemble, avec un temps calme sans écran avant, est mieux respectée. Ils ont encore besoin de 9 à 12 heures de sommeil."
+     },
+     "en": {
+      "t": "Going to bed",
+      "w": "Bedtime keeps slipping later, and the light or the screen stays on late.",
+      "say": "\"Shall we agree on a lights-out time? Before that, you can read or listen to music in bed.\"",
+      "no": "\"Bed, now, and I don't want to hear another word!\"",
+      "why": "Around 10–12, children need more autonomy: a time agreed together, with a calm, screen-free wind-down before it, is better respected. They still need 9 to 12 hours of sleep."
+     },
+     "ja": {
+      "t": "ねる時間",
+      "w": "ねる時間がどんどん遅くなり、電気や画面がおそくまでついている。",
+      "say": "「消灯の時間、いっしょに決めない？ その前は、ベッドで本を読んだり音楽を聞いたりしていいよ」",
+      "no": "「すぐねなさい！ もう声も聞きたくない！」",
+      "why": "10〜12歳ごろは、自分で決めたい気持ちが育ちます。いっしょに決めた時間と、その前の画面なしの静かな時間のほうが守られやすいです。まだ9〜12時間の睡眠が必要です。"
+     },
+     "de": {
+      "t": "Ins Bett gehen",
+      "w": "Die Schlafenszeit rutscht immer weiter nach hinten, und Licht oder Bildschirm bleiben lange an.",
+      "say": "„Wollen wir eine Zeit fürs Licht-aus festlegen? Davor kannst du im Bett lesen oder Musik hören.“",
+      "no": "„Sofort ins Bett, und ich will keinen Ton mehr hören!“",
+      "why": "Mit 10–12 Jahren brauchen Kinder mehr Selbstständigkeit: Eine gemeinsam beschlossene Zeit mit einer ruhigen, bildschirmfreien Phase davor wird besser eingehalten. Sie brauchen noch 9 bis 12 Stunden Schlaf."
+     },
+     "es": {
+      "t": "Irse a la cama",
+      "w": "La hora de dormir se retrasa y la luz o la pantalla siguen encendidas hasta tarde.",
+      "say": "«¿Acordamos una hora para apagar la luz? Antes puedes leer o escuchar música en la cama.»",
+      "no": "«¡A la cama ya, y no quiero oírte más!»",
+      "why": "Hacia los 10–12 años necesitan más autonomía: una hora decidida juntos, con un rato tranquilo sin pantallas antes, se respeta mejor. Todavía necesitan de 9 a 12 horas de sueño."
+     }
+    }
    }
   },
   {
@@ -297,6 +413,45 @@
      "no": "«¿Quién ha empezado?»",
      "why": "Describir lo que ves, sin buscar culpables, ayuda a los niños a buscar una solución ellos mismos. Aprenden probando, aunque haya ruido."
     }
+   },
+   "byAge": {
+    "9-12": {
+     "fr": {
+      "t": "Deux enfants qui se disputent",
+      "w": "Pour la télécommande, la place à l'avant ou « c'est pas juste ».",
+      "say": "« Je vous entends tous les deux. Vous avez 5 minutes pour trouver une solution qui vous va à tous les deux. Sinon, je décide. »",
+      "no": "« J'en ai marre, débrouillez-vous ! » ou désigner tout de suite un coupable.",
+      "why": "Leur laisser chercher la solution, dans un cadre clair, leur apprend à négocier. L'adulte n'intervient vraiment qu'en cas de coups ou de mots blessants."
+     },
+     "en": {
+      "t": "Two children arguing",
+      "w": "Over the remote, the front seat, or \"it's not fair\".",
+      "say": "\"I hear you both. You have 5 minutes to find a solution that works for both of you. Otherwise, I'll decide.\"",
+      "no": "\"I've had enough, sort it out yourselves!\" or naming a culprit straight away.",
+      "why": "Letting them look for the solution, within a clear frame, teaches them to negotiate. The adult only steps in for real if there's hitting or hurtful words."
+     },
+     "ja": {
+      "t": "ふたりの子どものけんか",
+      "w": "リモコン、助手席、「ずるい！」をめぐって。",
+      "say": "「ふたりの言いたいことはわかったよ。5分で、ふたりともいいと思える方法を考えてみて。決まらなかったら、わたしが決めるね」",
+      "no": "「もううんざり、勝手にして！」と言ったり、すぐに悪い方を決めたりする。",
+      "why": "はっきりした枠の中で自分たちに解決策をさがさせると、話し合う力が育ちます。大人が本当に入るのは、たたいたり、傷つける言葉が出たときだけです。"
+     },
+     "de": {
+      "t": "Zwei Kinder streiten sich",
+      "w": "Um die Fernbedienung, den Beifahrersitz oder „das ist unfair“.",
+      "say": "„Ich höre euch beide. Ihr habt 5 Minuten, um eine Lösung zu finden, mit der ihr beide einverstanden seid. Sonst entscheide ich.“",
+      "no": "„Mir reicht's, regelt das selbst!“ oder sofort einen Schuldigen bestimmen.",
+      "why": "Sie in einem klaren Rahmen selbst nach einer Lösung suchen zu lassen, bringt ihnen Verhandeln bei. Der Erwachsene greift nur bei Schlägen oder verletzenden Worten wirklich ein."
+     },
+     "es": {
+      "t": "Dos niños que discuten",
+      "w": "Por el mando, el asiento de delante o «no es justo».",
+      "say": "«Os oigo a los dos. Tenéis 5 minutos para encontrar una solución que os valga a los dos. Si no, decido yo.»",
+      "no": "«¡Estoy harto, apañaos!» o señalar enseguida a un culpable.",
+      "why": "Dejar que busquen la solución, con un marco claro, les enseña a negociar. El adulto solo interviene de verdad si hay golpes o palabras hirientes."
+     }
+    }
    }
   },
   {
@@ -311,7 +466,8 @@
    "games": {
     "3-5": "d3002",
     "6-8": "sos6102",
-    "9-12": "n9110"
+    "9-12": "n9110",
+    "0-2": "d0001"
    },
    "tx": {
     "fr": {
@@ -348,6 +504,82 @@
      "say": "«Esta noche estamos todos cansados. ¿Hacemos una carrera a cámara lenta hasta el baño?»",
      "no": "«¡Deja de llorar por nada!»",
      "why": "Decir en voz alta que todos están cansados, tú también, baja la tensión. Un juego muy lento y sin preparación ayuda a pasar el bache sin pelea."
+    }
+   },
+   "byAge": {
+    "0-2": {
+     "fr": {
+      "t": "Fin de journée, tout le monde est à bout",
+      "w": "17 h – 19 h : bébé pleure, s'agrippe, et vous êtes épuisé.",
+      "say": "Prenez-le contre vous, baissez la lumière et le bruit, et fredonnez. Vous pouvez dire tout bas : « On est fatigués tous les deux. »",
+      "no": "Multiplier les jouets et les bruits pour le distraire.",
+      "why": "En fin de journée, les bébés sont souvent submergés par tout ce qu'ils ont vécu. Moins de stimulation et la chaleur d'un adulte calme les apaisent plus vite."
+     },
+     "en": {
+      "t": "End of the day, everyone's worn out",
+      "w": "5–7 pm: your baby cries, clings, and you're exhausted.",
+      "say": "Hold them close, dim the lights and the noise, and hum. You can whisper: \"We're both tired.\"",
+      "no": "Piling on toys and noise to distract them.",
+      "why": "By the end of the day, babies are often overwhelmed by everything they've taken in. Less stimulation and the warmth of a calm adult soothe them faster."
+     },
+     "ja": {
+      "t": "夕方、みんなくたくた",
+      "w": "夕方5時〜7時：赤ちゃんが泣いてしがみつき、あなたもへとへと。",
+      "say": "だっこして、明かりと音を落とし、ハミング。小さな声で「ふたりとも疲れたね」と言ってもいい。",
+      "no": "おもちゃや音をどんどんふやして気をそらす。",
+      "why": "夕方の赤ちゃんは、一日に受けた刺激でいっぱいになっていることがよくあります。刺激を減らし、落ち着いた大人のぬくもりがあると、早く落ち着きます。"
+     },
+     "de": {
+      "t": "Feierabend, alle sind am Ende",
+      "w": "17–19 Uhr: Dein Baby weint, klammert, und du bist erschöpft.",
+      "say": "Nimm es nah zu dir, dämpfe Licht und Geräusche und summe. Du kannst leise sagen: „Wir sind beide müde.“",
+      "no": "Immer mehr Spielzeug und Geräusche, um es abzulenken.",
+      "why": "Am Ende des Tages sind Babys oft überwältigt von allem, was sie erlebt haben. Weniger Reize und die Wärme eines ruhigen Erwachsenen beruhigen sie schneller."
+     },
+     "es": {
+      "t": "Final del día, todos agotados",
+      "w": "17–19 h: tu bebé llora, se aferra a ti y estás agotado.",
+      "say": "Cógelo contra ti, baja la luz y el ruido, y tararea. Puedes susurrar: «Estamos cansados los dos.»",
+      "no": "Sumar juguetes y ruidos para distraerlo.",
+      "why": "Al final del día, los bebés suelen estar desbordados por todo lo que han vivido. Menos estímulos y el calor de un adulto tranquilo los calman antes."
+     }
+    },
+    "9-12": {
+     "fr": {
+      "t": "Fin de journée, tout le monde est à bout",
+      "w": "17 h – 19 h : tout le monde est irritable, et vous aussi vous êtes fatigué.",
+      "say": "« Je suis à plat ce soir. On fait un truc simple ensemble : 10 minutes de jeu, puis chacun son coin calme. »",
+      "no": "Enchaîner les remarques sur les devoirs et le rangement dès le retour.",
+      "why": "Dire qu'on est fatigué donne l'exemple. Un petit moment de lien avant les obligations rend le reste de la soirée plus facile."
+     },
+     "en": {
+      "t": "End of the day, everyone's worn out",
+      "w": "5–7 pm: everyone's irritable, and you're tired too.",
+      "say": "\"I'm worn out tonight. Let's do something simple together: 10 minutes of play, then everyone gets a quiet corner.\"",
+      "no": "Firing off remarks about homework and tidying the moment you get home.",
+      "why": "Saying you're tired sets an example. A short moment of connection before the chores makes the rest of the evening easier."
+     },
+     "ja": {
+      "t": "夕方、みんなくたくた",
+      "w": "夕方5時〜7時：みんなイライラして、あなたも疲れている。",
+      "say": "「今日はくたくた。かんたんなことをいっしょにしよう。10分遊んで、そのあとはそれぞれ静かに過ごそう」",
+      "no": "帰ってすぐ、宿題や片づけの注意を次々に言う。",
+      "why": "疲れていると言うことは、よいお手本になります。やることの前に少しつながる時間があると、そのあとの夜が楽になります。"
+     },
+     "de": {
+      "t": "Feierabend, alle sind am Ende",
+      "w": "17–19 Uhr: Alle sind gereizt, und du bist auch müde.",
+      "say": "„Ich bin heute Abend platt. Lass uns was Einfaches zusammen machen: 10 Minuten spielen, dann sucht sich jeder eine ruhige Ecke.“",
+      "no": "Gleich nach dem Heimkommen eine Bemerkung nach der anderen über Hausaufgaben und Aufräumen.",
+      "why": "Zu sagen, dass man müde ist, ist ein gutes Vorbild. Ein kurzer Moment der Verbindung vor den Pflichten macht den Rest des Abends leichter."
+     },
+     "es": {
+      "t": "Final del día, todos agotados",
+      "w": "17–19 h: todos están irritables y tú también estás cansado.",
+      "say": "«Esta noche estoy agotado. Hagamos algo sencillo juntos: 10 minutos de juego y luego cada uno a su rincón tranquilo.»",
+      "no": "Encadenar comentarios sobre los deberes y el orden nada más llegar.",
+      "why": "Decir que estás cansado es un buen ejemplo. Un pequeño momento de conexión antes de las obligaciones hace más fácil el resto de la tarde."
+     }
     }
    }
   },
@@ -398,6 +630,45 @@
      "say": "«Dos toboganes más y nos vamos a casa. ¿Cuentas conmigo? ¡Y de vuelta, tú vas delante guiando!»",
      "no": "«¡Nos vamos YA!»",
      "why": "Avisar un poco antes y contar juntos hace que el final sea previsible. Darle un papel en el camino de vuelta (ir delante) convierte la salida en un juego."
+    }
+   },
+   "byAge": {
+    "0-2": {
+     "fr": {
+      "t": "Quitter le parc",
+      "w": "Il faut partir, et il se raidit ou pleure.",
+      "say": "Prévenez avec un geste : « Encore une glissade, et on dit au revoir au toboggan. » Puis faites ensemble « au revoir » de la main.",
+      "no": "L'emporter sans prévenir au milieu du jeu.",
+      "why": "Un petit rituel d'au revoir aide les tout-petits à passer d'une chose à l'autre. Les pleurs peuvent venir quand même : restez calme, ça passe vite."
+     },
+     "en": {
+      "t": "Leaving the park",
+      "w": "It's time to go, and they go stiff or cry.",
+      "say": "Give warning with a gesture: \"One more slide, then we say bye-bye to the slide.\" Then wave goodbye together.",
+      "no": "Scooping them up mid-play without warning.",
+      "why": "A little goodbye ritual helps little ones move from one thing to the next. They may still cry: stay calm, it passes quickly."
+     },
+     "ja": {
+      "t": "公園から帰る",
+      "w": "帰る時間なのに、体をつっぱったり泣いたりする。",
+      "say": "身ぶりで予告：「すべり台あと1回。そしたら、すべり台にバイバイしようね」。そして、いっしょに手をふってバイバイ。",
+      "no": "遊んでいる途中で、予告なしにだきかかえて連れて帰る。",
+      "why": "小さなバイバイの習慣があると、次のことに切りかえやすくなります。それでも泣くことはありますが、落ち着いていれば、すぐにおさまります。"
+     },
+     "de": {
+      "t": "Den Spielplatz verlassen",
+      "w": "Es ist Zeit zu gehen, und es macht sich steif oder weint.",
+      "say": "Kündige es mit einer Geste an: „Noch einmal rutschen, dann sagen wir der Rutsche tschüss.“ Und dann winkt ihr zusammen.",
+      "no": "Es mitten im Spiel ohne Vorwarnung hochnehmen.",
+      "why": "Ein kleines Abschiedsritual hilft Kleinen, von einer Sache zur nächsten zu wechseln. Es kann trotzdem weinen: Bleib ruhig, es geht schnell vorbei."
+     },
+     "es": {
+      "t": "Salir del parque",
+      "w": "Toca irse y se pone rígido o llora.",
+      "say": "Avisa con un gesto: «Un tobogán más y decimos adiós al tobogán.» Luego decid adiós con la mano juntos.",
+      "no": "Llevártelo sin avisar en mitad del juego.",
+      "why": "Un pequeño ritual de despedida ayuda a los más pequeños a pasar de una cosa a otra. Puede llorar igual: mantén la calma, se pasa rápido."
+     }
     }
    }
   },
