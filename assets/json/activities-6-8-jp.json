@@ -4053,6 +4053,115 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6012",
+      "title": "せんしゃ屋さんごっこ",
+      "description": "外に小さな洗車場をつくります。自転車、キックボード、プラスチックのおもちゃを、あわ、すすぎ、ふきあげの順に。いっしょにする本物の仕事で、子どもは大よろこびです。",
+      "instructions": [
+        "1. バケツに水と食器用洗剤を少し入れる",
+        "2. 自転車、キックボード、外あそびのおもちゃをならべる",
+        "3. 1ばん：スポンジでごしごし",
+        "4. 2ばん：じょうろかピッチャーですすぐ",
+        "5. 3ばん：古いタオルでふいて、ピカピカをながめる"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "バケツ",
+        "スポンジ",
+        "食器用洗剤",
+        "じょうろかピッチャー",
+        "古いタオル"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "sunny",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "practical"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer",
+      "safetyNotes": "洗剤が目に入らないように。乗る前に手をよくふきます。",
+      "parentTips": "子どもを洗車場の店長に。順番を決めて、仕上がりをチェックしてもらいましょう。",
+      "variations": [
+        "おもちゃのお金で料金表をつくる",
+        "ままごと道具や砂場のおもちゃを洗う"
+      ],
+      "source": "traditional",
+      "tags": [
+        "water",
+        "helping",
+        "outdoor"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6013",
+      "title": "鳥をかぞえよう",
+      "description": "窓のそばや公園で15分すわって、見えた鳥をいっしょにかぞえます。記録しておいて、次のときにくらべます。外でも家の中でもできる、静かな時間です。",
+      "instructions": [
+        "1. 窓のそば、庭、公園のベンチにすわる",
+        "2. 15分はかって、静かにする",
+        "3. 鳥の種類ごとにかぞえる：ハト、スズメ、カラス、ムクドリ…",
+        "4. 正の字や、かんたんな絵で記録する",
+        "5. いっしょにリストを見る：今日のいちばんはどの鳥？"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "紙とえんぴつ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "walking",
+        "park"
+      ],
+      "skills": [
+        "cognitive",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "公園では道から出ないように。",
+      "parentTips": "名前がわからなくても大丈夫。「小さい茶色の鳥」でOK。あとで図鑑でいっしょに調べても。",
+      "variations": [
+        "冬は種やりんごを少し置いてみる",
+        "ちがう季節にもかぞえて、くらべる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "observation",
+        "calm"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

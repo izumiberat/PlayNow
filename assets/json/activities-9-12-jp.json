@@ -3597,6 +3597,59 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9002",
+      "title": "今日いちばんよかったこと",
+      "description": "夕ごはん、車の中、ねる前に、それぞれ今日いちばんよかったことを話し、次にちょっと大変だったことを話します。本当の会話が生まれる小さな習慣です。",
+      "instructions": [
+        "1. 決まった時間を選ぶ：夕ごはん、帰りの車、ねる前",
+        "2. 大人から：「今日いちばんよかったのは…」",
+        "3. 子どもにも聞いて、ただ聞く",
+        "4. 話したければ、それぞれ大変だったことも1つ",
+        "5. 明日楽しみなことで終わる"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "meal",
+        "car-ride",
+        "normal"
+      ],
+      "skills": [
+        "emotional",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "大人から正直に話しましょう。大人も話すと、子どもも話しやすくなります。たのまれない限りアドバイスはなしで。",
+      "variations": [
+        "「笑ったこと」も加える",
+        "話す前に、相手のいちばんを当ててみる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "conversation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

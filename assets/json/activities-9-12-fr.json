@@ -3597,6 +3597,59 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d9002",
+      "title": "Le meilleur moment de la journée",
+      "description": "Au dîner, en voiture ou au coucher, chacun raconte le meilleur moment de sa journée, puis un moment plus difficile. Un tout petit rituel qui ouvre de vraies conversations.",
+      "instructions": [
+        "1. Choisissez un moment régulier : le dîner, le trajet du retour ou le coucher",
+        "2. Commencez : « Mon meilleur moment aujourd'hui, c'était… »",
+        "3. Demandez le sien à l'enfant, et écoutez simplement",
+        "4. Puis chacun partage un moment plus difficile, s'il en a envie",
+        "5. Finissez par une chose qu'on attend avec plaisir demain"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "meal",
+        "car-ride",
+        "normal"
+      ],
+      "skills": [
+        "emotional",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "Commencez et soyez sincère : les enfants se confient plus quand l'adulte partage aussi. Pas de conseil sauf s'il en demande.",
+      "variations": [
+        "Ajouter « un truc qui m'a fait rire »",
+        "Chacun devine le meilleur moment de l'autre avant qu'il le dise"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "conversation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

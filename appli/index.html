@@ -158,6 +158,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
 .pick{border:0;border-radius:16px;aspect-ratio:3/4;font-size:2.6rem;color:#fff;cursor:pointer;box-shadow:0 6px 14px rgba(0,0,0,.12)}
 .pick:active{transform:scale(.95)}
+.planbox{margin-top:12px}.planbox label{display:block;font-weight:600;margin-bottom:6px}.planbox input{font:inherit;padding:8px 10px;border:1px solid var(--border);border-radius:10px;max-width:100%}.planbox .acts{border-top:0;margin-top:8px;padding-top:0}
 .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;padding-top:12px;border-top:1px dashed var(--border)}
 .acts .btn{min-height:42px;padding:8px 14px;font-size:.95rem}
 .jform{display:grid;gap:8px;margin-top:10px}
@@ -192,6 +193,13 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .typesbtn{display:block;margin:10px auto 0;background:none;border:0;color:var(--primary-dark);font-weight:700;font-size:1rem;cursor:pointer;padding:10px;min-height:44px}
 #types{margin-top:6px}
 .morelist{display:grid;gap:10px}
+details.stuck summary{display:flex;gap:12px;align-items:center;list-style:none;cursor:pointer;min-height:44px}
+details.stuck summary::-webkit-details-marker{display:none}
+details.stuck summary .e{font-size:1.6rem;flex-shrink:0}
+details.stuck summary small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+details.stuck h3{font-size:.95rem;margin:12px 0 4px;color:var(--primary-dark)}
+details.stuck.calm{background:var(--warm)}details.stuck.calm ol{padding-left:1.3em;margin:12px 0}details.stuck.calm li{margin-bottom:8px}
+details.stuck .stuckgo{width:100%;margin-top:14px}
 .morelist .planbtn{width:100%}
 .morelist select{margin-left:auto;font-size:1rem;padding:8px 12px}
 .send3{list-style:none;display:grid;gap:8px;margin-top:12px;counter-reset:n}
@@ -316,6 +324,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
   <section id="p-more" role="tabpanel" hidden>
     <h2 data-t="moreTitle"></h2>
     <div class="morelist">
+      <button type="button" class="planbtn" data-go="stuck"><span class="e" aria-hidden="true">🧭</span><span><b data-t="tabStuck"></b><small data-t="moreStuck"></small></span></button>
       <button type="button" class="planbtn" data-go="plans"><span class="e" aria-hidden="true">📋</span><span><b data-t="tabPlans"></b><small data-t="morePlans"></small></span></button>
       <button type="button" class="planbtn" data-go="songs"><span class="e" aria-hidden="true">🎵</span><span><b data-t="tabSongs"></b><small data-t="moreSongs"></small></span></button>
       <button type="button" class="planbtn" data-go="books"><span class="e" aria-hidden="true">📚</span><span><b data-t="tabBooks"></b><small data-t="moreBooks"></small></span></button>
@@ -385,6 +394,12 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
     <div id="book-list" class="list"></div>
     <p class="muted" id="book-other" style="margin-top:12px" hidden></p>
     <button type="button" class="btn btn-g" id="book-idea" data-t="bkIdea" style="margin-top:14px;width:100%"></button>
+  </section>
+  <!-- Everyday stuck moments: a sentence to try and a game (assets/json/stuck.json) -->
+  <section id="p-stuck" role="tabpanel" hidden>
+    <h2 data-t="stuckTitle"></h2>
+    <p class="note" data-t="stuckNote"></p>
+    <div id="stuck-list" class="list"></div>
   </section>
   <p class="foot" id="foot"><a href="../" id="site-link" data-t="site"></a> · <a href="../submit-activity.html?from=app" id="foot-idea" data-t="idea"></a></p>
 </div>
@@ -519,6 +534,32 @@ var Z={
  es:{bkIdea:"💡 Proponer un libro, una peli o una serie",bkIdeaTitle:"💡 Tu favorito",bkIdeaIntro:"¿Un libro, una peli o una serie que te encantó compartir con un niño? Cuéntanoslo: leemos cada propuesta antes de añadirla.",bkIdeaName:"Título",bkIdeaKind:"Es…",bkIdeaAges:"¿Para qué edad?",bkIdeaWhy:"Por qué os gustó (opcional)",bkIdeaWhyPh:"Lo que les gustó, un momento que recuerdas…",bkIdeaSend:"Enviar",bkIdeaNeed:"Indica al menos el título.",bkIdeaThanks:"¡Gracias! 💛",bkIdeaThanksText:"Tu idea ha llegado. Si encaja con el espíritu de Play Now, se sumará a la lista.",bkIdeaFail:"No se ha podido enviar. Comprueba tu conexión y vuelve a intentarlo.",bkDoneBook:"✓ Ya leído, ocultar",bkDoneShow:"✓ Ya visto, ocultar",bkUndone:"↺ Volver a la lista",bkDoneOk:"Oculto. Lo encontrarás al final de la lista.",bkUndoneOk:"De vuelta en la lista.",bkShowDone:"Mostrar los {n} ya leídos o vistos",bkShowDone1:"Mostrar el ya leído o visto",bkHideDone1:"Ocultar el ya leído o visto",bkHideDone:"Ocultar los {n} ya leídos o vistos",bkAllDone:"¡Ya lo habéis leído y visto todo para esta edad!",bkAlsoBook:"también en libro",bkAlsoShow:"también en serie",bkAlsoBookLong:"📖 También existe en libro o cómic.",bkAlsoShowLong:"📺 También existe en serie.",tabBooks:"Libros, pelis y series",moreBooks:"Nuestros favoritos y más ideas, por edades",booksTitle:"Para leer y ver juntos",booksNote:"Una pantalla compartida también puede ser un momento juntos: sentaos al lado, ved un episodio, luego apagad y hablad de ello. Cada título trae una idea para seguir sin pantalla.",bkAll:"Todo",bkBook:"📖 Libros",bkShow:"📺 Pelis y series",bkFilmOne:"Película",bkAboutFilm:"La película",bkWatchFilm:"🎬 Una película para ver juntos y luego comentarla.",bkFav:"💛 A nuestros hijos les encantó",bkBookOne:"Libro",bkShowOne:"Serie",bkFrom:"desde {n} años",bkAboutBook:"La historia",bkAboutShow:"La serie",bkOurs:"💛 En casa",bkWatch:"📺 Uno o dos episodios, uno al lado del otro, y luego apagar.",bkAfter:"Después, sin pantalla",bkAfterBook:"Después de leer",bkNext:"Otro título",bkNone:"Todavía no hay títulos para esta edad. Pronto habrá más.",bkBaby:"Antes de los 3 años, mejor evitar las pantallas. Pronto habrá aquí álbumes para leer juntos.",bkOther:"Hay más títulos en las otras edades."}
 };
 Object.keys(Z).forEach(function(k){Object.keys(Z[k]).forEach(function(n){T[k][n]=Z[k][n];});});
+var W={
+ fr:{tabStuck:"Quand ça coince",moreStuck:"Une phrase à essayer, et un jeu pour en sortir",stuckTitle:"Quand ça coince",stuckNote:"Écran à éteindre, rangement, coucher… Pas de formule magique ici : une phrase à essayer, une à éviter, et un jeu Play Now pour transformer le moment.",sSay:"Essayez de dire",sNo:"Plutôt que",sWhy:"Pourquoi ça aide",sGame:"🎲 Le jeu pour ce moment",plansAdd:{evening:["🌆","Fin de journée","3 jeux calmes et sans préparation pour 17 h – 19 h"],winter:["❄️","Vacances d'hiver","4 idées douillettes pour les jours froids"]}},
+ en:{tabStuck:"When things get stuck",moreStuck:"A sentence to try, and a game to get out of it",stuckTitle:"When things get stuck",stuckNote:"Switching off a screen, tidying up, bedtime… No magic formula here: one sentence to try, one to avoid, and a Play Now game to turn the moment around.",sSay:"Try saying",sNo:"Rather than",sWhy:"Why it helps",sGame:"🎲 The game for this moment",plansAdd:{evening:["🌆","End of the day","3 calm, no-prep games for 5–7 pm"],winter:["❄️","Winter holidays","4 cosy ideas for cold days"]}},
+ ja:{tabStuck:"こまったときに",moreStuck:"ためしたい一言と、切りかえる遊び",stuckTitle:"こまったときに",stuckNote:"画面を消す、片づけ、ねる時間…。まほうの言葉はありませんが、ためしたい一言、さけたい一言、そして場面を変える Play Now の遊びを紹介します。",sSay:"こう言ってみる",sNo:"こう言うかわりに",sWhy:"なぜいいの？",sGame:"🎲 この場面にぴったりの遊び",plansAdd:{evening:["🌆","夕方のプラン","夕方5時〜7時に、準備なしの静かな遊び3つ"],winter:["❄️","冬休み","寒い日に、ぬくぬく遊び4つ"]}},
+ de:{tabStuck:"Wenn es hakt",moreStuck:"Ein Satz zum Ausprobieren und ein Spiel als Ausweg",stuckTitle:"Wenn es hakt",stuckNote:"Bildschirm aus, aufräumen, ins Bett… Hier gibt es keine Zauberformel: einen Satz zum Ausprobieren, einen zum Vermeiden und ein Play-Now-Spiel, das den Moment wendet.",sSay:"Versuch es mit",sNo:"Statt",sWhy:"Warum das hilft",sGame:"🎲 Das Spiel für diesen Moment",plansAdd:{evening:["🌆","Feierabend","3 ruhige Spiele ohne Vorbereitung für 17–19 Uhr"],winter:["❄️","Winterferien","4 gemütliche Ideen für kalte Tage"]}},
+ es:{tabStuck:"Cuando se atasca",moreStuck:"Una frase para probar y un juego para salir del atasco",stuckTitle:"Cuando se atasca",stuckNote:"Apagar una pantalla, recoger, irse a la cama… Aquí no hay fórmulas mágicas: una frase para probar, otra para evitar y un juego de Play Now para darle la vuelta al momento.",sSay:"Prueba a decir",sNo:"En lugar de",sWhy:"Por qué ayuda",sGame:"🎲 El juego para este momento",plansAdd:{evening:["🌆","Final del día","3 juegos tranquilos y sin preparación para las 17–19 h"],winter:["❄️","Vacaciones de invierno","4 ideas acogedoras para los días fríos"]}}
+};
+Object.keys(W).forEach(function(k){Object.keys(W[k]).forEach(function(n){T[k][n]=W[k][n];});});
+var V={
+ fr:{plan:"📅 Prévoir",planWhen:"Quand ?",planHint:"Ajoutez-le à votre calendrier, avec la liste de ce qu'il faut préparer.",planIcs:"📅 Ajouter à mon calendrier",planMat:"À préparer : ",plansAdd:{waiting:["⏳","En attente","3 jeux sans matériel pour la voiture, une file ou le restaurant"]}},
+ en:{plan:"📅 Plan it",planWhen:"When?",planHint:"Add it to your calendar, with the list of things to get ready.",planIcs:"📅 Add to my calendar",planMat:"To get ready: ",plansAdd:{waiting:["⏳","Waiting around","3 no-kit games for the car, a queue or a restaurant"]}},
+ ja:{plan:"📅 予定に入れる",planWhen:"いつ？",planHint:"用意するもののリストといっしょに、カレンダーに追加します。",planIcs:"📅 カレンダーに追加",planMat:"用意するもの：",plansAdd:{waiting:["⏳","待ち時間","車の中、行列、レストランで、道具なしの遊び3つ"]}},
+ de:{plan:"📅 Einplanen",planWhen:"Wann?",planHint:"Trag es in deinen Kalender ein, mit der Liste, was vorzubereiten ist.",planIcs:"📅 In meinen Kalender",planMat:"Vorbereiten: ",plansAdd:{waiting:["⏳","Warten","3 Spiele ohne Material für Auto, Warteschlange oder Restaurant"]}},
+ es:{plan:"📅 Planificar",planWhen:"¿Cuándo?",planHint:"Añádelo a tu calendario, con la lista de lo que hay que preparar.",planIcs:"📅 Añadir a mi calendario",planMat:"Para preparar: ",plansAdd:{waiting:["⏳","Esperando","3 juegos sin material para el coche, una cola o un restaurante"]}}
+};
+Object.keys(V).forEach(function(k){Object.keys(V[k]).forEach(function(n){if(n==='plansAdd')Object.keys(V[k].plansAdd).forEach(function(q){T[k].plansAdd[q]=V[k].plansAdd[q];});else T[k][n]=V[k][n];});});
+var U={
+ fr:{calmT:"D'abord vous",calmW:"30 secondes pour vous, avant d'aider l'enfant",calmS:["Soufflez lentement, une fois, juste pour vous. Rien n'est cassé : ces moments arrivent dans toutes les maisons.","Le reste peut attendre. Approchez-vous, mettez-vous à sa hauteur, baissez la voix.","Nommez doucement : « C'est une grosse émotion. Je suis là. » Proposez un câlin, ou restez simplement à côté."],calmEnd:"Ça passe. Vous êtes là, et c'est ce qui compte."},
+ en:{calmT:"You first",calmW:"30 seconds for you, before helping the child",calmS:["Breathe out slowly, once, just for you. Nothing is broken: these moments happen in every home.","Everything else can wait. Come close, get down to their level, soften your voice.","Name it gently: \u201cThat's a big feeling. I'm right here.\u201d Offer a cuddle, or just stay close."],calmEnd:"It passes. You're here, and that's what counts."},
+ ja:{calmT:"まずは自分から",calmW:"子どもを助ける前に、自分のための30秒",calmS:["ゆっくり息をはく。1回だけ、自分のために。何もこわれていません。どの家にもある時間です。","ほかのことは後でいい。近くに行って、目の高さになり、声をやわらかく。","やさしく言葉にする：「大きな気持ちだね。ここにいるよ。」 だっこをしてもいいし、そばにいるだけでも。"],calmEnd:"この時間は過ぎていきます。あなたがそばにいる、それが大事です。"},
+ de:{calmT:"Zuerst du",calmW:"30 Sekunden für dich, bevor du deinem Kind hilfst",calmS:["Atme einmal langsam aus, nur für dich. Nichts ist kaputt: Solche Momente gibt es in jeder Familie.","Alles andere kann warten. Geh näher, auf Augenhöhe, und sprich leiser.","Benenne es sanft: „Das ist ein großes Gefühl. Ich bin da.“ Biete eine Umarmung an oder bleib einfach nah."],calmEnd:"Es geht vorbei. Du bist da, und das zählt."},
+ es:{calmT:"Primero tú",calmW:"30 segundos para ti, antes de ayudar al niño",calmS:["Suelta el aire despacio, una vez, solo para ti. No se ha roto nada: estos momentos pasan en todas las casas.","Lo demás puede esperar. Acércate, ponte a su altura, baja la voz.","Ponle nombre con calma: «Es una emoción muy grande. Estoy aquí.» Ofrece un abrazo o quédate a su lado."],calmEnd:"Pasa. Estás aquí, y eso es lo que cuenta."}
+};
+Object.keys(U).forEach(function(k){Object.keys(U[k]).forEach(function(n){T[k][n]=U[k][n];});});
+Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
+
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
 function fillFrom(t,e){Object.keys(e).forEach(function(k){if(t[k]==null)t[k]=e[k];else if(e[k]&&typeof e[k]==='object'&&!Array.isArray(e[k]))fillFrom(t[k],e[k]);});}
 ['de','es'].forEach(function(l){fillFrom(T[l],T.en);});
@@ -549,8 +590,14 @@ var TEST={
 var PLAN={
   morning:{n:4,ok:function(){return true;},down:true},
   afternoon:{n:3,ok:function(f){return f.kidEnergy!=='high';},down:true},
+  // 5-7 pm, everyone tired: calm, short, nothing to prepare or clean
+  evening:{n:3,ok:function(f){return f.kidEnergy!=='high'&&f.prep!=='extended'&&(f.messLevel==='none'||f.messLevel==='low')&&Number(f.duration)<=20;},prefer:function(f){return f.parentEnergy==='low';},down:true},
   rainy:{n:4,ok:function(f){return f.location!=='outdoor';},prefer:function(f){return has(f.situations,'rainy-day');}},
-  quiet:{n:3,ok:function(f){return f.noiseLevel==='quiet'&&f.kidEnergy!=='high';}}
+  quiet:{n:3,ok:function(f){return f.noiseLevel==='quiet'&&f.kidEnergy!=='high';}},
+  // In the car, a queue or a restaurant: short, no kit, no mess
+  waiting:{n:3,ok:function(f){return (has(f.situations,'car-ride')||has(f.situations,'waiting-room')||has(f.situations,'restaurant'))&&f.prep!=='extended'&&f.messLevel!=='high'&&f.messLevel!=='medium'&&f.location!=='outdoor'&&Number(f.duration)<=20&&!(f.materials||[]).length;},prefer:function(f){return f.prep==='none';},min:2},
+  // Shown November to February only
+  winter:{n:4,season:true,ok:function(f){return f.location!=='outdoor'||String(f.seasonality).indexOf('winter')>=0;},prefer:function(f){return String(f.seasonality).indexOf('winter')>=0||has(f.situations,'rainy-day')||has(f.tags,'bonding');}}
 };
 var LEVEL={high:3,medium:2,moderate:2,low:1};
 
@@ -571,7 +618,7 @@ function pickLang(){var p=params.get('lang');if(T[p])return p;var s=store('play.
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
   if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';if(n.indexOf('de')===0)return 'de';if(n.indexOf('es')===0)return 'es';return 'en';}
 function initAges(){var a=getList('play.ages').filter(function(x){return AGES.indexOf(x)>=0;});if(a.length)return a;var o=store('play.age');return [AGES.indexOf(o)>=0?o:'3-5'];}
-var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,gp:params.get('gp')==='home'||params.get('gp')==='video'?params.get('gp'):(params.get('pour')==='grands-parents'||params.get('for')==='grandparents'?'home':null),tab:['ideas','together','plans','songs','books','favs','more'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null,bk:'all',bkShowDone:false,first:false,agesOpen:false}
+var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,gp:params.get('gp')==='home'||params.get('gp')==='video'?params.get('gp'):(params.get('pour')==='grands-parents'||params.get('for')==='grandparents'?'home':null),tab:['ideas','together','plans','songs','books','stuck','favs','more'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null,bk:'all',bkShowDone:false,first:false,agesOpen:false}
 // First visit: ask the children's ages once (not when a shared link opens a tab or an idea)
 S.first=!store('play.ages')&&!store('play.age')&&!params.get('tab')&&!params.get('a')&&!params.get('m')&&!params.get('gp')&&!params.get('pour')&&!params.get('for');
 if(S.first)S.ages=[];;
@@ -591,7 +638,7 @@ function getAge(age){
   return Promise.all([getJSON(base+'-en.json'),getJSON(base+'-'+FILE_LANG[lang]+'.json').catch(function(){return [];})]).then(function(r){
     var t={};r[1].forEach(function(a){t[a.id]=a;});
     var l=r[0].map(function(a){return {f:a,x:t[a.id]||a,age:age};});
-    if(lang===S.lang)byAge[age]=l;return l;
+    if(lang===S.lang){byAge[age]=l;renderPlanBtns();}return l;
   });
 }
 function list(){var r=[];S.ages.forEach(function(a){r=r.concat(byAge[a]||[]);});return r;}
@@ -630,14 +677,15 @@ function sync(){
   document.querySelectorAll('[data-opt]').forEach(function(b){b.setAttribute('aria-pressed',!!S[b.dataset.opt]);});
   document.querySelectorAll('[data-gp]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.gp===S.gp);});
   $('pehint').hidden=S.pe!=='low';$('refine-s').textContent=refineLbl();
-  var tabOn=S.tab==='plans'||S.tab==='songs'||S.tab==='books'?'more':S.tab;
+  var tabOn=S.tab==='plans'||S.tab==='songs'||S.tab==='books'||S.tab==='stuck'?'more':S.tab;
   document.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab===tabOn);});
-  ['ideas','together','plans','songs','books','favs','more'].forEach(function(t){$('p-'+t).hidden=S.first||t!==S.tab;});
+  ['ideas','together','plans','songs','books','stuck','favs','more'].forEach(function(t){$('p-'+t).hidden=S.first||t!==S.tab;});
   syncFirst();
   document.querySelectorAll('[data-sl]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.sl===S.sl);});
   document.querySelectorAll('[data-bk]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.bk===S.bk);});
   if(S.tab==='songs')renderSongs();
   if(S.tab==='books')renderBooks();
+  if(S.tab==='stuck')renderStuck();
   if(S.tab==='together')renderTogether();
 }
 function syncFirst(){var l=L(),f=S.first;
@@ -802,6 +850,7 @@ function open(a){
     if((x.variations||[]).length)sec(dm,l.variations,listNode('ul',x.variations));b.appendChild(dm);}
   if(mode)b.appendChild(el('p','best',l.best));
   actions(b,x.title,x.description,SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang,false,fkey(a));
+  planBtn(b,a);
   stopTimer();$('s-fav').hidden=false;$('s-next').textContent=L().next;$('s-next').hidden=!mode;syncFav();
   showSheet();
 }
@@ -818,7 +867,11 @@ function card(a,onClick){var c=el('button','card');c.type='button';c.appendChild
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
 function renderPlanBtns(){
   var g=$('planbtns');g.innerHTML='';
-  Object.keys(PLAN).forEach(function(k){var p=L().plans[k],b=el('button','planbtn');b.type='button';
+  var mo=new Date().getMonth();
+  var all=list();
+  Object.keys(PLAN).forEach(function(k){if(PLAN[k].season&&mo>1&&mo<10)return;
+    if(PLAN[k].min&&all.length&&all.filter(function(a){return PLAN[k].ok(a.f);}).length<PLAN[k].min)return;// not enough ideas for these ages
+    var p=L().plans[k],b=el('button','planbtn');b.type='button';
     var e=el('span','e',p[0]);e.setAttribute('aria-hidden','true');b.appendChild(e);
     var d=el('span');d.appendChild(el('b',null,p[1]));d.appendChild(el('small',null,p[2]));b.appendChild(d);
     b.addEventListener('click',function(){whenReady(function(){showPlan(makePlan(k));});});g.appendChild(b);});
@@ -898,6 +951,30 @@ function openSong(x){
   openSong.last=x;
 }
 function nextSong(){var o=songList.filter(function(x){return x!==openSong.last;});if(o.length)openSong(o[Math.floor(Math.random()*o.length)]);}
+
+// ---- When things get stuck (assets/json/stuck.json): a sentence to try, one to avoid, why, and a game ----
+var stuck=null;
+function getStuck(){if(stuck)return Promise.resolve(stuck);return fetch('../assets/json/stuck.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){stuck=d.items||[];return stuck;});}
+// Game for the selected age, else the nearest age that has one
+function stuckGame(x){var ks=Object.keys(x.games||{});if(!ks.length)return null;
+  for(var i=0;i<S.ages.length;i++)if(x.games[S.ages[i]])return S.ages[i]+':'+x.games[S.ages[i]];
+  var a=AGES.indexOf(S.ages[0]||'3-5');ks.sort(function(p,q){return Math.abs(AGES.indexOf(p)-a)-Math.abs(AGES.indexOf(q)-a);});return ks[0]+':'+x.games[ks[0]];}
+function renderStuck(){var box=$('stuck-list');
+  getStuck().then(function(all){var l=L();box.innerHTML='';
+    // "You first": a 3-step calm reset for the adult, before any of the moments below
+    var c=el('details','card stuck calm'),cs=el('summary'),ce=el('span','e','💛');ce.setAttribute('aria-hidden','true');cs.appendChild(ce);
+    var ch=el('span');ch.appendChild(el('b',null,l.calmT));ch.appendChild(el('small',null,l.calmW));cs.appendChild(ch);c.appendChild(cs);
+    c.appendChild(listNode('ol',l.calmS));c.appendChild(el('p','box tip',l.calmEnd));box.appendChild(c);
+    all.forEach(function(x){var t=x.tx[S.lang]||x.tx.en,d=el('details','card stuck'),sm=el('summary');
+      var e=el('span','e',x.e);e.setAttribute('aria-hidden','true');sm.appendChild(e);
+      var h=el('span');h.appendChild(el('b',null,t.t));h.appendChild(el('small',null,t.w));sm.appendChild(h);d.appendChild(sm);
+      d.appendChild(el('h3',null,l.sSay));d.appendChild(el('p','box tip',t.say));
+      d.appendChild(el('h3',null,l.sNo));d.appendChild(el('p','muted',t.no));
+      d.appendChild(el('h3',null,l.sWhy));d.appendChild(el('p',null,t.why));
+      var k=stuckGame(x);if(k){var g=el('button','btn btn-g stuckgo',l.sGame+' ›');g.type='button';
+        g.addEventListener('click',function(){var q=k.split(':');getAge(q[0]).then(function(li){var a=li.filter(function(y){return String(y.f.id)===q[1];})[0];if(a){mode=null;open(a);}});});d.appendChild(g);}
+      box.appendChild(d);});
+  }).catch(function(){box.innerHTML='';box.appendChild(el('p','muted',L().error));});}
 
 // ---- Books and shows to enjoy together (assets/json/books.json) ----
 // Shows are framed as watching together: one episode side by side, then a screen-free idea to carry it on.
@@ -1238,6 +1315,42 @@ function calGoogle(){
   window.open('https://calendar.google.com/calendar/render?'+q,'_blank','noopener');
 }
 $('cal-ics').addEventListener('click',calIcs);
+// "Plan it": only on bigger activities (long, prepared, or needing several things). One calendar event, no account, nothing stored.
+function bigAct(a){var f=a.f;return f.prep==='extended'||Number(f.duration)>=30||(a.x.materials||[]).length>=3;}
+function planBtn(b,a){
+  if(!bigAct(a))return;var l=L(),r=b.querySelector('.acts');if(!r)return;
+  var btn=el('button','btn btn-g',l.plan);btn.type='button';r.appendChild(btn);
+  btn.addEventListener('click',function(){
+    if(b.querySelector('.planbox'))return;btn.disabled=true;
+    var bx=el('div','box planbox'),lb=el('label',null,l.planWhen),inp=document.createElement('input');inp.type='datetime-local';inp.id='plan-when';lb.htmlFor='plan-when';
+    var d=new Date();d.setDate(d.getDate()+1);d.setHours(10,0,0,0);
+    inp.value=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T10:00';
+    bx.appendChild(lb);bx.appendChild(inp);bx.appendChild(el('p','muted',l.planHint));
+    var row=el('div','acts'),app=/PlayNow(Android|iOS)/.test(navigator.userAgent);
+    if(!app){var i=el('button','btn btn-p',l.planIcs);i.type='button';i.addEventListener('click',function(){planIcs(a,inp.value);});row.appendChild(i);}
+    var g=el('button','btn btn-g',l.calGoogle);g.type='button';g.addEventListener('click',function(){planGoogle(a,inp.value);});row.appendChild(g);
+    bx.appendChild(row);r.parentNode.insertBefore(bx,r.nextSibling);inp.focus();
+  });
+}
+function planWhen(v){var d=v?new Date(v):null;if(!d||isNaN(d)){d=new Date();d.setDate(d.getDate()+1);d.setHours(10,0,0,0);}return d;}
+function planInfo(a,v){var l=L(),x=a.x,m=x.materials||[],st=planWhen(v),mins=Math.max(15,Number(a.f.duration)||30),en=new Date(st.getTime()+mins*60000),
+  url=SITE+'?a='+encodeURIComponent(fkey(a))+'&lang='+S.lang;
+  return {t:'Play Now : '+x.title,d:x.description+(m.length?'\n\n'+l.planMat+m.join(', '):'')+'\n\n'+url,a:st,b:en,mat:m.length>0,url:url};}
+function planIcs(a,v){
+  var l=L(),p=planInfo(a,v),now=new Date();
+  var esc=function(x){return String(x).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');};
+  var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Play Now//play.izutech.fr//FR','CALSCALE:GREGORIAN','BEGIN:VEVENT',
+    'UID:playnow-plan-'+now.getTime()+'@play.izutech.fr','DTSTAMP:'+now.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,''),
+    'DTSTART:'+calStamp(p.a),'DTEND:'+calStamp(p.b),'SUMMARY:'+esc(p.t),'DESCRIPTION:'+esc(p.d),'URL:'+p.url,
+    'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+esc(p.t),'TRIGGER:'+(p.mat?'-P1D':'-PT30M'),'END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  var u=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'})),x=el('a');x.href=u;x.download='play-now.ics';
+  document.body.appendChild(x);x.click();x.remove();setTimeout(function(){URL.revokeObjectURL(u);},5000);toast(l.calDone);
+}
+function planGoogle(a,v){
+  var p=planInfo(a,v),tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  var q='action=TEMPLATE&text='+encodeURIComponent(p.t)+'&details='+encodeURIComponent(p.d)+'&dates='+calStamp(p.a)+'/'+calStamp(p.b)+(tz?'&ctz='+encodeURIComponent(tz):'');
+  window.open('https://calendar.google.com/calendar/render?'+q,'_blank','noopener');
+}
 if(/PlayNow(Android|iOS)/.test(navigator.userAgent))$('foot').hidden=true;
 $('cal-google').addEventListener('click',calGoogle);
 

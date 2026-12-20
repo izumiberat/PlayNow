@@ -4053,6 +4053,115 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6012",
+      "title": "La station de lavage",
+      "description": "Installez une petite station de lavage dehors : vélos, trottinettes et jouets en plastique passent au savon, au rinçage puis au séchage. Un vrai travail, fait ensemble, que les enfants adorent.",
+      "instructions": [
+        "1. Remplissez un seau d'eau avec quelques gouttes de liquide vaisselle",
+        "2. Alignez les vélos, trottinettes et jouets d'extérieur",
+        "3. Poste 1 : on frotte à l'éponge",
+        "4. Poste 2 : on rince à l'arrosoir ou au pichet",
+        "5. Poste 3 : on sèche avec de vieilles serviettes, puis on admire"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "un seau",
+        "une éponge",
+        "du liquide vaisselle",
+        "un arrosoir ou un pichet",
+        "de vieilles serviettes"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "sunny",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "practical"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "spring,summer",
+      "safetyNotes": "Gardez le savon loin des yeux et séchez bien les mains avant de remonter en selle.",
+      "parentTips": "Laissez l'enfant être le chef de la station : il décide de l'ordre et contrôle le résultat.",
+      "variations": [
+        "Faire une pancarte avec des prix en fausse monnaie",
+        "Laver la dînette ou les jouets du bac à sable"
+      ],
+      "source": "traditional",
+      "tags": [
+        "water",
+        "helping",
+        "outdoor"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d6013",
+      "title": "Compter les oiseaux",
+      "description": "Asseyez-vous près d'une fenêtre ou au parc pendant 15 minutes et comptez ensemble les oiseaux que vous voyez. Notez-les, et comparez la fois suivante. Un moment calme, dehors ou dedans.",
+      "instructions": [
+        "1. Installez-vous près d'une fenêtre, au jardin ou sur un banc",
+        "2. Lancez 15 minutes et restez silencieux",
+        "3. Comptez chaque sorte d'oiseau : pigeons, moineaux, merles, pies…",
+        "4. Notez-les avec des bâtons ou un petit dessin",
+        "5. Regardez la liste ensemble : quel oiseau a gagné aujourd'hui ?"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "du papier et un crayon"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "walking",
+        "park"
+      ],
+      "skills": [
+        "cognitive",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "Au parc, restez sur les allées.",
+      "parentTips": "Pas besoin de connaître les noms : « le petit marron », ça marche. Après, vous pouvez chercher ensemble dans un guide.",
+      "variations": [
+        "En hiver, poser quelques graines ou morceaux de pomme",
+        "Recompter à une autre saison et comparer"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "observation",
+        "calm"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

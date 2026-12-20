@@ -3948,6 +3948,108 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3013",
+      "title": "Devine mon animal",
+      "description": "Pensez à un animal et donnez des indices un par un : où il vit, sa couleur, son cri. L'enfant devine, puis c'est à lui de choisir. Sans matériel, idéal pendant une attente.",
+      "instructions": [
+        "1. Pensez à un animal sans le dire",
+        "2. Donnez un premier indice : « Il vit à la ferme »",
+        "3. Ajoutez un indice à chaque fois : sa couleur, sa taille, ce qu'il mange",
+        "4. Le dernier indice peut être son cri",
+        "5. Quand l'enfant trouve, on échange : il choisit, vous devinez"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "car-ride",
+        "waiting-room",
+        "restaurant",
+        "normal"
+      ],
+      "skills": [
+        "language",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "",
+      "parentTips": "Avec les petits, commencez par des animaux très connus, et laissez-les faire le cri comme indice.",
+      "variations": [
+        "Pour les plus grands : seulement des questions oui/non",
+        "Deviner un aliment ou un véhicule"
+      ],
+      "source": "traditional",
+      "tags": [
+        "guessing",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "d3014",
+      "title": "La patrouille des gorilles",
+      "description": "Le salon devient une jungle et l'enfant est le chef de patrouille. Il repère des lieux, et toute la troupe y va en marchant comme des gorilles. Il mène, vous suivez.",
+      "instructions": [
+        "1. L'enfant est le chef de patrouille : le salon est sa jungle",
+        "2. Le chef repère un lieu : « Une cascade derrière le canapé ! »",
+        "3. Toute la troupe y va comme des gorilles : sur les poings ou accroupis bien bas",
+        "4. Arrivés, on se tape la poitrine en grognant, puis le chef choisit le lieu suivant",
+        "5. Après 3 lieux, on change : quelqu'un d'autre devient chef"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "all",
+      "safetyNotes": "Dégagez le sol de ce qui peut faire trébucher et évitez les angles pointus.",
+      "parentTips": "Jouez le jeu à fond et demandez au chef : « Qu'est-ce que la patrouille voit là-bas ? » Laissez-le tout inventer.",
+      "variations": [
+        "Ajouter des animaux à croiser en route : un serpent endormi, un perroquet",
+        "Version calme : des gorilles lents et silencieux qui passent sur la pointe des pieds devant un lion qui dort"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play",
+        "child-led"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-20T00:00:00Z"
     }
   ]
 }

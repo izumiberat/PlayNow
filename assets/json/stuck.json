@@ -1,0 +1,366 @@
+{
+ "items": [
+  {
+   "id": "screen",
+   "e": "📺",
+   "games": {
+    "3-5": "d3011",
+    "6-8": "d6009",
+    "9-12": "sos9012"
+   },
+   "tx": {
+    "fr": {
+     "t": "Éteindre un écran",
+     "w": "L'épisode est fini et votre enfant proteste.",
+     "say": "« On regarde jusqu'à la fin de celui-ci, et après on joue au dé qui bouge. Tu veux lancer le dé en premier ? »",
+     "no": "« Éteins tout de suite, sinon c'est fini pour la semaine ! »",
+     "why": "Une fin annoncée à l'avance et quelque chose de chouette juste après rendent l'arrêt moins brutal. La déception peut rester : c'est normal, et ça passe."
+    },
+    "en": {
+     "t": "Switching off a screen",
+     "w": "The episode is over and your child protests.",
+     "say": "\"We'll watch to the end of this one, then we'll play the moving die. Do you want to roll first?\"",
+     "no": "\"Turn it off now, or no screen for the rest of the week!\"",
+     "why": "An ending announced in advance, with something nice straight after, makes stopping less abrupt. They may still be disappointed: that's normal, and it passes."
+    },
+    "ja": {
+     "t": "画面を消す",
+     "w": "番組が終わったのに、子どもがいやがる。",
+     "say": "「これが終わったら、うごくサイコロで遊ぼう。最初にサイコロをふる？」",
+     "no": "「今すぐ消しなさい。じゃないと今週はもう見せないよ！」",
+     "why": "前もって終わりを伝え、すぐあとに楽しいことがあると、切りかえやすくなります。それでもがっかりすることはあります。それは自然なことで、すぐにおさまります。"
+    },
+    "de": {
+     "t": "Den Bildschirm ausmachen",
+     "w": "Die Folge ist zu Ende und dein Kind protestiert.",
+     "say": "„Wir schauen diese noch zu Ende, und dann spielen wir mit dem Bewegungswürfel. Willst du zuerst würfeln?“",
+     "no": "„Mach sofort aus, sonst gibt's die ganze Woche nichts mehr!“",
+     "why": "Ein vorher angekündigtes Ende und gleich danach etwas Schönes machen das Aufhören weniger hart. Enttäuschung darf trotzdem sein: Das ist normal und geht vorbei."
+    },
+    "es": {
+     "t": "Apagar una pantalla",
+     "w": "El episodio ha terminado y tu peque protesta.",
+     "say": "«Vemos este hasta el final y luego jugamos al dado que se mueve. ¿Quieres tirar tú primero?»",
+     "no": "«¡Apágalo ya o se acabó la tele toda la semana!»",
+     "why": "Un final anunciado y algo chulo justo después hacen que parar sea menos brusco. Puede que se decepcione igual: es normal, y se pasa."
+    }
+   }
+  },
+  {
+   "id": "tidy",
+   "e": "🧸",
+   "games": {
+    "3-5": "d3004"
+   },
+   "tx": {
+    "fr": {
+     "t": "Ranger les jouets",
+     "w": "Le salon est envahi et personne ne veut ranger.",
+     "say": "« On met toutes les voitures dans la caisse avant la fin de la chanson ? Je prends les rouges, tu prends les bleues. »",
+     "no": "« Range ta chambre ! »",
+     "why": "« Range ta chambre », c'est flou et énorme. Une petite tâche précise, faite ensemble, c'est faisable. Les enfants copient ce que vous faites."
+    },
+    "en": {
+     "t": "Tidying up the toys",
+     "w": "The living room is covered and nobody wants to tidy.",
+     "say": "\"Shall we put all the cars in the box before the song ends? I'll take the red ones, you take the blue ones.\"",
+     "no": "\"Tidy your room!\"",
+     "why": "\"Tidy your room\" is vague and huge. One small, precise task done together is doable. Children copy what you do."
+    },
+    "ja": {
+     "t": "おもちゃの片づけ",
+     "w": "部屋がおもちゃだらけで、だれも片づけたがらない。",
+     "say": "「歌が終わる前に、車をぜんぶ箱に入れられるかな？ママ（パパ）は赤いの、きみは青いのね。」",
+     "no": "「部屋を片づけなさい！」",
+     "why": "「部屋を片づけて」はあいまいで大きすぎます。小さくてはっきりした仕事をいっしょにやれば、できます。子どもは大人のまねをします。"
+    },
+    "de": {
+     "t": "Spielsachen aufräumen",
+     "w": "Das Wohnzimmer ist voll und keiner will aufräumen.",
+     "say": "„Schaffen wir es, alle Autos in die Kiste zu räumen, bevor das Lied aus ist? Ich nehme die roten, du die blauen.“",
+     "no": "„Räum dein Zimmer auf!“",
+     "why": "„Räum dein Zimmer auf“ ist vage und riesig. Eine kleine, klare Aufgabe, gemeinsam erledigt, ist machbar. Kinder machen nach, was du tust."
+    },
+    "es": {
+     "t": "Recoger los juguetes",
+     "w": "El salón está lleno y nadie quiere recoger.",
+     "say": "«¿Metemos todos los coches en la caja antes de que acabe la canción? Yo cojo los rojos y tú los azules.»",
+     "no": "«¡Recoge tu cuarto!»",
+     "why": "«Recoge tu cuarto» es vago y enorme. Una tarea pequeña y concreta, hecha juntos, se puede hacer. Los niños copian lo que haces."
+    }
+   }
+  },
+  {
+   "id": "dress",
+   "e": "👕",
+   "games": {
+    "3-5": "d3001"
+   },
+   "tx": {
+    "fr": {
+     "t": "S'habiller le matin",
+     "w": "Le matin, ça traîne, et votre enfant court partout au lieu de s'habiller.",
+     "say": "« Le pull rouge ou le vert ? Et tu l'enfiles tout seul ou avec mes mains de robot ? »",
+     "no": "« Dépêche-toi, on va encore être en retard ! »",
+     "why": "Un petit choix entre deux options donne à l'enfant un peu de contrôle, et il coopère plus volontiers. Le jeu transforme la corvée en moment à deux."
+    },
+    "en": {
+     "t": "Getting dressed in the morning",
+     "w": "Mornings drag, and your child runs around instead of getting dressed.",
+     "say": "\"The red jumper or the green one? And do you put it on by yourself or with my robot hands?\"",
+     "no": "\"Hurry up, we're going to be late again!\"",
+     "why": "A small choice between two options gives a child a bit of control, and they cooperate more willingly. A game turns the chore into a moment together."
+    },
+    "ja": {
+     "t": "朝のお着がえ",
+     "w": "朝はばたばた。子どもは着がえずに走り回っている。",
+     "say": "「赤いセーターとみどりのセーター、どっちにする？自分で着る？それともロボットの手で着せてあげようか？」",
+     "no": "「早くして、また遅刻するよ！」",
+     "why": "2つから選ぶ小さな選択は、子どもに少しだけ「自分で決めた」感覚をあたえ、協力しやすくなります。遊びにすれば、めんどうなことがふたりの時間に変わります。"
+    },
+    "de": {
+     "t": "Morgens anziehen",
+     "w": "Morgens zieht es sich, und dein Kind rennt herum, statt sich anzuziehen.",
+     "say": "„Der rote Pulli oder der grüne? Und ziehst du ihn allein an oder mit meinen Roboterhänden?“",
+     "no": "„Beeil dich, wir kommen schon wieder zu spät!“",
+     "why": "Eine kleine Wahl zwischen zwei Dingen gibt dem Kind etwas Kontrolle, und es macht lieber mit. Ein Spiel macht aus der Pflicht einen gemeinsamen Moment."
+    },
+    "es": {
+     "t": "Vestirse por la mañana",
+     "w": "Por la mañana todo va lento, y tu peque corretea en lugar de vestirse.",
+     "say": "«¿El jersey rojo o el verde? ¿Te lo pones solo o con mis manos de robot?»",
+     "no": "«¡Date prisa, que vamos a llegar tarde otra vez!»",
+     "why": "Una pequeña elección entre dos opciones le da algo de control, y colabora con más ganas. Un juego convierte la tarea en un momento juntos."
+    }
+   }
+  },
+  {
+   "id": "teeth",
+   "e": "🪥",
+   "games": {
+    "3-5": "d3003"
+   },
+   "tx": {
+    "fr": {
+     "t": "Se brosser les dents",
+     "w": "Votre enfant refuse la brosse à dents ou se sauve.",
+     "say": "« Je cherche les miettes du goûter cachées dans tes dents… Oh, j'en vois une, là ! Et toi, tu brosses les miennes ? »",
+     "no": "« Si tu ne te brosses pas, tu vas avoir des caries ! »",
+     "why": "Une petite histoire ou un rythme rend le moment plus léger qu'une menace. Laisser l'enfant « brosser » vos dents ensuite lui donne un rôle."
+    },
+    "en": {
+     "t": "Brushing teeth",
+     "w": "Your child refuses the toothbrush or runs off.",
+     "say": "\"I'm looking for snack crumbs hiding in your teeth… Oh, I can see one there! And will you brush mine after?\"",
+     "no": "\"If you don't brush, you'll get holes in your teeth!\"",
+     "why": "A little story or a rhythm makes the moment lighter than a threat. Letting them 'brush' your teeth afterwards gives them a role."
+    },
+    "ja": {
+     "t": "歯みがき",
+     "w": "子どもが歯ブラシをいやがって、にげてしまう。",
+     "say": "「歯の中にかくれた、おやつのかけらをさがすよ…あ、ここに1つ見つけた！あとでパパ（ママ）の歯もみがいてくれる？」",
+     "no": "「みがかないと虫歯になるよ！」",
+     "why": "おどかすより、小さなお話やリズムのほうが楽しくできます。あとで大人の歯を「みがく」役をもらうと、子どもははりきります。"
+    },
+    "de": {
+     "t": "Zähne putzen",
+     "w": "Dein Kind verweigert die Zahnbürste oder läuft weg.",
+     "say": "„Ich suche die Krümel vom Nachmittagssnack, die sich in deinen Zähnen verstecken… Oh, da sehe ich einen! Putzt du danach meine?“",
+     "no": "„Wenn du nicht putzt, bekommst du Löcher in den Zähnen!“",
+     "why": "Eine kleine Geschichte oder ein Rhythmus macht den Moment leichter als eine Drohung. Danach deine Zähne „putzen“ zu dürfen, gibt dem Kind eine Rolle."
+    },
+    "es": {
+     "t": "Lavarse los dientes",
+     "w": "Tu peque rechaza el cepillo o se escapa.",
+     "say": "«Estoy buscando migas de la merienda escondidas en tus dientes… ¡Oh, veo una ahí! ¿Y luego me lavas tú los míos?»",
+     "no": "«¡Si no te lavas los dientes, te saldrán caries!»",
+     "why": "Una historia o un ritmo hacen el momento más ligero que una amenaza. Dejar que luego te «lave» los dientes le da un papel."
+    }
+   }
+  },
+  {
+   "id": "bed",
+   "e": "🌙",
+   "games": {
+    "0-2": "sos9",
+    "3-5": "sos3004",
+    "6-8": "sos6106",
+    "9-12": "sos9008"
+   },
+   "tx": {
+    "fr": {
+     "t": "Aller au lit",
+     "w": "L'heure du coucher s'étire, avec des « encore » qui n'en finissent pas.",
+     "say": "« Une histoire, un câlin, et lumière éteinte. Ce soir, c'est toi qui choisis l'histoire. »",
+     "no": "« Si tu te relèves encore une fois, demain pas d'histoire ! »",
+     "why": "Un enchaînement toujours pareil rassure, et un choix à l'intérieur de la limite (quelle histoire) donne à l'enfant sa part. Quelques minutes de calme ensemble aident à ralentir."
+    },
+    "en": {
+     "t": "Going to bed",
+     "w": "Bedtime drags on, with endless \"one more\".",
+     "say": "\"One story, one cuddle, then lights out. Tonight, you choose the story.\"",
+     "no": "\"If you get up one more time, no story tomorrow!\"",
+     "why": "The same sequence every night is reassuring, and a choice inside the limit (which story) gives your child a part in it. A few calm minutes together help everyone slow down."
+    },
+    "ja": {
+     "t": "ねる時間",
+     "w": "ねる時間がずるずるのびて、「もう1回」が終わらない。",
+     "say": "「お話1つ、ぎゅっと1回、それから電気を消そうね。今夜のお話はきみが選んでいいよ。」",
+     "no": "「もう1回起きてきたら、明日はお話なしだよ！」",
+     "why": "毎晩同じ流れは安心につながり、決まりの中での選択（どのお話にするか）は子どもに役割をあたえます。少しのあいだいっしょに静かに過ごすと、気持ちがゆっくりになります。"
+    },
+    "de": {
+     "t": "Ins Bett gehen",
+     "w": "Die Schlafenszeit zieht sich, mit endlosem „noch einmal“.",
+     "say": "„Eine Geschichte, eine Umarmung, dann Licht aus. Heute Abend suchst du die Geschichte aus.“",
+     "no": "„Wenn du noch einmal aufstehst, gibt's morgen keine Geschichte!“",
+     "why": "Jeden Abend derselbe Ablauf gibt Sicherheit, und eine Wahl innerhalb der Grenze (welche Geschichte) gibt dem Kind seinen Teil. Ein paar ruhige Minuten zusammen helfen beim Runterkommen."
+    },
+    "es": {
+     "t": "Irse a la cama",
+     "w": "La hora de dormir se alarga con «otra vez» sin fin.",
+     "say": "«Un cuento, un abrazo y luz apagada. Esta noche eliges tú el cuento.»",
+     "no": "«¡Si te levantas otra vez, mañana no hay cuento!»",
+     "why": "La misma secuencia cada noche da seguridad, y una elección dentro del límite (qué cuento) le da su parte. Unos minutos de calma juntos ayudan a bajar el ritmo."
+    }
+   }
+  },
+  {
+   "id": "fight",
+   "e": "🤝",
+   "games": {
+    "3-5": "3013",
+    "6-8": "sos6111",
+    "9-12": "d9001"
+   },
+   "tx": {
+    "fr": {
+     "t": "Deux enfants qui se disputent",
+     "w": "Deux enfants veulent le même jouet et ça monte.",
+     "say": "« Vous voulez tous les deux ce camion. Hmm… Vous avez une idée pour que ça marche pour vous deux ? »",
+     "no": "« C'est qui qui a commencé ? »",
+     "why": "Décrire ce que vous voyez, sans chercher un coupable, aide les enfants à chercher une solution eux-mêmes. Ils apprennent en essayant, même si c'est bruyant."
+    },
+    "en": {
+     "t": "Two children arguing",
+     "w": "Two children want the same toy and it's getting heated.",
+     "say": "\"You both want this truck. Hmm… Do you have an idea so it works for both of you?\"",
+     "no": "\"Who started it?\"",
+     "why": "Describing what you see, without looking for someone to blame, helps children look for a solution themselves. They learn by trying, even when it's noisy."
+    },
+    "ja": {
+     "t": "子どもどうしのけんか",
+     "w": "2人の子が同じおもちゃをほしがって、だんだんヒートアップ。",
+     "say": "「ふたりともこのトラックで遊びたいんだね。うーん…ふたりともうまくいく方法、何か思いつく？」",
+     "no": "「どっちが先にやったの？」",
+     "why": "犯人さがしをせずに見たままを伝えると、子どもたちは自分で解決策をさがしはじめます。さわがしくても、やってみることで学んでいきます。"
+    },
+    "de": {
+     "t": "Zwei Kinder streiten",
+     "w": "Zwei Kinder wollen dasselbe Spielzeug und es wird laut.",
+     "say": "„Ihr wollt beide diesen Lastwagen. Hm… Habt ihr eine Idee, damit es für euch beide passt?“",
+     "no": "„Wer hat angefangen?“",
+     "why": "Zu beschreiben, was du siehst, ohne einen Schuldigen zu suchen, hilft Kindern, selbst eine Lösung zu finden. Sie lernen durch Ausprobieren, auch wenn es laut ist."
+    },
+    "es": {
+     "t": "Dos niños que discuten",
+     "w": "Dos niños quieren el mismo juguete y la cosa sube de tono.",
+     "say": "«Los dos queréis este camión. Mmm… ¿Tenéis alguna idea para que funcione para los dos?»",
+     "no": "«¿Quién ha empezado?»",
+     "why": "Describir lo que ves, sin buscar culpables, ayuda a los niños a buscar una solución ellos mismos. Aprenden probando, aunque haya ruido."
+    }
+   }
+  },
+  {
+   "id": "tired",
+   "e": "😮‍💨",
+   "games": {
+    "3-5": "d3002",
+    "6-8": "sos6102",
+    "9-12": "n9110"
+   },
+   "tx": {
+    "fr": {
+     "t": "Fin de journée, tout le monde est à bout",
+     "w": "17 h – 19 h : les pleurs montent, et vous aussi vous êtes fatigué.",
+     "say": "« On est tous fatigués ce soir. On fait une course au ralenti jusqu'à la salle de bain ? »",
+     "no": "« Arrête de pleurer pour rien ! »",
+     "why": "Dire tout haut que tout le monde est fatigué, vous compris, fait baisser la pression. Un jeu très lent et sans matériel aide à passer le cap sans conflit."
+    },
+    "en": {
+     "t": "End of the day, everyone's worn out",
+     "w": "5–7 pm: the tears start, and you're tired too.",
+     "say": "\"We're all tired tonight. Shall we have a slow-motion race to the bathroom?\"",
+     "no": "\"Stop crying over nothing!\"",
+     "why": "Saying out loud that everyone is tired, you included, takes the pressure down. A very slow game with nothing to prepare helps you get through without a fight."
+    },
+    "ja": {
+     "t": "夕方、みんなくたくた",
+     "w": "夕方5時〜7時：泣き声がふえて、大人もつかれている。",
+     "say": "「今夜はみんなつかれたね。おふろまで、スローモーション競走しようか？」",
+     "no": "「なんでもないことで泣かないの！」",
+     "why": "大人もふくめて「みんなつかれているね」と声に出すと、気持ちが少し軽くなります。準備のいらない、ゆっくりした遊びで、けんかせずに乗りきれます。"
+    },
+    "de": {
+     "t": "Abends, alle sind erschöpft",
+     "w": "17–19 Uhr: Die Tränen kommen, und du bist auch müde.",
+     "say": "„Wir sind heute Abend alle müde. Machen wir ein Zeitlupen-Rennen bis ins Bad?“",
+     "no": "„Hör auf, wegen nichts zu weinen!“",
+     "why": "Laut zu sagen, dass alle müde sind, auch du, nimmt Druck raus. Ein ganz langsames Spiel ohne Vorbereitung hilft, ohne Streit durch diese Zeit zu kommen."
+    },
+    "es": {
+     "t": "Final del día, todos agotados",
+     "w": "De 17 a 19 h: empiezan los llantos y tú también estás cansado.",
+     "say": "«Esta noche estamos todos cansados. ¿Hacemos una carrera a cámara lenta hasta el baño?»",
+     "no": "«¡Deja de llorar por nada!»",
+     "why": "Decir en voz alta que todos están cansados, tú también, baja la tensión. Un juego muy lento y sin preparación ayuda a pasar el bache sin pelea."
+    }
+   }
+  },
+  {
+   "id": "leave",
+   "e": "🛝",
+   "games": {
+    "3-5": "3018",
+    "6-8": "bday6019"
+   },
+   "tx": {
+    "fr": {
+     "t": "Quitter le parc",
+     "w": "Il est l'heure de partir et votre enfant ne veut pas.",
+     "say": "« Encore deux toboggans, et on rentre. Tu comptes avec moi ? Et pour rentrer, c'est toi le chef de file ! »",
+     "no": "« On part MAINTENANT ! »",
+     "why": "Prévenir un peu avant et compter ensemble rend la fin prévisible. Donner un rôle pour le chemin du retour (le chef de file) transforme le départ en jeu."
+    },
+    "en": {
+     "t": "Leaving the park",
+     "w": "It's time to go and your child doesn't want to.",
+     "say": "\"Two more slides, then we go home. Will you count with me? And on the way home, you're the leader!\"",
+     "no": "\"We're leaving NOW!\"",
+     "why": "A warning a little before, and counting together, make the end predictable. Giving them a role on the way home (leading the line) turns leaving into a game."
+    },
+    "ja": {
+     "t": "公園から帰る",
+     "w": "帰る時間なのに、子どもが帰りたがらない。",
+     "say": "「すべり台あと2回で帰ろうね。いっしょに数えてくれる？帰り道はきみが先頭だよ！」",
+     "no": "「今すぐ帰るよ！」",
+     "why": "少し前に知らせて、いっしょに数えると、終わりが見通せます。帰り道の役（先頭を歩く）があると、帰ることが遊びに変わります。"
+    },
+    "de": {
+     "t": "Den Spielplatz verlassen",
+     "w": "Es ist Zeit zu gehen, und dein Kind will nicht.",
+     "say": "„Noch zweimal rutschen, dann gehen wir nach Hause. Zählst du mit? Und auf dem Heimweg bist du der Anführer!“",
+     "no": "„Wir gehen JETZT!“",
+     "why": "Etwas vorher Bescheid sagen und gemeinsam zählen macht das Ende vorhersehbar. Eine Rolle auf dem Heimweg (Anführer sein) macht aus dem Gehen ein Spiel."
+    },
+    "es": {
+     "t": "Irse del parque",
+     "w": "Es hora de irse y tu peque no quiere.",
+     "say": "«Dos toboganes más y nos vamos a casa. ¿Cuentas conmigo? ¡Y de vuelta, tú vas delante guiando!»",
+     "no": "«¡Nos vamos YA!»",
+     "why": "Avisar un poco antes y contar juntos hace que el final sea previsible. Darle un papel en el camino de vuelta (ir delante) convierte la salida en un juego."
+    }
+   }
+  }
+ ]
+}
