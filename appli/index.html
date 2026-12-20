@@ -164,7 +164,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .acts .btn{min-height:42px;padding:8px 14px;font-size:.95rem}
 .jform{display:grid;gap:8px;margin-top:10px}
 .jform textarea{width:100%;min-height:74px;border:1.5px solid var(--border);border-radius:12px;padding:10px;font:inherit;font-size:1rem;resize:vertical}
-.jentry{background:#fff;border:1px solid var(--border);border-radius:14px;padding:10px 12px;display:flex;gap:8px;align-items:flex-start}
+.recap{background:var(--soft);border-radius:14px;padding:12px 14px;margin:14px 0 6px;position:relative}.recap b{display:block;margin-right:30px}.recap ul{margin:8px 0 0;padding-left:18px}.recap li{font-size:.92rem;margin:3px 0}.recap p{font-size:.9rem;margin:8px 0 0;color:var(--muted)}.recap .x{position:absolute;top:4px;right:4px;background:none;border:0;color:var(--muted);font-size:1.3rem;cursor:pointer;width:40px;height:40px}.jentry{background:#fff;border:1px solid var(--border);border-radius:14px;padding:10px 12px;display:flex;gap:8px;align-items:flex-start}
 .jentry div{flex:1}.jentry small{color:var(--muted);display:block}.jentry b{display:block;font-size:.95rem}
 .jentry p{white-space:pre-line;font-size:.95rem}
 .jentry .x{background:none;border:0;color:var(--muted);font-size:1.2rem;cursor:pointer;padding:0 4px}
@@ -301,6 +301,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
     <div class="gpcard" id="gpcard" hidden><p data-t="gpCard"></p><div class="row"><button type="button" class="btn btn-g" data-gpgo="home" data-t="gpGoHome"></button><button type="button" class="btn btn-g" data-gpgo="video" data-t="gpGoVideo"></button></div><button type="button" class="x" id="gpcard-x">×</button></div>
     <p class="note world" id="world" hidden></p>
     <div class="hist-head"><h2 data-t="jTitle"></h2></div>
+    <div class="recap" id="recap" hidden></div>
     <button type="button" class="jcount" id="jcount" aria-expanded="false" hidden></button>
     <div class="tally" id="tally" hidden></div>
     <button type="button" class="btn btn-f" id="jadd" data-t="jAdd"></button>
@@ -615,6 +616,13 @@ var G4={
   durLbl:"Duración",tears:"¿Lágrimas o enfado cuando se acaba? Es frecuente, y a menudo señal de que ese rato ha contado. Quédate cerca y escucha, sin volver a poner el temporizador. Se pasa.",several:"¿Varios niños? Cada uno tiene su propio rato, por turnos.",credit:"Inspirado en el enfoque de Hand in Hand Parenting.",
   start:"▶ Empezar",pause:"⏸ Pausa",resume:"▶ Seguir",reset:"↺ Volver a empezar",done:"Se acabó el tiempo. Dile cuándo será el próximo tiempo especial 💛",note:"✍️ Apuntar este momento",entry:"Tiempo especial ({n} min)"}}};
 Object.keys(G4).forEach(function(k){Object.keys(G4[k]).forEach(function(n){T[k][n]=G4[k][n];});});
+var G6={
+ fr:{"rcT": "🗓️ En {m} : {n} moments ensemble 💛", "rcT1": "🗓️ En {m} : 1 moment ensemble 💛", "rcEnd": "Merci d'avoir pris ce temps. C'est ce dont ils se souviendront.", "rcHide": "Masquer"},
+ en:{"rcT": "🗓️ In {m}: {n} moments together 💛", "rcT1": "🗓️ In {m}: 1 moment together 💛", "rcEnd": "Thank you for taking that time. It's what they'll remember.", "rcHide": "Hide"},
+ ja:{"rcT": "🗓️ {m}は、いっしょの時間が{n}回 💛", "rcT1": "🗓️ {m}は、いっしょの時間が1回 💛", "rcEnd": "時間をつくってくれて、ありがとう。子どもの心に残るのは、こういう時間です。", "rcHide": "とじる"},
+ de:{"rcT": "🗓️ Im {m}: {n} gemeinsame Momente 💛", "rcT1": "🗓️ Im {m}: 1 gemeinsamer Moment 💛", "rcEnd": "Danke, dass du dir diese Zeit genommen hast. Genau daran werden sie sich erinnern.", "rcHide": "Ausblenden"},
+ es:{"rcT": "🗓️ En {m}: {n} momentos juntos 💛", "rcT1": "🗓️ En {m}: 1 momento juntos 💛", "rcEnd": "Gracias por sacar ese tiempo. Es lo que recordarán.", "rcHide": "Ocultar"}};
+Object.keys(G6).forEach(function(k){Object.keys(G6[k]).forEach(function(n){T[k][n]=G6[k][n];});});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -1340,6 +1348,20 @@ function renderTally(){
   box.appendChild(yr);box.appendChild(lb);
   box.appendChild(el('p','muted',l.tYearN.replace('{n}',tot).replace('{y}',y)+' · '+l.tEvery));
 }
+// Monthly recap: memories, not scores. Shown the first 10 days of a month for the month before, if there was at least one moment. No goal, no notification.
+function renderRecap(){var box=$('recap');if(!box)return;box.hidden=true;box.innerHTML='';
+  var n=new Date();if(n.getDate()>10)return;var pm=new Date(n.getFullYear(),n.getMonth()-1,1),key=pm.getFullYear()+'-'+(pm.getMonth()+1);
+  if(store('play.recap')===key)return;
+  var j=getList('play.journal').filter(function(e){var d=new Date(e.d);return d.getFullYear()===pm.getFullYear()&&d.getMonth()===pm.getMonth();});
+  if(!j.length)return;var l=L(),m='';try{m=pm.toLocaleDateString(S.lang==='ja'?'ja-JP':S.lang,{month:'long'});}catch(x){}
+  box.appendChild(el('b',null,(j.length===1?l.rcT1:l.rcT).replace('{m}',m).replace('{n}',j.length)));
+  // up to 3 lines from the journal, spread over the month (written notes first)
+  var w=j.filter(function(e){return e.t;}),src=w.length?w:j,pick=[];
+  [0,Math.floor((src.length-1)/2),src.length-1].forEach(function(i){if(src[i]&&pick.indexOf(src[i])<0)pick.push(src[i]);});
+  var ul=el('ul');pick.forEach(function(e){ul.appendChild(el('li',null,e.t||e.a));});box.appendChild(ul);
+  box.appendChild(el('p',null,l.rcEnd));
+  var x=el('button','x','×');x.type='button';x.setAttribute('aria-label',l.rcHide);x.addEventListener('click',function(){store('play.recap',key);box.hidden=true;});box.appendChild(x);
+  box.hidden=false;}
 function renderJournal(){
   var j=getList('play.journal'),l=L(),box=$('jlist');box.innerHTML='';
   var c=$('jcount');c.hidden=!j.length;if(j.length){var w=tallyWeek(j);c.textContent=(w?(w===1?l.tW1:l.tWN.replace('{n}',w)):l.tW0)+'  ›';}if(!$('tally').hidden)renderTally();
@@ -1370,7 +1392,7 @@ function syncSpecial(){var big=S.ages.some(function(a){return a==='9-12'||a==='1
   $('special').hidden=!small;$('duo').hidden=!big;}
 function renderGpCard(){var d=new Date().getDay();$('gpcard').hidden=!(d===5||d===6||d===0)||store('play.gpcard')===String(weekNo());}
 function goGp(v){S.gp=v;S.tab='ideas';$('types').hidden=false;$('refine').open=true;sync();window.scrollTo(0,0);whenReady(function(){idea('surprise');});}
-function renderTogether(){$('ioswarn').hidden=!(isIOS()&&!standalone());renderGpCard();syncSpecial();renderMoments();renderWorld();renderChallenge();renderJournal();renderRem();}
+function renderTogether(){$('ioswarn').hidden=!(isIOS()&&!standalone());renderGpCard();syncSpecial();renderMoments();renderWorld();renderChallenge();renderJournal();renderRecap();renderRem();}
 
 // Daily reminder: only inside the Android app 2.1+, which schedules it (see App.tsx in playideas-app)
 var rem={on:false,h:18,m:30,denied:false,known:false};
