@@ -1225,7 +1225,14 @@ function openTired(){getMoments().then(function(all){var m=all.filter(function(x
 // Special time with a 10-minute timer
 function fmt(ms){var s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
 function stopTimer(){if(timer){clearInterval(timer.iv);if(timer.lock)try{timer.lock.release();}catch(e){}timer=null;}}
-function chime(){try{var C=window.AudioContext||window.webkitAudioContext,c=new C();[0,.35,.7].forEach(function(t,i){var o=c.createOscillator(),g=c.createGain();o.frequency.value=[660,880,990][i];g.gain.setValueAtTime(.0001,c.currentTime+t);g.gain.exponentialRampToValueAtTime(.25,c.currentTime+t+.03);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+t+.6);o.connect(g);g.connect(c.destination);o.start(c.currentTime+t);o.stop(c.currentTime+t+.65);});}catch(e){}
+var actx=null;
+// iOS only lets a page make sound from an audio context started by a tap: unlock it when the timer starts
+function unlockAudio(){try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch(e){}
+  try{if(!actx){var C=window.AudioContext||window.webkitAudioContext;if(!C)return;actx=new C();}
+    if(actx.state!=='running')actx.resume();var b=actx.createBuffer(1,1,22050),s=actx.createBufferSource();s.buffer=b;s.connect(actx.destination);s.start(0);}catch(e){}}
+function chime(){try{if(!actx)unlockAudio();var c=actx;if(!c)return;if(c.state!=='running')c.resume();
+  [0,.35,.7,1.6,1.95,2.3].forEach(function(t,i){var o=c.createOscillator(),g=c.createGain(),n=c.currentTime+.05+t;o.type='triangle';o.frequency.value=[660,880,990][i%3];
+    g.gain.setValueAtTime(.0001,n);g.gain.exponentialRampToValueAtTime(.6,n+.03);g.gain.exponentialRampToValueAtTime(.0001,n+.7);o.connect(g);g.connect(c.destination);o.start(n);o.stop(n+.75);});}catch(e){}
   try{if(navigator.vibrate)navigator.vibrate([200,100,200]);}catch(e){}}
 function openSpecial(){
   stopTimer();current=null;mode=null;var l=L(),sp=l.sp,b=$('s-body');b.innerHTML='';
@@ -1247,7 +1254,7 @@ function openSpecial(){
   function tick(){var r=timer.end-Date.now();tt.textContent=fmt(r);if(r<=0){stopTimer();left=0;tt.textContent='0:00';go.hidden=true;rs.hidden=false;fin.hidden=false;chime();}}
   go.addEventListener('click',function(){
     if(timer){left=timer.end-Date.now();stopTimer();go.textContent=sp.resume;return;}
-    timer={end:Date.now()+left};timer.iv=setInterval(tick,250);go.textContent=sp.pause;rs.hidden=false;
+    unlockAudio();timer={end:Date.now()+left};timer.iv=setInterval(tick,250);go.textContent=sp.pause;rs.hidden=false;
     try{if(navigator.wakeLock)navigator.wakeLock.request('screen').then(function(w){if(timer)timer.lock=w;else w.release();}).catch(function(){});}catch(e){}
   });
   rs.addEventListener('click',function(){stopTimer();left=mins*60000;tt.textContent=fmt(left);go.hidden=false;go.textContent=sp.start;rs.hidden=true;fin.hidden=true;});
