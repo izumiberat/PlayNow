@@ -3927,6 +3927,162 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9001",
+      "title": "Chopsticks (the finger game)",
+      "description": "A little maths duel with nothing but your hands. You add your fingers to the other player's: a hand that reaches 5 or more is out.",
+      "instructions": [
+        "1. Face each other, each with one finger up on both hands",
+        "2. On your turn, tap one of the other player's hands with one of yours: it adds your fingers to its own (1 tapping 2 makes 3)",
+        "3. A hand that reaches 5 fingers or more is out: close your fist",
+        "4. Instead of attacking, you can tap your own hands together and share your fingers out differently: 3 and 1 become 2 and 2. This can bring a hand back: 4 and 0 become 2 and 2",
+        "5. Whoever loses both hands loses the game"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "No particular risk: just tap hands gently.",
+      "parentTips": "Play the first round counting out loud. Then ask the child which move they would make in your place.",
+      "variations": [
+        "\"Exactly 5\" version: only a hand on exactly 5 is out. Above that, keep what's left over: 3 + 3 = 6, so 1 finger",
+        "Simpler: only share fingers out when you have one hand left, with 2 or 4 fingers"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9003",
+      "title": "Don't Say 21",
+      "description": "Take turns saying a number, adding 1, 2 or 3 to the last one. Whoever is forced to say 21 loses. There's a hidden trick.",
+      "instructions": [
+        "1. The first player says \"1\"",
+        "2. Take turns adding 1, 2 or 3 to the other player's number and say the result: after 1, you can say 2, 3 or 4",
+        "3. Keep going, never passing 21",
+        "4. Whoever is forced to say 21 loses",
+        "5. Play again and swap who starts"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "No particular risk.",
+      "parentTips": "The trick: always say a multiple of 4 (4, 8, 12, 16, 20) and the other player will have to say 21. Don't give it away: let the child discover it, even if it takes several evenings.",
+      "variations": [
+        "Choose another losing number, such as 15 or 31, and look for the new trick",
+        "With 21 matchsticks or pebbles: take away 1, 2 or 3 each turn, and whoever takes the last one loses"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9002",
+      "title": "Knucklebones with Walnuts",
+      "description": "A very old game of skill, played here with five walnuts. Toss one in the air and pick up the others before you catch it.",
+      "instructions": [
+        "1. Sit on the floor with five whole walnuts. One of them, bigger or marked, is the \"jack\" you toss",
+        "2. Ones: scatter the walnuts, take the jack, toss it up, pick up one walnut with the same hand and catch the jack. Repeat until you have all four",
+        "3. Twos: scatter again and pick them up two at a time. Threes: three at once, then the last one. Four: all at once",
+        "4. Dropped a walnut or missed the jack? It's the other player's turn. Next time, start again from the round you missed",
+        "5. The first to complete all four rounds wins"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "5 whole walnuts (or 5 small pebbles, or real knucklebones)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Not with a child under 3 nearby: small objects are a choking hazard. If anyone has a nut allergy, use pebbles. Toss low, no higher than eye level.",
+      "parentTips": "It's hard at first, for you too, and that's the fun of it. Let the child show you their technique.",
+      "variations": [
+        "Easier: catch with both hands, or start with three walnuts",
+        "The grand finale: toss all five and catch them on the back of your hand. Each one you catch is a point"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }
