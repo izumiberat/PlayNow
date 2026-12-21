@@ -1709,55 +1709,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos9009",
-      "title": "Pen-and-Paper Dots",
-      "description": "The classic dots-and-boxes game",
-      "instructions": [
-        "1. Draw 10x10 dot grid",
-        "2. Take turns connecting dots",
-        "3. Complete squares to claim initials",
-        "4. Most squares wins"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "paper",
-        "pen"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2",
-      "supervision": "independent",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "car-ride",
-        "waiting-room"
-      ],
-      "skills": [
-        "cognitive"
-      ],
-      "specialNeeds": [],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Start with smaller grids for beginners",
-      "variations": [
-        "Hexagon grids",
-        "Three-player version"
-      ],
-      "source": "traditional",
-      "tags": [
-        "quiet-time"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9010",
       "title": "Gratitude Scavenger Hunt",
       "description": "Find objects that stand for things you're grateful for",
@@ -3933,10 +3884,10 @@
       "title": "Chopsticks (the finger game)",
       "description": "A little maths duel with nothing but your hands. You add your fingers to the other player's: a hand that reaches 5 or more is out.",
       "instructions": [
-        "1. Face each other, each with one finger up on both hands",
-        "2. On your turn, tap one of the other player's hands with one of yours: it adds your fingers to its own (1 tapping 2 makes 3)",
+        "1. Face each other, both hands out with one finger up on each",
+        "2. On your turn, tap one of the other player's hands with one of yours: your fingers are added to theirs (1 taps 2, which becomes 3)",
         "3. A hand that reaches 5 fingers or more is out: close your fist",
-        "4. Instead of attacking, you can tap your own hands together and share your fingers out differently: 3 and 1 become 2 and 2. This can bring a hand back: 4 and 0 become 2 and 2",
+        "4. Instead of attacking, you can tap your own hands together and share your fingers out differently: 3 and 1 can become 2 and 2. This is also how a hand comes back: 4 and 0 can become 2 and 2",
         "5. Whoever loses both hands loses the game"
       ],
       "ageGroup": "9-12",
@@ -3967,7 +3918,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "No particular risk: just tap hands gently.",
+      "safetyNotes": "",
       "parentTips": "Play the first round counting out loud. Then ask the child which move they would make in your place.",
       "variations": [
         "\"Exactly 5\" version: only a hand on exactly 5 is out. Above that, keep what's left over: 3 + 3 = 6, so 1 finger",
@@ -3984,7 +3935,7 @@
     {
       "id": "k9003",
       "title": "Don't Say 21",
-      "description": "Take turns saying a number, adding 1, 2 or 3 to the last one. Whoever is forced to say 21 loses. There's a hidden trick.",
+      "description": "Take turns saying a number, adding 1, 2 or 3 to the last one. Whoever is forced to say 21 loses. And there's a hidden trick.",
       "instructions": [
         "1. The first player says \"1\"",
         "2. Take turns adding 1, 2 or 3 to the other player's number and say the result: after 1, you can say 2, 3 or 4",
@@ -4020,7 +3971,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "No particular risk.",
+      "safetyNotes": "",
       "parentTips": "The trick: always say a multiple of 4 (4, 8, 12, 16, 20) and the other player will have to say 21. Don't give it away: let the child discover it, even if it takes several evenings.",
       "variations": [
         "Choose another losing number, such as 15 or 31, and look for the new trick",
@@ -4036,12 +3987,12 @@
     },
     {
       "id": "k9002",
-      "title": "Knucklebones with Walnuts",
+      "title": "Jacks with Walnuts (knucklebones)",
       "description": "A very old game of skill, played here with five walnuts. Toss one in the air and pick up the others before you catch it.",
       "instructions": [
         "1. Sit on the floor with five whole walnuts. One of them, bigger or marked, is the \"jack\" you toss",
         "2. Ones: scatter the walnuts, take the jack, toss it up, pick up one walnut with the same hand and catch the jack. Repeat until you have all four",
-        "3. Twos: scatter again and pick them up two at a time. Threes: three at once, then the last one. Four: all at once",
+        "3. Twos: scatter again and pick them up two at a time. Threes: three at once, then the last one. Fours: all four at once",
         "4. Dropped a walnut or missed the jack? It's the other player's turn. Next time, start again from the round you missed",
         "5. The first to complete all four rounds wins"
       ],
@@ -4087,11 +4038,11 @@
     {
       "id": "k9004",
       "title": "Dots and Boxes",
-      "description": "Join the dots, one line each in turn. Whoever closes a box keeps it and plays again. It's all decided at the end.",
+      "description": "Take turns drawing one line between two dots. Whoever closes a box keeps it and goes again. It often comes down to the very end.",
       "instructions": [
         "1. Draw a grid of dots, for example 4 rows of 4",
         "2. Take turns drawing one line between two neighbouring dots, across or down",
-        "3. Did you close the fourth side of a box? Write your initial inside and play again straight away",
+        "3. When you close the fourth side of a box, write your initial inside and go again straight away",
         "4. When there are no lines left to draw, count up: whoever has the most boxes wins"
       ],
       "ageGroup": "9-12",
@@ -4124,8 +4075,8 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "No particular risk.",
-      "parentTips": "The trick is to avoid drawing the third side of a box for as long as you can. Let the child work that out alone.",
+      "safetyNotes": "",
+      "parentTips": "The trick is to avoid drawing the third side of a box for as long as you can. Let the child work that out for themselves.",
       "variations": [
         "Quick game: 3 rows of 3 dots",
         "For experts: 6 rows of 6 dots"
@@ -4143,7 +4094,7 @@
       "title": "Bulls and Cows (the secret number)",
       "description": "Each of you hides a four-digit number and tries to guess the other's. Real detective work.",
       "instructions": [
-        "1. Each secretly write a number with four different digits, for example 4271",
+        "1. Each player secretly writes a number with four different digits, for example 4271",
         "2. On your turn, suggest a number with four different digits, for example 1234",
         "3. The other answers: a bull for each digit in the right place, a cow for each digit that is there but in the wrong place. Here, 1 bull (the 2) and 2 cows (the 1 and the 4)",
         "4. Write down each guess and its answer, then it's the other player's turn",
@@ -4178,7 +4129,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "No particular risk.",
+      "safetyNotes": "",
       "parentTips": "Start with three digits and think out loud: \"If the 2 is right, then…\" The child will soon take over.",
       "variations": [
         "Easier: only three digits",
@@ -4195,9 +4146,9 @@
     {
       "id": "k9006",
       "title": "Three Men's Morris",
-      "description": "A very old cousin of noughts and crosses, but the pieces move. You play with three pebbles each, on a board drawn in ten seconds.",
+      "description": "A very old cousin of noughts and crosses, except that the counters move. All you need is three pebbles each and a board drawn in ten seconds.",
       "instructions": [
-        "1. Draw a square with both diagonals and a cross in the middle: that makes 9 points where the lines meet",
+        "1. Draw a square, then both diagonals and a cross through the middle: that makes 9 points where the lines meet",
         "2. Take turns placing one of your three counters on a free point",
         "3. Once all six are down, take turns sliding one of your counters along a line to a free neighbouring point",
         "4. The first to line up their three counters wins"
@@ -4233,7 +4184,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Not with a child under 3 nearby: they could swallow the counters.",
-      "parentTips": "If whoever starts wins too often, don't let them put their first counter in the centre: the game becomes fair again.",
+      "parentTips": "If the first player keeps winning, don't let them start in the centre: that makes the game fair again.",
       "variations": [
         "Freer: a counter can move to any empty point",
         "Outdoors: draw the board in chalk or in the sand"
@@ -4281,11 +4232,11 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "No particular risk.",
+      "safetyNotes": "",
       "parentTips": "If the child shows 2 fingers, the total will be between 2 and 7: let them discover that some answers can be ruled out.",
       "variations": [
-        "With three or four players: the total climbs fast, and so does the maths",
-        "Learning a language: count in French, Japanese…"
+        "With three or four players: the total grows fast, and the sums get harder",
+        "To practise a language: count in French, Japanese…"
       ],
       "source": "traditional",
       "tags": [
@@ -4336,11 +4287,11 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "No particular risk.",
+      "safetyNotes": "",
       "parentTips": "Use a big sheet and keep the drawing: by the end it often looks like a plant or a monster to colour in.",
       "variations": [
         "Short game: start with two dots",
-        "The other way round: whoever draws the last line loses"
+        "In reverse: whoever draws the last line loses"
       ],
       "source": "traditional",
       "tags": [
@@ -4353,7 +4304,7 @@
     {
       "id": "k9009",
       "title": "Acchi Muite Hoi (Look That Way!)",
-      "description": "A great classic from Japanese playgrounds. Play rock-paper-scissors, then try to resist the finger pointing the way.",
+      "description": "A Japanese playground classic. Play rock-paper-scissors, then try not to follow the finger that points the way.",
       "instructions": [
         "1. Face each other and play rock-paper-scissors",
         "2. The winner points a finger in front of the other's face and says \"acchi muite… hoi!\" (\"look that way!\")",
@@ -4385,7 +4336,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Keep the finger well away from the face.",
-      "parentTips": "Keep up a quick rhythm, that's what makes it funny. And let the child point often: making an adult's head turn is irresistible.",
+      "parentTips": "Keep the pace quick: that's what makes it funny. And let the child do the pointing often: making an adult's head turn is irresistible.",
       "variations": [
         "First to three wins",
         "In slow motion to learn, then faster and faster"

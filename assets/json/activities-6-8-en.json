@@ -4488,6 +4488,317 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9001",
+      "title": "Chopsticks (the finger game)",
+      "description": "A little maths duel with nothing but your hands. You add your fingers to the other player's: a hand that reaches 5 or more is out.",
+      "instructions": [
+        "1. Face each other, both hands out with one finger up on each",
+        "2. On your turn, tap one of the other player's hands with one of yours: your fingers are added to theirs (1 taps 2, which becomes 3)",
+        "3. A hand that reaches 5 fingers or more is out: close your fist",
+        "4. Instead of attacking, you can tap your own hands together and share your fingers out differently: 3 and 1 can become 2 and 2. This is also how a hand comes back: 4 and 0 can become 2 and 2",
+        "5. Whoever loses both hands loses the game"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Play the first round counting out loud. Then ask the child which move they would make in your place.",
+      "variations": [
+        "For the first few games: never share fingers out, just tap",
+        "\"Exactly 5\" version: only a hand on exactly 5 is out. Above that, keep what's left over: 3 + 3 = 6, so 1 finger"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9003",
+      "title": "Don't Say 21",
+      "description": "Take turns saying a number, adding 1, 2 or 3 to the last one. Whoever is forced to say 21 loses. And there's a hidden trick.",
+      "instructions": [
+        "1. The first player says \"1\"",
+        "2. Take turns adding 1, 2 or 3 to the other player's number and say the result: after 1, you can say 2, 3 or 4",
+        "3. Keep going, never passing 21",
+        "4. Whoever is forced to say 21 loses",
+        "5. Play again and swap who starts"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "The trick: always say a multiple of 4 (4, 8, 12, 16, 20) and the other player will have to say 21. Don't give it away: let the child discover it, even if it takes several evenings.",
+      "variations": [
+        "A shorter game to start with: 13 is the losing number. The trick is the same",
+        "With 21 matchsticks or pebbles: take away 1, 2 or 3 each turn, and whoever takes the last one loses"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9004",
+      "title": "Dots and Boxes",
+      "description": "Take turns drawing one line between two dots. Whoever closes a box keeps it and goes again. It often comes down to the very end.",
+      "instructions": [
+        "1. Draw a small grid: 3 rows of 3 dots",
+        "2. Take turns drawing one line between two neighbouring dots, across or down",
+        "3. When you close the fourth side of a box, write your initial inside and go again straight away",
+        "4. When there are no lines left to draw, count up: whoever has the most boxes wins"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A sheet of paper",
+        "Two pens, different colours if possible"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "The trick is to avoid drawing the third side of a box for as long as you can. Let the child work that out for themselves.",
+      "variations": [
+        "Once that's easy: 4 rows of 4 dots",
+        "Instead of writing initials, colour in your boxes"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9006",
+      "title": "Three Men's Morris",
+      "description": "A very old cousin of noughts and crosses, except that the counters move. All you need is three pebbles each and a board drawn in ten seconds.",
+      "instructions": [
+        "1. Draw a square, then both diagonals and a cross through the middle: that makes 9 points where the lines meet",
+        "2. Take turns placing one of your three counters on a free point",
+        "3. Once all six are down, take turns sliding one of your counters along a line to a free neighbouring point",
+        "4. The first to line up their three counters wins"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "any",
+      "materials": [
+        "Paper and a pen",
+        "3 counters each: pebbles, buttons, coins"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Not with a child under 3 nearby: they could swallow the counters.",
+      "parentTips": "If the first player keeps winning, don't let them start in the centre: that makes the game fair again.",
+      "variations": [
+        "Freer: a counter can move to any empty point",
+        "Outdoors: draw the board in chalk or in the sand"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9007",
+      "title": "Morra",
+      "description": "A very old finger game, still played in Italy. Everyone shows fingers at the same time while shouting the total they expect.",
+      "instructions": [
+        "1. Face each other with a closed fist",
+        "2. Count to three. Together, show 0 to 5 fingers on one hand and call out the total you expect from both hands",
+        "3. Whoever called the right total scores a point. If nobody or both got it, go again",
+        "4. The first to three points wins"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "If the child shows 2 fingers, the total will be between 2 and 7: let them discover that some answers can be ruled out.",
+      "variations": [
+        "To start with: only 0 to 3 fingers, so the total never goes above 6",
+        "To practise a language: count in French, Japanese…"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9009",
+      "title": "Acchi Muite Hoi (Look That Way!)",
+      "description": "A Japanese playground classic. Play rock-paper-scissors, then try not to follow the finger that points the way.",
+      "instructions": [
+        "1. Face each other and play rock-paper-scissors",
+        "2. The winner points a finger in front of the other's face and says \"acchi muite… hoi!\" (\"look that way!\")",
+        "3. On \"hoi!\", they point up, down, left or right. At the same moment, the other turns their head in one of those directions",
+        "4. Same direction: the pointer wins. Different direction: go back to rock-paper-scissors"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Keep the finger well away from the face.",
+      "parentTips": "Keep the pace quick: that's what makes it funny. And let the child do the pointing often: making an adult's head turn is irresistible.",
+      "variations": [
+        "First to three wins",
+        "In slow motion to learn, then faster and faster"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

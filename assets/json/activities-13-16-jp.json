@@ -1604,6 +1604,321 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9002",
+      "title": "くるみで石なご",
+      "description": "「石なご」は、お手玉のもとになったといわれる昔の遊びです。ここでは、くるみを5つ使います。1つを投げ上げて、落ちてくる前にほかのくるみを拾います。",
+      "instructions": [
+        "1. 床にすわり、からつきのくるみを5つ用意する。大きいものか印をつけたものを1つ、投げる「親」にする",
+        "2. 1つずつ：くるみをばらまき、親を投げ上げ、同じ手で1つ拾ってから親を受け止める。4つ全部取るまでくり返す",
+        "3. 2つずつ：またばらまいて、2つずつ拾う。次は3つを一度に、そのあと残りの1つ。最後は4つを一度に拾う",
+        "4. くるみを落としたり、親を受け止められなかったりしたら相手の番。次は、失敗したところからやり直す",
+        "5. 4つの段階を先に全部できた人の勝ち"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "からつきのくるみ5個（または小石5個）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "3歳未満の子が近くにいるときは避けてください（誤飲・窒息の危険）。ナッツアレルギーのある人がいるときは小石を使いましょう。投げる高さは目の高さまで。",
+      "parentTips": "はじめは大人にもむずかしく、そこがおもしろいところ。子どもにコツを教えてもらいましょう。",
+      "variations": [
+        "かんたんに：両手で受け止める、または3つから始める",
+        "しあげのわざ：5つ全部を投げ上げて、手の甲で受け止める。受け止めた数が点数になる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9003",
+      "title": "21を言ったら負け",
+      "description": "順番に、前の数に1か2か3をたした数を言っていきます。21を言うことになった人の負け。じつは、かくれた必勝法があります。",
+      "instructions": [
+        "1. 最初の人が「1」と言う",
+        "2. 順番に、相手の数に1か2か3をたして、その答えを言う（1の次は、2か3か4）",
+        "3. 21をこえないように続ける",
+        "4. 21を言うことになった人の負け",
+        "5. 始める人を交代して、もう一度"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "必勝法：いつも4の倍数（4、8、12、16、20）を言うと、相手が21を言うことになります。何も言わずに何回か勝って、理由を考えてもらいましょう。",
+      "variations": [
+        "さらに：たせる数を1〜4に変える。新しい必勝法は？",
+        "マッチ棒や小石を21個使う：1〜3個ずつ取り、最後の1個を取った人の負け"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9004",
+      "title": "四角の陣取りゲーム",
+      "description": "点と点を、順番に1本ずつ線でつなぎます。四角を完成させた人がその四角をもらい、もう1回線を引けます。勝負は最後までわかりません。",
+      "instructions": [
+        "1. 紙に点をならべてかく（たとえば6×6）",
+        "2. 順番に、となり合う2つの点を、たてか横の線で1本つなぐ",
+        "3. 四角の4本目の線を引いた人は、中に自分の名前の頭文字を書き、続けてもう1本引く",
+        "4. 引ける線がなくなったら数える。四角が多い人の勝ち"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "紙1枚",
+        "ペン2本（できれば色ちがい）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "コツは、四角の3本目の線をなるべく引かないこと。どちらが先に引かされるかの、がまんくらべになります。",
+      "variations": [
+        "短く：4×4の点で",
+        "3人で、1人1色：手を組むと勝負が変わる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9005",
+      "title": "ヒットアンドブロー（ひみつの数字）",
+      "description": "それぞれが4けたの数字をかくし、相手の数字を当てます。まるで探偵の仕事です。",
+      "instructions": [
+        "1. それぞれ、4つともちがう数字でできた4けたの数をこっそり書く（例：4271）",
+        "2. 自分の番に、4つともちがう数字で予想を言う（例：1234）",
+        "3. 相手が答える。数字も場所も合っていれば「ヒット」、数字はあるが場所がちがえば「ブロー」。この例では1ヒット（2）、2ブロー（1と4）",
+        "4. 予想と答えをメモして、相手の番へ",
+        "5. 先に相手の数を当てた人の勝ち"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "紙とペン（1人1組）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "終わったら、考え方をくらべてみましょう。いちばん役に立ったのは、どの予想でしたか？",
+      "variations": [
+        "チャレンジ：7回以内に当てる",
+        "短く：3けたで遊ぶ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9007",
+      "title": "モッラ（指の合計あて）",
+      "description": "イタリアで今も遊ばれている、とても古い指のゲームです。同時に指を出しながら、合計の数を予想して言います。",
+      "instructions": [
+        "1. 向かい合って、手をグーにする",
+        "2. 「せーの」で、片手の指を0〜5本出しながら、2人の指の合計だと思う数を言う",
+        "3. 合計を当てた人が1点。だれも当たらないときや、2人とも当たったときはもう一度",
+        "4. 先に3点とった人の勝ち"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "自分が2本出すなら、合計は2から7のあいだ。相手のくせもよく見ましょう。何本出すか、だんだん読めてきます。",
+      "variations": [
+        "3〜4人で：合計が大きくなり、計算もむずかしくなる",
+        "ことばの練習に：英語やフランス語で数える"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9008",
+      "title": "スプラウト（芽が出るゲーム）",
+      "description": "紙に点を3つかくだけで、絵がどんどん育っていきます。点をつなぎ、新しい点をたして、相手が引けないようにします。",
+      "instructions": [
+        "1. はなれたところに点を3つかく",
+        "2. 自分の番に、2つの点を線でつなぐ（まっすぐでも曲がってもよい。同じ点にもどってもよい）。そのあと、その線の上に新しい点を1つかく",
+        "3. 線は、ほかの線にさわったり交わったりしてはいけない",
+        "4. 1つの点から出せる線は3本まで（同じ点にもどる線は2本と数える）。3本になった点は、もう使えない",
+        "5. 最後の線を引いた人の勝ち"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "紙1枚",
+        "ペン2本（できれば色ちがい）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "1967年に、ケンブリッジ大学の数学者2人が考えたゲームです。点3つなら簡単そうに見えて、意外とわなにはまります。",
+      "variations": [
+        "長く：点4つか5つから始める",
+        "ぎゃくに：最後の線を引いた人の負け"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

@@ -1806,6 +1806,122 @@
     "Ein Roboter wird zur Stoffpuppe",
     "Ein Eiswürfel schmilzt in der Sonne"
    ]
+  },
+  {
+   "id": "k9001",
+   "title": "Chopsticks (das Fingerspiel)",
+   "description": "Ein kleines Rechenduell, nur mit den Händen. Man zählt seine Finger zu denen des anderen dazu: Eine Hand, die 5 oder mehr erreicht, ist raus.",
+   "instructions": [
+    "1. Setzt euch einander gegenüber, jeder streckt an beiden Händen einen Finger aus",
+    "2. Wenn du dran bist, tippst du mit einer Hand eine Hand des anderen an: Deine Finger werden dort dazugezählt (1 tippt 2 an, das macht 3)",
+    "3. Eine Hand mit 5 oder mehr Fingern ist raus: Mach eine Faust",
+    "4. Statt anzugreifen, darfst du deine Hände aneinanderklopfen und die Finger neu verteilen: Aus 3 und 1 werden 2 und 2. So kommt auch eine Hand zurück: Aus 4 und 0 werden 2 und 2",
+    "5. Wer beide Hände verliert, hat verloren"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Zählt in der ersten Runde laut mit. Frag danach das Kind, welchen Zug es an deiner Stelle machen würde.",
+   "variations": [
+    "Für die ersten Runden: Finger nie neu verteilen, nur antippen",
+    "Variante „genau 5“: Nur eine Hand mit genau 5 ist raus. Darüber zählt der Rest: 3 + 3 = 6, also 1 Finger"
+   ]
+  },
+  {
+   "id": "k9003",
+   "title": "Wer 21 sagt, verliert",
+   "description": "Ihr sagt abwechselnd eine Zahl und zählt dabei 1, 2 oder 3 zur letzten dazu. Wer 21 sagen muss, verliert. Und es gibt einen versteckten Trick.",
+   "instructions": [
+    "1. Der Erste sagt „1“",
+    "2. Abwechselnd zählt jeder 1, 2 oder 3 zur Zahl des anderen dazu und sagt das Ergebnis: Nach 1 geht 2, 3 oder 4",
+    "3. So geht es weiter, ohne über 21 zu kommen",
+    "4. Wer 21 sagen muss, hat verloren",
+    "5. Noch einmal spielen, und der andere fängt an"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Der Trick: Sag immer ein Vielfaches von 4 (4, 8, 12, 16, 20), dann muss der andere 21 sagen. Verrate ihn nicht gleich: Lass das Kind ihn selbst entdecken, auch wenn es mehrere Abende dauert.",
+   "variations": [
+    "Kurze Runde für den Anfang: Wer 13 sagt, verliert. Der Trick ist derselbe",
+    "Mit 21 Streichhölzern oder Steinchen: Jeder nimmt 1, 2 oder 3 weg, und wer das letzte nimmt, verliert"
+   ]
+  },
+  {
+   "id": "k9004",
+   "title": "Käsekästchen",
+   "description": "Punkte verbinden, abwechselnd je ein Strich. Wer ein Kästchen schließt, bekommt es und ist noch einmal dran. Entschieden wird es erst am Schluss.",
+   "instructions": [
+    "1. Zeichnet ein kleines Raster: 3 Reihen mit je 3 Punkten",
+    "2. Zieht abwechselnd einen Strich zwischen zwei benachbarten Punkten, waagerecht oder senkrecht",
+    "3. Du schließt die vierte Seite eines Kästchens? Schreib deinen Anfangsbuchstaben hinein und mach gleich noch einen Strich",
+    "4. Wenn kein Strich mehr möglich ist, wird gezählt: Wer die meisten Kästchen hat, gewinnt"
+   ],
+   "materials": [
+    "Ein Blatt Papier",
+    "Zwei Stifte, möglichst in verschiedenen Farben"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Der Trick: so lange wie möglich vermeiden, die dritte Seite eines Kästchens zu zeichnen. Lass das Kind das selbst herausfinden.",
+   "variations": [
+    "Wenn das leichtfällt: 4 Reihen mit je 4 Punkten",
+    "Statt Buchstaben: Jeder malt seine Kästchen in seiner Farbe aus"
+   ]
+  },
+  {
+   "id": "k9006",
+   "title": "Dreier-Mühle",
+   "description": "Ein uralter Verwandter von Tic-Tac-Toe, nur dass sich die Steine bewegen. Jeder hat drei Steinchen, das Spielfeld ist in zehn Sekunden gezeichnet.",
+   "instructions": [
+    "1. Zeichnet ein Quadrat mit beiden Diagonalen und einem Kreuz in der Mitte: So entstehen 9 Punkte, an denen sich Linien treffen",
+    "2. Setzt abwechselnd einen eurer drei Steine auf einen freien Punkt",
+    "3. Liegen alle sechs, zieht ihr abwechselnd einen eigenen Stein entlang einer Linie auf einen freien Nachbarpunkt",
+    "4. Wer zuerst seine drei Steine in einer Reihe hat, gewinnt"
+   ],
+   "materials": [
+    "Papier und Stift",
+    "Je 3 Spielsteine: Kieselsteine, Knöpfe, Münzen"
+   ],
+   "safetyNotes": "Nicht, wenn ein Kind unter 3 Jahren in der Nähe ist: Es könnte die Spielsteine verschlucken.",
+   "parentTips": "Gewinnt immer, wer anfängt? Dann darf der erste Stein nicht in die Mitte: So wird es wieder fair.",
+   "variations": [
+    "Freier: Ein Stein darf auf jeden leeren Punkt ziehen",
+    "Draußen: das Feld mit Kreide oder in den Sand zeichnen"
+   ]
+  },
+  {
+   "id": "k9007",
+   "title": "Morra",
+   "description": "Ein uraltes Fingerspiel, das in Italien noch heute gespielt wird. Alle zeigen gleichzeitig Finger und rufen die Summe, die sie erwarten.",
+   "instructions": [
+    "1. Stellt euch einander gegenüber und macht eine Faust",
+    "2. Zählt bis drei. Zeigt gleichzeitig mit einer Hand 0 bis 5 Finger und ruft die Summe, die ihr für beide Hände erwartet",
+    "3. Wer die richtige Summe gerufen hat, bekommt einen Punkt. Hat es keiner oder haben es beide, geht es noch einmal los",
+    "4. Wer zuerst drei Punkte hat, gewinnt"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Zeigt das Kind 2 Finger, liegt die Summe zwischen 2 und 7: Lass es selbst entdecken, dass manche Antworten ausscheiden.",
+   "variations": [
+    "Für den Anfang: nur 0 bis 3 Finger, so wird die Summe nie größer als 6",
+    "Beim Sprachenlernen: auf Englisch oder Französisch zählen"
+   ]
+  },
+  {
+   "id": "k9009",
+   "title": "Acchi muite hoi (Schau dahin!)",
+   "description": "Ein Klassiker von japanischen Schulhöfen. Erst Schere, Stein, Papier, dann heißt es: nicht auf den Zeigefinger hereinfallen!",
+   "instructions": [
+    "1. Stellt euch einander gegenüber und spielt Schere, Stein, Papier",
+    "2. Wer gewinnt, hält den Finger vor das Gesicht des anderen und sagt „Acchi muite … hoi!“ („Schau dahin!“)",
+    "3. Bei „hoi!“ zeigt er nach oben, unten, links oder rechts. Im selben Moment dreht der andere den Kopf in eine dieser Richtungen",
+    "4. Gleiche Richtung: Wer gezeigt hat, gewinnt. Andere Richtung: zurück zu Schere, Stein, Papier"
+   ],
+   "materials": [],
+   "safetyNotes": "Den Finger mit genug Abstand zum Gesicht halten.",
+   "parentTips": "Haltet das Tempo hoch, das macht es so lustig. Und lass das Kind oft zeigen: Wenn ein Erwachsener darauf hereinfällt, ist die Freude groß.",
+   "variations": [
+    "Wer zuerst drei Runden gewonnen hat, ist Sieger",
+    "Zum Lernen in Zeitlupe, dann immer schneller"
+   ]
   }
  ]
 }

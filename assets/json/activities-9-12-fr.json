@@ -1709,55 +1709,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos9009",
-      "title": "Le jeu des petits carrés",
-      "description": "Relier les points pour fermer des carrés",
-      "instructions": [
-        "1. Dessinez une grille de 10 × 10 points",
-        "2. Chacun son tour, reliez deux points voisins",
-        "3. Quand vous fermez un carré, écrivez-y votre initiale et rejouez",
-        "4. Celui qui a le plus de carrés gagne"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [
-        "papier",
-        "stylo"
-      ],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2",
-      "supervision": "indépendante",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "trajet en voiture",
-        "salle d'attente"
-      ],
-      "skills": [
-        "cognitif"
-      ],
-      "specialNeeds": [],
-      "cost": "gratuit",
-      "repeatability": "nombreuses",
-      "seasonality": "toute",
-      "safetyNotes": "",
-      "parentTips": "Commencez avec des grilles plus petites pour les débutants",
-      "variations": [
-        "Grilles hexagonales",
-        "Version à trois joueurs"
-      ],
-      "source": "traditionnel",
-      "tags": [
-        "temps calme"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9010",
       "title": "Chasse au trésor de la gratitude",
       "description": "Trouver dans la maison ce qui nous rend heureux",
@@ -3967,7 +3918,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Aucun risque particulier : on touche les mains doucement.",
+      "safetyNotes": "",
       "parentTips": "Jouez la première partie en comptant à voix haute. Ensuite, demandez à l'enfant quel coup il ferait à votre place.",
       "variations": [
         "Version « 5 tout juste » : seule une main à 5 exactement est éliminée. Au-delà, on garde le reste : 3 + 3 = 6, donc 1 doigt",
@@ -4020,7 +3971,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Aucun risque particulier.",
+      "safetyNotes": "",
       "parentTips": "L'astuce : dites toujours un multiple de 4 (4, 8, 12, 16, 20) et l'autre sera obligé de dire 21. Ne la donnez pas tout de suite : laissez l'enfant la découvrir, même s'il lui faut plusieurs soirs.",
       "variations": [
         "Choisir un autre nombre perdant, comme 15 ou 31, et chercher la nouvelle astuce",
@@ -4124,7 +4075,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Aucun risque particulier.",
+      "safetyNotes": "",
       "parentTips": "L'astuce est d'éviter le plus longtemps possible de tracer le troisième côté d'un carré. Laissez l'enfant s'en rendre compte tout seul.",
       "variations": [
         "Partie éclair : 3 lignes de 3 points",
@@ -4178,7 +4129,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Aucun risque particulier.",
+      "safetyNotes": "",
       "parentTips": "Commencez avec trois chiffres et réfléchissez à voix haute : « Si le 2 est bon, alors… ». L'enfant prendra vite le relais.",
       "variations": [
         "Plus facile : trois chiffres seulement",
@@ -4281,7 +4232,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Aucun risque particulier.",
+      "safetyNotes": "",
       "parentTips": "Si l'enfant montre 2 doigts, le total sera entre 2 et 7 : laissez-le découvrir qu'il peut éliminer des réponses.",
       "variations": [
         "À trois ou quatre : le total monte vite, et le calcul aussi",
@@ -4336,7 +4287,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Aucun risque particulier.",
+      "safetyNotes": "",
       "parentTips": "Prenez une grande feuille et gardez le dessin : à la fin, il ressemble souvent à une plante ou à un monstre à colorier.",
       "variations": [
         "Partie courte : deux points de départ",

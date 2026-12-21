@@ -1806,6 +1806,122 @@
     "Un robot que se convierte en muñeco de trapo",
     "Un cubito de hielo que se derrite al sol"
    ]
+  },
+  {
+   "id": "k9001",
+   "title": "Palillos (el juego de los dedos)",
+   "description": "Un pequeño duelo de cálculo solo con las manos. Sumas tus dedos a los del otro: la mano que llega a 5 o más queda eliminada.",
+   "instructions": [
+    "1. Poneos frente a frente; cada uno levanta un dedo de cada mano",
+    "2. En tu turno, toca una mano del otro con una de las tuyas: tus dedos se suman a los suyos (si 1 toca a 2, pasa a tener 3)",
+    "3. La mano que llega a 5 dedos o más queda eliminada: cierra el puño",
+    "4. En vez de atacar, puedes juntar tus dos manos y repartir los dedos de otra forma: 3 y 1 pasan a ser 2 y 2. Así también vuelve una mano eliminada: 4 y 0 pasan a ser 2 y 2",
+    "5. Quien pierde las dos manos pierde la partida"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Jugad la primera partida contando en voz alta. Después pregúntale a tu peque qué jugada haría en tu lugar.",
+   "variations": [
+    "Para las primeras partidas: no se reparten los dedos, solo se toca",
+    "Versión «5 justo»: solo queda eliminada la mano que tiene exactamente 5. Si se pasa, se queda con lo que sobra: 3 + 3 = 6, o sea, 1 dedo"
+   ]
+  },
+  {
+   "id": "k9003",
+   "title": "Quien dice 21 pierde",
+   "description": "Por turnos se dice un número, sumando 1, 2 o 3 al anterior. Quien se ve obligado a decir 21 pierde. Hay un truco escondido.",
+   "instructions": [
+    "1. El primero dice «1»",
+    "2. Por turnos, sumad 1, 2 o 3 al número del otro y decid el resultado: después de 1 se puede decir 2, 3 o 4",
+    "3. Seguid sin pasar nunca de 21",
+    "4. Quien se ve obligado a decir 21 pierde",
+    "5. Jugad otra vez y cambiad quién empieza"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "El truco: di siempre un múltiplo de 4 (4, 8, 12, 16, 20) y el otro tendrá que decir 21. No lo cuentes enseguida: deja que tu peque lo descubra, aunque tarde varias noches.",
+   "variations": [
+    "Partida corta para empezar: pierde quien dice 13. El truco es el mismo",
+    "Con 21 cerillas o piedrecitas: se quitan 1, 2 o 3 por turno, y quien se lleva la última pierde"
+   ]
+  },
+  {
+   "id": "k9004",
+   "title": "Los cuadraditos (puntos y cajas)",
+   "description": "Por turnos, cada uno une dos puntos con una línea. Quien cierra un cuadrado se lo queda y vuelve a jugar. Todo se decide al final.",
+   "instructions": [
+    "1. Dibujad una cuadrícula pequeña: 3 filas de 3 puntos",
+    "2. Por turnos, trazad una línea entre dos puntos vecinos, en horizontal o en vertical",
+    "3. ¿Cierras el cuarto lado de un cuadrado? Escribe tu inicial dentro y vuelve a jugar",
+    "4. Cuando no queden líneas por trazar, contad: gana quien tiene más cuadrados"
+   ],
+   "materials": [
+    "Una hoja de papel",
+    "Dos bolígrafos, si es posible de colores distintos"
+   ],
+   "safetyNotes": "",
+   "parentTips": "El truco es evitar, mientras se pueda, trazar el tercer lado de un cuadrado. Deja que tu peque lo descubra por su cuenta.",
+   "variations": [
+    "Cuando sea fácil: 4 filas de 4 puntos",
+    "En vez de iniciales, cada uno pinta sus cuadrados de su color"
+   ]
+  },
+  {
+   "id": "k9006",
+   "title": "Tres en raya con fichas que se mueven",
+   "description": "El tres en raya de toda la vida, con fichas que se mueven. Solo hacen falta tres piedrecitas cada uno y un tablero dibujado en diez segundos.",
+   "instructions": [
+    "1. Dibujad un cuadrado con sus dos diagonales y una cruz en el centro: salen 9 puntos donde se cruzan las líneas",
+    "2. Por turnos, poned una de vuestras tres fichas en un punto libre",
+    "3. Con las seis puestas, moved por turnos una ficha propia a un punto vecino libre, siguiendo una línea",
+    "4. Gana quien alinea primero sus tres fichas"
+   ],
+   "materials": [
+    "Papel y bolígrafo",
+    "3 fichas cada uno: piedrecitas, botones, monedas"
+   ],
+   "safetyNotes": "No jugar con un niño menor de 3 años cerca: podría tragarse las fichas.",
+   "parentTips": "Si siempre gana quien empieza, no dejéis poner la primera ficha en el centro: así la partida queda igualada.",
+   "variations": [
+    "Más libre: una ficha puede ir a cualquier punto vacío",
+    "Fuera: el tablero dibujado con tiza o en la arena"
+   ]
+  },
+  {
+   "id": "k9007",
+   "title": "La morra",
+   "description": "Un juego de dedos muy antiguo que todavía se juega en Italia. Todos sacan dedos a la vez y gritan el total que creen que saldrá.",
+   "instructions": [
+    "1. Poneos frente a frente, con el puño cerrado",
+    "2. Contad hasta tres. A la vez, mostrad de 0 a 5 dedos de una mano y decid cuánto creéis que suman las dos manos",
+    "3. Quien haya dicho el total correcto gana un punto. Si no acierta nadie o aciertan los dos, se repite",
+    "4. Gana el primero que llega a tres puntos"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Si tu peque saca 2 dedos, el total estará entre 2 y 7: deja que descubra que puede descartar respuestas.",
+   "variations": [
+    "Para empezar: solo de 0 a 3 dedos, así el total no pasa de 6",
+    "Para aprender idiomas: contad en inglés, en francés…"
+   ]
+  },
+  {
+   "id": "k9009",
+   "title": "Acchi muite hoi (¡mira hacia allí!)",
+   "description": "Un gran clásico de los patios de colegio japoneses. Se juega a piedra, papel o tijera y luego hay que resistirse al dedo que señala.",
+   "instructions": [
+    "1. Poneos frente a frente y jugad a piedra, papel o tijera",
+    "2. Quien gana pone un dedo delante de la cara del otro y dice «acchi muite… ¡hoi!» («¡mira hacia allí!»)",
+    "3. Al decir «¡hoi!», señala arriba, abajo, a la izquierda o a la derecha. En ese mismo instante, el otro gira la cabeza hacia una de esas direcciones",
+    "4. Misma dirección: gana quien ha señalado. Dirección distinta: se vuelve a piedra, papel o tijera"
+   ],
+   "materials": [],
+   "safetyNotes": "Mantened el dedo lejos de la cara.",
+   "parentTips": "Mantened un ritmo rápido, eso es lo que hace reír. Y deja que tu peque señale a menudo: hacer girar la cabeza a un adulto es irresistible.",
+   "variations": [
+    "Gana quien llega primero a tres",
+    "A cámara lenta para aprender, y cada vez más rápido"
+   ]
   }
  ]
 }
