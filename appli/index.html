@@ -897,7 +897,7 @@ function open(a){
     r.push([l.matLine.replace(/[:：]\s*$/,'')+' : '+(m.length?m.join(', '):l.none),b.querySelector('.mat')]);
     b.querySelectorAll('ol li').forEach(function(li){r.push([li.textContent,li]);});
     var sf=b.querySelector('.box.safe');if(sf)r.push([l.safety+'. '+sf.textContent,sf]);return r;});
-  if(multi()){var y=S.ages[0],o=S.ages[S.ages.length-1],ul=el('ul');
+  if(multi()&&S.ages.indexOf(a.age)>=0){var y=S.ages[0],o=S.ages[S.ages.length-1],ul=el('ul');
     [l.sib.role,a.age!==y?l.sib.easier.replace('{y}',l.ages[y]):null,a.age!==o?l.sib.harder.replace('{o}',l.ages[o]):null,
      y==='0-2'&&(a.f.materials||[]).length?l.sib.small:null,a.f.kidCount==='1'?l.sib.solo:null]
      .filter(Boolean).forEach(function(t){ul.appendChild(el('li',null,t));});
@@ -1042,7 +1042,9 @@ function getStuck(){if(stuck)return Promise.resolve(stuck);return fetch('../asse
 // Game for the selected age, else the nearest age that has one
 function stuckGame(x){var ks=Object.keys(x.games||{});if(!ks.length)return null;
   for(var i=0;i<S.ages.length;i++)if(x.games[S.ages[i]])return S.ages[i]+':'+x.games[S.ages[i]];
-  var a=AGES.indexOf(S.ages[0]||'3-5');ks.sort(function(p,q){return Math.abs(AGES.indexOf(p)-a)-Math.abs(AGES.indexOf(q)-a);});return ks[0]+':'+x.games[ks[0]];}
+  // Otherwise only a game for a neighbouring age band, never a baby game for older kids
+  var ch=S.ages.length?S.ages:['3-5'],d=function(k){return Math.min.apply(null,ch.map(function(c){return Math.abs(AGES.indexOf(k)-AGES.indexOf(c));}));};
+  ks.sort(function(p,q){return d(p)-d(q);});return d(ks[0])<=1?ks[0]+':'+x.games[ks[0]]:null;}
 function renderStuck(){var box=$('stuck-list');
   getStuck().then(function(all){var l=L();box.innerHTML='';
     // "You first": a 3-step calm reset for the adult, before any of the moments below
