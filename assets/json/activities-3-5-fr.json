@@ -4105,6 +4105,62 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "m3001",
+      "title": "Le ballon qui se gonfle",
+      "description": "L'enfant est un ballon tout dégonflé. À chacun de vos souffles, il grandit un peu, jusqu'à devenir énorme… puis il se dégonfle tout doucement jusqu'au sol.",
+      "instructions": [
+        "1. L'enfant se met en boule par terre : c'est un ballon dégonflé",
+        "2. Faites semblant de souffler dedans, lentement : à chaque souffle, il grandit un peu",
+        "3. Quand il est tout grand, bras écartés, il garde l'air quelques secondes",
+        "4. Ouvrez la valve, « pfffff » : il se dégonfle très lentement jusqu'au sol",
+        "5. Recommencez deux ou trois fois, puis échangez : c'est vous le ballon"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "bedtime",
+        "tired"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "quiet-child-friendly",
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Gardez un peu d'espace autour pour les bras.",
+      "parentTips": "Soufflez vraiment, et lentement : l'enfant prend souvent votre rythme sans s'en rendre compte. Le dégonflage très lent est le moment le plus calme.",
+      "variations": [
+        "Deux ballons côte à côte : vous vous gonflez ensemble",
+        "Le ballon s'envole et fait le tour de la pièce avant de se poser"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "calm",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

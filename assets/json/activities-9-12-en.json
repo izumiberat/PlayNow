@@ -3820,6 +3820,113 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "m9001",
+      "title": "The Museum Guard",
+      "description": "At night in the museum the statues move… but only when the guard's back is turned. A statue game for the whole family, full of held-in giggles.",
+      "instructions": [
+        "1. One player is the guard, the others are statues around the room",
+        "2. When the guard turns their back, the statues change pose, slowly and silently",
+        "3. When the guard turns round, everyone freezes",
+        "4. The guard walks among the statues and tries to make them laugh, without touching",
+        "5. A statue who moves or laughs becomes the new guard"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Put fragile things away before the statues start moving.",
+      "parentTips": "It works with two as well: one guard, one statue, swap at every fit of giggles. The adult guard's funny faces are often the best part.",
+      "variations": [
+        "Poses on a theme: sport, animals, superheroes",
+        "Lights off, the guard does the rounds with a torch"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "m9002",
+      "title": "Tangled Fingers",
+      "description": "Hands crossed and fingers laced, the other person points at one of your fingers without touching it: try to lift that one. It's surprisingly hard, and very funny.",
+      "instructions": [
+        "1. Hold your arms out in front of you, backs of the hands together",
+        "2. Cross your wrists so the palms meet, then lace your fingers",
+        "3. Bring your hands down, under and in towards your chest",
+        "4. The other person points at one of your fingers, without touching: try to lift that one",
+        "5. Swap roles, and go faster and faster"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Don't force your wrists: stop if it pulls.",
+      "parentTips": "Start slowly. If the wrong finger lifts, that's normal: it's exactly what makes it funny. Let your child catch you out in turn.",
+      "variations": [
+        "Touch the finger instead of pointing: easier",
+        "Eyes closed: the other person touches, you lift"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

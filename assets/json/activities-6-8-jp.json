@@ -4325,6 +4325,169 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "m6001",
+      "title": "クロス船長さんの命令ゲーム",
+      "description": "いつもの「船長さんの命令」ですが、命令はぜんぶ体の反対側へ：右手を左ひざに、左ひじを右ひざに…。すぐにこんがらがって、そこがおもしろいところです。",
+      "instructions": [
+        "1. まわりを少しあけて、立って向かい合う",
+        "2. 「船長さんの命令、右手を左の耳に！」",
+        "3. 反対側の命令を続ける：ひじを反対のひざに、手を反対の足に",
+        "4. ときどき「船長さんの命令」なしの命令を入れて、だんだん速く",
+        "5. 負けはなし：こんがらがったら笑って、次は子どもが船長さん"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "家具にぶつかってバランスをくずさないよう、広めの場所で。",
+      "parentTips": "ときどきわざとまちがえてみて。大人がこんがらがるとみんな大笑い。子どもも安心してまちがえられます。",
+      "variations": [
+        "ぜんぶスローモーションで",
+        "ふたりで：「船長さんの命令、きみの右手をぼくの左肩に！」"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "m6002",
+      "title": "スローモーション・リプレイ",
+      "description": "ゴール、シュート、かけっこのゴールを、テレビのリプレイのようにぜんぶスローモーションで。実況も観客の声援も…もちろんスローで。",
+      "instructions": [
+        "1. 場面を決める：サッカーのゴール、バスケのシュート、かけっこ、キーパーのダイビング",
+        "2. まずはふつうの速さで1回",
+        "3. 「では、スローでもう一度！」：止まらずに、できるだけゆっくりくりかえす",
+        "4. 大人はとてもゆっくりの声で実況：「いま…助走に…入りました…」",
+        "5. 交代：子どもが実況、大人が選手"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "tired",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "家の中では本物のボールは使わず、まねだけで。",
+      "parentTips": "スローモーションで動くと、言わなくても自然に落ち着いてくることが多いです。夕方や、おふろへ向かうときにぴったり。",
+      "variations": [
+        "ゴールのよろこびをスローで。観客もゆっくり大歓声",
+        "早送り、一時停止、巻きもどし。リモコンみたいに"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "m6003",
+      "title": "かちこちスパゲッティ、ふにゃふにゃスパゲッティ",
+      "description": "はじめはゆでる前のスパゲッティみたいにかちこち、それからゆでたスパゲッティみたいにふにゃふにゃ。わいわいした気分から、笑いながら落ち着いていける、かんたんな遊びです。",
+      "instructions": [
+        "1. 子どもは横になる：ゆでる前のスパゲッティ。頭から足まで、かちこち",
+        "2. 片うでをそっと持ち上げて確認：まっすぐのまま",
+        "3. 「おなべに入れまーす！」：指先から少しずつやわらかくなる",
+        "4. うで、それから足をそっと持ち上げる：ゆでたスパゲッティは、ふにゃっと落ちる",
+        "5. 交代：こんどは子どもが、大人がちゃんとゆであがったか確認"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "bedtime",
+        "tired"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "quiet-child-friendly",
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "うでや足は、引っぱったりゆらしたりせず、そっと持ち上げます。",
+      "parentTips": "ゆでる時間はゆっくりと。ゆっくりなほど、気持ちが落ち着きます。さわられたくないときは、ふにゃふにゃのうでを見せてもらうだけでOK。",
+      "variations": [
+        "ロボットが、ぬいぐるみに変身",
+        "おひさまでとけていく氷"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "calm",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

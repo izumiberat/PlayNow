@@ -4106,6 +4106,62 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "m3001",
+      "title": "ふくらむふうせん",
+      "description": "子どもは、しぼんだふうせん。大人がふーっと息をふきこむたびに少しずつ大きくなって、とても大きくなったら…ゆっくりしぼんで、床までおりていきます。",
+      "instructions": [
+        "1. 子どもは床に小さく丸くなる：しぼんだふうせん",
+        "2. 大人がゆっくり息をふきこむまね：ひと息ごとに、少しずつ大きくなる",
+        "3. 両手を広げていちばん大きくなったら、数秒そのまま",
+        "4. 「しゅーっ」と口をあけると、とてもゆっくりしぼんで床へ",
+        "5. 2、3回くりかえしたら交代：こんどは大人がふうせん"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "bedtime",
+        "tired"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "quiet-child-friendly",
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "手を広げられるように、まわりを少しあけておきます。",
+      "parentTips": "本当にゆっくり息をはいてみて。子どもは気づかないうちに大人の呼吸に合わせてきます。ゆっくりしぼむところが、いちばん落ち着く時間です。",
+      "variations": [
+        "ふうせん2つ：となりどうしで、いっしょにふくらむ",
+        "ふうせんが部屋をふわふわ一周してから、おりてくる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "calm",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }
