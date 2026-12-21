@@ -4083,6 +4083,320 @@
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9004",
+      "title": "Dots and Boxes",
+      "description": "Join the dots, one line each in turn. Whoever closes a box keeps it and plays again. It's all decided at the end.",
+      "instructions": [
+        "1. Draw a grid of dots, for example 4 rows of 4",
+        "2. Take turns drawing one line between two neighbouring dots, across or down",
+        "3. Did you close the fourth side of a box? Write your initial inside and play again straight away",
+        "4. When there are no lines left to draw, count up: whoever has the most boxes wins"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A sheet of paper",
+        "Two pens, different colours if possible"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "No particular risk.",
+      "parentTips": "The trick is to avoid drawing the third side of a box for as long as you can. Let the child work that out alone.",
+      "variations": [
+        "Quick game: 3 rows of 3 dots",
+        "For experts: 6 rows of 6 dots"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9005",
+      "title": "Bulls and Cows (the secret number)",
+      "description": "Each of you hides a four-digit number and tries to guess the other's. Real detective work.",
+      "instructions": [
+        "1. Each secretly write a number with four different digits, for example 4271",
+        "2. On your turn, suggest a number with four different digits, for example 1234",
+        "3. The other answers: a bull for each digit in the right place, a cow for each digit that is there but in the wrong place. Here, 1 bull (the 2) and 2 cows (the 1 and the 4)",
+        "4. Write down each guess and its answer, then it's the other player's turn",
+        "5. The first to find the other's number wins"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "A sheet of paper and a pen each"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "No particular risk.",
+      "parentTips": "Start with three digits and think out loud: \"If the 2 is right, then…\" The child will soon take over.",
+      "variations": [
+        "Easier: only three digits",
+        "In teams: an adult and a child guess together"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9006",
+      "title": "Three Men's Morris",
+      "description": "A very old cousin of noughts and crosses, but the pieces move. You play with three pebbles each, on a board drawn in ten seconds.",
+      "instructions": [
+        "1. Draw a square with both diagonals and a cross in the middle: that makes 9 points where the lines meet",
+        "2. Take turns placing one of your three counters on a free point",
+        "3. Once all six are down, take turns sliding one of your counters along a line to a free neighbouring point",
+        "4. The first to line up their three counters wins"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [
+        "Paper and a pen",
+        "3 counters each: pebbles, buttons, coins"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Not with a child under 3 nearby: they could swallow the counters.",
+      "parentTips": "If whoever starts wins too often, don't let them put their first counter in the centre: the game becomes fair again.",
+      "variations": [
+        "Freer: a counter can move to any empty point",
+        "Outdoors: draw the board in chalk or in the sand"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9007",
+      "title": "Morra",
+      "description": "A very old finger game, still played in Italy. Everyone shows fingers at the same time while shouting the total they expect.",
+      "instructions": [
+        "1. Face each other with a closed fist",
+        "2. Count to three. Together, show 0 to 5 fingers on one hand and call out the total you expect from both hands",
+        "3. Whoever called the right total scores a point. If nobody or both got it, go again",
+        "4. The first to three points wins"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "No particular risk.",
+      "parentTips": "If the child shows 2 fingers, the total will be between 2 and 7: let them discover that some answers can be ruled out.",
+      "variations": [
+        "With three or four players: the total climbs fast, and so does the maths",
+        "Learning a language: count in French, Japanese…"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9008",
+      "title": "Sprouts",
+      "description": "Three dots on a page, and the drawing grows by itself. You join dots, add a new one, and try to block the other player.",
+      "instructions": [
+        "1. Draw three dots, well apart",
+        "2. On your turn, draw a line, straight or curved, between two dots, or from a dot back to itself. Then add a new dot somewhere on that line",
+        "3. A line must never touch or cross another line",
+        "4. A dot can't have more than three lines (a loop counts as two). At three, it's closed",
+        "5. Whoever draws the last possible line wins"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A sheet of paper",
+        "Two pens, different colours if possible"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "No particular risk.",
+      "parentTips": "Use a big sheet and keep the drawing: by the end it often looks like a plant or a monster to colour in.",
+      "variations": [
+        "Short game: start with two dots",
+        "The other way round: whoever draws the last line loses"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9009",
+      "title": "Acchi Muite Hoi (Look That Way!)",
+      "description": "A great classic from Japanese playgrounds. Play rock-paper-scissors, then try to resist the finger pointing the way.",
+      "instructions": [
+        "1. Face each other and play rock-paper-scissors",
+        "2. The winner points a finger in front of the other's face and says \"acchi muite… hoi!\" (\"look that way!\")",
+        "3. On \"hoi!\", they point up, down, left or right. At the same moment, the other turns their head in one of those directions",
+        "4. Same direction: the pointer wins. Different direction: go back to rock-paper-scissors"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Keep the finger well away from the face.",
+      "parentTips": "Keep up a quick rhythm, that's what makes it funny. And let the child point often: making an adult's head turn is irresistible.",
+      "variations": [
+        "First to three wins",
+        "In slow motion to learn, then faster and faster"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

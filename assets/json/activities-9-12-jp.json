@@ -4083,6 +4083,320 @@
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9004",
+      "title": "点と四角の陣取り",
+      "description": "点と点を、順番に1本ずつ線でつなぎます。四角を完成させた人がその四角をもらい、もう1回線を引けます。勝負は最後までわかりません。",
+      "instructions": [
+        "1. 紙に点をならべてかく（たとえば4×4）",
+        "2. 順番に、となり合う2つの点を、たてか横の線で1本つなぐ",
+        "3. 四角の4本目の線を引いたら、中に自分の名前の頭文字を書き、すぐにもう1本引く",
+        "4. 引ける線がなくなったら数える。四角が多い人の勝ち"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "紙1枚",
+        "ペン2本（できれば色ちがい）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "とくに危険はありません。",
+      "parentTips": "コツは、四角の3本目の線をなるべく引かないこと。子どもが自分で気づくのを待ちましょう。",
+      "variations": [
+        "すぐ終わる：3×3の点で",
+        "上級者向け：6×6の点で"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9005",
+      "title": "ヒットアンドブロー（ひみつの数字）",
+      "description": "それぞれが4けたの数字をかくし、相手の数字を当てます。まるで探偵の仕事です。",
+      "instructions": [
+        "1. それぞれ、4つともちがう数字でできた4けたの数をこっそり書く（例：4271）",
+        "2. 自分の番に、4つともちがう数字で予想を言う（例：1234）",
+        "3. 相手が答える。数字も場所も合っていれば「ヒット」、数字はあるが場所がちがえば「ブロー」。この例では1ヒット（2）、2ブロー（1と4）",
+        "4. 予想と答えをメモして、相手の番へ",
+        "5. 先に相手の数を当てた人の勝ち"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "紙とペンを1人1つずつ"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "とくに危険はありません。",
+      "parentTips": "はじめは3けたで。「2が合っているなら…」と声に出して考えてみせると、子どももすぐにまねします。",
+      "variations": [
+        "かんたんに：3けたで遊ぶ",
+        "チームで：大人と子どもが組んで当てる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9006",
+      "title": "3つのコマならべ",
+      "description": "三目ならべの、とても古い親せきです。ちがうのは、コマが動くこと。コマは3つずつ、盤は10秒でかけます。",
+      "instructions": [
+        "1. 四角をかき、ななめの線2本と、まん中に十字をかく。線が交わる点が9つできる",
+        "2. 順番に、自分のコマを1つずつ、空いている点に置く",
+        "3. 6つとも置いたら、順番に自分のコマを1つ、線にそってとなりの空いた点へ動かす",
+        "4. 先に自分のコマを3つ一列にならべた人の勝ち"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [
+        "紙とペン",
+        "コマを3つずつ：小石、ボタン、硬貨など"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "3歳未満の子が近くにいるときは避けてください（コマの誤飲の危険）。",
+      "parentTips": "先に始めた人ばかり勝つときは、最初のコマをまん中に置くのを禁止にします。いい勝負になります。",
+      "variations": [
+        "もっと自由に：空いている点ならどこへでも動ける",
+        "外で：地面にチョークや砂で盤をかく"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9007",
+      "title": "モーラ（指の合計あて）",
+      "description": "イタリアで今も遊ばれている、とても古い指のゲームです。同時に指を出しながら、合計の数を予想して言います。",
+      "instructions": [
+        "1. 向かい合って、手をグーにする",
+        "2. 「せーの」で、片手の指を0〜5本出しながら、2人の指の合計だと思う数を言う",
+        "3. 合計を当てた人が1点。だれも当たらないときや、2人とも当たったときはもう一度",
+        "4. 先に3点とった人の勝ち"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "とくに危険はありません。",
+      "parentTips": "自分が2本出すなら、合計は2から7のあいだ。ありえない答えがあることに、子どもが自分で気づくのを待ちましょう。",
+      "variations": [
+        "3〜4人で：合計が大きくなり、計算もむずかしくなる",
+        "ことばの練習に：英語やフランス語で数える"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9008",
+      "title": "スプラウト（芽が出るゲーム）",
+      "description": "紙に点を3つかくだけで、絵がどんどん育っていきます。点をつなぎ、新しい点をたして、相手が引けないようにします。",
+      "instructions": [
+        "1. はなれたところに点を3つかく",
+        "2. 自分の番に、2つの点を線でつなぐ（まっすぐでも曲がってもよい。同じ点にもどってもよい）。そのあと、その線の上に新しい点を1つかく",
+        "3. 線は、ほかの線にさわったり交わったりしてはいけない",
+        "4. 1つの点から出せる線は3本まで（同じ点にもどる線は2本と数える）。3本になった点は、もう使えない",
+        "5. 最後の線を引いた人の勝ち"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "紙1枚",
+        "ペン2本（できれば色ちがい）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "とくに危険はありません。",
+      "parentTips": "大きな紙を使って、絵をとっておきましょう。終わるころには植物やかいじゅうのように見えて、色ぬりも楽しめます。",
+      "variations": [
+        "短く：点2つから始める",
+        "ぎゃくに：最後の線を引いた人の負け"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9009",
+      "title": "あっち向いてホイ",
+      "description": "じゃんけんのあと、指につられないようにがまん。おなじみの遊びですが、大人が本気でやると大笑いになります。",
+      "instructions": [
+        "1. 向かい合って、じゃんけんをする",
+        "2. 勝った人は、相手の顔の前に指を出して「あっち向いて…ホイ！」と言う",
+        "3. 「ホイ！」で、上・下・左・右のどれかを指さす。負けた人は同時に、そのどれかに顔を向ける",
+        "4. 同じ方向なら、指さした人の勝ち。ちがう方向なら、もう一度じゃんけんから"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "指は顔から十分にはなしましょう。",
+      "parentTips": "テンポよく続けるのが、笑えるコツ。子どもに指さす役をたくさんやってもらいましょう。大人がつられると大喜びです。",
+      "variations": [
+        "3回先に勝った人の勝ち",
+        "はじめはゆっくり、だんだん速く"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }
