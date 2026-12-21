@@ -1604,6 +1604,321 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9002",
+      "title": "Les osselets avec des noix",
+      "description": "Un très vieux jeu d'adresse, joué ici avec cinq noix. On en lance une en l'air et on ramasse les autres avant de la rattraper.",
+      "instructions": [
+        "1. Asseyez-vous par terre avec cinq noix entières. L'une d'elles, plus grosse ou marquée, est « le père »",
+        "2. Les uns : jetez les noix au sol, prenez le père, lancez-le en l'air, ramassez une noix de la même main et rattrapez le père. Recommencez jusqu'à avoir les quatre",
+        "3. Les deux : rejetez les noix et ramassez-les deux par deux. Les trois : trois d'un coup, puis la dernière. Le quatre : toutes d'un coup",
+        "4. Une noix tombe, ou le père n'est pas rattrapé ? C'est au tour de l'autre. Au tour suivant, on reprend à la figure ratée",
+        "5. Le premier qui réussit les quatre figures gagne"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "5 noix entières (ou 5 petits cailloux, ou de vrais osselets)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Pas avec un enfant de moins de 3 ans à proximité : les petits objets peuvent l'étouffer. En cas d'allergie aux fruits à coque, prenez des cailloux. Lancez bas, à hauteur des yeux au maximum.",
+      "parentTips": "C'est difficile au début, pour vous aussi, et c'est ce qui est drôle. Laissez l'ado vous montrer sa technique.",
+      "variations": [
+        "Plus facile : rattraper à deux mains, ou commencer avec trois noix",
+        "La finale des grands : lancer les cinq noix et les rattraper sur le dos de la main. Chaque noix rattrapée vaut un point"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9003",
+      "title": "Le premier qui dit 21 a perdu",
+      "description": "On dit un nombre chacun son tour, en ajoutant 1, 2 ou 3 au précédent. Celui qui est obligé de dire 21 a perdu. Il y a une astuce cachée.",
+      "instructions": [
+        "1. Le premier joueur dit « 1 »",
+        "2. Chacun son tour, on ajoute 1, 2 ou 3 au nombre de l'autre et on dit le résultat : après 1, on peut dire 2, 3 ou 4",
+        "3. On continue sans jamais dépasser 21",
+        "4. Celui qui est obligé de dire 21 a perdu",
+        "5. Rejouez, en changeant celui qui commence"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "L'astuce : dites toujours un multiple de 4 (4, 8, 12, 16, 20) et l'autre sera obligé de dire 21. Gagnez quelques parties sans rien expliquer, et laissez l'ado chercher pourquoi.",
+      "variations": [
+        "Pour aller plus loin : on peut ajouter de 1 à 4. Quelle est la nouvelle astuce ?",
+        "Avec 21 allumettes ou petits cailloux : on en retire 1, 2 ou 3, et celui qui prend le dernier a perdu"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9004",
+      "title": "Les petits carrés",
+      "description": "On relie des points, un trait chacun son tour. Celui qui ferme un carré le garde et rejoue. Tout se joue à la fin.",
+      "instructions": [
+        "1. Dessinez une grille de points, par exemple 6 lignes de 6 points",
+        "2. Chacun son tour, tracez un trait entre deux points voisins, à l'horizontale ou à la verticale",
+        "3. Vous fermez le quatrième côté d'un carré ? Écrivez votre initiale dedans et rejouez tout de suite",
+        "4. Quand il n'y a plus de trait à tracer, comptez : celui qui a le plus de carrés gagne"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une feuille",
+        "Deux stylos, si possible de couleurs différentes"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "L'astuce est d'éviter le plus longtemps possible de tracer le troisième côté d'un carré. Ensuite, tout dépend de qui doit céder le premier.",
+      "variations": [
+        "Partie courte : 4 lignes de 4 points",
+        "À trois joueurs, avec une couleur chacun : les alliances changent tout"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9005",
+      "title": "Taureaux et vaches (le nombre secret)",
+      "description": "Chacun cache un nombre à quatre chiffres et essaie de deviner celui de l'autre. Un vrai travail de détective.",
+      "instructions": [
+        "1. Chacun écrit en secret un nombre de quatre chiffres tous différents, par exemple 4271",
+        "2. À votre tour, proposez un nombre de quatre chiffres différents, par exemple 1234",
+        "3. L'autre répond : un taureau pour chaque chiffre bien placé, une vache pour chaque chiffre présent mais mal placé. Ici, 1 taureau (le 2) et 2 vaches (le 1 et le 4)",
+        "4. Notez chaque essai et sa réponse, puis c'est à l'autre de proposer",
+        "5. Le premier qui trouve le nombre de l'autre gagne"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Une feuille et un stylo chacun"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Comparez vos méthodes après la partie : quel essai vous a le plus appris ?",
+      "variations": [
+        "Défi : trouver le nombre en sept essais ou moins",
+        "Version express : trois chiffres seulement"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9007",
+      "title": "La mourre",
+      "description": "Un jeu de doigts très ancien, encore joué en Italie. Tout le monde montre des doigts en même temps en criant le total qu'il imagine.",
+      "instructions": [
+        "1. Face à face, le poing fermé",
+        "2. Comptez jusqu'à trois. Ensemble, montrez de 0 à 5 doigts d'une main et annoncez le total que vous imaginez pour les deux mains",
+        "3. Celui qui a annoncé le bon total marque un point. Si personne ou si les deux ont trouvé, on recommence",
+        "4. Le premier à trois points gagne"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Si vous montrez 2 doigts, le total sera entre 2 et 7. Observez aussi les habitudes de l'autre : on finit par deviner ce qu'il va montrer.",
+      "variations": [
+        "À trois ou quatre : le total monte vite, et le calcul aussi",
+        "En apprenant une langue : on compte en anglais, en japonais…"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9008",
+      "title": "Les pousses",
+      "description": "Trois points sur une feuille, et le dessin pousse tout seul. On relie, on ajoute un point, et on essaie de bloquer l'autre.",
+      "instructions": [
+        "1. Dessinez trois points, bien écartés",
+        "2. À votre tour, tracez une ligne, droite ou courbe, entre deux points, ou d'un point vers lui-même. Ajoutez ensuite un nouveau point sur cette ligne",
+        "3. Une ligne ne doit jamais toucher ni croiser une autre ligne",
+        "4. Un point ne peut pas avoir plus de trois lignes (une boucle compte pour deux). À trois, il est fermé",
+        "5. Celui qui trace la dernière ligne possible gagne"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une feuille",
+        "Deux stylos, si possible de couleurs différentes"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Ce jeu a été inventé en 1967 par deux mathématiciens de Cambridge. À trois points, la partie semble simple, et pourtant on se fait souvent piéger.",
+      "variations": [
+        "Plus long : quatre ou cinq points de départ",
+        "À l'envers : celui qui trace la dernière ligne a perdu"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

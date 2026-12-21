@@ -681,26 +681,6 @@
    ]
   },
   {
-   "id": "sos9009",
-   "title": "Timbiriche (puntos y cajas)",
-   "description": "Juego de estrategia uniendo puntos",
-   "instructions": [
-    "1. Dibujad una cuadrícula de 10×10 puntos",
-    "2. Por turnos, unid dos puntos",
-    "3. Quien cierra un cuadrado pone su inicial",
-    "4. Gana quien tenga más cuadrados"
-   ],
-   "materials": [
-    "papel",
-    "bolígrafo"
-   ],
-   "parentTips": "Para principiantes, cuadrículas más pequeñas",
-   "variations": [
-    "Cuadrícula de hexágonos",
-    "Versión para tres jugadores"
-   ]
-  },
-  {
    "id": "sos9010",
    "title": "Búsqueda de la gratitud",
    "description": "Actividad de agradecimiento consciente",
@@ -1561,17 +1541,17 @@
    "title": "Palillos (el juego de los dedos)",
    "description": "Un pequeño duelo de cálculo solo con las manos. Sumas tus dedos a los del otro: la mano que llega a 5 o más queda eliminada.",
    "instructions": [
-    "1. Cara a cara, cada uno levanta un dedo de cada mano",
-    "2. En tu turno, toca una mano del otro con una de las tuyas: suma tus dedos a los suyos (1 que toca 2 da 3)",
+    "1. Poneos frente a frente; cada uno levanta un dedo de cada mano",
+    "2. En tu turno, toca una mano del otro con una de las tuyas: tus dedos se suman a los suyos (si 1 toca a 2, pasa a tener 3)",
     "3. La mano que llega a 5 dedos o más queda eliminada: cierra el puño",
     "4. En vez de atacar, puedes juntar tus dos manos y repartir los dedos de otra forma: 3 y 1 pasan a ser 2 y 2. Así también vuelve una mano eliminada: 4 y 0 pasan a ser 2 y 2",
     "5. Quien pierde las dos manos pierde la partida"
    ],
    "materials": [],
-   "safetyNotes": "Ningún riesgo especial: tocad las manos con suavidad.",
+   "safetyNotes": "",
    "parentTips": "Jugad la primera partida contando en voz alta. Después pregúntale a tu peque qué jugada haría en tu lugar.",
    "variations": [
-    "Versión «5 justo»: solo queda eliminada la mano con 5 exactos. Si pasa, se queda con lo que sobra: 3 + 3 = 6, o sea 1 dedo",
+    "Versión «5 justo»: solo queda eliminada la mano que tiene exactamente 5. Si se pasa, se queda con lo que sobra: 3 + 3 = 6, o sea, 1 dedo",
     "Más fácil: repartir solo cuando queda una mano con 2 o 4 dedos"
    ]
   },
@@ -1587,7 +1567,7 @@
     "5. Jugad otra vez y cambiad quién empieza"
    ],
    "materials": [],
-   "safetyNotes": "Ningún riesgo especial.",
+   "safetyNotes": "",
    "parentTips": "El truco: di siempre un múltiplo de 4 (4, 8, 12, 16, 20) y el otro tendrá que decir 21. No lo cuentes enseguida: deja que tu peque lo descubra, aunque tarde varias noches.",
    "variations": [
     "Elegir otro número perdedor, como 15 o 31, y buscar el nuevo truco",
@@ -1602,13 +1582,13 @@
     "1. Sentaos en el suelo con cinco nueces enteras. Una de ellas, más grande o marcada, es la que se lanza",
     "2. De una en una: echa las nueces al suelo, lanza la marcada, recoge otra con la misma mano y atrapa la marcada. Repite hasta tener las cuatro",
     "3. De dos en dos: échalas otra vez y recógelas de dos en dos. Luego tres de golpe y la última. Al final, las cuatro de golpe",
-    "4. ¿Se cae una nuez o no atrapas la marcada? Le toca al otro. En el turno siguiente, sigues por la ronda que fallaste",
+    "4. ¿Se cae una nuez o no atrapas la marcada? Le toca al otro. En tu siguiente turno, sigues desde la ronda que fallaste",
     "5. Gana quien completa primero las cuatro rondas"
    ],
    "materials": [
     "5 nueces enteras (o 5 piedrecitas, o tabas de verdad)"
    ],
-   "safetyNotes": "No jugar con un niño menor de 3 años cerca: los objetos pequeños pueden asfixiarlo. Si hay alergia a los frutos secos, usad piedrecitas. Lanzad bajo, como mucho a la altura de los ojos.",
+   "safetyNotes": "No jugar con un niño menor de 3 años cerca: riesgo de atragantamiento con objetos pequeños. Si hay alergia a los frutos secos, usad piedrecitas. Lanzad bajo, como mucho a la altura de los ojos.",
    "parentTips": "Al principio es difícil, también para ti, y eso es lo divertido. Deja que tu peque te enseñe su técnica.",
    "variations": [
     "Más fácil: atrapar con las dos manos o empezar con tres nueces",
@@ -1617,20 +1597,20 @@
   },
   {
    "id": "k9004",
-   "title": "Puntos y cajas",
-   "description": "Se unen puntos, una línea cada uno por turnos. Quien cierra un cuadrado se lo queda y vuelve a jugar. Todo se decide al final.",
+   "title": "Los cuadraditos (puntos y cajas)",
+   "description": "Por turnos, cada uno une dos puntos con una línea. Quien cierra un cuadrado se lo queda y vuelve a jugar. Todo se decide al final.",
    "instructions": [
     "1. Dibujad una cuadrícula de puntos, por ejemplo 4 filas de 4",
     "2. Por turnos, trazad una línea entre dos puntos vecinos, en horizontal o en vertical",
-    "3. ¿Cierras el cuarto lado de un cuadrado? Escribe tu inicial dentro y juega otra vez enseguida",
+    "3. ¿Cierras el cuarto lado de un cuadrado? Escribe tu inicial dentro y vuelve a jugar",
     "4. Cuando no queden líneas por trazar, contad: gana quien tiene más cuadrados"
    ],
    "materials": [
     "Una hoja de papel",
     "Dos bolígrafos, si es posible de colores distintos"
    ],
-   "safetyNotes": "Ningún riesgo especial.",
-   "parentTips": "El truco es evitar el mayor tiempo posible trazar el tercer lado de un cuadrado. Deja que tu peque lo descubra solo.",
+   "safetyNotes": "",
+   "parentTips": "El truco es evitar, mientras se pueda, trazar el tercer lado de un cuadrado. Deja que tu peque lo descubra por su cuenta.",
    "variations": [
     "Partida rápida: 3 filas de 3 puntos",
     "Para expertos: 6 filas de 6 puntos"
@@ -1650,8 +1630,8 @@
    "materials": [
     "Una hoja y un bolígrafo para cada uno"
    ],
-   "safetyNotes": "Ningún riesgo especial.",
-   "parentTips": "Empezad con tres cifras y piensa en voz alta: «Si el 2 está bien, entonces…». Tu peque enseguida seguirá solo.",
+   "safetyNotes": "",
+   "parentTips": "Empezad con tres cifras y piensa en voz alta: «Si el 2 está bien, entonces…». Tu peque enseguida tomará el relevo.",
    "variations": [
     "Más fácil: solo tres cifras",
     "En equipo: un adulto y un niño adivinan juntos"
@@ -1659,8 +1639,8 @@
   },
   {
    "id": "k9006",
-   "title": "Tres en raya con fichas",
-   "description": "Un pariente muy antiguo del tres en raya, pero aquí las fichas se mueven. Tres piedrecitas cada uno y un tablero dibujado en diez segundos.",
+   "title": "Tres en raya con fichas que se mueven",
+   "description": "El tres en raya de toda la vida, con fichas que se mueven. Solo hacen falta tres piedrecitas cada uno y un tablero dibujado en diez segundos.",
    "instructions": [
     "1. Dibujad un cuadrado con sus dos diagonales y una cruz en el centro: salen 9 puntos donde se cruzan las líneas",
     "2. Por turnos, poned una de vuestras tres fichas en un punto libre",
@@ -1672,7 +1652,7 @@
     "3 fichas cada uno: piedrecitas, botones, monedas"
    ],
    "safetyNotes": "No jugar con un niño menor de 3 años cerca: podría tragarse las fichas.",
-   "parentTips": "Si siempre gana quien empieza, no dejéis poner la primera ficha en el centro: la partida se iguala.",
+   "parentTips": "Si siempre gana quien empieza, no dejéis poner la primera ficha en el centro: así la partida queda igualada.",
    "variations": [
     "Más libre: una ficha puede ir a cualquier punto vacío",
     "Fuera: el tablero dibujado con tiza o en la arena"
@@ -1681,15 +1661,15 @@
   {
    "id": "k9007",
    "title": "La morra",
-   "description": "Un juego de dedos muy antiguo que todavía se juega en Italia. Todos sacan dedos a la vez y gritan el total que imaginan.",
+   "description": "Un juego de dedos muy antiguo que todavía se juega en Italia. Todos sacan dedos a la vez y gritan el total que creen que saldrá.",
    "instructions": [
-    "1. Cara a cara, con el puño cerrado",
-    "2. Contad hasta tres. A la vez, mostrad de 0 a 5 dedos de una mano y decid el total que imagináis para las dos manos",
+    "1. Poneos frente a frente, con el puño cerrado",
+    "2. Contad hasta tres. A la vez, mostrad de 0 a 5 dedos de una mano y decid cuánto creéis que suman las dos manos",
     "3. Quien haya dicho el total correcto gana un punto. Si no acierta nadie o aciertan los dos, se repite",
     "4. Gana el primero que llega a tres puntos"
    ],
    "materials": [],
-   "safetyNotes": "Ningún riesgo especial.",
+   "safetyNotes": "",
    "parentTips": "Si tu peque saca 2 dedos, el total estará entre 2 y 7: deja que descubra que puede descartar respuestas.",
    "variations": [
     "Con tres o cuatro: el total sube rápido, y el cálculo también",
@@ -1711,7 +1691,7 @@
     "Una hoja de papel",
     "Dos bolígrafos, si es posible de colores distintos"
    ],
-   "safetyNotes": "Ningún riesgo especial.",
+   "safetyNotes": "",
    "parentTips": "Usad una hoja grande y guardad el dibujo: al final suele parecer una planta o un monstruo para colorear.",
    "variations": [
     "Partida corta: empezar con dos puntos",
@@ -1721,9 +1701,9 @@
   {
    "id": "k9009",
    "title": "Acchi muite hoi (¡mira hacia allí!)",
-   "description": "Un gran clásico de los patios japoneses. Se juega a piedra, papel o tijera y luego hay que resistirse al dedo que señala.",
+   "description": "Un gran clásico de los patios de colegio japoneses. Se juega a piedra, papel o tijera y luego hay que resistirse al dedo que señala.",
    "instructions": [
-    "1. Cara a cara, jugad a piedra, papel o tijera",
+    "1. Poneos frente a frente y jugad a piedra, papel o tijera",
     "2. Quien gana pone un dedo delante de la cara del otro y dice «acchi muite… ¡hoi!» («¡mira hacia allí!»)",
     "3. Al decir «¡hoi!», señala arriba, abajo, a la izquierda o a la derecha. En ese mismo instante, el otro gira la cabeza hacia una de esas direcciones",
     "4. Misma dirección: gana quien ha señalado. Dirección distinta: se vuelve a piedra, papel o tijera"

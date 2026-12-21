@@ -4162,6 +4162,54 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9009",
+      "title": "あっち向いてホイ",
+      "description": "おなじみの「あっち向いてホイ」を、じゃんけんなしで。ひとりが指をさし、もうひとりが顔を向けます。同じ方向なら、つかまった！",
+      "instructions": [
+        "1. 向かい合って、上・下・左・右をいっしょに指さしてみる",
+        "2. ひとりが指を出して「あっち向いて…ホイ！」と言う",
+        "3. 「ホイ！」で、どれかの方向を指さす。もうひとりは同時に、好きな方向に顔を向ける",
+        "4. 同じ方向なら、つかまった！役を交代して、もう一度"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "指は顔から十分にはなしましょう。",
+      "parentTips": "はじめはゆっくり。大人がときどきつかまってあげると、大笑いになります。",
+      "variations": [
+        "もっとかんたんに：上と下だけで",
+        "じゃんけんがわかるようになったら：勝った人が指をさす"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

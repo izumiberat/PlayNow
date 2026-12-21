@@ -4161,6 +4161,54 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9009",
+      "title": "Acchi muite hoi (regarde par là !)",
+      "description": "Un jeu des cours d'école japonaises, en version toute simple : l'un pointe, l'autre tourne la tête. Même direction ? Attrapé !",
+      "instructions": [
+        "1. Face à face, montrez ensemble les quatre directions : en haut, en bas, et les deux côtés",
+        "2. L'un de vous pointe un doigt et dit « acchi muite… hoi ! » (« regarde par là ! »)",
+        "3. Au « hoi ! », il montre une direction. Au même instant, l'autre tourne la tête où il veut",
+        "4. Même direction : attrapé ! Échangez les rôles et recommencez"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Gardez le doigt à bonne distance du visage.",
+      "parentTips": "Allez lentement au début et laissez-vous attraper de temps en temps : c'est ce qui fait le plus rire.",
+      "variations": [
+        "Encore plus simple : seulement en haut et en bas",
+        "Quand l'enfant connaît pierre-feuille-ciseaux : celui qui gagne pointe le doigt"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

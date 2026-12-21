@@ -681,26 +681,6 @@
    ]
   },
   {
-   "id": "sos9009",
-   "title": "Käsekästchen",
-   "description": "Strategiespiel mit Punkten",
-   "instructions": [
-    "1. Zeichnet ein Raster aus 10×10 Punkten",
-    "2. Verbindet abwechselnd zwei Punkte",
-    "3. Wer ein Kästchen schließt, schreibt seinen Anfangsbuchstaben hinein",
-    "4. Die meisten Kästchen gewinnen"
-   ],
-   "materials": [
-    "Papier",
-    "Stift"
-   ],
-   "parentTips": "Für Anfänger ein kleineres Raster",
-   "variations": [
-    "Sechseck-Raster",
-    "Zu dritt spielen"
-   ]
-  },
-  {
    "id": "sos9010",
    "title": "Dankbarkeits-Schatzsuche",
    "description": "Achtsame Wertschätzung",
@@ -1561,24 +1541,24 @@
    "title": "Chopsticks (das Fingerspiel)",
    "description": "Ein kleines Rechenduell, nur mit den Händen. Man zählt seine Finger zu denen des anderen dazu: Eine Hand, die 5 oder mehr erreicht, ist raus.",
    "instructions": [
-    "1. Setzt euch gegenüber, jeder streckt an beiden Händen einen Finger aus",
-    "2. Wer dran ist, tippt mit einer Hand eine Hand des anderen an: Deine Finger kommen dort dazu (1 tippt 2 an, das macht 3)",
+    "1. Setzt euch einander gegenüber, jeder streckt an beiden Händen einen Finger aus",
+    "2. Wenn du dran bist, tippst du mit einer Hand eine Hand des anderen an: Deine Finger werden dort dazugezählt (1 tippt 2 an, das macht 3)",
     "3. Eine Hand mit 5 oder mehr Fingern ist raus: Mach eine Faust",
     "4. Statt anzugreifen, darfst du deine Hände aneinanderklopfen und die Finger neu verteilen: Aus 3 und 1 werden 2 und 2. So kommt auch eine Hand zurück: Aus 4 und 0 werden 2 und 2",
     "5. Wer beide Hände verliert, hat verloren"
    ],
    "materials": [],
-   "safetyNotes": "Kein besonderes Risiko: die Hände nur sanft antippen.",
-   "parentTips": "Zählt in der ersten Runde laut mit. Frag danach dein Kind, welchen Zug es an deiner Stelle machen würde.",
+   "safetyNotes": "",
+   "parentTips": "Zählt in der ersten Runde laut mit. Frag danach das Kind, welchen Zug es an deiner Stelle machen würde.",
    "variations": [
     "Variante „genau 5“: Nur eine Hand mit genau 5 ist raus. Darüber zählt der Rest: 3 + 3 = 6, also 1 Finger",
-    "Einfacher: Nur neu verteilen, wenn du noch eine Hand mit 2 oder 4 Fingern hast"
+    "Einfacher: nur neu verteilen, wenn man nur noch eine Hand mit 2 oder 4 Fingern hat"
    ]
   },
   {
    "id": "k9003",
    "title": "Wer 21 sagt, verliert",
-   "description": "Abwechselnd sagt jeder eine Zahl und zählt dabei 1, 2 oder 3 zur letzten dazu. Wer 21 sagen muss, verliert. Es gibt einen versteckten Trick.",
+   "description": "Ihr sagt abwechselnd eine Zahl und zählt dabei 1, 2 oder 3 zur letzten dazu. Wer 21 sagen muss, verliert. Und es gibt einen versteckten Trick.",
    "instructions": [
     "1. Der Erste sagt „1“",
     "2. Abwechselnd zählt jeder 1, 2 oder 3 zur Zahl des anderen dazu und sagt das Ergebnis: Nach 1 geht 2, 3 oder 4",
@@ -1587,29 +1567,29 @@
     "5. Noch einmal spielen, und der andere fängt an"
    ],
    "materials": [],
-   "safetyNotes": "Kein besonderes Risiko.",
-   "parentTips": "Der Trick: Sag immer ein Vielfaches von 4 (4, 8, 12, 16, 20), dann muss der andere 21 sagen. Verrate ihn nicht gleich: Lass dein Kind ihn selbst entdecken, auch wenn es mehrere Abende dauert.",
+   "safetyNotes": "",
+   "parentTips": "Der Trick: Sag immer ein Vielfaches von 4 (4, 8, 12, 16, 20), dann muss der andere 21 sagen. Verrate ihn nicht gleich: Lass das Kind ihn selbst entdecken, auch wenn es mehrere Abende dauert.",
    "variations": [
-    "Eine andere Verliererzahl wählen, etwa 15 oder 31, und den neuen Trick suchen",
+    "Eine andere Unglückszahl wählen, etwa 15 oder 31, und den neuen Trick suchen",
     "Mit 21 Streichhölzern oder Steinchen: Jeder nimmt 1, 2 oder 3 weg, und wer das letzte nimmt, verliert"
    ]
   },
   {
    "id": "k9002",
-   "title": "Knöchelspiel mit Walnüssen",
+   "title": "Fünf-Steine-Spiel mit Walnüssen",
    "description": "Ein uraltes Geschicklichkeitsspiel, hier mit fünf Walnüssen. Eine wird hochgeworfen, und bevor man sie fängt, sammelt man die anderen auf.",
    "instructions": [
     "1. Setzt euch mit fünf ganzen Walnüssen auf den Boden. Eine davon, größer oder markiert, ist die Wurfnuss",
-    "2. Einer: Nüsse auswerfen, die Wurfnuss hochwerfen, mit derselben Hand eine Nuss aufheben und die Wurfnuss fangen. So weiter, bis du alle vier hast",
-    "3. Zweier: neu auswerfen und je zwei aufheben. Dreier: drei auf einmal, dann die letzte. Vierer: alle auf einmal",
+    "2. Erste Runde: Nüsse auswerfen, die Wurfnuss hochwerfen, mit derselben Hand eine Nuss aufheben und die Wurfnuss wieder fangen. So weiter, bis du alle vier hast",
+    "3. Zweite Runde: neu auswerfen und je zwei auf einmal aufheben. Dritte Runde: drei auf einmal, dann die letzte. Vierte Runde: alle vier auf einmal",
     "4. Eine Nuss fällt oder die Wurfnuss wird nicht gefangen? Dann ist der andere dran. Beim nächsten Mal geht es bei der misslungenen Runde weiter",
     "5. Wer zuerst alle vier Runden schafft, gewinnt"
    ],
    "materials": [
     "5 ganze Walnüsse (oder 5 kleine Steine)"
    ],
-   "safetyNotes": "Nicht, wenn ein Kind unter 3 Jahren in der Nähe ist: Kleine Gegenstände können zum Ersticken führen. Bei Nussallergie Steine nehmen. Niedrig werfen, höchstens auf Augenhöhe.",
-   "parentTips": "Am Anfang ist es schwer, auch für dich, und genau das macht Spaß. Lass dir von deinem Kind seine Technik zeigen.",
+   "safetyNotes": "Nicht, wenn ein Kind unter 3 Jahren in der Nähe ist: Erstickungsgefahr durch Kleinteile. Bei Nussallergie Steine nehmen. Niedrig werfen, höchstens auf Augenhöhe.",
+   "parentTips": "Am Anfang ist es schwer, auch für dich, und genau das macht Spaß. Lass dir vom Kind seine Technik zeigen.",
    "variations": [
     "Einfacher: mit beiden Händen fangen oder mit drei Nüssen beginnen",
     "Das große Finale: alle fünf hochwerfen und mit dem Handrücken auffangen. Jede gefangene Nuss zählt einen Punkt"
@@ -1629,8 +1609,8 @@
     "Ein Blatt Papier",
     "Zwei Stifte, möglichst in verschiedenen Farben"
    ],
-   "safetyNotes": "Kein besonderes Risiko.",
-   "parentTips": "Der Trick: so lange wie möglich keine dritte Seite zeichnen. Lass dein Kind das selbst herausfinden.",
+   "safetyNotes": "",
+   "parentTips": "Der Trick: so lange wie möglich vermeiden, die dritte Seite eines Kästchens zu zeichnen. Lass das Kind das selbst herausfinden.",
    "variations": [
     "Schnelle Runde: 3 Reihen mit 3 Punkten",
     "Für Profis: 6 Reihen mit 6 Punkten"
@@ -1638,7 +1618,7 @@
   },
   {
    "id": "k9005",
-   "title": "Bullen und Kühe (die Geheimzahl)",
+   "title": "Die Geheimzahl (Bullen und Kühe)",
    "description": "Jeder versteckt eine vierstellige Zahl und versucht, die des anderen zu erraten. Echte Detektivarbeit.",
    "instructions": [
     "1. Jeder schreibt heimlich eine Zahl mit vier verschiedenen Ziffern auf, zum Beispiel 4271",
@@ -1650,8 +1630,8 @@
    "materials": [
     "Je ein Blatt Papier und ein Stift"
    ],
-   "safetyNotes": "Kein besonderes Risiko.",
-   "parentTips": "Fangt mit drei Ziffern an und denk laut: „Wenn die 2 stimmt, dann …“ Dein Kind übernimmt schnell.",
+   "safetyNotes": "",
+   "parentTips": "Fangt mit drei Ziffern an und denk laut: „Wenn die 2 stimmt, dann …“ Das Kind übernimmt schnell.",
    "variations": [
     "Einfacher: nur drei Ziffern",
     "Im Team: Ein Erwachsener und ein Kind raten zusammen"
@@ -1683,14 +1663,14 @@
    "title": "Morra",
    "description": "Ein uraltes Fingerspiel, das in Italien noch heute gespielt wird. Alle zeigen gleichzeitig Finger und rufen die Summe, die sie erwarten.",
    "instructions": [
-    "1. Stellt euch gegenüber, die Faust geschlossen",
-    "2. Zählt bis drei. Zeigt gleichzeitig 0 bis 5 Finger einer Hand und ruft die Summe, die ihr für beide Hände erwartet",
+    "1. Stellt euch einander gegenüber und macht eine Faust",
+    "2. Zählt bis drei. Zeigt gleichzeitig mit einer Hand 0 bis 5 Finger und ruft die Summe, die ihr für beide Hände erwartet",
     "3. Wer die richtige Summe gerufen hat, bekommt einen Punkt. Hat es keiner oder haben es beide, geht es noch einmal los",
     "4. Wer zuerst drei Punkte hat, gewinnt"
    ],
    "materials": [],
-   "safetyNotes": "Kein besonderes Risiko.",
-   "parentTips": "Zeigt dein Kind 2 Finger, liegt die Summe zwischen 2 und 7: Lass es selbst entdecken, dass manche Antworten ausscheiden.",
+   "safetyNotes": "",
+   "parentTips": "Zeigt das Kind 2 Finger, liegt die Summe zwischen 2 und 7: Lass es selbst entdecken, dass manche Antworten ausscheiden.",
    "variations": [
     "Zu dritt oder viert: Die Summe wird schnell größer, das Rechnen auch",
     "Beim Sprachenlernen: auf Englisch oder Französisch zählen"
@@ -1702,7 +1682,7 @@
    "description": "Drei Punkte auf einem Blatt, und die Zeichnung wächst von allein. Punkte verbinden, einen neuen setzen und den anderen blockieren.",
    "instructions": [
     "1. Zeichnet drei Punkte mit viel Abstand",
-    "2. Wer dran ist, zieht eine gerade oder krumme Linie zwischen zwei Punkten oder von einem Punkt zu ihm selbst zurück. Danach kommt ein neuer Punkt auf diese Linie",
+    "2. Wer dran ist, zieht eine gerade oder gebogene Linie zwischen zwei Punkten oder von einem Punkt zu sich selbst zurück. Danach kommt ein neuer Punkt auf diese Linie",
     "3. Eine Linie darf nie eine andere berühren oder kreuzen",
     "4. Ein Punkt darf höchstens drei Linien haben (eine Schleife zählt doppelt). Bei drei ist er geschlossen",
     "5. Wer die letzte mögliche Linie zieht, gewinnt"
@@ -1711,7 +1691,7 @@
     "Ein Blatt Papier",
     "Zwei Stifte, möglichst in verschiedenen Farben"
    ],
-   "safetyNotes": "Kein besonderes Risiko.",
+   "safetyNotes": "",
    "parentTips": "Nehmt ein großes Blatt und hebt die Zeichnung auf: Am Ende sieht sie oft wie eine Pflanze oder ein Monster zum Ausmalen aus.",
    "variations": [
     "Kurze Runde: mit zwei Punkten beginnen",
@@ -1721,18 +1701,18 @@
   {
    "id": "k9009",
    "title": "Acchi muite hoi (Schau dahin!)",
-   "description": "Ein Klassiker von japanischen Schulhöfen. Erst Schere, Stein, Papier, dann heißt es: dem zeigenden Finger widerstehen.",
+   "description": "Ein Klassiker von japanischen Schulhöfen. Erst Schere, Stein, Papier, dann heißt es: nicht auf den Zeigefinger hereinfallen!",
    "instructions": [
-    "1. Stellt euch gegenüber und spielt Schere, Stein, Papier",
+    "1. Stellt euch einander gegenüber und spielt Schere, Stein, Papier",
     "2. Wer gewinnt, hält den Finger vor das Gesicht des anderen und sagt „Acchi muite … hoi!“ („Schau dahin!“)",
     "3. Bei „hoi!“ zeigt er nach oben, unten, links oder rechts. Im selben Moment dreht der andere den Kopf in eine dieser Richtungen",
     "4. Gleiche Richtung: Wer gezeigt hat, gewinnt. Andere Richtung: zurück zu Schere, Stein, Papier"
    ],
    "materials": [],
    "safetyNotes": "Den Finger mit genug Abstand zum Gesicht halten.",
-   "parentTips": "Haltet das Tempo hoch, das macht es so lustig. Und lass dein Kind oft zeigen: Einem Erwachsenen den Kopf zu verdrehen ist unwiderstehlich.",
+   "parentTips": "Haltet das Tempo hoch, das macht es so lustig. Und lass das Kind oft zeigen: Wenn ein Erwachsener darauf hereinfällt, ist die Freude groß.",
    "variations": [
-    "Wer zuerst dreimal gewinnt",
+    "Wer zuerst drei Runden gewonnen hat, ist Sieger",
     "Zum Lernen in Zeitlupe, dann immer schneller"
    ]
   }

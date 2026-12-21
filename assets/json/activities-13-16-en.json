@@ -1604,6 +1604,321 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9002",
+      "title": "Jacks with Walnuts (knucklebones)",
+      "description": "A very old game of skill, played here with five walnuts. Toss one in the air and pick up the others before you catch it.",
+      "instructions": [
+        "1. Sit on the floor with five whole walnuts. One of them, bigger or marked, is the \"jack\" you toss",
+        "2. Ones: scatter the walnuts, take the jack, toss it up, pick up one walnut with the same hand and catch the jack. Repeat until you have all four",
+        "3. Twos: scatter again and pick them up two at a time. Threes: three at once, then the last one. Fours: all four at once",
+        "4. Dropped a walnut or missed the jack? It's the other player's turn. Next time, start again from the round you missed",
+        "5. The first to complete all four rounds wins"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "5 whole walnuts (or 5 small pebbles, or real knucklebones)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Not with a child under 3 nearby: small objects are a choking hazard. If anyone has a nut allergy, use pebbles. Toss low, no higher than eye level.",
+      "parentTips": "It's hard at first, for you too, and that's the fun of it. Let your teen show you their technique.",
+      "variations": [
+        "Easier: catch with both hands, or start with three walnuts",
+        "The grand finale: toss all five and catch them on the back of your hand. Each one you catch is a point"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9003",
+      "title": "Don't Say 21",
+      "description": "Take turns saying a number, adding 1, 2 or 3 to the last one. Whoever is forced to say 21 loses. And there's a hidden trick.",
+      "instructions": [
+        "1. The first player says \"1\"",
+        "2. Take turns adding 1, 2 or 3 to the other player's number and say the result: after 1, you can say 2, 3 or 4",
+        "3. Keep going, never passing 21",
+        "4. Whoever is forced to say 21 loses",
+        "5. Play again and swap who starts"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "The trick: always say a multiple of 4 (4, 8, 12, 16, 20) and the other player will have to say 21. Win a few rounds without explaining, and let your teen work out why.",
+      "variations": [
+        "To go further: add anything from 1 to 4. What's the new trick?",
+        "With 21 matchsticks or pebbles: take away 1, 2 or 3 each turn, and whoever takes the last one loses"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9004",
+      "title": "Dots and Boxes",
+      "description": "Take turns drawing one line between two dots. Whoever closes a box keeps it and goes again. It often comes down to the very end.",
+      "instructions": [
+        "1. Draw a grid of dots, for example 6 rows of 6",
+        "2. Take turns drawing one line between two neighbouring dots, across or down",
+        "3. When you close the fourth side of a box, write your initial inside and go again straight away",
+        "4. When there are no lines left to draw, count up: whoever has the most boxes wins"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A sheet of paper",
+        "Two pens, different colours if possible"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "The trick is to avoid drawing the third side of a box for as long as you can. After that, it all depends on who has to give in first.",
+      "variations": [
+        "Short game: 4 rows of 4 dots",
+        "With three players, one colour each: alliances change everything"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9005",
+      "title": "Bulls and Cows (the secret number)",
+      "description": "Each of you hides a four-digit number and tries to guess the other's. Real detective work.",
+      "instructions": [
+        "1. Each player secretly writes a number with four different digits, for example 4271",
+        "2. On your turn, suggest a number with four different digits, for example 1234",
+        "3. The other answers: a bull for each digit in the right place, a cow for each digit that is there but in the wrong place. Here, 1 bull (the 2) and 2 cows (the 1 and the 4)",
+        "4. Write down each guess and its answer, then it's the other player's turn",
+        "5. The first to find the other's number wins"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "A sheet of paper and a pen each"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Compare your methods after the game: which guess told you the most?",
+      "variations": [
+        "Challenge: find the number in seven guesses or fewer",
+        "Quick version: only three digits"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9007",
+      "title": "Morra",
+      "description": "A very old finger game, still played in Italy. Everyone shows fingers at the same time while shouting the total they expect.",
+      "instructions": [
+        "1. Face each other with a closed fist",
+        "2. Count to three. Together, show 0 to 5 fingers on one hand and call out the total you expect from both hands",
+        "3. Whoever called the right total scores a point. If nobody or both got it, go again",
+        "4. The first to three points wins"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "If you show 2 fingers, the total will be between 2 and 7. Watch the other player's habits too: you start to guess what they'll show.",
+      "variations": [
+        "With three or four players: the total grows fast, and the sums get harder",
+        "To practise a language: count in French, Japanese…"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9008",
+      "title": "Sprouts",
+      "description": "Three dots on a page, and the drawing grows by itself. You join dots, add a new one, and try to block the other player.",
+      "instructions": [
+        "1. Draw three dots, well apart",
+        "2. On your turn, draw a line, straight or curved, between two dots, or from a dot back to itself. Then add a new dot somewhere on that line",
+        "3. A line must never touch or cross another line",
+        "4. A dot can't have more than three lines (a loop counts as two). At three, it's closed",
+        "5. Whoever draws the last possible line wins"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A sheet of paper",
+        "Two pens, different colours if possible"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Two mathematicians at Cambridge invented this game in 1967. With three dots it looks simple, and yet it's easy to get trapped.",
+      "variations": [
+        "Longer game: start with four or five dots",
+        "In reverse: whoever draws the last line loses"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

@@ -685,7 +685,7 @@ function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localSto
 function getList(k){try{return JSON.parse(store(k)||'[]');}catch(e){return [];}}
 var $=function(id){return document.getElementById(id);};
 function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
-var MERGED={"0-2:sos4":"1","0-2:bday3":"1","0-2:45":"8","0-2:bday15":"8","0-2:31":"7","0-2:sos10":"17","0-2:sos7":"20","0-2:38":"42","0-2:44":"sos11","0-2:sos12":"37","0-2:33":"21","0-2:bday10":"bday13","0-2:bday1":"4","0-2:bday6":"29","3-5:3030":"3003","3-5:bday3007":"3003","3-5:sos3003":"3003","3-5:sos3005":"3005","3-5:bday3001":"3024","3-5:3019":"3008","3-5:3011":"3015","3-5:3020":"3018","3-5:3017":"3004","3-5:sos3007":"3028","3-5:sos3008":"3038","3-5:3016":"sos3010","3-5:play3002":"3001","6-8:sos6104":"6012","6-8:bday6005":"6012","6-8:bday6009":"6042","6-8:bday6012":"6002","6-8:6018":"6021","6-8:bday6001":"6021","6-8:sos6112":"6001","6-8:bday6018":"sos6108","6-8:6041":"6019","6-8:6022":"bday6008","6-8:bday6014":"6020","6-8:bday6004":"sos6102","6-8:bday6003":"6024","6-8:bday6002":"6026","6-8:6034":"bday6006","6-8:6027":"bday6011","9-12:bday9013":"9005","9-12:bday9007":"9013","9-12:9028":"bday9011","9-12:sos9007":"9024","9-12:sos9014":"9004","9-12:bday9016":"9003","9-12:9016":"9022"};
+var MERGED={"9-12:sos9009":"k9004","0-2:sos4":"1","0-2:bday3":"1","0-2:45":"8","0-2:bday15":"8","0-2:31":"7","0-2:sos10":"17","0-2:sos7":"20","0-2:38":"42","0-2:44":"sos11","0-2:sos12":"37","0-2:33":"21","0-2:bday10":"bday13","0-2:bday1":"4","0-2:bday6":"29","3-5:3030":"3003","3-5:bday3007":"3003","3-5:sos3003":"3003","3-5:sos3005":"3005","3-5:bday3001":"3024","3-5:3019":"3008","3-5:3011":"3015","3-5:3020":"3018","3-5:3017":"3004","3-5:sos3007":"3028","3-5:sos3008":"3038","3-5:3016":"sos3010","3-5:play3002":"3001","6-8:sos6104":"6012","6-8:bday6005":"6012","6-8:bday6009":"6042","6-8:bday6012":"6002","6-8:6018":"6021","6-8:bday6001":"6021","6-8:sos6112":"6001","6-8:bday6018":"sos6108","6-8:6041":"6019","6-8:6022":"bday6008","6-8:bday6014":"6020","6-8:bday6004":"sos6102","6-8:bday6003":"6024","6-8:bday6002":"6026","6-8:6034":"bday6006","6-8:6027":"bday6011","9-12:bday9013":"9005","9-12:bday9007":"9013","9-12:9028":"bday9011","9-12:sos9007":"9024","9-12:sos9014":"9004","9-12:bday9016":"9003","9-12:9016":"9022"};
 // Activities merged on 16 Dec 2026: point saved favourites, history and plans to the idea that was kept.
 // Activities with a drawing in assets/img/act/<age>-<id>.svg (no words in the drawings: they work in every language)
 var ACT_IMG=['0-2:bday14','13-16:t13016','13-16:t13018','13-16:t13020','3-5:3002','3-5:3026','3-5:3027','6-8:6005','6-8:6007','6-8:6013','6-8:6024','6-8:6036','6-8:6040','6-8:6042','6-8:6043','6-8:sos6101','9-12:9015','9-12:9018','9-12:9022','9-12:n9101','9-12:n9102','9-12:n9107'];
@@ -721,7 +721,9 @@ function getAge(age){
     if(lang===S.lang){byAge[age]=l;renderPlanBtns();}return l;
   });
 }
-function list(){var r=[];S.ages.forEach(function(a){r=r.concat(byAge[a]||[]);});return r;}
+// A game can sit under several ages (same id): keep it once, in the wording of the youngest chosen age
+function once(l){var s={};return l.filter(function(a){var k=a.f.id;if(s[k])return false;s[k]=1;return true;});}
+function list(){var r=[];AGES.forEach(function(a){if(S.ages.indexOf(a)>=0)r=r.concat(byAge[a]||[]);});return once(r);}
 // Same rule as the site's "Great for grandparents" filter: calm, little mess, not tiring for the adult
 function gpHome(f){return f.parentEnergy==='low'&&f.kidEnergy!=='high'&&(f.messLevel==='none'||f.messLevel==='low');}
 function energyOk(f){
@@ -991,7 +993,7 @@ function runSearch(){
     var mine=[],other=[];
     r.forEach(function(li){li.forEach(function(a){var t=norm(a.x.title),d=norm(a.x.description);
       if(t.indexOf(q)<0&&d.indexOf(q)<0)return;a.qs=t.indexOf(q)>=0?0:1;(S.ages.indexOf(a.age)>=0?mine:other).push(a);});});
-    var by=function(x,y){return x.qs-y.qs;},all=mine.sort(by).concat(other.sort(by)),l=L();box.innerHTML='';
+    var by=function(x,y){return x.qs-y.qs;},all=once(mine.sort(by).concat(other.sort(by))),l=L();box.innerHTML='';
     if(!all.length){box.appendChild(el('p','muted',l.qNone));return;}
     all.slice(0,15).forEach(function(a){box.appendChild(card(a));});
     if(all.length>15)box.appendChild(el('p','muted',l.qMore.replace('{n}',all.length-15)));

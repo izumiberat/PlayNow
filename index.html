@@ -673,7 +673,7 @@ var CAT_TEST = {
 var LOC = {indoor:'f.indoor', outdoor:'f.outdoor'};
 
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
-var MERGED={"0-2:sos4":"1","0-2:bday3":"1","0-2:45":"8","0-2:bday15":"8","0-2:31":"7","0-2:sos10":"17","0-2:sos7":"20","0-2:38":"42","0-2:44":"sos11","0-2:sos12":"37","0-2:33":"21","0-2:bday10":"bday13","0-2:bday1":"4","0-2:bday6":"29","3-5:3030":"3003","3-5:bday3007":"3003","3-5:sos3003":"3003","3-5:sos3005":"3005","3-5:bday3001":"3024","3-5:3019":"3008","3-5:3011":"3015","3-5:3020":"3018","3-5:3017":"3004","3-5:sos3007":"3028","3-5:sos3008":"3038","3-5:3016":"sos3010","3-5:play3002":"3001","6-8:sos6104":"6012","6-8:bday6005":"6012","6-8:bday6009":"6042","6-8:bday6012":"6002","6-8:6018":"6021","6-8:bday6001":"6021","6-8:sos6112":"6001","6-8:bday6018":"sos6108","6-8:6041":"6019","6-8:6022":"bday6008","6-8:bday6014":"6020","6-8:bday6004":"sos6102","6-8:bday6003":"6024","6-8:bday6002":"6026","6-8:6034":"bday6006","6-8:6027":"bday6011","9-12:bday9013":"9005","9-12:bday9007":"9013","9-12:9028":"bday9011","9-12:sos9007":"9024","9-12:sos9014":"9004","9-12:bday9016":"9003","9-12:9016":"9022"};
+var MERGED={"9-12:sos9009":"k9004","0-2:sos4":"1","0-2:bday3":"1","0-2:45":"8","0-2:bday15":"8","0-2:31":"7","0-2:sos10":"17","0-2:sos7":"20","0-2:38":"42","0-2:44":"sos11","0-2:sos12":"37","0-2:33":"21","0-2:bday10":"bday13","0-2:bday1":"4","0-2:bday6":"29","3-5:3030":"3003","3-5:bday3007":"3003","3-5:sos3003":"3003","3-5:sos3005":"3005","3-5:bday3001":"3024","3-5:3019":"3008","3-5:3011":"3015","3-5:3020":"3018","3-5:3017":"3004","3-5:sos3007":"3028","3-5:sos3008":"3038","3-5:3016":"sos3010","3-5:play3002":"3001","6-8:sos6104":"6012","6-8:bday6005":"6012","6-8:bday6009":"6042","6-8:bday6012":"6002","6-8:6018":"6021","6-8:bday6001":"6021","6-8:sos6112":"6001","6-8:bday6018":"sos6108","6-8:6041":"6019","6-8:6022":"bday6008","6-8:bday6014":"6020","6-8:bday6004":"sos6102","6-8:bday6003":"6024","6-8:bday6002":"6026","6-8:6034":"bday6006","6-8:6027":"bday6011","9-12:bday9013":"9005","9-12:bday9007":"9013","9-12:9028":"bday9011","9-12:sos9007":"9024","9-12:sos9014":"9004","9-12:bday9016":"9003","9-12:9016":"9022"};
 // Activities merged on 16 Dec 2026: point saved favourites, history and plans to the idea that was kept.
 // Activities with a drawing in assets/img/act/<age>-<id>.svg (no words in the drawings: they work in every language)
 var ACT_IMG=['0-2:bday14','13-16:t13016','13-16:t13018','13-16:t13020','3-5:3002','3-5:3026','3-5:3027','6-8:6005','6-8:6007','6-8:6013','6-8:6024','6-8:6036','6-8:6040','6-8:6042','6-8:6043','6-8:sos6101','9-12:9015','9-12:9018','9-12:9022','9-12:n9101','9-12:n9102','9-12:n9107'];
@@ -994,7 +994,8 @@ function load(){
   byAge = {};
   return Promise.all(state.ages.map(getAge))
     .then(function(r){
-      list = [].concat.apply([], r);
+      // a game can sit under several ages (same id): keep it once
+      var got = {}; list = [].concat.apply([], r).filter(function(a){ if (got[a.f.id]) return false; got[a.f.id] = true; return true; });
       render(); renderQuick(); renderFavs();
       if (!scrolled && location.hash.length>1){ scrolled=true; var h=document.getElementById(location.hash.slice(1)); if(h) h.scrollIntoView(); }
     })
