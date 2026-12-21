@@ -3927,6 +3927,162 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9001",
+      "title": "指たしゲーム",
+      "description": "手だけでできる、小さな計算対決です。自分の指の数を相手の手にたしていき、5以上になった手はアウトになります。",
+      "instructions": [
+        "1. 向かい合って、両手の指を1本ずつ出す",
+        "2. 自分の番に、片方の手で相手の手をタッチする。相手の手に自分の指の数がたされる（1で2をタッチすると3）",
+        "3. 5本以上になった手はアウト。グーにする",
+        "4. タッチするかわりに、自分の両手を合わせて指を分け直してもよい（3と1を2と2に）。アウトになった手を復活させることもできる（4と0を2と2に）",
+        "5. 両手ともアウトになった人の負け"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "とくに危険はありません。手はやさしくタッチしましょう。",
+      "parentTips": "はじめは声に出して数えながら遊びましょう。慣れたら「あなたならどうする？」と子どもに聞いてみてください。",
+      "variations": [
+        "「ちょうど5」ルール：ちょうど5の手だけがアウト。5をこえたら、こえた分だけ残る（3＋3＝6なら1本）",
+        "かんたんに：分け直せるのは、残りが片手だけで指が2本か4本のときだけ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9003",
+      "title": "21を言ったら負け",
+      "description": "順番に、前の数に1か2か3をたした数を言っていきます。21を言うことになった人の負け。じつは、かくれた必勝法があります。",
+      "instructions": [
+        "1. 最初の人が「1」と言う",
+        "2. 順番に、相手の数に1か2か3をたして、その答えを言う（1の次は、2か3か4）",
+        "3. 21をこえないように続ける",
+        "4. 21を言うことになった人の負け",
+        "5. 始める人を交代して、もう一度"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "とくに危険はありません。",
+      "parentTips": "必勝法：いつも4の倍数（4、8、12、16、20）を言うと、相手が21を言うことになります。すぐに教えず、何日かかっても子どもが自分で見つけるのを待ちましょう。",
+      "variations": [
+        "負けの数を15や31に変えて、新しい必勝法をさがす",
+        "マッチ棒や小石を21個使う：1〜3個ずつ取り、最後の1個を取った人の負け"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9002",
+      "title": "くるみのお手玉あそび",
+      "description": "昔からある、手先の遊びです。ここでは、くるみを5つ使います。1つを投げ上げて、落ちてくる前にほかのくるみを拾います。",
+      "instructions": [
+        "1. 床にすわり、からつきのくるみを5つ用意する。大きいものか印をつけたものを1つ、投げる「親」にする",
+        "2. 1つずつ：くるみをばらまき、親を投げ上げ、同じ手で1つ拾ってから親を受け止める。4つ全部取るまでくり返す",
+        "3. 2つずつ：またばらまいて、2つずつ拾う。次は3つを一度に、そのあと残りの1つ。最後は4つを一度に拾う",
+        "4. くるみを落としたり、親を受け止められなかったりしたら相手の番。次は、失敗したところからやり直す",
+        "5. 4つの段階を先に全部できた人の勝ち"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "からつきのくるみ5個（または小石5個）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "3歳未満の子が近くにいるときは避けてください（誤飲・窒息の危険）。ナッツアレルギーのある人がいるときは小石を使いましょう。投げる高さは目の高さまで。",
+      "parentTips": "はじめは大人にもむずかしく、そこがおもしろいところ。子どもにコツを教えてもらいましょう。",
+      "variations": [
+        "かんたんに：両手で受け止める、または3つから始める",
+        "しあげのわざ：5つ全部を投げ上げて、手の甲で受け止める。受け止めた数が点数になる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

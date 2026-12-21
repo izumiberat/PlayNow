@@ -3927,6 +3927,162 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9001",
+      "title": "Les baguettes (le jeu des doigts)",
+      "description": "Un petit duel de calcul, sans rien d'autre que vos mains. On ajoute ses doigts à ceux de l'autre : une main qui arrive à 5 ou plus est éliminée.",
+      "instructions": [
+        "1. Face à face, chacun lève un doigt de chaque main",
+        "2. À votre tour, touchez une main de l'autre avec une des vôtres : elle ajoute vos doigts aux siens (1 qui touche 2 donne 3)",
+        "3. Une main qui arrive à 5 doigts ou plus est éliminée : fermez le poing",
+        "4. Au lieu d'attaquer, vous pouvez taper vos deux mains l'une contre l'autre et répartir vos doigts autrement : 3 et 1 deviennent 2 et 2. Une main éliminée peut ainsi revenir : 4 et 0 deviennent 2 et 2",
+        "5. Celui qui perd ses deux mains a perdu"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Aucun risque particulier : on touche les mains doucement.",
+      "parentTips": "Jouez la première partie en comptant à voix haute. Ensuite, demandez à l'enfant quel coup il ferait à votre place.",
+      "variations": [
+        "Version « 5 tout juste » : seule une main à 5 exactement est éliminée. Au-delà, on garde le reste : 3 + 3 = 6, donc 1 doigt",
+        "Plus simple : on ne répartit ses doigts que s'il reste une seule main, avec 2 ou 4 doigts"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9003",
+      "title": "Le premier qui dit 21 a perdu",
+      "description": "On dit un nombre chacun son tour, en ajoutant 1, 2 ou 3 au précédent. Celui qui est obligé de dire 21 a perdu. Il y a une astuce cachée.",
+      "instructions": [
+        "1. Le premier joueur dit « 1 »",
+        "2. Chacun son tour, on ajoute 1, 2 ou 3 au nombre de l'autre et on dit le résultat : après 1, on peut dire 2, 3 ou 4",
+        "3. On continue sans jamais dépasser 21",
+        "4. Celui qui est obligé de dire 21 a perdu",
+        "5. Rejouez, en changeant celui qui commence"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Aucun risque particulier.",
+      "parentTips": "L'astuce : dites toujours un multiple de 4 (4, 8, 12, 16, 20) et l'autre sera obligé de dire 21. Ne la donnez pas tout de suite : laissez l'enfant la découvrir, même s'il lui faut plusieurs soirs.",
+      "variations": [
+        "Choisir un autre nombre perdant, comme 15 ou 31, et chercher la nouvelle astuce",
+        "Avec 21 allumettes ou petits cailloux : on en retire 1, 2 ou 3, et celui qui prend le dernier a perdu"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9002",
+      "title": "Les osselets avec des noix",
+      "description": "Un très vieux jeu d'adresse, joué ici avec cinq noix. On en lance une en l'air et on ramasse les autres avant de la rattraper.",
+      "instructions": [
+        "1. Asseyez-vous par terre avec cinq noix entières. L'une d'elles, plus grosse ou marquée, est « le père »",
+        "2. Les uns : jetez les noix au sol, prenez le père, lancez-le en l'air, ramassez une noix de la même main et rattrapez le père. Recommencez jusqu'à avoir les quatre",
+        "3. Les deux : rejetez les noix et ramassez-les deux par deux. Les trois : trois d'un coup, puis la dernière. Le quatre : toutes d'un coup",
+        "4. Une noix tombe, ou le père n'est pas rattrapé ? C'est au tour de l'autre. Au tour suivant, on reprend à la figure ratée",
+        "5. Le premier qui réussit les quatre figures gagne"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "5 noix entières (ou 5 petits cailloux, ou de vrais osselets)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Pas avec un enfant de moins de 3 ans à proximité : les petits objets peuvent l'étouffer. En cas d'allergie aux fruits à coque, prenez des cailloux. Lancez bas, à hauteur des yeux au maximum.",
+      "parentTips": "C'est difficile au début, pour vous aussi, et c'est ce qui est drôle. Laissez l'enfant vous montrer sa technique.",
+      "variations": [
+        "Plus facile : rattraper à deux mains, ou commencer avec trois noix",
+        "La finale des grands : lancer les cinq noix et les rattraper sur le dos de la main. Chaque noix rattrapée vaut un point"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }
