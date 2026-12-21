@@ -1,0 +1,738 @@
+{
+ "note": "Board and card games to play together, by age. To add a game: copy an entry, give it a new unique id, 'title' = international title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age printed by the publisher (never lower), 'players' = [min, max], optional 'min' = [shortest, longest] minutes, optional 'coop': true when everyone wins or loses together, 'by' = author or publisher, 'about', 'start' (tip for a first game) and 'nobox' (similar game without buying anything) in fr/en/ja/de/es. 'fav': true only for a game our own kids loved (💛 tag). No box images (copyright), no shop links. Check official recalls first: Kluster is left out on purpose (strong magnets, recalled in the UK in March 2026 and in Canada in December 2023).",
+ "items": [
+  {
+   "id": "gagne-ton-papa",
+   "title": "Gagne ton papa !",
+   "ages": [
+    "3-5",
+    "6-8",
+    "9-12"
+   ],
+   "from": 3,
+   "players": [
+    1,
+    2
+   ],
+   "min": [
+    10,
+    20
+   ],
+   "by": "Gigamic",
+   "about": {
+    "fr": "Un duel de puzzles en bois : chacun remplit sa zone avec ses pièces, le plus vite possible. On peut aussi jouer seul, reproduire des modèles ou construire en volume.",
+    "en": "A duel with wooden puzzle pieces: each player fills their own area as fast as they can. You can also play solo, copy the models or build in 3D. It is a French edition; Katamino Family, from the same publisher, is close to it.",
+    "ja": "木のパズルで対決するフランスのゲームです。自分のわくを、どちらが先にピースでうめられるか競争します。ひとりで遊んだり、見本をまねしたり、立体を組み立てたりもできます。",
+    "de": "Ein Duell mit Holzpuzzleteilen: Jeder füllt sein Feld so schnell wie möglich. Man kann auch allein spielen, Vorlagen nachbauen oder in 3D bauen. Eine französische Ausgabe; Katamino Family vom selben Verlag ist ähnlich.",
+    "es": "Un duelo de puzles de madera: cada uno llena su zona lo más rápido posible. También se puede jugar solo, copiar modelos o construir en 3D. Es una edición francesa; Katamino Family, de la misma editorial, se le parece."
+   },
+   "start": {
+    "fr": "Donnez à l'enfant une zone plus petite que la vôtre : le duel devient équilibré sans que vous ayez à faire semblant de perdre.",
+    "en": "Give the child a smaller area than yours: the duel becomes fair without you having to lose on purpose.",
+    "ja": "子どものわくを大人より小さくします。わざと負けなくても、いい勝負になります。",
+    "de": "Gib dem Kind ein kleineres Feld als dir selbst: So wird das Duell fair, ohne dass du absichtlich verlieren musst.",
+    "es": "Dale al niño una zona más pequeña que la tuya: el duelo queda igualado sin que tengas que dejarte ganar."
+   },
+   "nobox": {
+    "fr": "Découpez deux fois les mêmes formes dans du carton, puis mélangez-les. Au signal, chacun reconstitue son rectangle.",
+    "en": "Cut the same rectangle into the same shapes twice from cardboard, then mix each set up. On the signal, each player rebuilds their rectangle.",
+    "ja": "厚紙で同じ長方形を2枚作り、同じ形に切り分けてまぜます。合図で、それぞれ元の長方形にもどします。",
+    "de": "Schneidet zwei gleiche Rechtecke aus Pappe in die gleichen Formen und mischt sie. Auf ein Zeichen setzt jeder sein Rechteck wieder zusammen.",
+    "es": "Recortad dos rectángulos iguales de cartón en las mismas formas y mezcladlas. A la señal, cada uno recompone su rectángulo."
+   }
+  },
+  {
+   "id": "puissance-4",
+   "title": "Connect 4",
+   "t": {
+    "fr": "Puissance 4",
+    "ja": "コネクトフォー",
+    "de": "4 gewinnt",
+    "es": "Conecta 4"
+   },
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 6,
+   "players": [
+    2,
+    2
+   ],
+   "min": [
+    10,
+    10
+   ],
+   "by": "Hasbro",
+   "about": {
+    "fr": "Chacun son tour, on glisse un jeton dans la grille. Le premier qui en aligne quatre gagne, à l'horizontale, à la verticale ou en diagonale.",
+    "en": "Take turns dropping a disc into the grid. The first to line up four wins: across, down or diagonally.",
+    "ja": "順番にコマを落としていき、たて・よこ・ななめのどれかで先に4つ並べた人の勝ちです。",
+    "de": "Abwechselnd lässt jeder eine Scheibe ins Gitter fallen. Wer zuerst vier in einer Reihe hat, gewinnt: waagerecht, senkrecht oder diagonal.",
+    "es": "Por turnos, cada uno deja caer una ficha en la rejilla. Gana quien alinea cuatro primero: en horizontal, vertical o diagonal."
+   },
+   "start": {
+    "fr": "Pensez à voix haute : « Si je joue là, tu peux me bloquer ici. » L'enfant apprend à anticiper sans avoir l'impression d'une leçon.",
+    "en": "Think out loud: \"If I play there, you can block me here.\" The child learns to look ahead without it feeling like a lesson.",
+    "ja": "「ここに入れたら、そっちで止められるね」と、考えていることを声に出してみましょう。子どもは自然に先を読むようになります。",
+    "de": "Denk laut: „Wenn ich hier spiele, kannst du mich dort blockieren.“ So lernt das Kind vorauszudenken, ohne dass es sich nach Unterricht anfühlt.",
+    "es": "Piensa en voz alta: «Si juego ahí, tú puedes bloquearme aquí». El niño aprende a anticipar sin que parezca una lección."
+   },
+   "nobox": {
+    "fr": "Tracez une grille de 7 colonnes et 6 lignes sur une feuille, avec deux couleurs de crayon. On remplit toujours la case libre la plus basse de la colonne.",
+    "en": "Draw a grid 7 columns wide and 6 rows high, and take two pencil colours. You always fill the lowest free square in a column.",
+    "ja": "紙に横7・たて6のマスを書き、2色のえんぴつで遊びます。いつも、その列のいちばん下の空いたマスをぬります。",
+    "de": "Zeichnet ein Gitter mit 7 Spalten und 6 Zeilen und nehmt zwei Stiftfarben. Ausgemalt wird immer das unterste freie Feld einer Spalte.",
+    "es": "Dibujad una cuadrícula de 7 columnas y 6 filas y usad dos colores. Siempre se rellena la casilla libre más baja de la columna."
+   }
+  },
+  {
+   "id": "halli-galli",
+   "title": "Halli Galli",
+   "t": {
+    "ja": "ハリガリ"
+   },
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 6,
+   "players": [
+    2,
+    6
+   ],
+   "min": [
+    15,
+    15
+   ],
+   "by": "Amigo / Gigamic",
+   "about": {
+    "fr": "On retourne des cartes de fruits chacun son tour. Dès qu'on voit exactement cinq fruits identiques sur la table, le plus rapide tape sur la sonnette.",
+    "en": "Take turns flipping fruit cards. As soon as there are exactly five of the same fruit on the table, the fastest player hits the bell.",
+    "ja": "順番にくだもののカードをめくります。同じくだものがちょうど5つ見えたら、いちばん早くベルを鳴らした人がカードをもらえます。",
+    "de": "Reihum werden Fruchtkarten aufgedeckt. Sobald genau fünf gleiche Früchte zu sehen sind, schlägt der Schnellste auf die Glocke.",
+    "es": "Por turnos se descubren cartas de frutas. En cuanto se ven exactamente cinco frutas iguales, el más rápido toca el timbre."
+   },
+   "start": {
+    "fr": "Les adultes jouent avec la main sur la tête ou dans le dos entre deux cartes : les petits ont enfin leur chance.",
+    "en": "Adults keep one hand on their head or behind their back between cards: the little ones finally get their chance.",
+    "ja": "大人は、カードをめくるまで手を頭の上か背中に置いておきます。小さい子にもチャンスが生まれます。",
+    "de": "Erwachsene halten die Hand zwischen den Karten auf dem Kopf oder hinter dem Rücken: So haben auch die Kleinen eine Chance.",
+    "es": "Los adultos mantienen la mano en la cabeza o en la espalda entre carta y carta: así los pequeños tienen su oportunidad."
+   },
+   "nobox": {
+    "fr": "Un jeu de cartes ordinaire et une cuillère au milieu. On retourne les cartes une par une : dès que deux cartes de même valeur sont visibles, on attrape la cuillère.",
+    "en": "Use an ordinary pack of cards with a spoon in the middle. Flip cards one by one: as soon as two cards of the same value are showing, grab the spoon.",
+    "ja": "トランプと、まん中にスプーンを1本。1枚ずつめくって、同じ数字が2枚見えたらスプーンを取ります。",
+    "de": "Ein normales Kartenspiel und ein Löffel in der Mitte. Karten einzeln aufdecken: Sobald zwei gleiche Werte zu sehen sind, schnappt man sich den Löffel.",
+    "es": "Una baraja normal y una cuchara en el centro. Se descubren cartas una a una: en cuanto se ven dos del mismo valor, ¡a por la cuchara!"
+   }
+  },
+  {
+   "id": "uno",
+   "title": "UNO",
+   "t": {
+    "fr": "Uno",
+    "ja": "ウノ"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 7,
+   "players": [
+    2,
+    10
+   ],
+   "by": "Mattel",
+   "about": {
+    "fr": "On pose une carte de la même couleur ou du même chiffre que la précédente. Quand il n'en reste qu'une, on n'oublie pas de crier « Uno ! ».",
+    "en": "Play a card that matches the last one by colour or number. When you have one card left, don't forget to shout \"Uno!\"",
+    "ja": "前のカードと同じ色か同じ数字のカードを出します。残り1枚になったら「ウノ！」と言うのを忘れずに。",
+    "de": "Man legt eine Karte mit gleicher Farbe oder gleicher Zahl. Wer nur noch eine Karte hat, darf das „Uno!“ nicht vergessen.",
+    "es": "Se juega una carta del mismo color o número que la anterior. Cuando te queda una sola, ¡no olvides gritar «¡Uno!»!"
+   },
+   "start": {
+    "fr": "Pour une première partie, distribuez cinq cartes au lieu de sept et jouez cartes visibles : on s'entraide, puis on refait une vraie manche.",
+    "en": "For a first game, deal five cards instead of seven and play with cards face up: help each other, then play a real round.",
+    "ja": "はじめてのときは7枚ではなく5枚くばり、カードを見せ合って遊びます。助け合いながら覚えたら、本番です。",
+    "de": "Für die erste Runde: fünf statt sieben Karten austeilen und offen spielen. Man hilft sich gegenseitig, danach kommt eine richtige Runde.",
+    "es": "Para la primera partida, repartid cinco cartas en vez de siete y jugad con las cartas a la vista: os ayudáis y luego hacéis una ronda de verdad."
+   },
+   "nobox": {
+    "fr": "Le 8 américain se joue avec un jeu de cartes ordinaire : même couleur ou même valeur, et le 8 se pose sur tout en choisissant la couleur suivante.",
+    "en": "Crazy Eights works with an ordinary pack: match the suit or the value, and an 8 goes on anything and lets you choose the next suit.",
+    "ja": "トランプなら「ページワン」や「クレイジーエイト」。同じマークか同じ数字を出し、8はいつでも出せて、次のマークを決められます。",
+    "de": "Mau-Mau geht mit normalen Karten: gleiche Farbe oder gleicher Wert, und mit dem Buben wünscht man sich eine Farbe.",
+    "es": "El ocho loco se juega con una baraja normal: mismo palo o mismo valor, y el 8 va sobre cualquier carta y permite elegir el palo siguiente."
+   }
+  },
+  {
+   "id": "mito",
+   "title": "Cheating Moth",
+   "t": {
+    "fr": "Mito",
+    "de": "Mogel Motte",
+    "es": "Polilla tramposa"
+   },
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 7,
+   "players": [
+    3,
+    5
+   ],
+   "min": [
+    15,
+    25
+   ],
+   "by": "Emely & Lukas Brand · Gigamic",
+   "about": {
+    "fr": "Le jeu où l'on a le droit de tricher ! Pour se débarrasser de ses cartes, on peut les faire disparaître en douce, sous la table ou dans une manche, sans se faire voir par le joueur qui surveille.",
+    "en": "The game where you are allowed to cheat! To get rid of your cards, you can make them vanish on the sly, under the table or up a sleeve, without being caught by the player on guard.",
+    "ja": "ずるをしてもいいゲームです！手札をへらすために、カードをこっそりテーブルの下やそでにかくします。見張り役に見つからないように。",
+    "de": "Das Spiel, bei dem man schummeln darf! Um Karten loszuwerden, lässt man sie heimlich verschwinden, unter dem Tisch oder im Ärmel, ohne vom Aufpasser erwischt zu werden.",
+    "es": "¡El juego en el que se puede hacer trampas! Para deshacerte de tus cartas, puedes hacerlas desaparecer a escondidas, bajo la mesa o en la manga, sin que te pille quien vigila."
+   },
+   "start": {
+    "fr": "Un adulte surveille à la première manche : les enfants adorent le tromper. Rappelez juste que tricher, c'est seulement dans ce jeu-là.",
+    "en": "Let an adult be the guard in the first round: children love fooling them. Just mention that cheating is only for this game.",
+    "ja": "最初の見張り役は大人がやりましょう。大人をだますのが、子どもには最高に楽しいのです。「ずるはこのゲームの中だけ」と伝えておきます。",
+    "de": "In der ersten Runde passt ein Erwachsener auf: Kinder lieben es, ihn auszutricksen. Sag nur dazu, dass Schummeln nur in diesem Spiel erlaubt ist.",
+    "es": "En la primera ronda vigila un adulto: a los niños les encanta engañarlo. Recuerda solo que las trampas valen únicamente en este juego."
+   },
+   "nobox": {
+    "fr": "Le Menteur, avec un jeu de cartes ordinaire : on pose une carte face cachée en annonçant sa valeur, vraie ou fausse. Si on vous croit menteur, on vérifie, et celui qui a tort ramasse le tas.",
+    "en": "Play Cheat with an ordinary pack: put a card face down and announce its value, true or false. If someone calls \"Cheat!\", check: whoever is wrong picks up the pile.",
+    "ja": "トランプの「ダウト」。1から順に数を言いながらカードをふせて出します。あやしいと思ったら「ダウト！」。まちがっていたほうが場のカードをもらいます。",
+    "de": "Lügen mit normalen Karten: Man legt eine Karte verdeckt ab und nennt einen Wert, wahr oder falsch. Wer zweifelt, deckt auf, und wer falsch liegt, nimmt den Stapel.",
+    "es": "El mentiroso, con una baraja normal: pones una carta boca abajo y dices su valor, verdadero o falso. Si alguien no te cree, se comprueba, y quien se equivoca se lleva el montón."
+   }
+  },
+  {
+   "id": "exploding-kittens",
+   "title": "Exploding Kittens",
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 7,
+   "players": [
+    2,
+    5
+   ],
+   "min": [
+    15,
+    15
+   ],
+   "by": "Exploding Kittens",
+   "about": {
+    "fr": "On pioche chacun son tour en espérant éviter le chaton explosif. Les autres cartes servent à passer son tour, à regarder la pioche ou à piéger le voisin. Humour absurde garanti.",
+    "en": "Take turns drawing cards and hope to avoid the exploding kitten. Other cards let you skip, peek at the deck or trap the next player. Very silly humour.",
+    "ja": "順番にカードを引き、「爆発する子ねこ」を引かないように祈ります。パスしたり、山札をのぞいたり、となりの人をわなにかけたり。ばかばかしいユーモアが楽しいゲームです。",
+    "de": "Reihum wird gezogen, immer in der Hoffnung, das explodierende Kätzchen zu vermeiden. Mit den anderen Karten setzt man aus, schaut in den Stapel oder legt den Nachbarn herein. Herrlich alberner Humor.",
+    "es": "Se roba por turnos, con la esperanza de evitar al gatito explosivo. Las otras cartas sirven para saltar turno, espiar el mazo o fastidiar al vecino. Humor absurdo garantizado."
+   },
+   "start": {
+    "fr": "Quand on explose, on est éliminé. Donnez un rôle à celui qui sort : il mélange, il commente la partie comme un match, et les manches restent courtes.",
+    "en": "When you explode, you are out. Give that player a job: shuffling, or commentating like a football match. Rounds are short anyway.",
+    "ja": "爆発した人は抜けてしまいます。カードをまぜる係や、スポーツのような実況係をお願いしましょう。1回が短いので、すぐ次が始まります。",
+    "de": "Wer explodiert, scheidet aus. Gib dieser Person eine Aufgabe: mischen oder das Spiel wie ein Fußballspiel kommentieren. Die Runden sind ohnehin kurz.",
+    "es": "Quien explota queda eliminado. Dale un papel: barajar o comentar la partida como un partido de fútbol. Las rondas son cortas."
+   },
+   "nobox": {
+    "fr": "Le Pouilleux : dans un jeu de cartes ordinaire, retirez le valet de trèfle. On fait des paires en piochant chez le voisin, et personne ne veut finir avec le valet de pique.",
+    "en": "Play Old Maid: remove one queen from an ordinary pack. Make pairs by drawing from your neighbour's hand, and nobody wants to end up with the last queen.",
+    "ja": "トランプの「ばばぬき」。となりの人から1枚ずつ引いてペアを作り、最後にジョーカーを持っていた人の負けです。",
+    "de": "Schwarzer Peter mit normalen Karten: einen schwarzen Buben herausnehmen, Paare bilden und beim Nachbarn ziehen. Niemand will am Ende den anderen schwarzen Buben haben.",
+    "es": "La mona con una baraja normal: quitad una sota o una reina. Se forman parejas robando al vecino, y nadie quiere quedarse con la carta sin pareja."
+   }
+  },
+  {
+   "id": "dixit",
+   "title": "Dixit",
+   "t": {
+    "ja": "ディクシット"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 8,
+   "players": [
+    3,
+    8
+   ],
+   "min": [
+    30,
+    30
+   ],
+   "by": "Libellud",
+   "about": {
+    "fr": "Le conteur choisit une de ses cartes illustrées et dit une phrase, un mot ou un bout de chanson. Chacun ajoute une carte qui pourrait coller, puis on cherche laquelle est la sienne.",
+    "en": "The storyteller picks one of their illustrated cards and says a phrase, a word or a bit of a song. Everyone adds a card that could fit, then guesses which one is the storyteller's.",
+    "ja": "語り手は絵のカードを1枚選び、ことばやフレーズ、歌の一節を言います。ほかの人も合いそうなカードを出し、どれが語り手のカードかを当てます。",
+    "de": "Der Erzähler wählt eine seiner Bildkarten und sagt einen Satz, ein Wort oder ein Stück Lied. Alle legen eine passende Karte dazu, dann wird geraten, welche vom Erzähler stammt.",
+    "es": "El narrador elige una de sus cartas ilustradas y dice una frase, una palabra o un trozo de canción. Cada uno añade una carta que podría encajar y luego se adivina cuál es la suya."
+   },
+   "start": {
+    "fr": "Oubliez les points la première fois. Demandez plutôt : « Qu'est-ce que tu as vu dans cette image ? » C'est souvent le meilleur moment du jeu.",
+    "en": "Forget the points the first time. Ask instead: \"What did you see in this picture?\" It is often the best part of the game.",
+    "ja": "はじめは点数を気にせずに。「この絵の中に何が見えた？」と聞いてみてください。それがいちばん楽しい時間になることも多いです。",
+    "de": "Vergesst beim ersten Mal die Punkte. Frag lieber: „Was hast du in diesem Bild gesehen?“ Das ist oft der schönste Moment des Spiels.",
+    "es": "La primera vez, olvidaos de los puntos. Pregunta mejor: «¿Qué has visto en esta imagen?». Suele ser el mejor momento del juego."
+   },
+   "nobox": {
+    "fr": "Découpez une vingtaine d'images dans de vieux magazines. Un joueur donne un mot, chacun pose une image, et on devine laquelle est la sienne.",
+    "en": "Cut about twenty pictures out of old magazines. One player gives a word, everyone puts down a picture, and you guess which one is theirs.",
+    "ja": "古い雑誌から絵や写真を20枚ほど切りぬきます。ひとりがことばを言い、みんなが1枚ずつ出して、その人の1枚を当てます。",
+    "de": "Schneidet etwa zwanzig Bilder aus alten Zeitschriften aus. Einer sagt ein Wort, alle legen ein Bild dazu, und man rät, welches von ihm ist.",
+    "es": "Recortad unas veinte imágenes de revistas viejas. Un jugador dice una palabra, cada uno pone una imagen y se adivina cuál es la suya."
+   }
+  },
+  {
+   "id": "rummikub",
+   "title": "Rummikub",
+   "t": {
+    "ja": "ラミィキューブ"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 8,
+   "players": [
+    2,
+    4
+   ],
+   "min": [
+    30,
+    60
+   ],
+   "by": "Ephraim Hertzano",
+   "about": {
+    "fr": "Avec ses tuiles numérotées, on forme des suites et des groupes. Le plus malin : on peut démonter et réarranger tout ce qui est déjà sur la table pour placer les siennes.",
+    "en": "Use your numbered tiles to make runs and groups. The clever part: you can take apart and rearrange everything already on the table to fit yours in.",
+    "ja": "数字のタイルで、つながった数や同じ数の組を作ります。おもしろいのは、場に出ている組をくずして並べかえ、自分のタイルを入れられるところです。",
+    "de": "Aus Zahlensteinen bildet man Reihen und Gruppen. Der Clou: Alles, was schon auf dem Tisch liegt, darf man auseinandernehmen und neu ordnen, um die eigenen Steine unterzubringen.",
+    "es": "Con fichas numeradas se forman escaleras y grupos. Lo más ingenioso: puedes deshacer y reordenar todo lo que ya hay en la mesa para colocar las tuyas."
+   },
+   "start": {
+    "fr": "Pour débuter, laissez tomber la règle des 30 points au premier tour et le sablier. On peut aussi jouer en équipe, un adulte et un enfant.",
+    "en": "To begin with, drop the 30-point rule for the first move and the time limit. You can also play in teams, one adult with one child.",
+    "ja": "はじめは「最初に30点以上」のルールと時間制限をなしにします。大人と子どもでチームを組むのもおすすめです。",
+    "de": "Lasst am Anfang die 30-Punkte-Regel für den ersten Zug und das Zeitlimit weg. Man kann auch in Teams spielen, je ein Erwachsener und ein Kind.",
+    "es": "Para empezar, olvidad la regla de los 30 puntos en la primera jugada y el límite de tiempo. También se puede jugar en equipos de un adulto y un niño."
+   },
+   "nobox": {
+    "fr": "Avec deux jeux de cartes mélangés, on joue presque pareil : suites de la même couleur, ou groupes de même valeur.",
+    "en": "Two shuffled packs of cards work almost the same way: runs in one suit, or groups of the same value.",
+    "ja": "トランプ2組をまぜれば、ほとんど同じように遊べます。同じマークの続き番号か、同じ数字の組を作ります。",
+    "de": "Mit zwei gemischten Kartenspielen geht es fast genauso: Reihen in einer Farbe oder Gruppen mit gleichem Wert.",
+    "es": "Con dos barajas mezcladas se juega casi igual: escaleras del mismo palo o grupos del mismo valor."
+   }
+  },
+  {
+   "id": "ile-interdite",
+   "title": "Forbidden Island",
+   "t": {
+    "fr": "L'Île interdite",
+    "ja": "禁断の島",
+    "de": "Die verbotene Insel",
+    "es": "La isla prohibida"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 10,
+   "players": [
+    2,
+    4
+   ],
+   "min": [
+    30,
+    30
+   ],
+   "coop": true,
+   "by": "Matt Leacock",
+   "about": {
+    "fr": "Tout le monde gagne ou perd ensemble. L'île s'enfonce dans l'eau : il faut trouver quatre trésors et s'échapper avant qu'elle disparaisse.",
+    "en": "Everyone wins or loses together. The island is sinking: find the four treasures and escape before it disappears.",
+    "ja": "全員で勝つか、全員で負けるかの協力ゲームです。島はどんどんしずんでいきます。4つの宝を見つけて、しずむ前に脱出しましょう。",
+    "de": "Alle gewinnen oder verlieren gemeinsam. Die Insel versinkt: Findet die vier Schätze und entkommt, bevor sie verschwindet.",
+    "es": "Todos ganan o pierden juntos. La isla se hunde: hay que encontrar cuatro tesoros y escapar antes de que desaparezca."
+   },
+   "start": {
+    "fr": "L'adulte a vite envie de tout diriger. Posez des questions, « Tu ferais quoi, toi ? », et laissez l'enfant décider de son tour, même si ce n'est pas le meilleur coup.",
+    "en": "It is tempting for the adult to run everything. Ask \"What would you do?\" and let the child decide their own turn, even if it is not the best move.",
+    "ja": "大人はつい指示したくなります。「どうする？」と聞いて、いちばんいい手でなくても、子どもの番は子どもに決めてもらいましょう。",
+    "de": "Als Erwachsener will man schnell alles lenken. Frag lieber: „Was würdest du tun?“, und lass das Kind über seinen Zug entscheiden, auch wenn es nicht der beste ist.",
+    "es": "Al adulto le tienta dirigirlo todo. Pregunta «¿Tú qué harías?» y deja que el niño decida su turno, aunque no sea la mejor jugada."
+   },
+   "nobox": {
+    "fr": "L'île en coussins : tout le monde se tient sur des coussins posés au sol. On en retire un à chaque tour, et on s'entraide pour que personne ne touche l'eau.",
+    "en": "Cushion island: everyone stands on cushions on the floor. Take one away each round, and help each other so that nobody touches the water.",
+    "ja": "クッションの島：床に置いたクッションの上に全員で乗ります。1回ごとに1つへらし、だれも「水」に落ちないように助け合います。",
+    "de": "Die Kisseninsel: Alle stehen auf Kissen am Boden. Jede Runde kommt eines weg, und man hilft sich, damit niemand das Wasser berührt.",
+    "es": "La isla de cojines: todos se ponen de pie sobre cojines en el suelo. En cada ronda se quita uno, y os ayudáis para que nadie toque el agua."
+   }
+  },
+  {
+   "id": "loups-garous",
+   "title": "The Werewolves of Miller's Hollow",
+   "t": {
+    "fr": "Les Loups-garous de Thiercelieux",
+    "ja": "ミラーズホロウの人狼",
+    "de": "Die Werwölfe von Düsterwald",
+    "es": "Los hombres lobo de Castronegro"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 10,
+   "players": [
+    8,
+    18
+   ],
+   "min": [
+    30,
+    30
+   ],
+   "by": "Philippe des Pallières & Hervé Marly",
+   "about": {
+    "fr": "Des loups-garous se cachent parmi les villageois. La nuit, ils choisissent une victime ; le jour, on discute, on accuse, on vote. Idéal pour une grande tablée ou une fête.",
+    "en": "Werewolves are hiding among the villagers. At night they choose a victim; by day everyone talks, accuses and votes. Great for a big family gathering or a party.",
+    "ja": "村人の中に人狼がかくれています。夜、人狼はだれかをおそい、昼はみんなで話し合い、うたがい、投票します。大勢が集まる日にぴったりです。",
+    "de": "Unter den Dorfbewohnern verstecken sich Werwölfe. Nachts wählen sie ein Opfer, tagsüber wird diskutiert, beschuldigt und abgestimmt. Ideal für eine große Runde oder ein Fest.",
+    "es": "Entre los aldeanos se esconden hombres lobo. De noche eligen una víctima; de día se habla, se acusa y se vota. Ideal para una gran reunión o una fiesta."
+   },
+   "start": {
+    "fr": "Un adulte fait le meneur et raconte l'histoire. Commencez avec les loups, la voyante et les villageois seulement. Avec un enfant sensible, les victimes « s'endorment » au lieu d'être dévorées.",
+    "en": "An adult leads and tells the story. Start with just the werewolves, the seer and the villagers. With a sensitive child, victims \"fall asleep\" instead of being eaten.",
+    "ja": "大人が司会をして物語を語ります。はじめは人狼、占い師、村人だけで。こわがりの子がいるときは、「食べられた」ではなく「眠ってしまった」と言いかえます。",
+    "de": "Ein Erwachsener leitet das Spiel und erzählt die Geschichte. Beginnt nur mit Werwölfen, Seherin und Dorfbewohnern. Bei sensiblen Kindern „schlafen“ die Opfer ein, statt gefressen zu werden.",
+    "es": "Un adulto dirige y cuenta la historia. Empezad solo con los lobos, la vidente y los aldeanos. Con un niño sensible, las víctimas «se duermen» en vez de ser devoradas."
+   },
+   "nobox": {
+    "fr": "À partir de cinq : le clin d'œil. On tire des papiers, un seul est marqué. Celui qui l'a endort les autres d'un clin d'œil discret, et on essaie de le démasquer.",
+    "en": "With five or more: the wink game. Draw slips of paper, one of them marked. Whoever has it sends the others to sleep with a secret wink, while they try to unmask them.",
+    "ja": "5人以上なら「ウインクゲーム」。1枚だけ印のついた紙をみんなで引きます。印を引いた人はこっそりウインクしてほかの人を眠らせ、みんなはそれがだれかを当てます。",
+    "de": "Ab fünf Personen: das Zwinkerspiel. Alle ziehen Zettel, nur einer ist markiert. Wer ihn hat, lässt die anderen mit einem heimlichen Zwinkern einschlafen, und man versucht, ihn zu entlarven.",
+    "es": "A partir de cinco: el guiño. Se reparten papelitos y solo uno está marcado. Quien lo tiene duerme a los demás con un guiño discreto, y todos intentan descubrirlo."
+   }
+  },
+  {
+   "id": "premier-verger",
+   "title": "First Orchard",
+   "t": {
+    "fr": "Mon premier verger",
+    "ja": "はじめてのゲーム・果樹園",
+    "de": "Erster Obstgarten",
+    "es": "El primer frutal"
+   },
+   "ages": [
+    "0-2",
+    "3-5"
+   ],
+   "from": 2,
+   "players": [
+    1,
+    4
+   ],
+   "min": [
+    10,
+    10
+   ],
+   "coop": true,
+   "by": "HABA",
+   "about": {
+    "fr": "On lance le dé et on cueille les fruits en bois tous ensemble, avant que le corbeau n'arrive au verger. Souvent le tout premier jeu de société, et on gagne ou on perd ensemble.",
+    "en": "Roll the die and pick the wooden fruit together before the raven reaches the orchard. Often a child's very first board game, and you win or lose together.",
+    "ja": "サイコロをふって、カラスが果樹園に着く前に、みんなで木のくだものを集めます。はじめてのボードゲームにぴったりの協力ゲームです。",
+    "de": "Man würfelt und pflückt gemeinsam das Holzobst, bevor der Rabe im Obstgarten ankommt. Oft das allererste Brettspiel, und man gewinnt oder verliert zusammen.",
+    "es": "Se tira el dado y se recogen juntos las frutas de madera antes de que el cuervo llegue al huerto. Suele ser el primer juego de mesa, y se gana o se pierde juntos."
+   },
+   "start": {
+    "fr": "Laissez l'enfant cueillir et remplir le panier, même pendant votre tour. À cet âge, le plaisir est dans le geste, pas dans la règle.",
+    "en": "Let the child pick the fruit and fill the basket, even on your turn. At this age the fun is in the doing, not in the rules.",
+    "ja": "大人の番でも、くだものを取ってかごに入れるのは子どもにまかせましょう。この年齢では、ルールより手を動かすことが楽しいのです。",
+    "de": "Lass das Kind pflücken und den Korb füllen, auch wenn du dran bist. In diesem Alter macht das Tun Spaß, nicht die Regel.",
+    "es": "Deja que el niño recoja y llene la cesta, incluso en tu turno. A esta edad lo divertido es hacerlo, no la regla."
+   },
+   "nobox": {
+    "fr": "La cueillette des couleurs : posez de gros objets de quatre couleurs dans la pièce. L'un annonce une couleur, l'autre rapporte un objet dans le panier, jusqu'à ce que tout soit récolté.",
+    "en": "Colour harvest: put big objects in four colours around the room. One of you calls a colour, the other brings one back to the basket, until everything is picked.",
+    "ja": "色の収穫ごっこ：部屋に4色の大きめの物を置きます。ひとりが色を言い、もうひとりがその色の物をかごに運びます。全部集まったらおしまい。",
+    "de": "Farbenernte: Verteilt große Gegenstände in vier Farben im Zimmer. Einer nennt eine Farbe, der andere bringt etwas davon in den Korb, bis alles geerntet ist.",
+    "es": "La cosecha de colores: poned objetos grandes de cuatro colores por la habitación. Uno dice un color y el otro lleva uno a la cesta, hasta recogerlo todo."
+   }
+  },
+  {
+   "id": "concept-kids",
+   "title": "Concept Kids: Animals",
+   "t": {
+    "fr": "Concept Kids Animaux",
+    "de": "Concept Kids Tiere",
+    "es": "Concept Kids Animales"
+   },
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "from": 4,
+   "players": [
+    2,
+    12
+   ],
+   "min": [
+    20,
+    20
+   ],
+   "coop": true,
+   "by": "Repos Production",
+   "about": {
+    "fr": "Faire deviner un animal sans parler, en posant des jetons sur des images : sa couleur, ce qu'il mange, où il vit. Pas besoin de savoir lire, et tout le monde cherche ensemble.",
+    "en": "Get others to guess an animal without talking, by placing tokens on pictures: its colour, what it eats, where it lives. No reading needed, and everyone works together.",
+    "ja": "話さずに、絵の上にコマを置いて動物を伝えます。色は？何を食べる？どこにすんでいる？字が読めなくても遊べる協力ゲームです。",
+    "de": "Ein Tier erraten lassen, ohne zu sprechen: Man legt Spielsteine auf Bilder, etwa Farbe, Futter oder Lebensraum. Lesen muss man nicht können, und alle raten gemeinsam.",
+    "es": "Hacer adivinar un animal sin hablar, poniendo fichas sobre dibujos: su color, qué come, dónde vive. No hace falta saber leer, y todos buscan juntos."
+   },
+   "start": {
+    "fr": "Faites deviner les deux premiers animaux vous-même, puis formez une équipe avec l'enfant : il choisit les images, vous vérifiez ensemble.",
+    "en": "Give the clues for the first two animals yourself, then team up with the child: they choose the pictures and you check together.",
+    "ja": "最初の2ひきは大人がヒントを出します。そのあとは子どもとチームになり、絵を選んでもらって、いっしょに確かめましょう。",
+    "de": "Gib bei den ersten zwei Tieren selbst die Hinweise, dann bildet ihr ein Team: Das Kind wählt die Bilder, ihr prüft sie zusammen.",
+    "es": "Da tú las pistas de los dos primeros animales y luego formad equipo: el niño elige los dibujos y los comprobáis juntos."
+   },
+   "nobox": {
+    "fr": "Devine l'animal en trois questions : l'un pense à un animal, l'autre demande sa taille, sa couleur ou où il vit. Pour les plus petits, on a le droit de le mimer.",
+    "en": "Guess the animal in three questions: one of you thinks of an animal, the other asks about its size, its colour or where it lives. With little ones, miming is allowed.",
+    "ja": "3つの質問で動物あて：ひとりが動物を思いうかべ、もうひとりが大きさ、色、すんでいる場所を聞きます。小さい子とは、まねっこもありです。",
+    "de": "Tiere raten mit drei Fragen: Einer denkt an ein Tier, der andere fragt nach Größe, Farbe oder Lebensraum. Bei den Kleinen darf man es auch vormachen.",
+    "es": "Adivina el animal en tres preguntas: uno piensa en un animal y el otro pregunta por su tamaño, su color o dónde vive. Con los más pequeños, vale imitarlo."
+   }
+  },
+  {
+   "id": "rhino-hero",
+   "title": "Rhino Hero",
+   "t": {
+    "fr": "Super Rhino !",
+    "de": "Super Rhino!",
+    "es": "¡Super Rino!"
+   },
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "from": 5,
+   "players": [
+    2,
+    5
+   ],
+   "min": [
+    10,
+    10
+   ],
+   "by": "HABA",
+   "about": {
+    "fr": "On construit une tour de cartes pliées, étage par étage, et il faut parfois y faire grimper le rhinocéros. Tout le monde retient son souffle, jusqu'à la chute.",
+    "en": "Build a tower of folded cards, floor by floor, and sometimes move the rhino up it. Everyone holds their breath until it falls.",
+    "ja": "折ったカードで高い塔を1階ずつ建てていきます。ときどきサイのヒーローも登らせます。くずれるまで、みんなドキドキです。",
+    "de": "Aus gefalteten Karten wächst Stockwerk für Stockwerk ein Turm, und manchmal muss das Nashorn hinauf. Alle halten den Atem an, bis er fällt.",
+    "es": "Se construye una torre de cartas dobladas, piso a piso, y a veces hay que subir al rinoceronte. Todos contienen la respiración hasta que se cae."
+   },
+   "start": {
+    "fr": "Jouez d'abord tous ensemble contre la gravité : jusqu'à quel étage arrive-t-on ? La chute devient drôle au lieu d'être la faute de quelqu'un.",
+    "en": "First play all together against gravity: how many floors can you reach? The crash becomes funny instead of being someone's fault.",
+    "ja": "はじめは全員で協力して、何階まで建てられるか挑戦しましょう。くずれても、だれかのせいではなく笑いになります。",
+    "de": "Spielt zuerst alle zusammen gegen die Schwerkraft: Wie viele Stockwerke schafft ihr? So ist der Einsturz lustig und niemand schuld.",
+    "es": "Jugad primero todos juntos contra la gravedad: ¿hasta qué piso llegáis? Así la caída es divertida y no es culpa de nadie."
+   },
+   "nobox": {
+    "fr": "Une tour avec ce qu'il y a dans la cuisine : gobelets en plastique, boîtes, éponges. Chacun ajoute un objet, et on compte les étages avant l'effondrement.",
+    "en": "Build a tower from what's in the kitchen: plastic cups, boxes, sponges. Each adds one object, and you count the floors before it collapses.",
+    "ja": "台所にある物で塔を作ります。プラスチックのコップ、箱、スポンジなど。1つずつのせて、くずれる前に何階までいったか数えます。",
+    "de": "Ein Turm aus Küchensachen: Plastikbecher, Schachteln, Schwämme. Jeder legt etwas dazu, und ihr zählt die Stockwerke bis zum Einsturz.",
+    "es": "Una torre con lo que hay en la cocina: vasos de plástico, cajas, esponjas. Cada uno añade un objeto y se cuentan los pisos antes del derrumbe."
+   }
+  },
+  {
+   "id": "dobble",
+   "title": "Dobble",
+   "t": {
+    "ja": "ドブル"
+   },
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 6,
+   "players": [
+    2,
+    8
+   ],
+   "min": [
+    15,
+    15
+   ],
+   "by": "Denis Blanchot · Zygomatic",
+   "about": {
+    "fr": "Entre deux cartes rondes, il y a toujours un seul symbole en commun. Le premier qui le voit le crie. Les enfants battent souvent les adultes.",
+    "en": "Any two round cards always share exactly one symbol. The first to spot it shouts it out. Children often beat adults.",
+    "ja": "どの2枚の丸いカードにも、同じマークが必ず1つだけあります。先に見つけて声に出した人の勝ち。子どもが大人に勝つことも多いゲームです。",
+    "de": "Zwei runde Karten haben immer genau ein Symbol gemeinsam. Wer es zuerst sieht, ruft es laut. Kinder schlagen dabei oft die Erwachsenen.",
+    "es": "Dos cartas redondas siempre tienen un único símbolo en común. El primero que lo ve lo grita. Los niños suelen ganar a los adultos."
+   },
+   "start": {
+    "fr": "Commencez sans vitesse : deux cartes au milieu, on cherche ensemble et on nomme les symboles. Le vrai jeu vient tout seul après.",
+    "en": "Start without the speed: put two cards in the middle, look together and name the symbols. The real game follows naturally.",
+    "ja": "はじめは競争なしで。2枚をまん中に置いて、いっしょにさがしながらマークの名前を言います。慣れたら本番です。",
+    "de": "Fangt ohne Tempo an: zwei Karten in die Mitte, gemeinsam suchen und die Symbole benennen. Das richtige Spiel ergibt sich dann von selbst.",
+    "es": "Empezad sin prisa: dos cartas en el centro, buscad juntos y nombrad los símbolos. El juego de verdad viene solo después."
+   },
+   "nobox": {
+    "fr": "Posez dix objets sur la table et regardez-les bien. L'un ferme les yeux, l'autre en retire un : lequel a disparu ?",
+    "en": "Put ten objects on the table and look at them carefully. One of you closes your eyes, the other takes one away: which is missing?",
+    "ja": "テーブルに物を10個置いて、よく見ます。ひとりが目を閉じている間に、もうひとりが1つかくします。なくなったのはどれ？",
+    "de": "Legt zehn Gegenstände auf den Tisch und schaut sie gut an. Einer schließt die Augen, der andere nimmt einen weg: Welcher fehlt?",
+    "es": "Poned diez objetos en la mesa y miradlos bien. Uno cierra los ojos y el otro quita uno: ¿cuál ha desaparecido?"
+   }
+  },
+  {
+   "id": "similo",
+   "title": "Similo",
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 7,
+   "players": [
+    2,
+    8
+   ],
+   "min": [
+    10,
+    10
+   ],
+   "coop": true,
+   "by": "Horrible Guild",
+   "about": {
+    "fr": "Douze personnages ou animaux sur la table, un seul est le bon. Pour le faire deviner, on pose d'autres cartes : « il lui ressemble » ou « il est différent ». On perd ou on gagne ensemble.",
+    "en": "Twelve characters or animals on the table, and only one is right. To help the others find it, you play cards that mean \"it's similar\" or \"it's different\". You win or lose together.",
+    "ja": "テーブルに12枚の動物や人物のカード。正解は1枚だけです。ヒント役は別のカードを出して、「似ている」「似ていない」を伝えます。協力ゲームです。",
+    "de": "Zwölf Figuren oder Tiere liegen auf dem Tisch, nur eine Karte ist richtig. Als Hinweis legt man andere Karten: „ähnlich“ oder „anders“. Man gewinnt oder verliert zusammen.",
+    "es": "Doce personajes o animales en la mesa y solo uno es el bueno. Para ayudar a encontrarlo se ponen otras cartas: «se parece» o «es diferente». Se gana o se pierde juntos."
+   },
+   "start": {
+    "fr": "Choisissez une boîte dont l'enfant connaît déjà le thème, comme les animaux ou les contes, et demandez-lui d'expliquer ses choix à voix haute.",
+    "en": "Pick a set on a theme the child already knows, such as animals or fables, and ask them to explain their choices out loud.",
+    "ja": "動物やおとぎ話など、子どもがよく知っているテーマのセットを選びましょう。どうしてそう思ったのか、話しながら進めます。",
+    "de": "Nehmt eine Ausgabe mit einem Thema, das das Kind schon kennt, etwa Tiere oder Märchen, und lass es seine Wahl laut erklären.",
+    "es": "Elegid una caja con un tema que el niño ya conozca, como los animales o los cuentos, y pídele que explique sus elecciones en voz alta."
+   },
+   "nobox": {
+    "fr": "Posez une douzaine de photos de famille ou de figurines. L'un en choisit une en secret et donne un indice à la fois : « elle ressemble à… », « rien à voir avec… ».",
+    "en": "Lay out a dozen family photos or toy figures. One of you secretly picks one and gives one clue at a time: \"it's a bit like…\", \"it's nothing like…\".",
+    "ja": "家族の写真やフィギュアを12個ほど並べます。ひとりがこっそり1つ選び、「〜に似ている」「〜とはぜんぜんちがう」とヒントを1つずつ出します。",
+    "de": "Legt ein Dutzend Familienfotos oder Spielfiguren aus. Einer wählt heimlich eines und gibt nach und nach Hinweise: „ähnlich wie …“, „ganz anders als …“.",
+    "es": "Poned una docena de fotos de familia o de muñecos. Uno elige uno en secreto y da una pista cada vez: «se parece a…», «no tiene nada que ver con…»."
+   }
+  },
+  {
+   "id": "just-one",
+   "title": "Just One",
+   "t": {
+    "ja": "ジャスト・ワン"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 8,
+   "players": [
+    3,
+    7
+   ],
+   "min": [
+    20,
+    20
+   ],
+   "coop": true,
+   "by": "Ludovic Roudy & Bruno Sautter · Repos Production",
+   "about": {
+    "fr": "Un joueur doit deviner un mot. Les autres écrivent chacun un indice en secret, mais les indices identiques s'annulent. Il faut donc être clair et original, tous ensemble.",
+    "en": "One player has to guess a word. The others each secretly write a clue, but identical clues cancel out. So you need to be clear and original, all together.",
+    "ja": "ひとりがことばを当てます。ほかの人はこっそりヒントを1つずつ書きますが、同じヒントは消えてしまいます。わかりやすく、しかも人とちがうヒントを考える協力ゲームです。",
+    "de": "Eine Person muss ein Wort erraten. Die anderen schreiben heimlich je einen Hinweis, aber gleiche Hinweise fallen weg. Also gemeinsam klar und originell sein.",
+    "es": "Un jugador tiene que adivinar una palabra. Los demás escriben en secreto una pista, pero las pistas iguales se anulan. Hay que ser claro y original, todos juntos."
+   },
+   "start": {
+    "fr": "Choisissez vous-même des mots que l'enfant connaît, et laissez les plus jeunes dessiner leur indice.",
+    "en": "Choose words the child knows, and let younger ones draw their clue.",
+    "ja": "子どもが知っていることばを大人が選びます。小さい子は、ヒントを絵でかいてもかまいません。",
+    "de": "Wähl Wörter aus, die das Kind kennt, und lass die Jüngeren ihren Hinweis zeichnen.",
+    "es": "Elige palabras que el niño conozca y deja que los más pequeños dibujen su pista."
+   },
+   "nobox": {
+    "fr": "Du papier et des crayons suffisent : un adulte écrit des mots simples sur des bouts de papier, et on joue avec la même règle des indices qui s'annulent.",
+    "en": "Paper and pencils are enough: an adult writes simple words on slips of paper, and you play with the same rule that identical clues cancel out.",
+    "ja": "紙とえんぴつだけで遊べます。大人がかんたんなことばを紙に書いておき、「同じヒントは消える」ルールで遊びます。",
+    "de": "Papier und Stifte reichen: Ein Erwachsener schreibt einfache Wörter auf Zettel, und es gilt dieselbe Regel, dass gleiche Hinweise wegfallen.",
+    "es": "Bastan papel y lápices: un adulto escribe palabras sencillas en papelitos y se juega con la misma regla de las pistas que se anulan."
+   }
+  },
+  {
+   "id": "the-mind",
+   "title": "The Mind",
+   "t": {
+    "ja": "ザ・マインド"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 8,
+   "players": [
+    2,
+    4
+   ],
+   "min": [
+    20,
+    20
+   ],
+   "coop": true,
+   "by": "Wolfgang Warsch",
+   "about": {
+    "fr": "Ensemble, on pose des cartes de 1 à 100 dans l'ordre croissant… sans parler ni faire de signes. On se regarde, on attend, on se lance.",
+    "en": "Together, you play cards from 1 to 100 in rising order… without talking or signalling. You look at each other, wait, and go for it.",
+    "ja": "1から100までのカードを、話さず合図もせずに、小さい順に出していく協力ゲームです。見つめ合って、待って、思いきって出します。",
+    "de": "Gemeinsam legt man Karten von 1 bis 100 in aufsteigender Reihenfolge, ohne zu reden und ohne Zeichen. Man schaut sich an, wartet und traut sich.",
+    "es": "Juntos se juegan cartas del 1 al 100 en orden creciente… sin hablar ni hacer señas. Os miráis, esperáis y os lanzáis."
+   },
+   "start": {
+    "fr": "Avant chaque manche, posez tous la main à plat sur la table et respirez un coup ensemble. Ça calme, et c'est dans l'esprit du jeu.",
+    "en": "Before each round, everyone puts a hand flat on the table and takes a breath together. It is calming and suits the game.",
+    "ja": "始める前に、全員でテーブルに手を置き、いっしょに深呼吸をひとつ。気持ちが落ち着いて、このゲームにぴったりです。",
+    "de": "Legt vor jeder Runde alle eine Hand flach auf den Tisch und atmet einmal gemeinsam durch. Das beruhigt und passt zum Spiel.",
+    "es": "Antes de cada ronda, poned todos la mano sobre la mesa y respirad juntos una vez. Calma, y va con el espíritu del juego."
+   },
+   "nobox": {
+    "fr": "Comptez ensemble jusqu'à vingt, les yeux fermés, sans vous mettre d'accord : une seule personne dit chaque nombre. Si deux parlent en même temps, on recommence à un.",
+    "en": "Count to twenty together with your eyes closed and without agreeing on who goes next: only one person says each number. If two speak at once, start again from one.",
+    "ja": "目を閉じて、みんなで20まで数えます。順番は決めず、1つの数を言うのはひとりだけ。2人の声が重なったら、1からやり直しです。",
+    "de": "Zählt mit geschlossenen Augen gemeinsam bis zwanzig, ohne euch abzusprechen: Jede Zahl sagt nur einer. Sprechen zwei gleichzeitig, geht es bei eins wieder los.",
+    "es": "Contad juntos hasta veinte con los ojos cerrados y sin poneros de acuerdo: cada número lo dice una sola persona. Si dos hablan a la vez, se vuelve a empezar."
+   }
+  }
+ ]
+}
