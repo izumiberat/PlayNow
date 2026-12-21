@@ -3820,6 +3820,113 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "m9001",
+      "title": "夜の美術館",
+      "description": "夜の美術館では、像が動き出す…でも警備員がうしろを向いているときだけ。笑いをこらえるのがたいへんな、家族みんなで遊べる像あそびです。",
+      "instructions": [
+        "1. ひとりが警備員、ほかの人は部屋のあちこちで像になる",
+        "2. 警備員がうしろを向いたら、像はゆっくり音を立てずにポーズを変える",
+        "3. 警備員がふりむいたら、みんなぴたっと止まる",
+        "4. 警備員は像のあいだを歩き、さわらずに笑わせようとする",
+        "5. 動いたり笑ったりした像が、次の警備員"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "像が動き出す前に、こわれやすい物は片づけておきます。",
+      "parentTips": "ふたりでも遊べます：警備員と像ひとつ、笑ったら交代。大人の警備員がする変な顔が、いちばん盛り上がることも。",
+      "variations": [
+        "テーマを決めてポーズ：スポーツ、動物、ヒーロー",
+        "電気を消して、警備員は懐中電灯で見回り"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "m9002",
+      "title": "からまる指",
+      "description": "手を交差させて指を組んだら、相手がさわらずに指を1本指さします。その指を動かせるかな？意外とむずかしくて、とても笑えます。",
+      "instructions": [
+        "1. 両うでを前にのばして、手の甲どうしを合わせる",
+        "2. 手首を交差させて手のひらを合わせ、指を組む",
+        "3. 組んだ手を下からくるっと回して、胸の前まで引きよせる",
+        "4. 相手がさわらずに指を1本指さす：その指を動かしてみる",
+        "5. 役を交代して、だんだん速く"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "手首に無理をしないで。つっぱるときはやめましょう。",
+      "parentTips": "はじめはゆっくり。ちがう指が動いてしまうのは当たり前で、それがおもしろいところ。こんどは子どもに大人をひっかけてもらいましょう。",
+      "variations": [
+        "指さすかわりに、さわる：かんたんになる",
+        "目をつぶって：相手がさわった指を動かす"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

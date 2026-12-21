@@ -4325,6 +4325,169 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "m6001",
+      "title": "Jacques a dit croisé",
+      "description": "Le Jacques a dit habituel, mais chaque ordre traverse le corps : main droite sur le genou gauche, coude gauche sur le genou droit… Ça s'emmêle vite, et c'est là que c'est drôle.",
+      "instructions": [
+        "1. Mettez-vous debout, avec un peu de place autour",
+        "2. « Jacques a dit : main droite sur l'oreille gauche ! »",
+        "3. Continuez avec des ordres croisés : coude sur le genou opposé, main sur le pied de l'autre côté",
+        "4. Glissez parfois un ordre sans « Jacques a dit », et accélérez peu à peu",
+        "5. Personne n'est éliminé : on rit des nœuds, et l'enfant devient Jacques à son tour"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Laissez assez de place pour ne pas perdre l'équilibre contre un meuble.",
+      "parentTips": "Trompez-vous exprès de temps en temps : voir l'adulte s'emmêler fait beaucoup rire, et l'enfant ose se tromper lui aussi.",
+      "variations": [
+        "Tout au ralenti, très lentement",
+        "À deux : « Jacques a dit : ta main droite sur mon épaule gauche ! »"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "m6002",
+      "title": "Le ralenti du match",
+      "description": "Rejouez un but, un panier ou une arrivée de course entièrement au ralenti, comme les replays à la télé, avec les commentaires et les cris du public… au ralenti aussi.",
+      "instructions": [
+        "1. Choisissez une action : un but, un panier, un sprint, un plongeon de gardien",
+        "2. Jouez-la une fois à vitesse normale",
+        "3. « Et maintenant, le ralenti ! » : rejouez-la le plus lentement possible, sans jamais vous arrêter",
+        "4. Commentez d'une voix très lente : « Il… prend… son… élan… »",
+        "5. Échangez : l'enfant commente, et c'est vous le joueur"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "tired",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "creative",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Pas de vrai ballon dans la maison : mimez-le.",
+      "parentTips": "Bouger au ralenti fait souvent retomber l'agitation, sans avoir besoin de le demander. Pratique en fin de journée, sur le chemin de la salle de bain.",
+      "variations": [
+        "La joie du but au ralenti, avec le public qui crie lentement",
+        "Avance rapide, pause, retour arrière, comme avec une télécommande"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "m6003",
+      "title": "Spaghetti cru, spaghetti cuit",
+      "description": "D'abord tout raide comme un spaghetti cru, puis tout mou comme un spaghetti cuit. Un jeu tout simple pour passer de l'agitation au calme, en riant.",
+      "instructions": [
+        "1. L'enfant s'allonge : c'est un spaghetti cru, tout raide de la tête aux pieds",
+        "2. Vérifiez en soulevant doucement un bras : il doit rester bien droit",
+        "3. « Dans l'eau chaude ! » : il ramollit peu à peu, en commençant par les doigts",
+        "4. Soulevez doucement un bras, puis une jambe : un spaghetti cuit retombe tout mou",
+        "5. Échangez : c'est lui qui vérifie si vous êtes bien cuit"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "bedtime",
+        "tired"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "sensory-friendly",
+        "quiet-child-friendly",
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Soulevez les bras et les jambes doucement, sans tirer ni secouer.",
+      "parentTips": "Prenez votre temps au moment de la cuisson : plus c'est lent, plus c'est apaisant. Si l'enfant n'a pas envie d'être touché, il peut juste montrer son bras tout mou.",
+      "variations": [
+        "Un robot qui devient une poupée de chiffon",
+        "Un glaçon qui fond au soleil"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "calm",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

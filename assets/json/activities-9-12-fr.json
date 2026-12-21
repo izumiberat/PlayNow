@@ -3820,6 +3820,113 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "m9001",
+      "title": "Le gardien du musée",
+      "description": "La nuit, au musée, les statues bougent… mais seulement quand le gardien a le dos tourné. Un jeu de statues pour toute la famille, plein de fous rires retenus.",
+      "instructions": [
+        "1. Un joueur est le gardien, les autres sont des statues dans la pièce",
+        "2. Quand le gardien tourne le dos, les statues changent de pose, lentement et sans bruit",
+        "3. Quand il se retourne, tout le monde se fige",
+        "4. Le gardien passe entre les statues et essaie de les faire rire, sans les toucher",
+        "5. Une statue qui bouge ou qui rit devient le nouveau gardien"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Rangez les objets fragiles avant que les statues se mettent à bouger.",
+      "parentTips": "À deux, ça marche aussi : un gardien, une statue, et on échange à chaque fou rire. Les grimaces de l'adulte gardien sont souvent le meilleur moment.",
+      "variations": [
+        "Des poses sur un thème : sport, animaux, super-héros",
+        "Lumière éteinte, le gardien fait sa ronde avec une lampe de poche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "m9002",
+      "title": "Les doigts emmêlés",
+      "description": "Mains croisées et doigts entrelacés, l'autre montre un de vos doigts sans le toucher : à vous de lever celui-là. C'est étonnamment difficile, et très drôle.",
+      "instructions": [
+        "1. Tendez les bras devant vous, dos des mains l'un contre l'autre",
+        "2. Croisez les poignets pour que les paumes se touchent, puis entrelacez les doigts",
+        "3. Ramenez les mains vers vous en les faisant passer par-dessous, jusque contre la poitrine",
+        "4. L'autre montre un de vos doigts, sans le toucher : essayez de lever celui-là",
+        "5. Échangez les rôles, et allez de plus en plus vite"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Ne forcez pas sur les poignets : arrêtez si ça tire.",
+      "parentTips": "Commencez lentement. Si le mauvais doigt se lève, c'est normal : c'est justement ce qui fait rire. Laissez l'enfant vous piéger à son tour.",
+      "variations": [
+        "En touchant le doigt au lieu de le montrer : plus facile",
+        "Les yeux fermés : l'autre touche, vous levez"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }
