@@ -4083,6 +4083,320 @@
       "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9004",
+      "title": "Les petits carrés",
+      "description": "On relie des points, un trait chacun son tour. Celui qui ferme un carré le garde et rejoue. Tout se joue à la fin.",
+      "instructions": [
+        "1. Dessinez une grille de points, par exemple 4 lignes de 4 points",
+        "2. Chacun son tour, tracez un trait entre deux points voisins, à l'horizontale ou à la verticale",
+        "3. Vous fermez le quatrième côté d'un carré ? Écrivez votre initiale dedans et rejouez tout de suite",
+        "4. Quand il n'y a plus de trait à tracer, comptez : celui qui a le plus de carrés gagne"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une feuille",
+        "Deux stylos, si possible de couleurs différentes"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Aucun risque particulier.",
+      "parentTips": "L'astuce est d'éviter le plus longtemps possible de tracer le troisième côté d'un carré. Laissez l'enfant s'en rendre compte tout seul.",
+      "variations": [
+        "Partie éclair : 3 lignes de 3 points",
+        "Pour les experts : 6 lignes de 6 points"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9005",
+      "title": "Taureaux et vaches (le nombre secret)",
+      "description": "Chacun cache un nombre à quatre chiffres et essaie de deviner celui de l'autre. Un vrai travail de détective.",
+      "instructions": [
+        "1. Chacun écrit en secret un nombre de quatre chiffres tous différents, par exemple 4271",
+        "2. À votre tour, proposez un nombre de quatre chiffres différents, par exemple 1234",
+        "3. L'autre répond : un taureau pour chaque chiffre bien placé, une vache pour chaque chiffre présent mais mal placé. Ici, 1 taureau (le 2) et 2 vaches (le 1 et le 4)",
+        "4. Notez chaque essai et sa réponse, puis c'est à l'autre de proposer",
+        "5. Le premier qui trouve le nombre de l'autre gagne"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Une feuille et un stylo chacun"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Aucun risque particulier.",
+      "parentTips": "Commencez avec trois chiffres et réfléchissez à voix haute : « Si le 2 est bon, alors… ». L'enfant prendra vite le relais.",
+      "variations": [
+        "Plus facile : trois chiffres seulement",
+        "En équipe : un adulte et un enfant devinent ensemble"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9006",
+      "title": "La marelle à trois pions",
+      "description": "Un cousin très ancien du morpion, mais les pions bougent. Il se joue avec trois cailloux chacun, sur un plateau dessiné en dix secondes.",
+      "instructions": [
+        "1. Dessinez un carré avec ses deux diagonales, une croix au milieu : cela fait 9 points où les lignes se croisent",
+        "2. Chacun son tour, posez un de vos trois pions sur un point libre",
+        "3. Une fois les six pions posés, déplacez à tour de rôle un de vos pions vers un point voisin libre, en suivant une ligne",
+        "4. Le premier qui aligne ses trois pions gagne"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [
+        "Une feuille et un stylo",
+        "3 pions chacun : cailloux, boutons, pièces"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Pas avec un enfant de moins de 3 ans à proximité : il pourrait avaler les pions.",
+      "parentTips": "Si celui qui commence gagne trop souvent, interdisez-lui de poser son premier pion au centre : la partie redevient équilibrée.",
+      "variations": [
+        "Plus libre : un pion peut aller sur n'importe quel point vide",
+        "Dehors : le plateau tracé à la craie ou dans le sable"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9007",
+      "title": "La mourre",
+      "description": "Un jeu de doigts très ancien, encore joué en Italie. Tout le monde montre des doigts en même temps en criant le total qu'il imagine.",
+      "instructions": [
+        "1. Face à face, le poing fermé",
+        "2. Comptez jusqu'à trois. Ensemble, montrez de 0 à 5 doigts d'une main et annoncez le total que vous imaginez pour les deux mains",
+        "3. Celui qui a annoncé le bon total marque un point. Si personne ou si les deux ont trouvé, on recommence",
+        "4. Le premier à trois points gagne"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "car-ride",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Aucun risque particulier.",
+      "parentTips": "Si l'enfant montre 2 doigts, le total sera entre 2 et 7 : laissez-le découvrir qu'il peut éliminer des réponses.",
+      "variations": [
+        "À trois ou quatre : le total monte vite, et le calcul aussi",
+        "En apprenant une langue : on compte en anglais, en japonais…"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9008",
+      "title": "Les pousses",
+      "description": "Trois points sur une feuille, et le dessin pousse tout seul. On relie, on ajoute un point, et on essaie de bloquer l'autre.",
+      "instructions": [
+        "1. Dessinez trois points, bien écartés",
+        "2. À votre tour, tracez une ligne, droite ou courbe, entre deux points, ou d'un point vers lui-même. Ajoutez ensuite un nouveau point sur cette ligne",
+        "3. Une ligne ne doit jamais toucher ni croiser une autre ligne",
+        "4. Un point ne peut pas avoir plus de trois lignes (une boucle compte pour deux). À trois, il est fermé",
+        "5. Celui qui trace la dernière ligne possible gagne"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une feuille",
+        "Deux stylos, si possible de couleurs différentes"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "restaurant",
+        "family"
+      ],
+      "skills": [
+        "academic",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Aucun risque particulier.",
+      "parentTips": "Prenez une grande feuille et gardez le dessin : à la fin, il ressemble souvent à une plante ou à un monstre à colorier.",
+      "variations": [
+        "Partie courte : deux points de départ",
+        "À l'envers : celui qui trace la dernière ligne a perdu"
+      ],
+      "source": "traditional",
+      "tags": [
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "k9009",
+      "title": "Acchi muite hoi (regarde par là !)",
+      "description": "Un grand classique des cours d'école japonaises. On joue à pierre-feuille-ciseaux, puis il faut résister au doigt qui montre une direction.",
+      "instructions": [
+        "1. Face à face, jouez à pierre-feuille-ciseaux",
+        "2. Celui qui gagne pointe un doigt devant le visage de l'autre et dit « acchi muite… hoi ! » (« regarde par là ! »)",
+        "3. Au « hoi ! », il montre en haut, en bas, à gauche ou à droite. Au même instant, l'autre tourne la tête dans une de ces directions",
+        "4. Même direction : celui qui a pointé gagne. Direction différente : on recommence à pierre-feuille-ciseaux"
+      ],
+      "ageGroup": "9-12",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Gardez le doigt à bonne distance du visage.",
+      "parentTips": "Gardez un rythme rapide, c'est lui qui fait rire. Et laissez l'enfant pointer souvent : faire tourner la tête d'un adulte est irrésistible.",
+      "variations": [
+        "En trois manches gagnantes",
+        "Au ralenti pour apprendre, puis de plus en plus vite"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

@@ -1614,6 +1614,127 @@
     "Más fácil: atrapar con las dos manos o empezar con tres nueces",
     "El gran final: lanzar las cinco y atraparlas con el dorso de la mano. Cada una vale un punto"
    ]
+  },
+  {
+   "id": "k9004",
+   "title": "Puntos y cajas",
+   "description": "Se unen puntos, una línea cada uno por turnos. Quien cierra un cuadrado se lo queda y vuelve a jugar. Todo se decide al final.",
+   "instructions": [
+    "1. Dibujad una cuadrícula de puntos, por ejemplo 4 filas de 4",
+    "2. Por turnos, trazad una línea entre dos puntos vecinos, en horizontal o en vertical",
+    "3. ¿Cierras el cuarto lado de un cuadrado? Escribe tu inicial dentro y juega otra vez enseguida",
+    "4. Cuando no queden líneas por trazar, contad: gana quien tiene más cuadrados"
+   ],
+   "materials": [
+    "Una hoja de papel",
+    "Dos bolígrafos, si es posible de colores distintos"
+   ],
+   "safetyNotes": "Ningún riesgo especial.",
+   "parentTips": "El truco es evitar el mayor tiempo posible trazar el tercer lado de un cuadrado. Deja que tu peque lo descubra solo.",
+   "variations": [
+    "Partida rápida: 3 filas de 3 puntos",
+    "Para expertos: 6 filas de 6 puntos"
+   ]
+  },
+  {
+   "id": "k9005",
+   "title": "Toros y vacas (el número secreto)",
+   "description": "Cada uno esconde un número de cuatro cifras e intenta adivinar el del otro. Un verdadero trabajo de detective.",
+   "instructions": [
+    "1. Cada uno escribe en secreto un número de cuatro cifras distintas, por ejemplo 4271",
+    "2. En tu turno, propón un número de cuatro cifras distintas, por ejemplo 1234",
+    "3. El otro responde: un toro por cada cifra en su sitio, una vaca por cada cifra que está pero en otro sitio. Aquí, 1 toro (el 2) y 2 vacas (el 1 y el 4)",
+    "4. Apuntad cada intento y su respuesta, y le toca al otro",
+    "5. Gana quien encuentra primero el número del otro"
+   ],
+   "materials": [
+    "Una hoja y un bolígrafo para cada uno"
+   ],
+   "safetyNotes": "Ningún riesgo especial.",
+   "parentTips": "Empezad con tres cifras y piensa en voz alta: «Si el 2 está bien, entonces…». Tu peque enseguida seguirá solo.",
+   "variations": [
+    "Más fácil: solo tres cifras",
+    "En equipo: un adulto y un niño adivinan juntos"
+   ]
+  },
+  {
+   "id": "k9006",
+   "title": "Tres en raya con fichas",
+   "description": "Un pariente muy antiguo del tres en raya, pero aquí las fichas se mueven. Tres piedrecitas cada uno y un tablero dibujado en diez segundos.",
+   "instructions": [
+    "1. Dibujad un cuadrado con sus dos diagonales y una cruz en el centro: salen 9 puntos donde se cruzan las líneas",
+    "2. Por turnos, poned una de vuestras tres fichas en un punto libre",
+    "3. Con las seis puestas, moved por turnos una ficha propia a un punto vecino libre, siguiendo una línea",
+    "4. Gana quien alinea primero sus tres fichas"
+   ],
+   "materials": [
+    "Papel y bolígrafo",
+    "3 fichas cada uno: piedrecitas, botones, monedas"
+   ],
+   "safetyNotes": "No jugar con un niño menor de 3 años cerca: podría tragarse las fichas.",
+   "parentTips": "Si siempre gana quien empieza, no dejéis poner la primera ficha en el centro: la partida se iguala.",
+   "variations": [
+    "Más libre: una ficha puede ir a cualquier punto vacío",
+    "Fuera: el tablero dibujado con tiza o en la arena"
+   ]
+  },
+  {
+   "id": "k9007",
+   "title": "La morra",
+   "description": "Un juego de dedos muy antiguo que todavía se juega en Italia. Todos sacan dedos a la vez y gritan el total que imaginan.",
+   "instructions": [
+    "1. Cara a cara, con el puño cerrado",
+    "2. Contad hasta tres. A la vez, mostrad de 0 a 5 dedos de una mano y decid el total que imagináis para las dos manos",
+    "3. Quien haya dicho el total correcto gana un punto. Si no acierta nadie o aciertan los dos, se repite",
+    "4. Gana el primero que llega a tres puntos"
+   ],
+   "materials": [],
+   "safetyNotes": "Ningún riesgo especial.",
+   "parentTips": "Si tu peque saca 2 dedos, el total estará entre 2 y 7: deja que descubra que puede descartar respuestas.",
+   "variations": [
+    "Con tres o cuatro: el total sube rápido, y el cálculo también",
+    "Para aprender idiomas: contad en inglés, en francés…"
+   ]
+  },
+  {
+   "id": "k9008",
+   "title": "Los brotes",
+   "description": "Tres puntos en una hoja y el dibujo crece solo. Se unen puntos, se añade uno nuevo y se intenta bloquear al otro.",
+   "instructions": [
+    "1. Dibujad tres puntos bien separados",
+    "2. En tu turno, traza una línea, recta o curva, entre dos puntos, o de un punto a sí mismo. Después añade un punto nuevo sobre esa línea",
+    "3. Una línea nunca puede tocar ni cruzar otra",
+    "4. Un punto no puede tener más de tres líneas (un bucle cuenta como dos). Con tres, está cerrado",
+    "5. Gana quien traza la última línea posible"
+   ],
+   "materials": [
+    "Una hoja de papel",
+    "Dos bolígrafos, si es posible de colores distintos"
+   ],
+   "safetyNotes": "Ningún riesgo especial.",
+   "parentTips": "Usad una hoja grande y guardad el dibujo: al final suele parecer una planta o un monstruo para colorear.",
+   "variations": [
+    "Partida corta: empezar con dos puntos",
+    "Al revés: quien traza la última línea pierde"
+   ]
+  },
+  {
+   "id": "k9009",
+   "title": "Acchi muite hoi (¡mira hacia allí!)",
+   "description": "Un gran clásico de los patios japoneses. Se juega a piedra, papel o tijera y luego hay que resistirse al dedo que señala.",
+   "instructions": [
+    "1. Cara a cara, jugad a piedra, papel o tijera",
+    "2. Quien gana pone un dedo delante de la cara del otro y dice «acchi muite… ¡hoi!» («¡mira hacia allí!»)",
+    "3. Al decir «¡hoi!», señala arriba, abajo, a la izquierda o a la derecha. En ese mismo instante, el otro gira la cabeza hacia una de esas direcciones",
+    "4. Misma dirección: gana quien ha señalado. Dirección distinta: se vuelve a piedra, papel o tijera"
+   ],
+   "materials": [],
+   "safetyNotes": "Mantened el dedo lejos de la cara.",
+   "parentTips": "Mantened un ritmo rápido, eso es lo que hace reír. Y deja que tu peque señale a menudo: hacer girar la cabeza a un adulto es irresistible.",
+   "variations": [
+    "Gana quien llega primero a tres",
+    "A cámara lenta para aprender, y cada vez más rápido"
+   ]
   }
  ]
 }

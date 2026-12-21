@@ -1614,6 +1614,127 @@
     "Einfacher: mit beiden Händen fangen oder mit drei Nüssen beginnen",
     "Das große Finale: alle fünf hochwerfen und mit dem Handrücken auffangen. Jede gefangene Nuss zählt einen Punkt"
    ]
+  },
+  {
+   "id": "k9004",
+   "title": "Käsekästchen",
+   "description": "Punkte verbinden, abwechselnd je ein Strich. Wer ein Kästchen schließt, bekommt es und ist noch einmal dran. Entschieden wird es erst am Schluss.",
+   "instructions": [
+    "1. Zeichnet ein Raster aus Punkten, zum Beispiel 4 Reihen mit je 4 Punkten",
+    "2. Zieht abwechselnd einen Strich zwischen zwei benachbarten Punkten, waagerecht oder senkrecht",
+    "3. Du schließt die vierte Seite eines Kästchens? Schreib deinen Anfangsbuchstaben hinein und mach gleich noch einen Strich",
+    "4. Wenn kein Strich mehr möglich ist, wird gezählt: Wer die meisten Kästchen hat, gewinnt"
+   ],
+   "materials": [
+    "Ein Blatt Papier",
+    "Zwei Stifte, möglichst in verschiedenen Farben"
+   ],
+   "safetyNotes": "Kein besonderes Risiko.",
+   "parentTips": "Der Trick: so lange wie möglich keine dritte Seite zeichnen. Lass dein Kind das selbst herausfinden.",
+   "variations": [
+    "Schnelle Runde: 3 Reihen mit 3 Punkten",
+    "Für Profis: 6 Reihen mit 6 Punkten"
+   ]
+  },
+  {
+   "id": "k9005",
+   "title": "Bullen und Kühe (die Geheimzahl)",
+   "description": "Jeder versteckt eine vierstellige Zahl und versucht, die des anderen zu erraten. Echte Detektivarbeit.",
+   "instructions": [
+    "1. Jeder schreibt heimlich eine Zahl mit vier verschiedenen Ziffern auf, zum Beispiel 4271",
+    "2. Wer dran ist, nennt eine Zahl mit vier verschiedenen Ziffern, zum Beispiel 1234",
+    "3. Der andere antwortet: ein Bulle für jede Ziffer an der richtigen Stelle, eine Kuh für jede richtige Ziffer an der falschen Stelle. Hier 1 Bulle (die 2) und 2 Kühe (die 1 und die 4)",
+    "4. Schreibt jeden Versuch mit der Antwort auf, dann ist der andere dran",
+    "5. Wer zuerst die Zahl des anderen findet, gewinnt"
+   ],
+   "materials": [
+    "Je ein Blatt Papier und ein Stift"
+   ],
+   "safetyNotes": "Kein besonderes Risiko.",
+   "parentTips": "Fangt mit drei Ziffern an und denk laut: „Wenn die 2 stimmt, dann …“ Dein Kind übernimmt schnell.",
+   "variations": [
+    "Einfacher: nur drei Ziffern",
+    "Im Team: Ein Erwachsener und ein Kind raten zusammen"
+   ]
+  },
+  {
+   "id": "k9006",
+   "title": "Dreier-Mühle",
+   "description": "Ein uralter Verwandter von Tic-Tac-Toe, nur dass sich die Steine bewegen. Jeder hat drei Steinchen, das Spielfeld ist in zehn Sekunden gezeichnet.",
+   "instructions": [
+    "1. Zeichnet ein Quadrat mit beiden Diagonalen und einem Kreuz in der Mitte: So entstehen 9 Punkte, an denen sich Linien treffen",
+    "2. Setzt abwechselnd einen eurer drei Steine auf einen freien Punkt",
+    "3. Liegen alle sechs, zieht ihr abwechselnd einen eigenen Stein entlang einer Linie auf einen freien Nachbarpunkt",
+    "4. Wer zuerst seine drei Steine in einer Reihe hat, gewinnt"
+   ],
+   "materials": [
+    "Papier und Stift",
+    "Je 3 Spielsteine: Kieselsteine, Knöpfe, Münzen"
+   ],
+   "safetyNotes": "Nicht, wenn ein Kind unter 3 Jahren in der Nähe ist: Es könnte die Spielsteine verschlucken.",
+   "parentTips": "Gewinnt immer, wer anfängt? Dann darf der erste Stein nicht in die Mitte: So wird es wieder fair.",
+   "variations": [
+    "Freier: Ein Stein darf auf jeden leeren Punkt ziehen",
+    "Draußen: das Feld mit Kreide oder in den Sand zeichnen"
+   ]
+  },
+  {
+   "id": "k9007",
+   "title": "Morra",
+   "description": "Ein uraltes Fingerspiel, das in Italien noch heute gespielt wird. Alle zeigen gleichzeitig Finger und rufen die Summe, die sie erwarten.",
+   "instructions": [
+    "1. Stellt euch gegenüber, die Faust geschlossen",
+    "2. Zählt bis drei. Zeigt gleichzeitig 0 bis 5 Finger einer Hand und ruft die Summe, die ihr für beide Hände erwartet",
+    "3. Wer die richtige Summe gerufen hat, bekommt einen Punkt. Hat es keiner oder haben es beide, geht es noch einmal los",
+    "4. Wer zuerst drei Punkte hat, gewinnt"
+   ],
+   "materials": [],
+   "safetyNotes": "Kein besonderes Risiko.",
+   "parentTips": "Zeigt dein Kind 2 Finger, liegt die Summe zwischen 2 und 7: Lass es selbst entdecken, dass manche Antworten ausscheiden.",
+   "variations": [
+    "Zu dritt oder viert: Die Summe wird schnell größer, das Rechnen auch",
+    "Beim Sprachenlernen: auf Englisch oder Französisch zählen"
+   ]
+  },
+  {
+   "id": "k9008",
+   "title": "Sprouts (das Sprossenspiel)",
+   "description": "Drei Punkte auf einem Blatt, und die Zeichnung wächst von allein. Punkte verbinden, einen neuen setzen und den anderen blockieren.",
+   "instructions": [
+    "1. Zeichnet drei Punkte mit viel Abstand",
+    "2. Wer dran ist, zieht eine gerade oder krumme Linie zwischen zwei Punkten oder von einem Punkt zu ihm selbst zurück. Danach kommt ein neuer Punkt auf diese Linie",
+    "3. Eine Linie darf nie eine andere berühren oder kreuzen",
+    "4. Ein Punkt darf höchstens drei Linien haben (eine Schleife zählt doppelt). Bei drei ist er geschlossen",
+    "5. Wer die letzte mögliche Linie zieht, gewinnt"
+   ],
+   "materials": [
+    "Ein Blatt Papier",
+    "Zwei Stifte, möglichst in verschiedenen Farben"
+   ],
+   "safetyNotes": "Kein besonderes Risiko.",
+   "parentTips": "Nehmt ein großes Blatt und hebt die Zeichnung auf: Am Ende sieht sie oft wie eine Pflanze oder ein Monster zum Ausmalen aus.",
+   "variations": [
+    "Kurze Runde: mit zwei Punkten beginnen",
+    "Andersherum: Wer die letzte Linie zieht, verliert"
+   ]
+  },
+  {
+   "id": "k9009",
+   "title": "Acchi muite hoi (Schau dahin!)",
+   "description": "Ein Klassiker von japanischen Schulhöfen. Erst Schere, Stein, Papier, dann heißt es: dem zeigenden Finger widerstehen.",
+   "instructions": [
+    "1. Stellt euch gegenüber und spielt Schere, Stein, Papier",
+    "2. Wer gewinnt, hält den Finger vor das Gesicht des anderen und sagt „Acchi muite … hoi!“ („Schau dahin!“)",
+    "3. Bei „hoi!“ zeigt er nach oben, unten, links oder rechts. Im selben Moment dreht der andere den Kopf in eine dieser Richtungen",
+    "4. Gleiche Richtung: Wer gezeigt hat, gewinnt. Andere Richtung: zurück zu Schere, Stein, Papier"
+   ],
+   "materials": [],
+   "safetyNotes": "Den Finger mit genug Abstand zum Gesicht halten.",
+   "parentTips": "Haltet das Tempo hoch, das macht es so lustig. Und lass dein Kind oft zeigen: Einem Erwachsenen den Kopf zu verdrehen ist unwiderstehlich.",
+   "variations": [
+    "Wer zuerst dreimal gewinnt",
+    "Zum Lernen in Zeitlupe, dann immer schneller"
+   ]
   }
  ]
 }
