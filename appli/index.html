@@ -1177,7 +1177,7 @@ function renderGames(){
     gameList=fit.filter(function(x){return S.ages.some(function(a){return x.ages.indexOf(a)>=0;});});
     gameList.forEach(function(x){
       var c=el('button','card song');c.type='button';
-      var f=el('span','flag',x.coop?'🤝':'🎲');f.setAttribute('aria-hidden','true');c.appendChild(f);
+      var f=el('span','flag',x.icon||'🎲');f.setAttribute('aria-hidden','true');c.appendChild(f);
       var d=el('span');d.appendChild(el('h3',null,bookTitle(x)));d.appendChild(el('p','muted',[bookFrom(x),gamePlayers(x),gameTime(x),x.coop?l.gmCoop:'',x.fav?'💛':''].filter(Boolean).join(' · ')));c.appendChild(d);
       c.addEventListener('click',function(){openGame(x);});box.appendChild(c);
     });
@@ -1188,7 +1188,7 @@ function renderGames(){
 }
 function openGame(x){
   current=null;mode='game';var l=L(),b=$('s-body');b.innerHTML='';
-  var h=el('h2',null,'🎲 '+bookTitle(x));h.id='s-title';b.appendChild(h);
+  var h=el('h2',null,(x.icon||'🎲')+' '+bookTitle(x));h.id='s-title';b.appendChild(h);
   b.appendChild(el('p','muted',(bookTitle(x)!==x.title&&S.lang!=='fr'?x.title+' · ':'')+x.by));
   var tg=el('div','tags');[x.fav?l.bkFav:'',bookFrom(x),gamePlayers(x),gameTime(x),x.coop?l.gmCoop:''].filter(Boolean).forEach(function(t){tg.appendChild(el('span','tag',t));});b.appendChild(tg);
   sec(b,l.gmAbout,el('p',null,tx(x.about)));

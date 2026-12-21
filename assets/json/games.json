@@ -1,8 +1,9 @@
 {
- "note": "Board and card games to play together, by age. To add a game: copy an entry, give it a new unique id, 'title' = international title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age printed by the publisher (never lower), 'players' = [min, max], optional 'min' = [shortest, longest] minutes, optional 'coop': true when everyone wins or loses together, 'by' = author or publisher, 'about', 'start' (tip for a first game) and 'nobox' (similar game without buying anything) in fr/en/ja/de/es. 'fav': true only for a game our own kids loved (💛 tag). No box images (copyright), no shop links. Check official recalls first: Kluster is left out on purpose (strong magnets, recalled in the UK in March 2026 and in Canada in December 2023).",
+ "note": "Board and card games to play together, by age. To add a game: copy an entry, give it a new unique id, 'icon' = one emoji that hints at the game, 'title' = international title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age printed by the publisher (never lower), 'players' = [min, max], optional 'min' = [shortest, longest] minutes, optional 'coop': true when everyone wins or loses together, 'by' = author or publisher, 'about', 'start' (tip for a first game) and 'nobox' (similar game without buying anything) in fr/en/ja/de/es. 'fav': true only for a game our own kids loved (💛 tag). No box images (copyright), no shop links. Check official recalls first: Kluster is left out on purpose (strong magnets, recalled in the UK in March 2026 and in Canada in December 2023).",
  "items": [
   {
    "id": "gagne-ton-papa",
+   "icon": "🧩",
    "title": "Gagne ton papa !",
    "ages": [
     "3-5",
@@ -43,6 +44,7 @@
   },
   {
    "id": "puissance-4",
+   "icon": "🔴",
    "title": "Connect 4",
    "t": {
     "fr": "Puissance 4",
@@ -88,6 +90,7 @@
   },
   {
    "id": "halli-galli",
+   "icon": "🛎️",
    "title": "Halli Galli",
    "t": {
     "ja": "ハリガリ"
@@ -130,6 +133,7 @@
   },
   {
    "id": "uno",
+   "icon": "🃏",
    "title": "UNO",
    "t": {
     "fr": "Uno",
@@ -170,6 +174,7 @@
   },
   {
    "id": "mito",
+   "icon": "🤫",
    "title": "Cheating Moth",
    "t": {
     "fr": "Mito",
@@ -214,6 +219,7 @@
   },
   {
    "id": "exploding-kittens",
+   "icon": "🙀",
    "title": "Exploding Kittens",
    "ages": [
     "6-8",
@@ -254,6 +260,7 @@
   },
   {
    "id": "dixit",
+   "icon": "🎨",
    "title": "Dixit",
    "t": {
     "ja": "ディクシット"
@@ -297,6 +304,7 @@
   },
   {
    "id": "rummikub",
+   "icon": "🔢",
    "title": "Rummikub",
    "t": {
     "ja": "ラミィキューブ"
@@ -340,6 +348,7 @@
   },
   {
    "id": "ile-interdite",
+   "icon": "🏝️",
    "title": "Forbidden Island",
    "t": {
     "fr": "L'Île interdite",
@@ -386,6 +395,7 @@
   },
   {
    "id": "loups-garous",
+   "icon": "🐺",
    "title": "The Werewolves of Miller's Hollow",
    "t": {
     "fr": "Les Loups-garous de Thiercelieux",
@@ -431,6 +441,7 @@
   },
   {
    "id": "premier-verger",
+   "icon": "🍎",
    "title": "First Orchard",
    "t": {
     "fr": "Mon premier verger",
@@ -477,6 +488,7 @@
   },
   {
    "id": "concept-kids",
+   "icon": "🐘",
    "title": "Concept Kids: Animals",
    "t": {
     "fr": "Concept Kids Animaux",
@@ -522,6 +534,7 @@
   },
   {
    "id": "rhino-hero",
+   "icon": "🦏",
    "title": "Rhino Hero",
    "t": {
     "fr": "Super Rhino !",
@@ -566,6 +579,7 @@
   },
   {
    "id": "dobble",
+   "icon": "👀",
    "title": "Dobble",
    "t": {
     "ja": "ドブル"
@@ -608,6 +622,7 @@
   },
   {
    "id": "similo",
+   "icon": "🔍",
    "title": "Similo",
    "ages": [
     "6-8",
@@ -648,6 +663,7 @@
   },
   {
    "id": "just-one",
+   "icon": "✏️",
    "title": "Just One",
    "t": {
     "ja": "ジャスト・ワン"
@@ -692,6 +708,7 @@
   },
   {
    "id": "the-mind",
+   "icon": "🧠",
    "title": "The Mind",
    "t": {
     "ja": "ザ・マインド"
