@@ -1,5 +1,5 @@
 {
- "note": "Books and shows to enjoy together, by age. To add a title: copy an entry, give it a new unique id, kind 'book', 'show' or 'film', 'title' = original title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age (Common Sense Media or publisher), 'by' = author or channel and years, 'about' and 'after' in fr/en/ja (de/es optional, English is used if missing), optional 'also': 'book' or 'show' when the story also exists in the other form (it then shows under both filters), 'fav': true for a title our own kids loved (shows a 💛 tag; leave it out for a suggestion), optional 'ours' = a personal line in fr/en/ja. No cover images (copyright).",
+ "note": "Books and shows to enjoy together, by age. To add a title: copy an entry, give it a new unique id, kind 'book', 'show' or 'film', 'title' = original title, optional 't' = local titles (fr/ja/de/es), 'ages' = age bands (0-2, 3-5, 6-8, 9-12, 13-16), 'from' = minimum age (Common Sense Media or publisher), 'by' = author or channel and years, 'about' and 'after' in fr/en/ja (de/es optional, English is used if missing), optional 'also': 'book' or 'show' when the story also exists in the other form (it then shows under both filters). The 💛 count comes from readers' favourites, by 'id': never change an id once published. No cover images (copyright).",
  "items": [
   {
    "id": "team-umizoomi",
@@ -23,8 +23,7 @@
     "ja": "家の中や外で「形さがし」。まる、さんかく、しかくを最初に見つけるのはだれ？",
     "de": "Eine Formenjagd zu Hause oder draußen: Wer findet zuerst einen Kreis, ein Dreieck, ein Rechteck?",
     "es": "Una caza de formas en casa o en la calle: ¿quién encuentra primero un círculo, un triángulo y un rectángulo?"
-   },
-   "fav": true
+   }
   },
   {
    "id": "tumble-leaf",
@@ -48,8 +47,7 @@
     "ja": "自分たちの「見つけ箱」を作りましょう。じょうご、磁石、ばね、懐中電灯など身近な物を入れて、何ができるかいっしょに試します。",
     "de": "Bastelt eure eigene Fundkiste: Legt einen Alltagsgegenstand hinein (Trichter, Magnet, Feder, Taschenlampe) und probiert zusammen aus, was man alles damit machen kann.",
     "es": "Haced vuestra caja de hallazgos: meted un objeto cotidiano (un embudo, un imán, un muelle, una linterna) y descubrid juntos todo lo que se puede hacer con él."
-   },
-   "fav": true
+   }
   },
   {
    "id": "mouk",
@@ -77,8 +75,7 @@
     "ja": "地図や地球儀でその回の国をさがして、その国の料理をいっしょに作ってみましょう。",
     "de": "Sucht das Land der Folge auf einer Karte oder einem Globus und dann ein Gericht von dort, das ihr zusammen kocht.",
     "es": "Buscad el país del episodio en un mapa o un globo terráqueo, y luego un plato de allí para cocinar juntos."
-   },
-   "fav": true
+   }
   },
   {
    "id": "creative-galaxy",
@@ -102,8 +99,7 @@
     "ja": "最後の工作を、家にある紙、のり、ペットボトルのふた、絵の具でまねして作ってみましょう。",
     "de": "Macht die Bastelei vom Ende mit dem nach, was ihr zu Hause habt: Papier, Kleber, Deckel, Farbe.",
     "es": "Repetid la manualidad del final con lo que tengáis en casa: papel, pegamento, tapones, pintura."
-   },
-   "fav": true
+   }
   },
   {
    "id": "wishenpoof",
@@ -127,8 +123,7 @@
     "ja": "「もし願いがひとつかなうなら」ごっこ。ひとりずつ願いを言って、魔法なしで少しだけ本当にかなえる方法をいっしょに考えます。",
     "de": "Spielt „Wenn ich einen Wunsch frei hätte“: Jeder wünscht sich etwas, dann überlegt ihr zusammen, wie ein kleines Stück davon wirklich wahr werden kann, ohne Zauberei.",
     "es": "Jugad a «Si tuviera un deseo»: cada uno pide uno y luego pensáis juntos cómo hacer realidad un poquito, de verdad y sin magia."
-   },
-   "fav": true
+   }
   },
   {
    "id": "daniel-tiger",
@@ -155,8 +150,7 @@
     "ja": "ダニエルの短い歌をふだんの生活でも使いましょう。怒りそうなときは、「深呼吸して4つ数えよう」の歌をいっしょに。",
     "de": "Nutzt seine kleinen Lieder im echten Leben: Wenn die Wut kommt, singt zusammen das Lied vom tiefen Durchatmen und Bis-vier-Zählen.",
     "es": "Usad sus cancioncitas en la vida real: cuando llegue un enfado, cantad juntos la de respirar hondo y contar hasta cuatro."
-   },
-   "fav": true
+   }
   },
   {
    "id": "curious-george",
@@ -187,7 +181,6 @@
     "de": "Leiht eines der Originalbücher in der Bücherei aus. Dann darf dein Kind neugierig sein: Es stellt eine Frage, und ihr probiert es aus (schwimmt es oder geht es unter?).",
     "es": "Tomad prestado uno de los libros originales en la biblioteca. Luego deja que el niño sea curioso: hace una pregunta y lo probáis para ver qué pasa (¿flota o se hunde?)."
    },
-   "fav": true,
    "also": "book"
   },
   {
@@ -218,8 +211,7 @@
     "ja": "その回のテーマからひとつ選んで、家で小さな実験を。種をまく、氷を日なたでとかす、重曹で火山を作る、など。",
     "de": "Sucht euch eine Frage aus der Folge aus und macht zu Hause ein kleines Experiment: einen Samen pflanzen, einen Eiswürfel in der Sonne schmelzen, einen Natron-Vulkan bauen.",
     "es": "Elegid una pregunta del episodio y haced un pequeño experimento en casa: plantar una semilla, derretir un cubito al sol, un volcán de bicarbonato."
-   },
-   "fav": true
+   }
   },
   {
    "id": "magic-tree-house",
@@ -250,8 +242,7 @@
     "ja": "冒険を読み終えたら、いっしょに旅の地図をかいたり、図書館でその時代の図鑑をさがしたりしましょう。",
     "de": "Zeichnet nach jedem Abenteuer zusammen eine Karte der Reise oder sucht in der Bücherei ein Sachbuch über die besuchte Zeit.",
     "es": "Después de cada aventura, dibujad juntos el mapa del viaje o buscad en la biblioteca un libro sobre la época visitada."
-   },
-   "fav": true
+   }
   },
   {
    "id": "artemis-fowl",
@@ -279,8 +270,7 @@
     "ja": "同じ時期にいっしょに読みましょう（1冊ずつ、または1章ずつ交代で音読）。そして話し合います。アルテミスは悪者？ヒーロー？アルテミスを変えたのは何？",
     "de": "Lest es zur gleichen Zeit (jeder ein eigenes Buch oder abwechselnd ein Kapitel laut), dann redet darüber: Ist Artemis ein Bösewicht oder ein Held? Was bringt ihn dazu, sich zu ändern?",
     "es": "Leedlo a la vez (un ejemplar cada uno, o un capítulo en voz alta por turnos) y luego hablad: ¿Artemis es un villano o un héroe? ¿Qué le hace cambiar?"
-   },
-   "fav": true
+   }
   },
   {
    "id": "percy-jackson",
@@ -312,7 +302,6 @@
     "de": "Spielt „Wer bin ich?“ mit griechischen Göttern und Monstern oder sucht zusammen den echten Mythos hinter einem Kapitel (Medusa, der Minotaurus).",
     "es": "Jugad a «¿Quién soy?» con dioses y monstruos griegos, o buscad juntos el mito real detrás de un capítulo (Medusa, el Minotauro)."
    },
-   "fav": true,
    "also": "show"
   },
   {
@@ -345,7 +334,6 @@
     "de": "Jeder wählt sein Element (Wasser, Erde, Feuer, Luft) und sagt, warum. Dann erfindet ihr zusammen eure Bändiger-Bewegungen und macht ein Zeitlupen-Duell im Wohnzimmer.",
     "es": "Cada uno elige su elemento (agua, tierra, fuego, aire) y explica por qué. Luego inventad juntos los movimientos de control y haced un duelo a cámara lenta en el salón."
    },
-   "fav": true,
    "also": "book"
   },
   {
@@ -375,7 +363,6 @@
     "de": "Erfindet jeder seine eigene Spezialität (Superkraft) mit Stärken und Grenzen, zeichnet euer Heldenkostüm und erzählt von eurer ersten Mission.",
     "es": "Inventad cada uno vuestro «don» (superpoder) con sus puntos fuertes y sus límites, dibujad vuestro traje de héroe y contad vuestra primera misión."
    },
-   "fav": true,
    "also": "book"
   },
   {
@@ -408,7 +395,6 @@
     "de": "Zeichnet zusammen eine Karte von Xadia und erfindet euer eigenes magisches Wesen: Name, Kraft, was es frisst.",
     "es": "Dibujad juntos el mapa de Xadia e inventad vuestra propia criatura mágica: su nombre, su poder, qué come."
    },
-   "fav": true,
    "also": "book"
   },
   {
@@ -556,8 +542,7 @@
     "ja": "散歩に出て「トトロの家」をさがしましょう。大きな木、枝のトンネル、どんぐりひろい。",
     "de": "Macht einen Spaziergang und sucht Totoros Zuhause: einen großen Baum, einen Tunnel aus Ästen, Eicheln zum Sammeln.",
     "es": "Salid de paseo a buscar la casa de Totoro: un árbol grande, un túnel de ramas, bellotas para recoger."
-   },
-   "fav": true
+   }
   },
   {
    "id": "kiki",
@@ -704,8 +689,7 @@
     "ja": "寝る前に、部屋の中のものに順番に「おやすみ」を言って回りましょう。ランプ、ぬいぐるみ、まど…",
     "de": "Macht abends eure eigene Gute-Nacht-Runde durchs Zimmer: die Lampe, das Kuscheltier, das Fenster…",
     "es": "Por la noche, haced vuestra propia ronda de buenas noches por el cuarto: la lámpara, el peluche, la ventana…"
-   },
-   "fav": true
+   }
   },
   {
    "id": "moko-moko",
@@ -733,8 +717,7 @@
     "ja": "ほかの形にも音をつけてみたり、手や体で「もこもこ」してみましょう。",
     "de": "Erfindet eigene Geräusche für andere Formen, oder macht „moko moko“ mit Händen und Körper.",
     "es": "Inventad vuestros propios sonidos para otras formas, o haced «moko moko» con las manos y el cuerpo."
-   },
-   "fav": true
+   }
   },
   {
    "id": "mother-goose",
@@ -759,8 +742,7 @@
     "ja": "ひとつえらんで、いっしょに手あそびを考えましょう。Play Now の「うた」にも入っています。",
     "de": "Sucht euch einen Reim aus und erfindet zusammen die Bewegungen. Einige stehen auch bei den Liedern in Play Now.",
     "es": "Elegid una canción y inventad juntos los gestos. Varias están también en las Canciones de Play Now."
-   },
-   "fav": true
+   }
   },
   {
    "id": "little-blue-truck",
@@ -785,8 +767,7 @@
     "ja": "動物の鳴き声を交代でまねして、そのあと箱と動物のおもちゃでトラックごっこ。",
     "de": "Macht abwechselnd die Tiergeräusche nach und spielt dann Laster mit einer Kiste und Spielzeugtieren.",
     "es": "Haced por turnos los sonidos de los animales y luego jugad a los camiones con una caja y animales de juguete."
-   },
-   "fav": true
+   }
   },
   {
    "id": "ketchup-cornflakes",
@@ -811,8 +792,7 @@
     "ja": "食卓でも続けましょう。「グリーンピースにチョコかける？」先に笑ったほうが負け。",
     "de": "Spielt am Tisch weiter: „Möchtest du Schokolade auf deine Erbsen?“ Wer zuerst lacht, hat verloren.",
     "es": "Seguid el juego en la mesa: «¿Quieres chocolate en los guisantes?» El primero que se ría pierde."
-   },
-   "fav": true
+   }
   },
   {
    "id": "tiger-tea",
@@ -840,8 +820,7 @@
     "ja": "サプライズのお客さん（トラのぬいぐるみ？）を招いてお茶会。いっしょにおやつを用意しましょう。",
     "de": "Veranstaltet eine Teeparty für einen Überraschungsgast (einen Stofftiger?) und bereitet das Essen zusammen vor.",
     "es": "Organizad una merienda para un invitado sorpresa (¿un tigre de peluche?) y preparad juntos la comida."
-   },
-   "fav": true
+   }
   },
   {
    "id": "ten-apples",
@@ -865,8 +844,7 @@
     "ja": "クッションやぬいぐるみで本当にやってみよう。頭にいくつのせられる？",
     "de": "Probiert es echt aus mit Kissen oder Kuscheltieren: Wie viele auf dem Kopf, bevor alles runterfällt?",
     "es": "Probadlo de verdad con cojines o peluches: ¿cuántos en la cabeza antes de que se caiga todo?"
-   },
-   "fav": true
+   }
   },
   {
    "id": "one-fish",
@@ -891,8 +869,7 @@
     "ja": "ドクター・スースふうの生き物を考えて絵にかき、韻をふんだ名前をつけましょう。",
     "de": "Erfindet zusammen ein Wesen im Dr.-Seuss-Stil, malt es und gebt ihm einen Namen, der sich reimt.",
     "es": "Inventad juntos una criatura al estilo de Dr. Seuss, dibujadla y ponedle un nombre que rime."
-   },
-   "fav": true
+   }
   },
   {
    "id": "go-dog-go",
@@ -917,7 +894,6 @@
     "de": "Macht eine Hutparade mit selbst gebastelten Hüten und fragt euch: „Magst du meinen Hut?“",
     "es": "Haced un desfile de sombreros caseros y preguntaos: «¿Te gusta mi sombrero?»"
    },
-   "fav": true,
    "also": "show"
   },
   {
@@ -943,8 +919,7 @@
     "ja": "ひとりずつ役を分けて読んで、次は交代しましょう。",
     "de": "Lest es mit zwei Stimmen, jeder eine Figur, dann tauscht ihr.",
     "es": "Leedlo a dos voces, un personaje cada uno, y luego cambiad."
-   },
-   "fav": true
+   }
   },
   {
    "id": "lost-and-found",
@@ -971,8 +946,7 @@
     "ja": "友だちがさびしいとき、どうしたらわかる？話したあと、クッションで船を作って南極へ出発！",
     "de": "Redet darüber: Woran merkt man, dass sich ein Freund einsam fühlt? Dann baut ihr ein Kissenboot für eine Reise zum Südpol.",
     "es": "Hablad de ello: ¿cómo se sabe que un amigo se siente solo? Luego construid un barco de cojines para viajar al Polo Sur."
-   },
-   "fav": true
+   }
   },
   {
    "id": "here-we-are",
@@ -997,8 +971,7 @@
     "ja": "宇宙人のための「地球ガイド」をいっしょに作りましょう。ぜったい知ってほしいことを絵にかきます。",
     "de": "Macht zusammen euren eigenen „Erdführer“ für einen Außerirdischen: Malt, was er unbedingt wissen muss.",
     "es": "Haced juntos vuestra propia «guía de la Tierra» para un extraterrestre: dibujad lo que tiene que saber sí o sí."
-   },
-   "fav": true
+   }
   },
   {
    "id": "pee-wee-kiwi",
@@ -1022,8 +995,7 @@
     "ja": "地図でニュージーランドをさがして、本物のキーウィ（鳥！）がどんな姿か調べてみましょう。",
     "de": "Sucht Neuseeland auf einer Karte und schaut nach, wie ein echter Kiwi (der Vogel!) aussieht.",
     "es": "Buscad Nueva Zelanda en un mapa y mirad cómo es un kiwi de verdad (¡el pájaro!)."
-   },
-   "fav": true
+   }
   },
   {
    "id": "galloping-galoot",
@@ -1047,8 +1019,7 @@
     "ja": "「人とちがう」ことが役に立ったときの話をしましょう。そのあとクッションで橋を作って、バランスあそび。",
     "de": "Erzählt von einem Mal, als „anders sein“ geholfen hat. Dann baut einen Balancierparcours mit Kissen als Brücke.",
     "es": "Contad una vez en que ser «diferente» ayudó. Luego haced un circuito de equilibrio con cojines como puente."
-   },
-   "fav": true
+   }
   },
   {
    "id": "ours-afrique",
@@ -1076,8 +1047,7 @@
     "ja": "ぬいぐるみでかくれんぼ。本の動物たちのようにヒントを出し合いましょう。",
     "de": "Spielt Verstecken mit einem Kuscheltier und gebt Hinweise wie die Tiere im Buch.",
     "es": "Jugad al escondite con un peluche, dando pistas como los animales del libro."
-   },
-   "fav": true
+   }
   },
   {
    "id": "tournicotte",
@@ -1101,8 +1071,7 @@
     "ja": "モールや紙で小さな人形を作って、音楽に合わせておどらせましょう。",
     "de": "Bastelt zusammen eine kleine Figur aus Pfeifenputzern oder Papier und lasst sie zur Musik tanzen.",
     "es": "Haced juntos un muñequito con limpiapipas o papel y hacedlo bailar con música."
-   },
-   "fav": true
+   }
   },
   {
    "id": "bloub",
@@ -1127,8 +1096,7 @@
     "ja": "お風呂で、浮くおもちゃ・しずむおもちゃで「ぶくぶく」あそび。",
     "de": "Macht in der Badewanne „blub blub“ mit Spielsachen, die schwimmen, und solchen, die untergehen.",
     "es": "En el baño, haced «blub blub» con juguetes que flotan y otros que se hunden."
-   },
-   "fav": true
+   }
   },
   {
    "id": "pomme-rouge",
@@ -1153,8 +1121,7 @@
     "ja": "本物のりんごをいっしょに切って、ひと切れずつだれかにあげましょう。",
     "de": "Teilt einen echten Apfel: Schneidet ihn zusammen, und jeder schenkt jemandem ein Stück.",
     "es": "Compartid una manzana de verdad: cortadla juntos y cada uno regala un trozo a alguien."
-   },
-   "fav": true
+   }
   },
   {
    "id": "du-iz-tak",
@@ -1179,8 +1146,7 @@
     "ja": "鉢に種をまいて、毎日話しかけるための自分たちだけのひみつの言葉を作りましょう。",
     "de": "Pflanzt einen Samen in einen Topf und erfindet eine eigene Geheimsprache, um jeden Tag mit ihm zu reden.",
     "es": "Plantad una semilla en una maceta e inventad vuestro propio idioma secreto para hablarle cada día."
-   },
-   "fav": true
+   }
   },
   {
    "id": "last-stop-market",
@@ -1205,8 +1171,7 @@
     "ja": "いっしょにバスに乗ったり歩いたりして、道で「すてきなもの」を3つ見つけましょう。",
     "de": "Fahrt zusammen Bus oder geht spazieren und sucht unterwegs drei schöne Dinge.",
     "es": "Id juntos en autobús o de paseo y jugad a encontrar tres cosas bonitas por el camino."
-   },
-   "fav": true
+   }
   },
   {
    "id": "wild",
@@ -1234,8 +1199,7 @@
     "ja": "森へおでかけ。どこへ行くか、何を見るか、どの動物になるか、ぜんぶ子どもが決めます。",
     "de": "Ein Ausflug in den Wald, bei dem das Kind alles bestimmt: wohin ihr geht, was ihr anschaut, welches Tier ihr spielt.",
     "es": "Una salida al bosque en la que el niño lo decide todo: adónde ir, qué mirar, a qué animal jugar."
-   },
-   "fav": true
+   }
   },
   {
    "id": "sauver-petit-chat",
@@ -1259,8 +1223,7 @@
     "ja": "ページの細かいところをいっしょにさがして、そのあと工事車両のおもちゃでぬいぐるみ救出作戦。",
     "de": "Sucht zusammen die kleinen Details auf jeder Seite und spielt dann eine Kuscheltier-Rettung mit Spielzeugbaggern.",
     "es": "Buscad juntos los pequeños detalles de cada página y luego montad un rescate de peluche con excavadoras de juguete."
-   },
-   "fav": true
+   }
   },
   {
    "id": "moomin",
@@ -1291,7 +1254,6 @@
     "de": "Geht abends raus, schaut die Sterne an und wünscht euch jeder etwas, wie Mumin.",
     "es": "Por la noche, salid a mirar las estrellas y pedid cada uno un deseo, como Mumin."
    },
-   "fav": true,
    "also": "show"
   },
   {
@@ -1322,8 +1284,7 @@
     "ja": "「女の子向け」「男の子向け」の遊びや色、仕事ってある？なぜ？話し合ってみましょう。",
     "de": "Redet darüber: Gibt es Spiele, Farben oder Berufe „für Mädchen“ oder „für Jungen“? Warum?",
     "es": "Hablad de ello: ¿hay juegos, colores o profesiones «de niñas» o «de niños»? ¿Por qué?"
-   },
-   "fav": true
+   }
   },
   {
    "id": "tamina",
@@ -1348,8 +1309,7 @@
     "ja": "近くの馬を見に行ったり、庭でお馬さんごっこをしたりしましょう。",
     "de": "Besucht Pferde in eurer Nähe oder spielt Pferd und Reiter im Garten.",
     "es": "Id a ver caballos cerca de casa, o jugad a caballo y jinete en el jardín."
-   },
-   "fav": true
+   }
   },
   {
    "id": "merci-a-tous",
@@ -1374,8 +1334,7 @@
     "ja": "それぞれ「ありがとうリスト」を作りましょう。自転車、水泳、料理をだれに教わった？短いお礼の手紙を書いてみて。",
     "de": "Macht jeder eine Dankesliste: Wer hat euch Radfahren, Schwimmen, Kochen beigebracht? Schickt ihnen eine kleine Nachricht.",
     "es": "Haced cada uno vuestra lista de «gracias»: ¿quién os enseñó a montar en bici, nadar, cocinar? Y mandadles una notita."
-   },
-   "fav": true
+   }
   }
  ]
 }

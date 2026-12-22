@@ -1,11 +1,15 @@
 // Play Now anonymous play counter.
 // POST /p  body = idea key (plain text)  -> +1 for (key, visitor's country)
 // GET  /top                              -> ideas most played, by continent
+// POST /heart body = "+key" or "-key"    -> favourite saved / removed: total for that key +1 / -1
+// GET  /hearts                           -> totals of 💛, only for keys saved by MIN_HEARTS families or more
 // Stores no IP, no user id, no cookie, no timestamp of individual plays.
 
 const ORIGINS = ['https://play.izutech.fr'];
 const KEY_RE = /^(?:\d{1,2}-\d{1,2}:[A-Za-z0-9_-]{1,24}|m:[A-Za-z0-9_-]{1,24})$/;
 const MIN_PLAYS = 3; // an idea is listed only once it has at least this many plays
+const HEART_RE = /^([+-])([abg]:[A-Za-z0-9_-]{1,32})$/; // a: activity, b: book/film/show, g: board game
+const MIN_HEARTS = 5; // below this the total is not published at all
 
 function cors(req) {
   const o = req.headers.get('Origin');
@@ -38,6 +42,26 @@ export default {
         'ON CONFLICT (k, country) DO UPDATE SET n = n + 1'
       ).bind(k, country, continent, day).run();
       return new Response(null, { status: 204, headers: h });
+    }
+
+    if (url.pathname === '/heart' && req.method === 'POST') {
+      if (!ORIGINS.includes(req.headers.get('Origin'))) return new Response(null, { status: 204, headers: h });
+      const m = HEART_RE.exec((await req.text()).trim().slice(0, 40));
+      if (!m) return new Response(null, { status: 204, headers: h });
+      const sql = m[1] === '+'
+        ? 'INSERT INTO hearts (k, n) VALUES (?1, 1) ON CONFLICT (k) DO UPDATE SET n = n + 1'
+        : 'UPDATE hearts SET n = MAX(n - 1, 0) WHERE k = ?1';
+      await env.DB.prepare(sql).bind(m[2]).run();
+      return new Response(null, { status: 204, headers: h });
+    }
+
+    if (url.pathname === '/hearts' && req.method === 'GET') {
+      const rows = await env.DB.prepare('SELECT k, n FROM hearts WHERE n >= ?1').bind(MIN_HEARTS).all();
+      const hearts = {};
+      for (const r of rows.results) hearts[r.k] = r.n;
+      return new Response(JSON.stringify({ min: MIN_HEARTS, hearts }), {
+        headers: { ...h, 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=600' },
+      });
     }
 
     if (url.pathname === '/top' && req.method === 'GET') {
