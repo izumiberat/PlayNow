@@ -1919,6 +1919,314 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "h0005",
+      "title": "Hide and Seek with a Safe Base",
+      "description": "Hide and seek where you have to get back to base before you're caught… and where you can still go out to save the others.",
+      "instructions": [
+        "1. Choose a base (a tree, a wall) and the limits of the playing area. The seeker counts to 20 at the base while the others hide",
+        "2. The seeker goes looking. Anyone they touch is a prisoner and waits at the base",
+        "3. Touch the base before you're caught and you're home: it's a safe zone",
+        "4. A player who is safe can go back out to free the prisoners: they must get back to the base and shout \"All free!\" without being caught",
+        "5. The round ends when everyone is caught or home. The first one caught seeks next"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Play well away from the road, with clear limits and a signal that brings everyone back.",
+      "parentTips": "Older kids love it when you're the seeker. No guarding the base: the seeker stays at least ten paces away.",
+      "variations": [
+        "No tagging: spot someone, then race to touch the base and shout their name",
+        "At dusk with a torch: you're caught when the beam lands on you"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0006",
+      "title": "Kick the Can",
+      "description": "Hide and seek where one good kick frees all the prisoners.",
+      "instructions": [
+        "1. Draw a circle and put the \"can\" in the middle. One player kicks it: the keeper fetches it and puts it back while the others hide",
+        "2. The keeper goes looking. When they see someone, they run back, put a foot on the can and call out the name and hiding place: that player is now a prisoner by the circle",
+        "3. Anyone still free can dash out and kick the can, shouting \"Kick the can!\": all the prisoners are free",
+        "4. The keeper wins when everyone is caught. The first one caught keeps the can next"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "A plastic bottle with a little water in it, or a ball",
+        "Chalk or a stick to draw the circle"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Use a plastic bottle or a ball rather than a tin can, which can cut. Stay away from the road and windows.",
+      "parentTips": "Set a time limit, say ten minutes: if the keeper hasn't caught everyone, the hiders win.",
+      "variations": [
+        "Two keepers when there are more than eight of you",
+        "Swap jackets behind a tree: if the keeper calls the wrong name, it doesn't count"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0007",
+      "title": "Cops and Robbers",
+      "description": "Two teams, one jail, and escapes right up to the last minute.",
+      "instructions": [
+        "1. Make two teams and choose a jail (a tree, a bench) and the limits of the playing area",
+        "2. The robbers get 30 seconds to run. Then the cops give chase",
+        "3. A robber who is touched goes to jail and stays there",
+        "4. A free robber can release the prisoners with a hand tap, as long as they aren't touched themselves",
+        "5. The cops win if they catch everyone before time is up. Then swap roles"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Away from the road, with clear limits. Touch, don't push.",
+      "parentTips": "Join the smaller team. Ten minutes a round is plenty.",
+      "variations": [
+        "The prisoners make a chain that gets longer: touching the first one frees them all",
+        "The robbers have a treasure to bring back to their camp"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0008",
+      "title": "Sardines",
+      "description": "Hide and seek in reverse: only one person hides, and everyone who finds them squeezes in too.",
+      "instructions": [
+        "1. One person hides while everyone else counts to 30",
+        "2. Everyone goes looking separately, without talking",
+        "3. If you find them, say nothing: wait until nobody's looking and hide with them",
+        "4. Squash up like sardines, without laughing, until the last player finds you. The first to arrive hides next"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "3+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Rule out hiding places that shut (chests, freezers, washing machines), heights and the street.",
+      "parentTips": "When it's your turn, choose somewhere slightly too small: the giggles are part of the game.",
+      "variations": [
+        "Indoors with the lights off, for older ones",
+        "In pairs with younger children"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0012",
+      "title": "One Exercise, One Basket",
+      "description": "Some children think better when they move. One exercise, a few shots, and on to the next.",
+      "instructions": [
+        "1. Cut the homework into small pieces: one exercise, three lines, five words",
+        "2. The child does one piece, then runs off to shoot until they score",
+        "3. As soon as the ball goes in, it's on to the next piece",
+        "4. After the last piece, the winning shot: this time you're defending"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "Today's homework",
+        "A ball and a hoop, or rolled-up socks and a waste-paper basket"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "The basket isn't a reward, it's a break for the body. Let your teen choose the size of the pieces and the pace.",
+      "variations": [
+        "No hoop: ten jumps, a run down the corridor or a shot at goal",
+        "For learning by heart: one answer with every pass of the ball"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0016",
+      "title": "The Secret Wink",
+      "description": "One of you sends the others to sleep with a wink. Can you work out who before you nod off?",
+      "instructions": [
+        "1. Prepare one slip of paper per player and mark just one with a cross. Everyone draws one without showing it",
+        "2. Whoever has the cross is the winker. Sit in a circle, look at each other and chat normally",
+        "3. The winker winks secretly. If you get a wink, count to five, then fall asleep, snoring",
+        "4. If you think you know who it is, say \"I accuse!\" If you're right, you win. If you're wrong, you fall asleep too",
+        "5. The winker wins if only two players are still awake"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Slips of paper and a pen"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "The best naps are the most theatrical: show them how it's done.",
+      "variations": [
+        "Standing up, wandering round the room and shaking hands",
+        "With a detective: only they can accuse, and they get three guesses"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

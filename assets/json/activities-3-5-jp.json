@@ -4210,6 +4210,316 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "h0001",
+      "title": "あとちょっとだったのに！",
+      "description": "にげる子どもを追いかけて、あと少しでつかまえる…というところで、大人が思いきりおかしな失敗をします。",
+      "instructions": [
+        "1. 子どもがにげたら、「今度こそつかまえるぞ！」と言いながら追いかける",
+        "2. つかまえる直前に失敗する。うでが頭の上で空ぶりしたり、床にばたんとたおれたり",
+        "3. 「あれ？ここにいたのに！どうやってにげたの？」と大げさにおどろく",
+        "4. 笑っているあいだ、失敗のしかたを変えながらくり返す"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "階段や家具の角からはなれた、広い場所で遊びましょう。",
+      "parentTips": "子どものほうが速くてかしこい、というのがこの遊びの大事なところ。くすぐったり、本当につかまえたりするのは、子どもがやってほしがったときだけに。",
+      "variations": [
+        "つかまえても、うでが「ふにゃふにゃ」でにげられてしまう",
+        "すぐ後ろにいるのに気づかず、あちこちさがし回る"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0002",
+      "title": "大人が必ず負けるまくら合戦",
+      "description": "いちばん強いのは子ども、というまくら合戦です。大人は少しだけがんばって、そのあと大げさにたおれます。",
+      "instructions": [
+        "1. やわらかいまくらを1つずつ持つ。約束は2つ：頭はねらわない、だれかが「ストップ」と言ったらすぐやめる",
+        "2. 「だれにも負けたことがないんだぞ！」といばってみせる",
+        "3. 当たるたびに、よろよろ、くるくる、ばたん",
+        "4. 「もう1回勝負だ！」と起き上がって、また負ける"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "やわらかいまくら（ファスナーが当たらないもの）"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "めがねははずし、電気スタンドやこわれやすい物は遠ざけましょう。頭はねらいません。",
+      "parentTips": "子どもが中心で、勝つのも子ども。笑い声に合わせて続けましょう。強すぎるときは「もう少しやさしくね」とだけ言って、また始めます。",
+      "variations": [
+        "子どもが何人かいるとき：みんな対大人",
+        "まるめたくつ下を雪玉にして"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0003",
+      "title": "ベッドから落としてみて！",
+      "description": "「だれもここから動かせないぞ！」といばる大人を、子どもが押します。少しだけがんばって…ごろんと床へ。大人の負けです。",
+      "instructions": [
+        "1. 低いベッドのはしにすわって「だれもここから落とせないぞ！」と言う",
+        "2. 子どもが押す。おもしろくなるくらいに、少しだけがんばる",
+        "3. 「うわあー！」と言いながら、床にすべり落ちる",
+        "4. 「今のはまぐれだ！」と言ってベッドにもどり、もう1回"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "低いベッドかソファ",
+        "床に置くクッション"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "床にクッションを置き、本当に落ちるのではなく、すべりおりましょう。子どもはベッドのまん中に。",
+      "parentTips": "リーダーは子ども。もう1回やるかどうかも子どもが決めます。大きい人が弱くなる「さかさま」が、大笑いと自信につながります。",
+      "variations": [
+        "子どもが何人かいるとき：力を合わせて大人を押す",
+        "大人が「だいじなクッション」をかかえ、子どもがそれを取る"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0004",
+      "title": "くつ下とりっこ",
+      "description": "床にすわって、自分のくつ下を守りながら相手のくつ下をぬがせます。大人は、とことんくやしがる役です。",
+      "instructions": [
+        "1. 2人ともくつ下をはいて、床にすわる",
+        "2. 合図で、相手のくつ下を取りにいく。すわったままか、ひざ立ちで",
+        "3. 取られたら「お気に入りのくつ下があ！」と大げさにくやしがる",
+        "4. 先に相手のくつ下を2つとも取った人の勝ち"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "くつ下を1人1足"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "カーペットの上で、けるのはなし。足の指ではなく、くつ下を引っぱりましょう。",
+      "parentTips": "小さい子とは、大げさに負けてあげましょう。大きい子とは本気で。すぐに「本気でやって」と言われます。",
+      "variations": [
+        "チームで：子どもたち対大人",
+        "小さい子向け：くつ下を半分だけはいて、先をひらひらさせておく"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0010",
+      "title": "たかおに",
+      "description": "高い所にいる人は、オニもつかまえられない、昔ながらのおにごっこです。",
+      "instructions": [
+        "1. のってもよい場所をいっしょに決める。段差、切りかぶ、低いベンチなど",
+        "2. オニが追いかけて、だれかにタッチしようとする",
+        "3. 両足が地面からはなれていれば安全",
+        "4. 高い所にいられるのは5秒まで。オニは3歩下がって待つ",
+        "5. 地面でタッチされた人が、次のオニ"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "のる場所は、低くてぐらつかない所だけ。子どものひざより高い所はなしにしましょう。",
+      "parentTips": "小さい子とは、大人がオニに。のろのろで、よく失敗するオニがぴったりです。",
+      "variations": [
+        "いろおに：オニが言った色にさわっていれば安全",
+        "家の中で：クッションの上を安全な場所に"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0014",
+      "title": "だれもぬけない、いすとりゲーム",
+      "description": "毎回いすを1つへらしますが、だれもぬけません。最後は少ないいすに、みんなですわります。",
+      "instructions": [
+        "1. 人数分のいすを、せもたれを内側にして円くならべる",
+        "2. 音楽をかけ、いすのまわりを歩く",
+        "3. 音楽が止まったら全員すわる。足りないときは、いっしょにすわる",
+        "4. いすを1つへらして、もう一度",
+        "5. 全員がすわったまま、いくつまでへらせるかな？"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "しっかりしたいすを人数分",
+        "音楽"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ぐらつかないいすで。折りたたみいすはさけましょう。押すのはなし。",
+      "parentTips": "ぬける人がいないので、部屋のすみで泣く子もいません。小さい子とは、いすが半分になったら終わりに。",
+      "variations": [
+        "ふつうのルール：いすを人数より1つ少なくし、すわれなかった人は音楽係に",
+        "いすのかわりに、床に置いたクッションで"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

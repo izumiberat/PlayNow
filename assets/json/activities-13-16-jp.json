@@ -1919,6 +1919,314 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "h0005",
+      "title": "陣地つきかくれんぼ",
+      "description": "つかまる前に陣地（じんち）にもどれば助かる、かくれんぼです。つかまった仲間を助けに行くこともできます。",
+      "instructions": [
+        "1. 木やかべを陣地に決め、遊ぶ範囲も決める。オニは陣地で20数え、ほかの人はかくれる",
+        "2. オニがさがしに行く。タッチされた人は、つかまって陣地で待つ",
+        "3. オニより先に陣地にタッチできたらセーフ。陣地は安全な場所",
+        "4. セーフになった人は、仲間を助けにもう一度出てもよい。オニにつかまらずに陣地へもどって「助けた！」と言えば、全員が自由になる",
+        "5. 全員がつかまるかセーフになったら終わり。最初につかまった人が次のオニ"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "道路からはなれた場所で。遊ぶ範囲と、全員が集まる合図を決めておきましょう。",
+      "parentTips": "大きい子は、大人がオニになると大喜びします。オニは陣地の前で待ちぶせせず、10歩以上はなれること。",
+      "variations": [
+        "タッチなしで：見つけたら陣地まで走り、名前を言ってタッチする",
+        "夕方に懐中電灯で：光が当たったらつかまる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0006",
+      "title": "缶けり",
+      "description": "缶をけれれば、つかまった仲間を全員助けられる、かくれんぼの仲間です。",
+      "instructions": [
+        "1. 地面に円をかき、まん中に「缶」を置く。1人が缶をけり、オニが拾ってもどすあいだに、ほかの人はかくれる",
+        "2. オニがさがしに行く。だれかを見つけたら、走ってもどって缶をふみ、名前とかくれ場所を言う。言われた人はつかまって、円のそばで待つ",
+        "3. まだつかまっていない人が、すきを見て缶をけったら、つかまった人は全員自由になる",
+        "4. 全員つかまえたらオニの勝ち。最初につかまった人が次のオニ"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "水を少し入れたペットボトル（またはボール）",
+        "円をかくチョークか棒"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "手を切ることがあるので、金属の缶よりペットボトルかボールで。道路や窓ガラスからはなれて遊びましょう。",
+      "parentTips": "10分などと時間を決めておきましょう。全員つかまえられなければ、かくれた人たちの勝ちです。",
+      "variations": [
+        "8人より多いときは、オニを2人に",
+        "木のかげで上着を交換。オニが名前をまちがえたら、つかまらない"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0007",
+      "title": "ケイドロ（どろけい）",
+      "description": "けいさつとどろぼうの2チームで追いかけっこ。つかまっても、仲間が助けに来てくれます。",
+      "instructions": [
+        "1. けいさつとどろぼうに分かれ、ろうやの場所（木やベンチ）と遊ぶ範囲を決める",
+        "2. どろぼうは30秒のあいだににげる。そのあと、けいさつが追いかける",
+        "3. タッチされたどろぼうは、ろうやに入って待つ",
+        "4. つかまっていないどろぼうが、けいさつにタッチされずに仲間の手にタッチすれば、にがすことができる",
+        "5. 時間内に全員つかまえたら、けいさつの勝ち。終わったら役を交代"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "道路からはなれ、範囲をはっきり決めて遊びましょう。タッチはやさしく、押すのはなし。",
+      "parentTips": "大人は人数の少ないほうに入りましょう。1回10分もあれば十分です。",
+      "variations": [
+        "つかまった人が手をつないで長くのびる。先頭の人にタッチすれば全員助かる",
+        "どろぼうが、宝物を自分の陣地まで持ち帰る"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0008",
+      "title": "いわしかくれんぼ",
+      "description": "さかさまのかくれんぼ。かくれるのは1人だけ。見つけた人は、いっしょにぎゅうぎゅうになってかくれます。",
+      "instructions": [
+        "1. 1人がかくれるあいだ、ほかの全員は30数える",
+        "2. みんなばらばらに、しゃべらずにさがす",
+        "3. 見つけても言わない。だれも見ていないときに、いっしょにかくれる",
+        "4. 最後の1人が見つけるまで、かんづめのいわしのように、笑わずにぎゅうぎゅうづめ。最初に見つけた人が次にかくれる"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "3+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ふたやドアが閉まる場所（大きな箱、冷凍庫、洗濯機）、高い所、道路にはかくれない約束を。",
+      "parentTips": "大人がかくれる番には、少しせまい場所を選びましょう。笑いをこらえるのも楽しみのうちです。",
+      "variations": [
+        "大きい子向け：家の中で、電気を消して",
+        "小さい子とは2人組で"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0012",
+      "title": "1問やったら、1シュート",
+      "description": "体を動かすと頭がよく働く子もいます。1問といたら、シュートが入るまで打って、次の問題へ。",
+      "instructions": [
+        "1. 宿題を小さく分ける。1問、3行、ことば5つなど",
+        "2. 1つ終わったら、シュートが1本入るまで打ちに行く",
+        "3. 入ったら、すぐに次の1つへ",
+        "4. 最後の1つが終わったら、決勝シュート。今度は大人がディフェンス"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "今日の宿題",
+        "ボールとゴール（まるめたくつ下とごみ箱でも）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "シュートはごほうびではなく、体の休けいです。分け方もペースも、本人にまかせましょう。",
+      "variations": [
+        "ゴールがないとき：ジャンプ10回、ろうかを1往復、サッカーのシュートなど",
+        "暗記には：パスを1回するたびに、答えを1つ言う"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0016",
+      "title": "ひみつのウインク",
+      "description": "だれかがウインクで、みんなを眠らせています。自分が眠る前に、だれなのか見やぶれるかな？",
+      "instructions": [
+        "1. 人数分の紙を用意し、1枚だけに×をかく。見せないように1人1枚引く",
+        "2. ×を引いた人がウインク役。円になってすわり、顔を見合わせながら、ふつうにおしゃべりする",
+        "3. ウインク役は、こっそりウインクする。ウインクされた人は5つ数えてから、いびきをかいて眠る",
+        "4. だれかわかったら「見やぶった！」と言う。当たれば勝ち、はずれたら自分も眠る",
+        "5. 起きている人が2人だけになったら、ウインク役の勝ち"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "小さな紙とペン"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "眠り方は、大げさなほど盛り上がります。まず大人がお手本を。",
+      "variations": [
+        "立って部屋を歩き回り、あくしゅしながら",
+        "探偵を1人決める。当てられるのは探偵だけで、チャンスは3回"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }
