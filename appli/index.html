@@ -39,6 +39,8 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #f4b
 .howto li>span{flex:1}
 .brand img{width:32px;height:32px;border-radius:8px}
 .lang{border:1px solid var(--border);border-radius:999px;padding:6px 10px;background:#fff;font-size:.9rem}
+/* The list also gives each language a readable name: the closed button keeps its size */
+.lang{width:7.2rem;text-overflow:ellipsis}#lang:not(.named){width:8rem}.lang.named{width:auto;min-width:0;max-width:min(12.5rem,calc(100vw - 180px))}.top .brand{white-space:nowrap}
 .ages{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;background:linear-gradient(135deg,#dfe9f7,#eef3fa);border-radius:18px;padding:10px;margin-bottom:14px}
 .age{border:2px solid transparent;background:#fff;border-radius:14px;padding:8px 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;font-weight:600;font-size:.8rem;line-height:1.2;text-align:center;min-height:64px;justify-content:center}
 .age .e{font-size:1.5rem;line-height:1.1}
@@ -712,6 +714,11 @@ function loadUi(){var l=S.lang,e=EXTRA[l];if(!e)return Promise.resolve();
   return e.ui;}
 // Text in the chosen language, or in French for the languages above when it is not translated yet
 function loc(o){return o?(asFr?o.fr:o[S.lang]||(EXTRA[S.lang]&&o.fr)):undefined;}
+// A readable name beside the languages whose own name many people can't read: in the reader's language, or in French in the languages above.
+var LANG_NAMES={ja:{fr:'japonais',en:'Japanese',de:'Japanisch',es:'japonés'},ar:{fr:'arabe',en:'Arabic',ja:'アラビア語',de:'Arabisch',es:'árabe'},uk:{fr:'ukrainien',en:'Ukrainian',ja:'ウクライナ語',de:'Ukrainisch',es:'ucraniano'},
+  fa:{fr:'dari',en:'Dari',ja:'ダリー語',de:'Dari',es:'dari'},tr:{fr:'turc',en:'Turkish',ja:'トルコ語',de:'Türkisch',es:'turco'},pt:{fr:'portugais',en:'Portuguese',ja:'ポルトガル語',de:'Portugiesisch',es:'portugués'}};
+function nameLangs(){var u=EXTRA[S.lang]?'fr':S.lang;document.querySelectorAll('select.lang').forEach(function(e){e.classList.toggle('named',!!EXTRA[S.lang]);});document.querySelectorAll('select.lang option').forEach(function(o){var n=LANG_NAMES[o.value];if(!n)return;
+  if(!o.own)o.own=o.textContent;o.textContent=n[u]?'\u200e'+o.own+' ('+n[u]+')':o.own;});}// the mark keeps Arabic script and the name in the same order in every list
 function dateLang(){return S.lang==='ja'?'ja-JP':S.lang==='ar'?'ar-u-nu-latn':S.lang==='fa'?'fa-AF-u-ca-gregory-nu-latn':S.lang;}
 // The website and the idea form are not translated into the EXTRA languages: open them in French
 function siteLang(){return EXTRA[S.lang]?'fr':S.lang;}
@@ -826,7 +833,7 @@ function energyOk(f){
 }
 
 function applyLang(){
-  var l=L();document.documentElement.lang=S.lang;document.documentElement.dir=EXTRA[S.lang]&&EXTRA[S.lang].rtl&&EXTRA[S.lang].ok?'rtl':'ltr';document.title=l.doc;$('lang').value=S.lang;
+  var l=L();document.documentElement.lang=S.lang;document.documentElement.dir=EXTRA[S.lang]&&EXTRA[S.lang].rtl&&EXTRA[S.lang].ok?'rtl':'ltr';document.title=l.doc;nameLangs();$('lang').value=S.lang;
   document.querySelectorAll('[data-t]').forEach(function(e){var v=l[e.getAttribute('data-t')];if(typeof v==='string')e.textContent=v;});
   document.querySelectorAll('.age').forEach(function(b){b.lastElementChild.textContent=l.ages[b.dataset.age];});
   document.querySelectorAll('[data-pe]').forEach(function(b){b.textContent=l.pe[b.dataset.pe];});
