@@ -457,7 +457,7 @@
       "location": "indoor",
       "materials": [],
       "prep": "none",
-      "parentEnergy": "medium",
+      "parentEnergy": "low",
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
@@ -1136,7 +1136,7 @@
       "cost": "low",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Immediately collect popped balloon fragments; avoid overinflation",
+      "safetyNotes": "Balloons are a choking hazard for children under 8: an adult inflates them, not too hard, and picks up any burst pieces straight away.",
       "parentTips": "Use ceiling height as difficulty setting; rotate teams frequently",
       "variations": [
         "Sitting volleyball",
@@ -1424,7 +1424,7 @@
       "title": "Balance Beam Olympics",
       "description": "Movement challenges on narrow surfaces",
       "instructions": [
-        "1. Identify safe elevated lines (low walls, tape lines)",
+        "1. Find a safe line: a strip of tape on the ground, or a very low kerb in the park",
         "2. Practise forward/backward walking",
         "3. Add challenges: carrying objects, spinning",
         "4. Time balance durations",
@@ -1456,7 +1456,7 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Spot children on high beams; use grassy landing zones",
+      "safetyNotes": "No higher than the child's knees, over grass and away from the road. Hold their hand if they want it.",
       "parentTips": "Start shoe-width beams; progress to toe-width challenges",
       "variations": [
         "Obstacle courses",
@@ -3035,7 +3035,7 @@
       "cost": "free",
       "repeatability": "once",
       "seasonality": "any",
-      "safetyNotes": "Supervise closely if using small items like beans that could be a choking hazard for younger children.",
+      "safetyNotes": "Beans and balloons are a choking hazard for little ones. Under 8, an adult handles the balloon and picks up any pieces straight away.",
       "parentTips": "Do this over a tray or tablecloth to contain the mess. The crafting is half the fun!",
       "variations": [
         "Make guitars with rubber bands stretched over boxes.",
@@ -3210,7 +3210,7 @@
         "1. Choose one player to be 'Simon'.",
         "2. Simon gives commands starting with 'Simon says...' (e.g., 'Simon says touch your nose').",
         "3. Players must only follow commands that begin with 'Simon says...'.",
-        "4. If Simon gives a command without the phrase and a player does it, they are out. The last player wins!"
+        "4. If Simon gives an order without the phrase and someone does it, they do a silly forfeit and join back in. Nobody is out."
       ],
       "ageGroup": "6-8",
       "duration": 10,
