@@ -11,6 +11,11 @@
 <link rel="alternate" hreflang="ja" href="https://play.izutech.fr/?lang=ja">
 <link rel="alternate" hreflang="de" href="https://play.izutech.fr/?lang=de">
 <link rel="alternate" hreflang="es" href="https://play.izutech.fr/?lang=es">
+<link rel="alternate" hreflang="ar" href="https://play.izutech.fr/?lang=ar">
+<link rel="alternate" hreflang="uk" href="https://play.izutech.fr/?lang=uk">
+<link rel="alternate" hreflang="fa" href="https://play.izutech.fr/?lang=fa">
+<link rel="alternate" hreflang="tr" href="https://play.izutech.fr/?lang=tr">
+<link rel="alternate" hreflang="pt" href="https://play.izutech.fr/?lang=pt">
 <link rel="alternate" hreflang="x-default" href="https://play.izutech.fr/">
 <meta property="og:title" content="Play Now · Une idée de jeu, tout de suite">
 <meta property="og:description" content="Plus de 350 idées de jeux sans écran pour les 0–16 ans. Pour les parents qui cherchent quoi faire, tout de suite.">
@@ -215,6 +220,16 @@ footer ul{list-style:none}
 footer li{margin-bottom:6px}
 .copy{margin-top:18px;font-size:.85rem;opacity:.75}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+@media (max-width:370px){.langs:has(.lang-more:not([hidden])) button{padding:6px 4px;font-size:.8rem}}
+/* Right-to-left languages (Arabic, Dari) */
+[dir=rtl] .skip{left:auto;right:-999px}[dir=rtl] .skip:focus{left:auto;right:16px}
+[dir=rtl] :is(p,li,h1,h2,h3,b,small,button,summary,option){unicode-bidi:plaintext}
+[dir=rtl] :is(.card,.linkish){text-align:right}[dir=rtl] :is(p,h1,h2,h3,li,summary){text-align:right}
+[dir=rtl] :is(.hero,.hero p,.hero h1,.end p,.steps-c){text-align:center}[dir=rtl] .story-sign{text-align:left}
+#m-fr{margin-bottom:10px}[dir=rtl] .story-links{margin:6px 1.2em 10px 0}[dir=rtl] .al-go{transform:scaleX(-1)}
+[dir=rtl] :is(.sibs ul){padding-left:0;padding-right:18px}[dir=rtl] .m-body :is(ul,ol){padding-left:0;padding-right:22px}
+[dir=rtl] .m-body .sibs ul{padding-right:18px}[dir=rtl] :is(.fgroup>span,.fgroup>label,.qlabel){letter-spacing:0}
+[dir=rtl] dialog[dir=ltr] :is(p,h2,h3,li){text-align:left}[dir=rtl] dialog[dir=ltr] :is(ul,ol){padding-left:22px;padding-right:0}
 </style>
 <!-- Anonymous visit count (GoatCounter: no cookies, no personal data). Not loaded inside the Android app, which Google Play already counts. -->
 <script>(function(){if(/PlayNow(Android|iOS)/.test(navigator.userAgent))return;var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://playnow-izutech.goatcounter.com/count');document.head.appendChild(g);})();</script>
@@ -236,6 +251,11 @@ footer li{margin-bottom:6px}
         <button type="button" data-lang="ja" lang="ja">日本語</button>
         <button type="button" data-lang="de" lang="de" class="lang-more" hidden>DE</button>
         <button type="button" data-lang="es" lang="es" class="lang-more" hidden>ES</button>
+        <button type="button" data-lang="ar" lang="ar" class="lang-more" hidden>العربية</button>
+        <button type="button" data-lang="uk" lang="uk" class="lang-more" hidden>УКР</button>
+        <button type="button" data-lang="fa" lang="fa" class="lang-more" hidden>دری</button>
+        <button type="button" data-lang="tr" lang="tr" class="lang-more" hidden>TR</button>
+        <button type="button" data-lang="pt" lang="pt" class="lang-more" hidden>PT</button>
       </div>
       <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-panel"><span class="menu-bars" aria-hidden="true"></span><span data-i18n="nav.menu">Menu</span></button>
     </div>
@@ -251,7 +271,7 @@ footer li{margin-bottom:6px}
     <a href="#appli" data-i18n="nav.app">L'appli</a>
     <a href="#histoire" data-i18n="nav.story">D'où vient Play Now</a>
     <a href="#grands-parents" data-i18n="nav.gp">Avec les grands-parents</a>
-    <div class="menu-langs" role="group" aria-label="Weitere Sprachen / Otros idiomas"><span aria-hidden="true">🌐</span> <button type="button" data-lang="de" lang="de">Deutsch</button> · <button type="button" data-lang="es" lang="es">Español</button></div>
+    <div class="menu-langs" role="group" aria-label="Weitere Sprachen / Otros idiomas / Autres langues"><span aria-hidden="true">🌐</span> <button type="button" data-lang="de" lang="de">Deutsch</button> · <button type="button" data-lang="es" lang="es">Español</button> · <button type="button" data-lang="ar" data-own="العربية">العربية</button> · <button type="button" data-lang="uk" data-own="Українська">Українська</button> · <button type="button" data-lang="fa" data-own="دری">دری</button> · <button type="button" data-lang="tr" data-own="Türkçe">Türkçe</button> · <button type="button" data-lang="pt" data-own="Português">Português</button></div>
     <a href="submit-activity.html" data-i18n="nav.submit">Proposer une idée</a>
   </nav>
 </header>
@@ -496,7 +516,7 @@ footer li{margin-bottom:6px}
       </ul>
     </div>
   </div>
-  <p class="wrap copy foot-langs"><a href="?lang=de" lang="de" data-lang="de">Auch auf Deutsch</a> · <a href="?lang=es" lang="es" data-lang="es">También en español</a></p>
+  <p class="wrap copy foot-langs"><a href="?lang=de" lang="de" data-lang="de">Auch auf Deutsch</a> · <a href="?lang=es" lang="es" data-lang="es">También en español</a> · <a href="?lang=ar" data-lang="ar" data-own="العربية">العربية</a> · <a href="?lang=uk" data-lang="uk" data-own="Українська">Українська</a> · <a href="?lang=fa" data-lang="fa" data-own="دری">دری</a> · <a href="?lang=tr" data-lang="tr" data-own="Türkçe">Türkçe</a> · <a href="?lang=pt" data-lang="pt" data-own="Português">Português</a></p>
   <p class="wrap copy">© 2025–2026 Play Now · IzuTech</p>
 </footer>
 
@@ -652,7 +672,20 @@ var TQ = {
   es:{'q.time':"¿Cuánto tiempo tienes?", 'q.t5':"5–10 min", 'q.t5s':"ahora mismo", 'q.t15':"15 minutos", 'q.t15s':"un juego de verdad", 'q.t30':"30 min o más", 'q.t30s':"hay tiempo", 'q.sub':"Elige la edad (puedes marcar varias) y luego el tiempo que tienes o lo que os apetece.", 'q.moods':"O lo que os apetece"}
 };
 Object.keys(TQ).forEach(function(l){ Object.assign(T[l], TQ[l]); });
-var FILE_LANG = {fr:'fr', en:'en', ja:'jp', de:'de', es:'es'};
+var FILE_LANG = {fr:'fr', en:'en', ja:'jp', de:'de', es:'es', ar:'ar', uk:'uk', fa:'fa', tr:'tr', pt:'pt'};
+// Languages for families learning French (same list as the app). Their texts are in assets/json/site-<lang>.json,
+// loaded only when one of them is chosen; anything missing falls back to English. fmt: how dates are written.
+var EXTRA = {ar:{rtl:true, fmt:'ar-u-ca-gregory-nu-latn'}, uk:{fmt:'uk'}, fa:{rtl:true, fmt:'fa-AF-u-ca-gregory-nu-latn'}, tr:{fmt:'tr'}, pt:{fmt:'pt-PT'}};
+// A readable name beside each of them, in the reader's language (in French when reading one of the five), as in the app.
+var LANG_NAMES = {ar:{fr:'arabe',en:'Arabic',ja:'アラビア語',de:'Arabisch',es:'árabe'}, uk:{fr:'ukrainien',en:'Ukrainian',ja:'ウクライナ語',de:'Ukrainisch',es:'ucraniano'},
+  fa:{fr:'dari',en:'Dari',ja:'ダリー語',de:'Dari',es:'dari'}, tr:{fr:'turc',en:'Turkish',ja:'トルコ語',de:'Türkisch',es:'turco'}, pt:{fr:'portugais',en:'Portuguese',ja:'ポルトガル語',de:'Portugiesisch',es:'portugués'}};
+function loadLang(l){
+  if (T[l]) return Promise.resolve(true);
+  return fetch('assets/json/site-'+l+'.json').then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }).then(function(d){
+    var x = d.home, c = x.count; x.count = function(n){ return c[Math.min(n,2)].replace('{n}',n); };
+    fillFrom(x,T.en); T[l] = x; return true;
+  }).catch(function(){ return false; });
+}
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
 function fillFrom(t,e){ Object.keys(e).forEach(function(k){ if (t[k]==null) t[k]=e[k]; else if (e[k] && typeof e[k]==='object' && !Array.isArray(e[k])) fillFrom(t[k],e[k]); }); }
 var TS = {"fr": {"stageTag": ["Dès la naissance", "Quand bébé tient assis", "Quand bébé va à quatre pattes", "Quand bébé marche"], "also.title": "Aussi dans Play Now", "also.stuck": "Quand ça coince", "fold.more": "Lire la suite", "fold.tips": "4 petits conseils"}, "en": {"stageTag": ["From birth", "Once baby sits up", "Once baby crawls", "Once baby walks"], "also.title": "Also in Play Now", "also.stuck": "When things get stuck", "fold.more": "Read more", "fold.tips": "4 little tips"}, "ja": {"stageTag": ["生まれてすぐから", "おすわりができたら", "はいはいができたら", "歩けるようになったら"], "also.title": "Play Nowには、こんなものも", "also.stuck": "こまったときに", "fold.more": "続きを読む", "fold.tips": "4つの小さなコツ"}, "de": {"stageTag": ["Ab der Geburt", "Sobald Baby sitzt", "Sobald Baby krabbelt", "Sobald Baby läuft"], "also.title": "Auch in Play Now", "also.stuck": "Wenn es hakt", "fold.more": "Weiterlesen", "fold.tips": "4 kleine Tipps"}, "es": {"stageTag": ["Desde el nacimiento", "Cuando ya se sienta", "Cuando ya gatea", "Cuando ya camina"], "also.title": "También en Play Now", "also.stuck": "Cuando se atasca", "fold.more": "Leer más", "fold.tips": "4 pequeños consejos"}};
@@ -698,24 +731,25 @@ function multi(){ return state.ages.length>1; }
 function akey(){ return state.ages.join('+'); }
 
 function pickLang(){
-  var p = params.get('lang'); if (T[p]) return p;
-  var s = store('play.lang'); if (T[s]) return s;
+  var p = params.get('lang'); if (T[p] || EXTRA[p]) return p;
+  var s = store('play.lang'); if (T[s] || EXTRA[s]) return s;
   var n = (navigator.languages && navigator.languages[0] || navigator.language || 'fr').toLowerCase();
   if (n.indexOf('fr')===0) return 'fr';
   if (n.indexOf('ja')===0) return 'ja';
   if (n.indexOf('de')===0) return 'de';
   if (n.indexOf('es')===0) return 'es';
+  if (EXTRA[n.slice(0,2)]) return n.slice(0,2);
   return 'en';
 }
-// The app also has languages for families learning French; this page doesn't. Links to the app open in one of them
-// when it was chosen in the app, or when the phone is set to it, unless another language was chosen here.
-var APP_ONLY = ['ar','uk','fa','tr','pt'], picked = false;
+// Links to the app keep one of the five languages when it was chosen in the app, or when the phone is set to it,
+// even if this page was opened in another language (a shared link), unless another language was chosen here.
+var picked = false;
 function appLang(){
   var s = store('play.lang');
-  if (picked || T[s]) return state.lang;
-  if (APP_ONLY.indexOf(s)>=0) return s;
+  if (picked || (s && !EXTRA[s])) return state.lang;
+  if (EXTRA[s]) return s;
   var n = (navigator.languages && navigator.languages[0] || navigator.language || '').toLowerCase().slice(0,2);
-  return APP_ONLY.indexOf(n)>=0 ? n : state.lang;
+  return EXTRA[n] ? n : state.lang;
 }
 var state = {
   lang: pickLang(),
@@ -766,15 +800,21 @@ function applyPlatform(webUrl){
 function applyLang(){
   var L = T[state.lang];
   document.documentElement.lang = state.lang;
+  document.documentElement.dir = EXTRA[state.lang] && EXTRA[state.lang].rtl ? 'rtl' : 'ltr';
   document.title = L['doc.title'];
   document.querySelectorAll('[data-i18n]').forEach(function(el){
     var v = L[el.getAttribute('data-i18n')]; if (typeof v === 'string') el.textContent = v;
   });
   // Some resources have French pages: link to them only on the French version.
-  document.querySelectorAll('[data-href-fr]').forEach(function(a){ a.href = state.lang==='fr' ? a.dataset.hrefFr : a.dataset.hrefOther; });
+  document.querySelectorAll('[data-href-fr]').forEach(function(a){ a.href = state.lang==='fr' || EXTRA[state.lang] ? a.dataset.hrefFr : a.dataset.hrefOther; });
   document.querySelectorAll('.langs button, .menu-langs button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===state.lang); });
   // German and Spanish are secondary: they only show in the header while chosen (otherwise in the menu and footer).
   document.querySelectorAll('.langs .lang-more').forEach(function(b){ b.hidden = b.dataset.lang!==state.lang; });
+  var nl = EXTRA[state.lang] ? 'fr' : state.lang;
+  document.querySelectorAll('[data-own]').forEach(function(b){
+    b.textContent = ''; var o = el('bdi',null,b.dataset.own); o.lang = b.dataset.lang; b.appendChild(o);
+    if (LANG_NAMES[b.dataset.lang][nl].toLowerCase()!==b.dataset.own.toLowerCase()) b.appendChild(document.createTextNode(' ('+LANG_NAMES[b.dataset.lang][nl]+')'));
+  });
   document.querySelectorAll('.age-chips .chip').forEach(function(b){ b.textContent = L.ages[b.dataset.age]; });
   var sel = $('situation'); sel.innerHTML='';
   SITS.forEach(function(s){ var o=document.createElement('option'); o.value=s; o.textContent=L.sit[s]; sel.appendChild(o); });
@@ -787,7 +827,7 @@ function applyLang(){
   document.querySelectorAll('[data-tab-link]').forEach(function(a){ a.href = 'appli/?tab='+a.dataset.tabLink+'&lang='+appLang(); });
   applyPlatform(webUrl);
   // Seniors link per language
-  var sl = state.lang==='fr' ? 'https://seniors.izutech.fr/' : 'https://seniors.izutech.fr/'+(state.lang==='ja'?'ja':'en')+'/';
+  var sl = state.lang==='fr' || EXTRA[state.lang] ? 'https://seniors.izutech.fr/' : 'https://seniors.izutech.fr/'+(state.lang==='ja'?'ja':'en')+'/';
   document.querySelectorAll('a[href^="https://seniors.izutech.fr"]').forEach(function(a){ a.href = sl; });
 }
 
@@ -1014,13 +1054,13 @@ function renderWorld(){
       list.appendChild(p);
     });
     var dt = new Date(res.d.since + 'T12:00:00');
-    $('world-since').textContent = L['world.since'].replace('{n}', res.d.plays).replace('{d}', dt.toLocaleDateString(state.lang==='ja'?'ja-JP':state.lang, {day:'numeric', month:'long', year:'numeric'}));
+    $('world-since').textContent = L['world.since'].replace('{n}', res.d.plays).replace('{d}', dt.toLocaleDateString(EXTRA[state.lang] ? EXTRA[state.lang].fmt : state.lang==='ja'?'ja-JP':state.lang, {day:'numeric', month:'long', year:'numeric'}));
     box.hidden = false;
   }).catch(function(){ box.hidden = true; });
 }
 // Short title of a moment item: text before " : " if near the start, else the first sentence (trimmed).
 function shortIdea(t){ t = String(t || ''); var c = t.search(/\s?[:：]/); if (c > 0 && c <= 45) return t.slice(0, c).trim();
-  var s = t.match(/^.+?(?:[.!?…](?=\s|$)|。|[！？](?!」))/); s = (s ? s[0] : t).trim(); return s.length > 70 ? s.slice(0, 67).replace(/\s+\S*$/, '') + '…' : s; }
+  var s = t.match(/^.+?(?:[.!?؟…](?=\s|$)|。|[！？](?!」))/); s = (s ? s[0] : t).trim(); return s.length > 70 ? s.slice(0, 67).replace(/\s+\S*$/, '') + '…' : s; }
 // Keys: "age:id" or "m:<moment>-<n>" (one moment item). Old "m:<moment>" keys (whole category) are skipped.
 function worldIdea(k){
   var p = mergedKey(String(k)).split(':');
@@ -1087,14 +1127,20 @@ function render(){
 function section(body, title, node){ body.appendChild(el('h3',null,title)); body.appendChild(node); }
 function listNode(tag, items){ var u=el(tag); items.forEach(function(i){ u.appendChild(el('li',null,String(i).replace(/^\s*\d+[\.\)]\s*/,''))); }); return u; }
 
-function openModal(a){
+// fr: the same idea in French, for families who read one of the five languages and are learning French
+function openModal(a, fr){
   current = a; addHist(a);
-  var x = a.x, b = $('m-body'); b.innerHTML='';
+  var x = fr || a.x, b = $('m-body'), t = function(k){ return T[fr ? 'fr' : state.lang][k]; }, m = $('modal'), mf = el('button','chip'); b.innerHTML='';
+  m.lang = fr ? 'fr' : state.lang; m.dir = fr ? 'ltr' : document.documentElement.dir;
+  mf.type = 'button'; mf.id = 'm-fr'; mf.textContent = '🌐 ' + (fr ? T[state.lang]['m.own'] : 'Français'); mf.lang = fr ? state.lang : 'fr';
+  mf.onclick = function(){ if (fr) openModal(a); else getJSON('assets/json/activities-'+a.age+'-fr.json').then(function(l){
+    var f = l.filter(function(y){ return y.id===a.f.id; })[0]; if (f && current===a) openModal(a, f); }).catch(function(){}); };
   $('m-title').textContent = x.title;
+  if (EXTRA[state.lang]) b.appendChild(mf);
   b.appendChild(el('p','m-desc',x.description));
   var tags = el('div','tags'); tags.style.marginTop='8px';
-  tags.appendChild(el('span','tag',T[state.lang].ages[a.age||state.ages[0]]));
-  if (a.f.stage!=null) tags.appendChild(el('span','tag',T[state.lang].stageTag[a.f.stage]));
+  tags.appendChild(el('span','tag',t('ages')[a.age||state.ages[0]]));
+  if (a.f.stage!=null) tags.appendChild(el('span','tag',t('stageTag')[a.f.stage]));
   tags.appendChild(el('span','tag',(a.f.duration||'?')+t('min')));
   if (LOC[a.f.location]) tags.appendChild(el('span','tag',t(LOC[a.f.location])));
   tags.appendChild(PNHearts.badge(favKey(a), t('heart.by'), 'tag')); b.appendChild(tags);
@@ -1102,8 +1148,8 @@ function openModal(a){
   if (cycleNote && mode){ b.insertBefore(el('p','cycle',t('q.cycle')), b.firstChild); cycleNote=false; }
   syncFavBtn();
   if (multi()){
-    var S = T[state.lang].sib, y = state.ages[0], o = state.ages[state.ages.length-1], ul = el('ul');
-    [S.role, a.age!==y ? S.easier.replace('{y}',T[state.lang].ages[y]) : null, a.age!==o ? S.harder.replace('{o}',T[state.lang].ages[o]) : null,
+    var S = t('sib'), y = state.ages[0], o = state.ages[state.ages.length-1], ul = el('ul');
+    [S.role, a.age!==y ? S.easier.replace('{y}',t('ages')[y]) : null, a.age!==o ? S.harder.replace('{o}',t('ages')[o]) : null,
      y==='0-2' && (a.f.materials||[]).length ? S.small : null, a.f.kidCount==='1' ? S.solo : null]
      .filter(Boolean).forEach(function(tx){ ul.appendChild(el('li',null,tx)); });
     var bx = el('div','note sibs'); bx.appendChild(ul); section(b, '👧👦 '+S.title, bx);
@@ -1115,7 +1161,6 @@ function openModal(a){
   if (x.parentTips) section(b, t('m.tip'), el('p','note',x.parentTips));
   if (x.safetyNotes) section(b, t('m.safety'), el('p','note safe',x.safetyNotes));
   if ((x.variations||[]).length) section(b, t('m.variations'), listNode('ul',x.variations));
-  var m = $('modal');
   if (!m.open){ if (m.showModal) m.showModal(); else m.setAttribute('open',''); }
   m.querySelector('.m-head').scrollIntoView({block:'start'});
   b.scrollTop = 0;
@@ -1158,9 +1203,13 @@ function reset(){
 document.querySelectorAll('.langs button, .menu-langs button, .foot-langs a').forEach(function(b){
   b.addEventListener('click', function(e){
     if (e) e.preventDefault();
-    state.lang=b.dataset.lang; picked=true; store('play.lang',state.lang);
-    var u = new URL(location.href); u.searchParams.set('lang',state.lang); history.replaceState(null,'',u);
-    applyLang(); load(); renderWorld();
+    var l = b.dataset.lang; picked=true;
+    loadLang(l).then(function(ok){
+      if (!ok) return;
+      state.lang=l; store('play.lang',l);
+      var u = new URL(location.href); u.searchParams.set('lang',l); history.replaceState(null,'',u);
+      applyLang(); load(); renderWorld();
+    });
   });
 });
 document.querySelectorAll('.age-chips .chip').forEach(function(b){
@@ -1196,7 +1245,10 @@ $('gp-go').addEventListener('click', function(){
   $('trouver').scrollIntoView();
 });
 
-applyLang(); syncChips(); load(); renderWorld();
+loadLang(state.lang).then(function(ok){
+  if (!ok) state.lang = 'en';
+  applyLang(); syncChips(); load(); renderWorld();
+});
 })();
 </script>
 <script>
