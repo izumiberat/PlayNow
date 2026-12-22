@@ -27,7 +27,8 @@
         "normal",
         "雨の日",
         "待合室",
-        "ビデオ通話"
+        "ビデオ通話",
+        "travel"
       ],
       "skills": [
         "認知",
@@ -924,7 +925,9 @@
       "noiseLevel": "普通",
       "situations": [
         "normal",
-        "ビデオ通話"
+        "ビデオ通話",
+        "travel",
+        "waiting-room"
       ],
       "skills": [
         "社会性",
@@ -973,7 +976,9 @@
       "noiseLevel": "普通",
       "situations": [
         "normal",
-        "bedtime"
+        "bedtime",
+        "travel",
+        "waiting-room"
       ],
       "skills": [
         "認知",
@@ -1464,7 +1469,9 @@
       "situations": [
         "normal",
         "待合室",
-        "ビデオ通話"
+        "ビデオ通話",
+        "travel",
+        "restaurant"
       ],
       "skills": [
         "社会性",
@@ -2361,7 +2368,9 @@
       "situations": [
         "car-ride",
         "待合室",
-        "grocery-store"
+        "grocery-store",
+        "レストラン",
+        "旅行中"
       ],
       "skills": [
         "社会性",
@@ -2561,7 +2570,9 @@
       "situations": [
         "car-ride",
         "待合室",
-        "ビデオ通話"
+        "ビデオ通話",
+        "レストラン",
+        "旅行中"
       ],
       "skills": [
         "社会性",
@@ -3375,6 +3386,338 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "j0001",
+      "title": "宝物かご",
+      "description": "身近なものを入れたかごを、赤ちゃんの前に。えらぶのも、さわるのも、くり返すのも、赤ちゃんが主役です。",
+      "instructions": [
+        "1. 低いかごに、身近なものを10個ほど入れる。木のスプーン、泡立て器、新しいスポンジ、スカーフなど",
+        "2. 赤ちゃんを、自分で手がとどく所にすわらせる",
+        "3. 大人はとなりにすわり、見せたりすすめたりせずに見守る",
+        "4. こちらを見たり、何かを差し出したりしたら、笑顔やひとことでこたえる",
+        "5. あきたらおしまい。次は2〜3個入れかえる"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "低いかご、または洗いおけ",
+        "清潔で、手ざわりのちがう身近なもの10個ほど"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day"
+      ],
+      "skills": [
+        "sensory",
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "トイレットペーパーの芯を通る大きさのもの、とがったもの、割れるもの、長いひもは入れないで。必ずすぐそばに。",
+      "parentTips": "ここでは「何もしない」のがいちばんの贈り物。じゃまされないと、赤ちゃんは驚くほど長く集中します。",
+      "variations": [
+        "ふわふわのものだけ、木のものだけのかごに",
+        "外で、敷物の上で"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0002",
+      "title": "ちいさな皿洗い名人",
+      "description": "洗いおけに少しのぬるま湯と、コップが3つ。小さな子が、とても真剣にお皿洗いをします。",
+      "instructions": [
+        "1. 床に大きなタオルを広げ、ぬるま湯を2センチほど入れた洗いおけを置く",
+        "2. コップ、スポンジ、プラスチックのスプーンをわたす",
+        "3. 大人がゆっくり1つ洗ってみせ、あとはまかせる",
+        "4. 入れて、あけて、またくり返す。「ジャーって出たね」と、していることをことばにする",
+        "5. 最後は、ふきんでいっしょにふく"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "洗いおけと、少しのぬるま湯",
+        "プラスチックのコップとスプーン、スポンジ",
+        "大きなタオル"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "sensory",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "手がとどく所にいて、一瞬でもはなれないこと。終わったらすぐに水をすてましょう。",
+      "parentTips": "まわりがぬれるのは、はじめから計算のうち。大人と同じことをするのは、子どもにとって大きなほこりです。",
+      "variations": [
+        "プラスチックの動物や、晩ごはんの野菜を洗う",
+        "夏は外で、おむつ1枚で"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0003",
+      "title": "木さん、こんにちは",
+      "description": "赤ちゃんをだっこして、5分だけ外へ。木に「こんにちは」を言いに行きます。",
+      "instructions": [
+        "1. 1本の木に近づいて、声に出してあいさつする",
+        "2. 大人がみきに手を当て、赤ちゃんの手もとなりに",
+        "3. いっしょに見上げる。葉っぱがゆれて、光がきらきら",
+        "4. 少しのあいだ、だまって耳をすます",
+        "5. 「木さん、またね」。あしたも同じ木に会いに来よう"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "park",
+        "fussy-time"
+      ],
+      "skills": [
+        "sensory",
+        "emotional",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "とげや虫がいないか、口に何か入れていないかをたしかめましょう。",
+      "parentTips": "特別なことはいりません。ゆっくりするだけで十分です。外の空気は、大人にもいい気分転換になります。",
+      "variations": [
+        "かべ、生け垣、噴水などでも",
+        "雨の日は、かさに当たる雨の音を聞く"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory",
+        "nature",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0004",
+      "title": "赤ちゃんオニだぞ！",
+      "description": "にげるのは大人、追いかけるのは赤ちゃん。そして、いつも赤ちゃんの勝ち！",
+      "instructions": [
+        "1. 赤ちゃんから2メートルほどはなれて、よつんばいになる",
+        "2. ふり返って「わあ、つかまっちゃう！」",
+        "3. ついて来たくなるくらい、ゆっくりにげる",
+        "4. つかまったら「つかまったー！」と、たおれこむ",
+        "5. したそうならぎゅっとして、もう一度"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "芝生やカーペットの上で。階段や家具の角からはなれて。",
+      "parentTips": "一日じゅうだっこされ、運ばれている赤ちゃんにとって、「自分がつかまえる」のは大きなよろこびです。",
+      "variations": [
+        "もう歩ける子なら：両手を広げて、向かい合って後ろへにげる",
+        "木やソファのまわりをぐるぐる"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0005",
+      "title": "スプーンはどこ？",
+      "description": "スプーンがナプキンの下にかくれて…「あった！」。画面もおもちゃもない食事の待ち時間に。",
+      "instructions": [
+        "1. 赤ちゃんにスプーンを見せ、さわらせる",
+        "2. 見ている前で、ナプキンの下にかくす。「スプーンはどこ？」",
+        "3. さがすのを待つ。むずかしそうなら、はしを少し出しておく",
+        "4. 「あった！」といっしょによろこぶ",
+        "5. かくしたそうなら、今度は赤ちゃんの番"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "any",
+      "materials": [
+        "スプーンとナプキン（ハンカチでも）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "restaurant",
+        "travel",
+        "waiting-room",
+        "meal"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "急がせないで。考えている数秒間が、この遊びのいちばん大切なところです。",
+      "variations": [
+        "にぎった手の中に：どっちかな？",
+        "電車で：お気に入りのぬいぐるみをマフラーの下に"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cognitive"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0028",
+      "title": "テーブルにじかに絵の具！",
+      "description": "テーブルに絵の具をじかに出して、両手でぐちゃぐちゃ。紙にペタペタ手形をおします。汚れるけれど、忘れられない遊び。",
+      "instructions": [
+        "1. ビニールクロスをテープでしっかりとめるか、洗えるテーブルを使う",
+        "2. 絵の具を2〜3か所、テーブルにじかに出す",
+        "3. 指や手のひら全体で、のばす、まぜる、かく",
+        "4. 紙に手をペタン。1つ、もう1つ、どんどんおす",
+        "5. 大人の手形もとなりにおして、日付を書く",
+        "6. 手を洗ったら、スポンジでいっしょにテーブルをふく"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "洗い流せるフィンガーペイント（指絵の具）",
+        "ビニールクロスとテープ",
+        "大きな紙",
+        "汚れてもいい服、スポンジ、水を入れた洗いおけ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "constant",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sunny"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "必ず、年齢に合ったフィンガーペイントを使いましょう。小さい子は、手を口に入れないように見ていてください。",
+      "parentTips": "始める前に水とタオルを用意しておくと、20分間ずっと「いいよ」と言えます。1年に1枚とっておくと、宝物になります。",
+      "variations": [
+        "夏は外で水着になって、最後はホースで水あび",
+        "手形を変身させる：魚、木、ライオンに",
+        "テーブルの絵に紙をのせて持ち上げると、版画に"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

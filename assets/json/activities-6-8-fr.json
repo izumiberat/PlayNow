@@ -4516,7 +4516,8 @@
         "waiting-room",
         "restaurant",
         "car-ride",
-        "family"
+        "family",
+        "travel"
       ],
       "skills": [
         "academic",
@@ -4569,7 +4570,8 @@
         "waiting-room",
         "restaurant",
         "car-ride",
-        "family"
+        "family",
+        "travel"
       ],
       "skills": [
         "academic",
@@ -4623,7 +4625,9 @@
         "normal",
         "waiting-room",
         "restaurant",
-        "family"
+        "family",
+        "travel",
+        "sick-day"
       ],
       "skills": [
         "academic",
@@ -4677,7 +4681,9 @@
         "normal",
         "waiting-room",
         "restaurant",
-        "family"
+        "family",
+        "travel",
+        "sick-day"
       ],
       "skills": [
         "academic",
@@ -4728,7 +4734,8 @@
         "normal",
         "waiting-room",
         "car-ride",
-        "family"
+        "family",
+        "travel"
       ],
       "skills": [
         "academic",
@@ -5870,6 +5877,1339 @@
       "source": "traditional",
       "tags": [
         "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0006",
+      "title": "La cuillère qui parle",
+      "description": "Au restaurant, les couverts prennent vie : la cuillère râle, le sel est amoureux, et le repas arrive avant qu'on s'ennuie.",
+      "instructions": [
+        "1. Prenez une cuillère et donnez-lui une voix : « Pff, encore de la soupe… »",
+        "2. L'enfant choisit un autre objet et lui invente une voix",
+        "3. Faites-les se rencontrer : comment s'appellent-ils ? Que veulent-ils ?",
+        "4. Il leur arrive un problème : la fourchette a peur du noir, le verre s'est perdu",
+        "5. L'enfant décide de la fin quand les plats arrivent"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "restaurant",
+        "waiting-room",
+        "travel",
+        "car-ride",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Laissez l'enfant mener l'histoire et donnez-lui le beau rôle. Chuchoter rend le jeu encore plus drôle.",
+      "variations": [
+        "Avec les doigts, dans la salle d'attente",
+        "Dans le train : le billet, la gourde et le bonnet"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "storytelling",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0007",
+      "title": "La traversée de la rivière",
+      "description": "Le salon est une rivière. Vous avez trop peu de pierres pour passer, et toute l'équipe doit arriver au sec.",
+      "instructions": [
+        "1. Choisissez deux rives, à cinq grands pas l'une de l'autre",
+        "2. Prenez un coussin de moins que de joueurs, avec un minimum de deux",
+        "3. On avance en posant les coussins devant soi et en faisant passer ceux de derrière",
+        "4. Un pied dans l'eau ? Toute l'équipe repart de la rive, avec un nouveau plan",
+        "5. Tout le monde de l'autre côté : c'est gagné ensemble"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Des coussins, ou des feuilles de carton dehors"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Sur un tapis ou dans l'herbe : un coussin glisse sur le carrelage.",
+      "parentTips": "Demandez « Comment on fait ? » et suivez le plan de l'enfant, même s'il vous semble mauvais. C'est en ratant qu'il en trouve un meilleur.",
+      "variations": [
+        "Avec un trésor à transporter sans le mouiller",
+        "Sans parler, seulement par gestes"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "cooperative"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0008",
+      "title": "La balade dont tu es le chef",
+      "description": "L'enfant décide du chemin, du rythme et des arrêts. Vous, vous suivez.",
+      "instructions": [
+        "1. Fixez deux règles simples : on se donne la main pour traverser, et vous dites quand il faut rentrer",
+        "2. À chaque coin de rue ou de chemin, l'enfant choisit la direction",
+        "3. S'il s'arrête devant une fourmi, vous vous arrêtez aussi, le temps qu'il faut",
+        "4. Posez des questions de voyageur : « Où sommes-nous, chef ? »",
+        "5. Au retour, il raconte le plus bel endroit de son expédition"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "walking",
+        "park",
+        "travel"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Restez côté route et tenez-vous la main pour traverser.",
+      "parentTips": "On ne va parfois pas plus loin que le bout de la rue, et c'est réussi quand même. Toute la journée, on lui dit où aller : là, c'est lui qui sait.",
+      "variations": [
+        "Avec un bâton de chef et un sac pour les trouvailles",
+        "En ville : il lit les numéros ou les lettres des panneaux"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "child-led",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0009",
+      "title": "Mission sauvetage",
+      "description": "Une peluche est en danger ! L'enfant est le héros, et vous l'assistant pas très doué.",
+      "instructions": [
+        "1. Cachez une peluche dans un endroit « dangereux » : en haut du volcan (le canapé), au fond de la grotte (sous la table)",
+        "2. Appelez le héros : « Allô ? Il y a une urgence ! »",
+        "3. Il choisit son matériel et son plan, et vous l'aidez… de travers",
+        "4. Le chemin est semé d'obstacles : ramper, sauter, passer sans bruit",
+        "5. La peluche est sauvée ! Elle raconte à tout le monde ce que le héros a fait"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "Une ou plusieurs peluches",
+        "Des coussins et une couverture pour le décor"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "park"
+      ],
+      "skills": [
+        "creative",
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Pas d'escalade sur les meubles qui peuvent basculer.",
+      "parentTips": "Trompez-vous beaucoup : tenez la carte à l'envers, ayez peur des coussins. Il sera ravi d'être le plus courageux des deux.",
+      "variations": [
+        "Dehors : sauver un caillou précieux de l'autre côté du parc",
+        "À plusieurs : chacun a un super-pouvoir, et il les faut tous"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0010",
+      "title": "Ne réveille pas l'ours",
+      "description": "Vous êtes un ours qui dort : allongé, les yeux fermés. L'enfant doit voler le miel sans vous réveiller.",
+      "instructions": [
+        "1. Allongez-vous par terre ou sur le canapé et posez le « miel » à côté de vous",
+        "2. L'enfant part de l'autre bout de la pièce, sans un bruit",
+        "3. Si vous entendez quelque chose, grognez et ouvrez un œil : il se fige",
+        "4. Il attrape le miel et le rapporte à sa tanière",
+        "5. Réveillez-vous trop tard, cherchez partout… et rendormez-vous"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Un objet pour le miel : balle, peluche, boîte"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "tired",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Le jeu parfait quand vous n'en pouvez plus : vous êtes couché, et l'enfant travaille son calme. Ronflez fort, ça l'aide à avancer.",
+      "variations": [
+        "Avec plusieurs pots de miel de plus en plus près de l'ours",
+        "Avec un objet qui sonne, comme un trousseau de clés : beaucoup plus difficile",
+        "On échange : à vous de marcher sans bruit"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0013",
+      "title": "Ferme les yeux, je te guide",
+      "description": "L'un ferme les yeux, l'autre le guide. Et c'est l'enfant qui commence par vous guider, vous.",
+      "instructions": [
+        "1. Fermez les yeux. L'enfant pose votre main sur son épaule",
+        "2. Il vous fait traverser la pièce ou le jardin en annonçant tout : « Une marche… stop ! »",
+        "3. Il vous fait toucher trois choses, à vous de deviner",
+        "4. Dites-lui ce qui vous a rassuré",
+        "5. On échange, seulement s'il en a envie"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "park",
+        "family"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Un parcours sans escalier, loin de la route et de l'eau. On marche, on ne court pas.",
+      "parentTips": "Laissez-vous vraiment guider, sans tricher. Sentir qu'un adulte lui fait confiance, ça fait grandir.",
+      "variations": [
+        "Sans contact : à la voix seulement",
+        "Avec un code : une pression à droite, une pression à gauche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "bonding",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0015",
+      "title": "Notre record",
+      "description": "Combien de passes sans que le ballon tombe ? Une seule équipe : la vôtre.",
+      "instructions": [
+        "1. L'enfant choisit le ballon et la passe : à la main, au pied, avec un rebond",
+        "2. Comptez ensemble, à voix haute",
+        "3. Le ballon tombe ? On repart à zéro, avec un conseil chacun",
+        "4. Record battu : on corse un peu (un pas en arrière, main gauche)",
+        "5. Notez votre record quelque part, pour la prochaine fois"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "Un ballon, une balle ou un frisbee"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "playdate",
+        "beach"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Pas d'adversaire, donc pas de perdant : les frères et sœurs de tailles différentes jouent pour de vrai ensemble. Laissez passer vos propres ratés avec humour.",
+      "variations": [
+        "En marchant, le long du parc",
+        "À trois ou quatre : on dit le prénom avant chaque passe"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0016",
+      "title": "Le dessin dans le dos",
+      "description": "L'enfant trace un dessin dans votre dos avec le doigt. Vous le reproduisez sur le papier… et on compare.",
+      "instructions": [
+        "1. Asseyez-vous l'un derrière l'autre, avec une feuille et un crayon devant vous",
+        "2. L'enfant dessine lentement dans votre dos : une maison, un soleil, un chat",
+        "3. Vous dessinez ce que vous sentez, sans parler",
+        "4. Comparez avec ce qu'il avait en tête",
+        "5. À son tour, s'il aime ça"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Une feuille et un crayon"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "bedtime",
+        "sick-day",
+        "rainy-day",
+        "tired"
+      ],
+      "skills": [
+        "sensory",
+        "emotional",
+        "social",
+        "creative"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Un vrai moment de douceur, sans avoir à le demander, même avec un grand qui ne veut plus de câlins. S'il n'aime pas être touché, dessinez dans la paume.",
+      "variations": [
+        "Au lit, sans papier : on devine à voix haute",
+        "À trois ou quatre, en file : le dessin passe de dos en dos"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0017",
+      "title": "Le héros, c'est toi",
+      "description": "Vous racontez, l'enfant décide. À chaque croisement, l'histoire prend le chemin qu'il choisit.",
+      "instructions": [
+        "1. Demandez : « Qui es-tu, et où es-tu ? » Un pirate, une espionne, un chat sur un toit",
+        "2. Plantez le décor en deux phrases, puis posez la question : « Que fais-tu ? »",
+        "3. Quoi qu'il réponde, dites oui, et ajoutez une conséquence",
+        "4. Pour les actions risquées, tirez à pile ou face : ça marche, ou ça se complique",
+        "5. Arrêtez-vous sur un suspense : la suite demain"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "bedtime",
+        "sick-day",
+        "car-ride",
+        "travel",
+        "waiting-room",
+        "video-call"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Pas besoin d'imagination débordante : reprenez ses idées. Sauvez-le toujours de justesse, sauf s'il réclame le contraire.",
+      "variations": [
+        "Il raconte, et c'est vous le héros",
+        "À plusieurs : chacun a son personnage et on décide ensemble"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "storytelling",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0021",
+      "title": "La queue du renard",
+      "description": "Une chaussette coincée à la ceinture, et vous voilà changés en renards. Attrapez la queue des autres sans perdre la vôtre.",
+      "instructions": [
+        "1. Chacun glisse une chaussette ou un foulard dans son dos, à la ceinture, en la laissant bien dépasser",
+        "2. Au signal, chaque renard essaie d'attraper la queue des autres",
+        "3. Interdit de retenir la chaussette avec la main, et on ne pousse pas",
+        "4. Si on perd la sienne, on la récupère, on fait trois sauts et on repart",
+        "5. Au bout de deux minutes, on souffle et on recommence"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une longue chaussette ou un foulard par joueur"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Un espace dégagé, dans l'herbe si possible. On glisse la chaussette dans la ceinture, on ne la noue jamais.",
+      "parentTips": "Portez trois chaussettes à la fois et faites semblant de ne rien remarquer : tout le monde contre vous !",
+      "variations": [
+        "En équipe : les renards rouges contre les renards bleus",
+        "À deux, face à face dans un petit cercle"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0024",
+      "title": "L'heure du oui",
+      "description": "Pendant une heure, l'enfant propose et vous dites oui. Avec un cadre clair, c'est bien moins fou qu'on ne le croit.",
+      "instructions": [
+        "1. Fixez le cadre avant : pas d'achat, pas d'écran, rien de dangereux, on reste à proximité",
+        "2. L'enfant prépare quelques idées, ou improvise",
+        "3. À chaque proposition dans le cadre, répondez « Oui ! » et participez vraiment",
+        "4. S'il hésite, attendez : décider s'apprend",
+        "5. À la fin, chacun dit son moment préféré"
+      ],
+      "ageGroup": "6-8",
+      "duration": 60,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "On entend « non » des dizaines de fois par jour. Une heure de « oui » recharge les batteries, et leurs demandes sont souvent toutes simples.",
+      "variations": [
+        "Version courte : dix minutes de oui",
+        "Avec des frères et sœurs : une demande chacun, à tour de rôle"
+      ],
+      "source": "traditional",
+      "tags": [
+        "child-led",
+        "bonding",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0025",
+      "title": "À nous deux, on en trouve dix",
+      "description": "Dix choses à repérer par la fenêtre, et une seule équipe pour les trouver. Le trajet passe tout seul.",
+      "instructions": [
+        "1. Choisissez ensemble dix choses à trouver : un chien, un pont, du jaune, quelqu'un qui rit…",
+        "2. Comptez-les sur vos doigts",
+        "3. Dès que l'un en voit une, il le dit, et toute l'équipe baisse un doigt",
+        "4. S'il en manque une, aidez-vous : « Regarde plutôt de ce côté »",
+        "5. Dix sur dix ? L'enfant choisit la liste suivante"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "travel",
+        "car-ride",
+        "waiting-room"
+      ],
+      "skills": [
+        "cognitive",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "On ne joue pas l'un contre l'autre : personne ne pleure parce que l'autre a vu le chien en premier. Laissez-lui le temps de voir avant vous.",
+      "variations": [
+        "Dans une salle d'attente : dix choses rondes",
+        "Pour les plus grands : des choses rares, une par lettre de son prénom"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "observation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0026",
+      "title": "Les chefs de la salade de fruits",
+      "description": "Laver, couper, mélanger, goûter : l'enfant prépare le dessert de toute la famille, du début à la fin.",
+      "instructions": [
+        "1. Lavez-vous les mains et choisissez trois ou quatre fruits ensemble",
+        "2. L'enfant lave, épluche ce qui s'épluche à la main et coupe les fruits tendres avec un couteau à beurre",
+        "3. Coupez vous-même ce qui est dur",
+        "4. Il presse une orange par-dessus et mélange",
+        "5. Il sert tout le monde et donne un nom à sa recette"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Trois ou quatre fruits, dont des tendres (banane, poire, fraises)",
+        "Une orange",
+        "Un couteau à beurre, une planche et un saladier"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "meal"
+      ],
+      "skills": [
+        "motor",
+        "practical",
+        "sensory"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Un couteau à bout rond pour l'enfant. Attention aux allergies, et coupez les grains de raisin en quatre dans la longueur pour les plus jeunes.",
+      "parentTips": "Les morceaux seront tous différents, et c'est parfait. Dites à table qui a préparé le dessert, il grandira de dix centimètres.",
+      "variations": [
+        "En brochettes à bouts ronds",
+        "Un bar à fruits : chacun compose son bol"
+      ],
+      "source": "traditional",
+      "tags": [
+        "helping",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0027",
+      "title": "Mon petit magasin",
+      "description": "Trois boîtes du placard, une table basse, et la boutique est ouverte. L'enfant est le patron, vous êtes un client impossible.",
+      "instructions": [
+        "1. L'enfant choisit ce qu'il vend et installe ses rayons",
+        "2. Il fixe les prix, avec des étiquettes ou à voix haute",
+        "3. Fabriquez la monnaie : boutons, bouchons, papiers",
+        "4. Entrez : « Bonjour, je cherche un cadeau pour mon dragon… »",
+        "5. Il conseille, encaisse et rend la monnaie. Revenez déguisé en un autre client"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Des boîtes, des fruits, des livres ou des jouets à vendre",
+        "De gros boutons ou des bouts de papier pour la monnaie",
+        "Un sac"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "creative",
+        "social",
+        "academic"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Pour les plus jeunes, de la monnaie en papier plutôt que des boutons.",
+      "parentTips": "Vous pouvez rester assis dans le canapé et vous faire livrer. Laissez-le fixer des prix absurdes : c'est son magasin.",
+      "variations": [
+        "Une boulangerie, une bibliothèque ou un garage",
+        "Pour les plus grands : avec un budget de 10 et de vraies additions"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0029",
+      "title": "Le ballon qui fait parler",
+      "description": "On se fait des passes, et celui qui reçoit le ballon répond à une question. Les mains sont occupées, les mots sortent tout seuls.",
+      "instructions": [
+        "1. Commencez par quelques passes tranquilles, sans rien demander",
+        "2. Posez une question en lançant : « Le meilleur moment de ta journée ? »",
+        "3. L'enfant répond, puis renvoie le ballon avec sa question à lui",
+        "4. Répondez pour de vrai, même quand c'est un peu gênant",
+        "5. On peut toujours dire « joker » : on lance, et on passe à autre chose"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Un ballon"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Alternez le drôle et le vrai : « Ton pire repas ? », puis « Qu'est-ce qui t'a énervé cette semaine ? ». S'il se confie, continuez les passes, sans donner de conseil.",
+      "variations": [
+        "Un panier marqué donne droit à une question au choix",
+        "Au pied, le long du chemin"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement",
+        "conversation"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0030",
+      "title": "Batterie à plat !",
+      "description": "Votre batterie est vide, et une seule chose la recharge : un câlin de cet enfant-là. Il s'enfuit, vous le poursuivez au ralenti.",
+      "instructions": [
+        "1. Ralentissez, la voix qui s'éteint : « Batterie… un pour cent… »",
+        "2. « Il me faut… un câlin ! » L'enfant se sauve, vous titubez derrière lui",
+        "3. Ratez-le plusieurs fois, en vous vidant de plus en plus",
+        "4. Quand il se laisse attraper, serrez-le : « 20 %… 60 %… 100 % ! »",
+        "5. Bondissez, plein d'énergie, jusqu'à la prochaine panne"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "park",
+        "tired"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Sur un sol dégagé. Un « stop » arrête tout, immédiatement.",
+      "parentTips": "Sous le rire, il entend l'essentiel : « J'ai besoin de toi. » C'est lui qui choisit quand il se laisse attraper.",
+      "variations": [
+        "On inverse : sa batterie est vide et c'est vous qui rechargez",
+        "S'il n'aime pas les câlins : un « tope là » ou dos contre dos"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0031",
+      "title": "Notre poignée de main secrète",
+      "description": "Un tope là, un saut, un coup d'épaule, un tour : inventez un salut que personne d'autre au monde ne connaît.",
+      "instructions": [
+        "1. L'enfant propose le premier geste, vous ajoutez le deuxième",
+        "2. Continuez chacun votre tour, jusqu'à cinq ou six gestes",
+        "3. Mettez-y un saut ou un tour sur soi-même, sinon c'est trop sage",
+        "4. Répétez jusqu'à y arriver sans réfléchir, puis de plus en plus vite",
+        "5. Choisissez quand vous le ferez : devant l'école, avant un match, le soir"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "bedtime",
+        "park"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "motor",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Devant les copains, un ado refuse le bisou, mais rarement ça. Refaites-le chaque fois que vous vous quittez : c'est votre signature à tous les deux.",
+      "variations": [
+        "Une poignée différente avec chaque enfant",
+        "Version discrète, à un seul doigt, pour les jours timides"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0032",
+      "title": "La troisième mi-temps",
+      "description": "Le jeu est fini, tout le monde est essoufflé. Ces trois minutes-là sont les plus précieuses : ne filez pas tout de suite.",
+      "instructions": [
+        "1. Juste après un jeu qui bouge, laissez-vous tomber dans l'herbe ou sur le tapis, tête contre tête",
+        "2. Écoutez vos deux souffles se calmer, sans parler",
+        "3. Racontez une action de l'enfant qui vous a plu : « Quand tu as feinté à gauche… »",
+        "4. Il raconte la sienne, ou la vôtre, ou rien du tout",
+        "5. Finissez par un geste à vous : un poing contre poing, une main dans les cheveux"
+      ],
+      "ageGroup": "6-8",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Après l'effort, un enfant est détendu et proche : c'est le moment où il se confie. Parlez de ce que vous avez aimé, pas du score ni de ce qu'il faut améliorer.",
+      "variations": [
+        "Avec une gourde partagée et un quartier d'orange",
+        "Dans la voiture, au retour du match, moteur éteint"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0033",
+      "title": "Le commentateur sportif",
+      "description": "L'enfant joue, et vous commentez en direct, comme en finale de Coupe du monde. Pendant cinq minutes, toute votre attention est pour lui.",
+      "instructions": [
+        "1. Prenez un micro : une cuillère, une bouteille",
+        "2. L'enfant fait ce qu'il veut : tirer, courir, sauter du canapé",
+        "3. Commentez chaque geste avec passion : « Il s'approche… il regarde… quel appui ! »",
+        "4. Remarquez l'effort et les détails, même quand il rate : « Il y retourne ! »",
+        "5. Finissez par l'interview du champion, puis échangez les rôles"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Un micro imaginaire : cuillère, bouteille…"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Un enfant adore qu'on le regarde vraiment. Décrivez ce que vous voyez, sans juger ni conseiller : c'est ça qui rapproche.",
+      "variations": [
+        "Pour des choses toutes bêtes : mettre ses chaussures, débarrasser la table",
+        "Pour un ado : pendant qu'il cuisine, façon documentaire animalier"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0034",
+      "title": "La pizza dans le dos",
+      "description": "Le dos de l'enfant est une pâte à pizza : on pétrit, on étale la sauce, on ajoute ce qu'il commande. Un massage qui fait rire, puis qui apaise.",
+      "instructions": [
+        "1. L'enfant s'allonge sur le ventre et passe commande : « Champignons, fromage et… guimauve ! »",
+        "2. Pétrissez la pâte doucement, puis étalez-la du plat des mains",
+        "3. La sauce en grands cercles, le fromage en pluie du bout des doigts, chaque ingrédient avec son geste",
+        "4. Au four : posez vos deux mains bien chaudes sur son dos, sans bouger, le temps de trois respirations",
+        "5. « C'est cuit ! » Goûtez, et demandez s'il en veut une autre"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "sick-day",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "sensory",
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Des gestes légers, jamais sur la colonne vertébrale. On arrête dès qu'il le demande.",
+      "parentTips": "Demandez « Plus fort ? Plus doux ? » : c'est lui qui décide de ce qui est bon pour lui. Le soir, ralentissez à chaque ingrédient.",
+      "variations": [
+        "Il fait la pizza dans votre dos",
+        "Pour un plus grand : la météo, avec pluie, vent, orage et retour du soleil"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "calm",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0035",
+      "title": "Notre carnet à deux",
+      "description": "Un carnet qui passe de votre oreiller au sien. On y écrit ce qu'on n'ose pas dire, ou juste une blague.",
+      "instructions": [
+        "1. Choisissez ensemble un carnet et décorez la couverture",
+        "2. Écrivez le premier mot : quelque chose que vous avez aimé, et une petite question",
+        "3. Glissez-le sous son oreiller",
+        "4. Il répond quand il veut, par une phrase, un dessin ou une seule case cochée, et le remet sous le vôtre",
+        "5. Personne d'autre ne le lit"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Un carnet et un stylo"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "bedtime",
+        "sick-day"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Répondez sans corriger les fautes et sans faire la leçon. Certains enfants écrivent ce qu'ils ne diront jamais à voix haute. S'il écrit quelque chose de grave, allez lui parler, doucement.",
+      "variations": [
+        "Avec un ado : une seule question par semaine, écrite à tour de rôle",
+        "Pour qui n'aime pas écrire : des dessins ou des collages"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0036",
+      "title": "Un crayon pour deux",
+      "description": "Vous tenez le même crayon, à deux mains, et vous dessinez sans parler. Qui décide ? Personne, et c'est tout le charme.",
+      "instructions": [
+        "1. Asseyez-vous côte à côte devant une grande feuille",
+        "2. Prenez le même crayon, sa main et la vôtre",
+        "3. Laissez le crayon partir, sans un mot. Sentez quand l'autre a une idée",
+        "4. Changez de couleur quand vous en avez envie tous les deux",
+        "5. Regardez le résultat et trouvez-lui un titre ensemble"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une grande feuille et des crayons"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day",
+        "restaurant"
+      ],
+      "skills": [
+        "creative",
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Tenez le crayon mollement et laissez-vous emmener. Un beau dessin n'est pas le but, votre fou rire non plus, mais il arrive souvent.",
+      "variations": [
+        "Avec un thème décidé avant : une maison, un monstre",
+        "En musique douce, les yeux fermés"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "art",
+        "cooperative",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0037",
+      "title": "Quand j'avais ton âge",
+      "description": "L'enfant pose les questions, et vous racontez vraiment : la bêtise, la peur, la honte. Il découvre l'enfant que vous étiez.",
+      "instructions": [
+        "1. Installez-vous bien, lumière douce",
+        "2. L'enfant choisit : une bêtise, une peur, un copain, un jour raté",
+        "3. Racontez avec des détails : l'odeur de la classe, la couleur du vélo",
+        "4. Dites ce que vous avez ressenti, et ce que vous auriez aimé qu'on vous dise",
+        "5. Demandez : « Et toi, ça t'est déjà arrivé ? », puis laissez venir"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "car-ride",
+        "normal",
+        "sick-day",
+        "travel"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Les histoires où vous vous êtes trompé rapprochent bien plus que celles où vous avez réussi. Pas de morale à la fin : il l'aura trouvée tout seul.",
+      "variations": [
+        "Avec une vieille photo tirée au hasard",
+        "Par téléphone avec un grand-parent, sur votre enfance à vous"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "storytelling",
+        "conversation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0038",
+      "title": "Le bocal à questions",
+      "description": "Un bocal rempli de questions écrites par toute la famille. On en tire une à table, et on apprend quelque chose qu'on ne savait pas.",
+      "instructions": [
+        "1. Chacun écrit cinq questions : deux drôles, deux curieuses, une plus profonde",
+        "2. Pliez, mélangez, remplissez le bocal",
+        "3. À table ou avant de dormir, l'enfant tire un papier et le lit",
+        "4. Chacun répond, adultes compris. On peut passer son tour",
+        "5. On écoute jusqu'au bout, sans commenter ni corriger"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Un bocal, des petits papiers et un stylo"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "meal",
+        "family",
+        "bedtime",
+        "normal"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Quelques idées pour démarrer : « Quand t'es-tu senti courageux ? », « Que changerais-tu dans notre maison ? », « Qu'est-ce que je ne sais pas sur toi ? »",
+      "variations": [
+        "En voyage : une enveloppe à la place du bocal",
+        "Le bocal des envies : une chose à faire ensemble sur chaque papier"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "conversation"
       ],
       "difficulty": 1,
       "popularity": 0.0,

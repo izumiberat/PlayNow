@@ -27,7 +27,8 @@
         "normal",
         "rainy-day",
         "waiting-room",
-        "video-call"
+        "video-call",
+        "travel"
       ],
       "skills": [
         "cognitive",
@@ -924,7 +925,9 @@
       "noiseLevel": "moderate",
       "situations": [
         "normal",
-        "video-call"
+        "video-call",
+        "travel",
+        "waiting-room"
       ],
       "skills": [
         "social",
@@ -973,7 +976,9 @@
       "noiseLevel": "moderate",
       "situations": [
         "normal",
-        "bedtime"
+        "bedtime",
+        "travel",
+        "waiting-room"
       ],
       "skills": [
         "cognitive",
@@ -1464,7 +1469,9 @@
       "situations": [
         "normal",
         "waiting-room",
-        "video-call"
+        "video-call",
+        "travel",
+        "restaurant"
       ],
       "skills": [
         "social",
@@ -2361,7 +2368,9 @@
       "situations": [
         "car-ride",
         "waiting-room",
-        "grocery-store"
+        "grocery-store",
+        "restaurant",
+        "travel"
       ],
       "skills": [
         "social",
@@ -2561,7 +2570,9 @@
       "situations": [
         "car-ride",
         "waiting-room",
-        "video-call"
+        "video-call",
+        "restaurant",
+        "travel"
       ],
       "skills": [
         "social",
@@ -3375,6 +3386,338 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "j0001",
+      "title": "The Treasure Basket",
+      "description": "A basket of everyday objects, baby sitting in front of it, and you alongside. Baby chooses, touches and starts again.",
+      "instructions": [
+        "1. Fill a low basket with about ten objects: a wooden spoon, a whisk, a new sponge, a scarf, a large bath plug",
+        "2. Sit baby in front of it, close enough to help themselves",
+        "3. Sit nearby and let them get on with it, without showing or suggesting",
+        "4. When they look at you or hold something out, answer with a smile or a word",
+        "5. Put it away as soon as they lose interest, and change two or three objects next time"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "A low basket or washing-up bowl",
+        "About ten clean, varied everyday objects"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day"
+      ],
+      "skills": [
+        "sensory",
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Nothing that fits through a toilet roll tube, nothing sharp or breakable, no long cords. Stay right beside them.",
+      "parentTips": "Doing nothing is the best gift here: babies concentrate for much longer when nobody interrupts.",
+      "variations": [
+        "An all-soft basket, or an all-wood one",
+        "Outdoors, on a blanket"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0002",
+      "title": "The Little Washer-Up",
+      "description": "A bowl, a little warm water and three beakers: your toddler does the washing-up, very seriously.",
+      "instructions": [
+        "1. Spread a big towel on the floor and put the bowl on it, with a couple of centimetres of lukewarm water",
+        "2. Hand over some beakers, a sponge and a plastic spoon",
+        "3. Wash one beaker slowly, then let them take over",
+        "4. Pour, empty, start again. Put words to what they're doing: \"You're pouring, look at it go!\"",
+        "5. At the end, dry up together with a tea towel"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "A washing-up bowl and a little lukewarm water",
+        "Beakers, a sponge and a plastic spoon",
+        "A big towel"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "sensory",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Stay within arm's reach and never step away, even for a moment. Empty the bowl as soon as you've finished.",
+      "parentTips": "Water will go everywhere, and that's what the towel is for. Doing what grown-ups do makes a toddler really proud.",
+      "variations": [
+        "Wash plastic animals, or the vegetables for dinner",
+        "In summer, outdoors in just a nappy"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0003",
+      "title": "Hello, Tree!",
+      "description": "Five minutes outside with baby in your arms: you're off to say hello to a tree, with your fingertips.",
+      "instructions": [
+        "1. Walk up to a tree and say hello to it out loud",
+        "2. Put your hand on the bark, then let baby put theirs next to it",
+        "3. Look up together: the leaves move, the light comes through",
+        "4. Listen for a moment without talking",
+        "5. \"Bye-bye, tree!\" Come back and see the same one tomorrow"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "park",
+        "fussy-time"
+      ],
+      "skills": [
+        "sensory",
+        "emotional",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Check there are no thorns or insects, and that nothing ends up in their mouth.",
+      "parentTips": "There's nothing special to do: slowing down is enough. The fresh air will do you good too.",
+      "variations": [
+        "With a wall, a hedge or a fountain",
+        "If it's raining: the sound of drops on the umbrella"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory",
+        "nature",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0004",
+      "title": "Baby Catches Me!",
+      "description": "You're the one crawling away, and baby does the chasing. And baby always wins.",
+      "instructions": [
+        "1. Get on your hands and knees two metres away from baby",
+        "2. Look back over your shoulder: \"Oh no, you're going to catch me!\"",
+        "3. Crawl off slowly, just enough to make them want to follow",
+        "4. Let them catch you and collapse: \"You got me!\"",
+        "5. A cuddle if they feel like one, and off you go again"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "On grass or a rug, away from stairs and furniture corners.",
+      "parentTips": "For someone who gets picked up and moved around all day long, being the one who catches is pure joy.",
+      "variations": [
+        "Already walking? Go backwards facing them, arms open",
+        "Round a tree or an armchair"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0005",
+      "title": "Where's the Spoon?",
+      "description": "A spoon disappears under the napkin… and there it is! Handy when you're waiting at the table without a screen or a toy.",
+      "instructions": [
+        "1. Show baby a spoon and let them touch it",
+        "2. Hide it under a napkin while they watch: \"Where's the spoon?\"",
+        "3. Wait while they look for it. Leave an end sticking out if they need it",
+        "4. \"There it is!\" Celebrate with them",
+        "5. Their turn to hide it, if they feel like it"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "any",
+      "materials": [
+        "A spoon and a napkin"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "restaurant",
+        "travel",
+        "waiting-room",
+        "meal"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Give them time: those few seconds of thinking are the heart of the game.",
+      "variations": [
+        "In your closed hand: which one?",
+        "On the train: their cuddly toy under your scarf"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cognitive"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0028",
+      "title": "Paint Straight on the Table",
+      "description": "Paint right on the table, hands in it, and handprints all over the paper. Messy, and unforgettable.",
+      "instructions": [
+        "1. Protect the table with a plastic tablecloth, well taped down, or use one that wipes clean",
+        "2. Squeeze two or three blobs of paint straight onto it",
+        "3. The child spreads, mixes and draws with their fingers and whole hands",
+        "4. They press their hands on a sheet of paper: one print, then ten",
+        "5. Put yours next to theirs, and write the date",
+        "6. Off to the sink, then wash the table together with a sponge"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "Washable finger paint",
+        "A plastic tablecloth and tape",
+        "Large sheets of paper",
+        "Old clothes, a sponge and a bowl of water"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "constant",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sunny"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Use finger paint made for their age, nothing else. With a toddler, watch out for hands going into mouths.",
+      "parentTips": "Get the bowl and towel ready before you start: then you can say yes to everything for twenty minutes. Keep one sheet a year, it's a treasure.",
+      "variations": [
+        "Outdoors in summer, in swimwear, with the garden hose to finish",
+        "Turn the prints into something: a fish, a tree, a lion",
+        "To print the picture on the table: lay a sheet on top and lift"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }
