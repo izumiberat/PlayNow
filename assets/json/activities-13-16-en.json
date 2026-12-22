@@ -2227,6 +2227,108 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0021",
+      "title": "Walk and Tell",
+      "description": "Once round the block, and the child teaches you the lesson. Side by side, the words come more easily.",
+      "instructions": [
+        "1. Before you go, the child rereads the lesson and picks three things to explain to you",
+        "2. Set off without the book. They tell you about the first one in their own words",
+        "3. Ask real questions: \"But why?\", \"Can you give me an example?\"",
+        "4. If they draw a blank, just make a note of it: you can look it up together when you get back"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "You're the pupil, not the examiner. Explaining something to someone is one of the best ways to remember it. If they'd rather talk about something else, listen: the lesson can wait.",
+      "variations": [
+        "On the way to school or to training",
+        "If it's raining: while cooking or folding the washing"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0022",
+      "title": "Catch Me Out!",
+      "description": "You recite the lesson… with mistakes in it. Every time the child spots one, they throw a cushion at you.",
+      "instructions": [
+        "1. The child rereads the lesson and settles down with a supply of cushions",
+        "2. You recite it, sounding very sure of yourself, and slip in some mistakes",
+        "3. As soon as they spot one, they throw a cushion and give the right answer",
+        "4. Protest, check the book… and admit that they're right"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "The lesson to revise",
+        "Cushions or rolled-up socks"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Start with huge mistakes, then make them harder and harder to spot. If one gets past them, say it again with a little smile.",
+      "variations": [
+        "Swap: they recite with three mistakes and you have to find them",
+        "No cushions: they shout \"Objection!\""
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

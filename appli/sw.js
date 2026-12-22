@@ -1,6 +1,6 @@
 // Play Now (web app) — keeps the app and the activities available offline.
 // Bump VERSION whenever appli/ files or activity files change.
-var VERSION = 'playnow-appli-v92';
+var VERSION = 'playnow-appli-v93';
 var SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png', '../assets/js/hearts.js'];
 // Activities in the main languages (FR/EN/JA), moments and songs. German and Spanish activity files are cached the first time they are used.
 var DATA = [

@@ -203,6 +203,7 @@ details.stuck summary .e{font-size:1.6rem;flex-shrink:0}
 details.stuck summary small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
 details.stuck h3{font-size:.95rem;margin:12px 0 4px;color:var(--primary-dark)}
 details.stuck.calm{background:var(--warm)}details.stuck.calm ol{padding-left:1.3em;margin:12px 0}details.stuck.calm li{margin-bottom:8px}
+details.stuck .hwlist{display:grid;gap:8px;margin-top:10px}details.stuck .hwlist .btn{width:100%;text-align:left}
 details.stuck .stuckgo{width:100%;margin-top:14px}
 .morelist .planbtn{width:100%}
 .bdq{font-size:1rem;margin:4px 0 6px}#bd-tips ul{margin:0;padding-left:20px}#bd-tips h3{margin-top:22px}.bdrow{display:flex;gap:8px;align-items:stretch}.bdrow .card{flex:1;min-width:0}.bdrow small{display:block;color:var(--muted,#5b6472)}.bdswap{border:1.5px solid var(--border);background:#fff;border-radius:14px;min-width:48px;font-size:1.1rem;cursor:pointer}.bdfix{background:transparent;border-style:dashed;cursor:default}
@@ -575,6 +576,14 @@ var P1={
  de:{"gmCards": "🃏 Karten", "gmTrad": "Traditionelles Spiel, mit 52 Karten", "gmRules": "Die Regeln", "gmSee": "🃏 Regeln für 12 Kartenspiele ansehen", "tabBday": "Kindergeburtstag", "moreBday": "Ein Programm nach Alter, Kinderzahl und Zeit", "bdTitle": "🎂 Kindergeburtstag zu Hause", "bdNote": "Wähle aus, und schon steht das Programm. Tippe auf eine Aktivität für die Anleitung, auf 🔄 zum Tauschen.", "bdAge": "Wie alt?", "bdKids": "Wie viele Kinder?", "bdTime": "Wie lange?", "bdIn": "🏠 Nur drinnen", "bdN": {"3": "2–4", "6": "5–8", "10": "9–12", "14": "13 und mehr"}, "bdT": {"60": "1 Std.", "90": "1½ Std.", "120": "2 Std.", "180": "3 Std."}, "bdA": "Zum Ankommen", "bdM": "In Bewegung", "bdC": "Etwas ruhiger", "bdCake": "🎂 Kuchen und Geschenke", "bdCakeH": "Zuerst die Kerzen. Beim Auspacken sitzt jeweils das Kind neben dem Geburtstagskind, von dem das Geschenk kommt.", "bdFree": "🎈 Freies Spiel", "bdFreeH": "Nichts geplant: oft ihr liebster Teil.", "bdBye": "👋 Abschied", "bdByeH": "Ein Lied oder ein Gruppenfoto, während die Erwachsenen eintreffen.", "bdSwap": "Diese Aktivität tauschen", "bdNoSwap": "Für diese Lücke gibt es keine andere Idee.", "bdAgain": "🔄 Ein anderes Programm", "bdShare": "📤 Programm verschicken", "bdSplit": "Für dieses Spiel seid ihr viele: Bildet zwei Gruppen.", "bdFew": "Zu dieser Auswahl passt wenig. Versuch es ohne „nur drinnen“.", "bdTips": "Damit es gut läuft", "bdTipList": ["Frag die Familien nach Allergien.", "Ab 5 Kindern macht ein zweiter Erwachsener viel aus.", "Läuft ein Spiel gut, spielt weiter und lasst das nächste weg.", "Dem Geburtstagskind kann alles zu viel werden, manchmal fließen Tränen: Plane eine ruhige Ecke ein, in der ihr zusammen durchatmen könnt."], "bdBaby": "Unter 3 Jahren reicht eine Stunde völlig, mit einem Erwachsenen pro Kind."},
  es:{"gmCards": "🃏 Cartas", "gmTrad": "Juego tradicional, con una baraja francesa (52 cartas)", "gmRules": "Las reglas", "gmSee": "🃏 Ver las reglas de 12 juegos de cartas", "tabBday": "Cumpleaños", "moreBday": "Un programa según la edad, el número de niños y el tiempo", "bdTitle": "🎂 Un cumpleaños en casa", "bdNote": "Elige y aquí tienes un programa listo. Toca una actividad para ver cómo se hace y 🔄 para cambiarla.", "bdAge": "¿Qué edad?", "bdKids": "¿Cuántos niños?", "bdTime": "¿Cuánto tiempo?", "bdIn": "🏠 Solo dentro de casa", "bdN": {"3": "2 a 4", "6": "5 a 8", "10": "9 a 12", "14": "13 o más"}, "bdT": {"60": "1 h", "90": "1 h 30", "120": "2 h", "180": "3 h"}, "bdA": "Mientras llegan", "bdM": "A moverse", "bdC": "Más tranquilo", "bdCake": "🎂 Tarta y regalos", "bdCakeH": "Primero las velas. Para los regalos, cada invitado se sienta junto al cumpleañero cuando llega el suyo.", "bdFree": "🎈 Juego libre", "bdFreeH": "Nada planeado: muchas veces es su momento favorito.", "bdBye": "👋 Despedida", "bdByeH": "Una canción o una foto de grupo mientras llegan los adultos.", "bdSwap": "Cambiar esta actividad", "bdNoSwap": "No hay otra idea para este hueco.", "bdAgain": "🔄 Otro programa", "bdShare": "📤 Enviar el programa", "bdSplit": "Sois muchos para este juego: haced dos grupos.", "bdFew": "Pocas actividades encajan con esta selección. Prueba sin «solo dentro de casa».", "bdTips": "Para que todo vaya bien", "bdTipList": ["Pregunta a las familias si hay alergias.", "A partir de 5 niños, un segundo adulto lo cambia todo.", "Si un juego funciona, seguid y saltaos el siguiente.", "Quien cumple años puede emocionarse mucho, incluso llorar: ten preparado un rincón tranquilo para respirar juntos."], "bdBaby": "Antes de los 3 años, una hora es más que suficiente, con un adulto por niño."}
 };
+var P2={
+ fr:{hwTitle:"🏃 Les devoirs en mouvement",hwNote:"Certains enfants apprennent mieux quand ils bougent. Touchez une idée pour voir comment faire."},
+ en:{hwTitle:"🏃 Homework on the move",hwNote:"Some children learn better when they're moving. Tap an idea to see how it works."},
+ ja:{hwTitle:"🏃 体を動かしながら宿題",hwNote:"体を動かしたほうがよく学べる子もいます。タップすると、やり方が見られます。"},
+ de:{hwTitle:"🏃 Hausaufgaben in Bewegung",hwNote:"Manche Kinder lernen besser, wenn sie sich bewegen. Tippe auf eine Idee, um zu sehen, wie es geht."},
+ es:{hwTitle:"🏃 Deberes en movimiento",hwNote:"Algunos niños aprenden mejor si se mueven. Toca una idea para ver cómo se hace."}
+};
+Object.keys(P2).forEach(function(k){Object.keys(P2[k]).forEach(function(n){T[k][n]=P2[k][n];});});
 Object.keys(P1).forEach(function(k){Object.keys(P1[k]).forEach(function(n){T[k][n]=P1[k][n];});});
 var W={
  fr:{tabStuck:"Quand ça coince",moreStuck:"Une phrase à essayer, et un jeu pour en sortir",stuckTitle:"Quand ça coince",stuckNote:"Écran à éteindre, rangement, coucher… Pas de formule magique ici : une phrase à essayer, une à éviter, et un jeu Play Now pour transformer le moment.",sSay:"Essayez de dire",sNo:"Plutôt que",sWhy:"Pourquoi ça aide",sGame:"🎲 Le jeu pour ce moment",plansAdd:{evening:["🌆","Fin de journée","3 jeux calmes et sans préparation pour 17 h – 19 h"],winter:["❄️","Vacances d'hiver","4 idées douillettes pour les jours froids"]}},
@@ -1103,6 +1112,9 @@ function stuckGame(x){var ks=Object.keys(x.games||{});if(!ks.length)return null;
   // Otherwise only a game for a neighbouring age band, never a baby game for older kids
   var ch=S.ages.length?S.ages:['3-5'],d=function(k){return Math.min.apply(null,ch.map(function(c){return Math.abs(AGES.indexOf(k)-AGES.indexOf(c));}));};
   ks.sort(function(p,q){return d(p)-d(q);});return d(ks[0])<=1?ks[0]+':'+x.games[ks[0]]:null;}
+// Ideas listed under a moment for the chosen ages, each once: [[age,id],…]
+function moreIdeas(x){var seenId={},r=[];S.ages.forEach(function(a){(x.more[a]||[]).forEach(function(i){if(!seenId[i]){seenId[i]=1;r.push([a,i]);}});});return r;}
+var stuckOpen=params.get('s');// ?tab=stuck&s=homework opens that moment
 function renderStuck(){var box=$('stuck-list');
   getStuck().then(function(all){var l=L();box.innerHTML='';
     // "You first": a 3-step calm reset for the adult, before any of the moments below
@@ -1126,8 +1138,17 @@ function renderStuck(){var box=$('stuck-list');
       d.appendChild(el('h3',null,l.sSay));d.appendChild(el('p','box tip',t.say));
       d.appendChild(el('h3',null,l.sNo));d.appendChild(el('p','muted',t.no));
       d.appendChild(el('h3',null,l.sWhy));d.appendChild(el('p',null,t.why));
-      var k=stuckGame(x);if(k){var g=el('button','btn btn-g stuckgo',l.sGame+' ›');g.type='button';
-        g.addEventListener('click',function(){var q=k.split(':');getAge(q[0]).then(function(li){var a=li.filter(function(y){return String(y.f.id)===q[1];})[0];if(a){mode=null;open(a);}});});d.appendChild(g);}
+      function goTo(q){getAge(q[0]).then(function(li){var a=li.filter(function(y){return String(y.f.id)===q[1];})[0];if(a){mode=null;open(a);}});}
+      // "more": several ideas for this moment (homework on the move), instead of the single game button
+      var mr=x.more?moreIdeas(x):[];
+      if(mr.length){d.appendChild(el('h3',null,l.hwTitle));d.appendChild(el('p','muted',l.hwNote));
+        var ml=el('div','hwlist');d.appendChild(ml);
+        Promise.all(mr.map(function(q){return getAge(q[0]);})).then(function(ls){ls.forEach(function(li,i){
+          var a=li.filter(function(y){return String(y.f.id)===mr[i][1];})[0];if(!a)return;
+          var g=el('button','btn btn-g',a.x.title+' ›');g.type='button';g.addEventListener('click',function(){goTo(mr[i]);});ml.appendChild(g);});}).catch(function(){});}
+      else{var k=stuckGame(x);if(k){var g=el('button','btn btn-g stuckgo',l.sGame+' ›');g.type='button';
+        g.addEventListener('click',function(){goTo(k.split(':'));});d.appendChild(g);}}
+      if(x.id===stuckOpen){d.open=true;stuckOpen=null;setTimeout(function(){d.scrollIntoView({block:'start'});},50);}
       box.appendChild(d);});
   }).catch(function(){box.innerHTML='';box.appendChild(el('p','muted',L().error));});}
 

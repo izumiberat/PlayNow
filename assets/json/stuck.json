@@ -1067,12 +1067,14 @@
    "id": "homework",
    "e": "📚",
    "ages": [
+    "6-8",
     "9-12",
     "13-16"
    ],
    "games": {
+    "6-8": "h0012",
     "9-12": "h0012",
-    "13-16": "t13014"
+    "13-16": "h0012"
    },
    "tx": {
     "fr": {
@@ -1109,6 +1111,72 @@
      "say": "«¿Qué es lo que te bloquea? Miramos juntos solo el primer ejercicio y luego sigues tú solo.»",
      "no": "«Si hubieras empezado antes, no estarías así.»",
      "why": "Empezar por un trocito muy pequeño suele desbloquear el resto. Ser el entrenador y no el vigilante, y preguntar qué cuesta antes de proponer una solución, le ayuda a ser autónomo. Una pausa de 10 minutos moviéndose vale más que una hora de tensión cara a cara."
+    }
+   },
+   "more": {
+    "6-8": [
+     "h0012",
+     "h0018",
+     "h0013",
+     "h0019",
+     "h0020",
+     "h0022",
+     "h0021",
+     "h0023"
+    ],
+    "9-12": [
+     "h0012",
+     "h0018",
+     "h0013",
+     "h0019",
+     "h0020",
+     "h0022",
+     "h0021",
+     "h0023"
+    ],
+    "13-16": [
+     "h0012",
+     "h0021",
+     "h0022"
+    ]
+   },
+   "byAge": {
+    "6-8": {
+     "fr": {
+      "t": "Les devoirs qui coincent",
+      "w": "Le cahier est ouvert, et chaque ligne est une bataille.",
+      "say": "« On fait juste la première ligne ensemble, et après tu me montres la suite. »",
+      "no": "« Assieds-toi, et tu ne bouges plus tant que ce n'est pas fini ! »",
+      "why": "À cet âge, rester assis longtemps demande déjà un gros effort, surtout après une journée d'école. De tout petits morceaux, avec du mouvement entre les deux, aident souvent plus que d'insister. Et si la fatigue gagne, mieux vaut s'arrêter et en dire un mot à l'enseignant."
+     },
+     "en": {
+      "t": "Homework that won't budge",
+      "w": "The exercise book is open and every line is a battle.",
+      "say": "\"Let's do just the first line together, then you can show me the next one.\"",
+      "no": "\"Sit down, and don't move until it's finished!\"",
+      "why": "At this age, sitting still for long is hard work in itself, especially after a day at school. Tiny pieces with some movement in between often help more than insisting. And if they're worn out, it's better to stop and have a word with the teacher."
+     },
+     "ja": {
+      "t": "宿題が進まない",
+      "w": "ノートは開いたけれど、1行ごとに大さわぎ。",
+      "say": "「最初の1行だけ、いっしょにやろう。できたら、次の行を見せてね」",
+      "no": "「すわって！終わるまで動いちゃだめ！」",
+      "why": "この年ごろの子にとって、長くすわっているのはそれだけで大仕事。学校のあとなら、なおさらです。小さく分けて、合間に体を動かすほうが、無理にやらせるより進むことがよくあります。つかれきっている日は切り上げて、先生にひとこと伝えましょう。"
+     },
+     "de": {
+      "t": "Wenn die Hausaufgaben stocken",
+      "w": "Das Heft liegt offen da, und jede Zeile ist ein Kampf.",
+      "say": "„Wir machen nur die erste Zeile zusammen, und dann zeigst du mir die nächste.“",
+      "no": "„Setz dich hin, und du stehst erst auf, wenn alles fertig ist!“",
+      "why": "In diesem Alter ist langes Stillsitzen schon für sich anstrengend, erst recht nach einem Schultag. Winzige Stücke mit Bewegung dazwischen helfen oft mehr als Druck. Und wenn die Luft raus ist: lieber aufhören und der Lehrkraft kurz Bescheid geben."
+     },
+     "es": {
+      "t": "Los deberes que se atascan",
+      "w": "El cuaderno está abierto y cada línea es una batalla.",
+      "say": "«Hacemos juntos solo la primera línea y luego me enseñas la siguiente.»",
+      "no": "«¡Siéntate y no te muevas hasta que termines!»",
+      "why": "A esta edad, estar mucho rato sentado ya es un gran esfuerzo, y más después del cole. Los trocitos muy pequeños, con movimiento entre medias, suelen ayudar más que insistir. Y si está agotado, es mejor parar y comentárselo al profesor o profesora."
+     }
     }
    }
   },
