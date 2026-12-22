@@ -3722,6 +3722,107 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "d0005",
+      "title": "おむつがえのおしゃべり",
+      "description": "おむつがえマットのそばに絵を1枚おいて、おむつをかえながらその絵のおはなしを。いつもの時間が小さなおしゃべりに。",
+      "instructions": [
+        "1. はじめる前に、絵カードや厚紙の絵本、家族の写真を、赤ちゃんから見えるところにおく",
+        "2. ゆびさして、ひとつだけ言う：「みて、アヒルさん！」",
+        "3. 少し待って、赤ちゃんの返事を待つ：目線、声、足のバタバタ",
+        "4. お話ししてくれたみたいに、こたえる",
+        "5. 教えなくて大丈夫。絵1枚と少しのことばで十分"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "絵カード、厚紙の絵本、または家族の写真"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "diaper-change",
+        "normal"
+      ],
+      "skills": [
+        "language"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "片手はいつも赤ちゃんの上かすぐそばに。絵に気をとられないように。",
+      "parentTips": "同じ絵を何日か使ってから、かえてみて。わかるのがうれしいのです。",
+      "variations": [
+        "絵がなければ、赤ちゃんの手やくつしたのおはなし",
+        "絵について1フレーズうたう"
+      ],
+      "source": "traditional",
+      "tags": [
+        "calm",
+        "language"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "d0006",
+      "title": "ごろんでおもちゃまで",
+      "description": "お気に入りのおもちゃを少し横におき、赤ちゃんがごろんと寝返りしてとりに行きます。動きたくなる理由と、とどいたときの笑顔。",
+      "instructions": [
+        "1. プレイマットに赤ちゃんをねかせる",
+        "2. 好きなおもちゃを見せて、少しとどかない横におく",
+        "3. 声で応援：「クマさんどこかな？とれるかな？」",
+        "4. まずは自分でやらせてみる。うまくいかずにぐずったら、腰に手をそえて少しだけ手伝う",
+        "5. とどいたら一緒によろこんで、そのおもちゃで遊ばせる"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "好きなおもちゃ",
+        "プレイマットかブランケット"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "かならず床の上で、何もないやわらかい場所で、すぐそばにいます。",
+      "parentTips": "とどきそうな近さで。むずかしくするのではなく、動きたくなる気持ちを。",
+      "variations": [
+        "次は反対側におく",
+        "おもちゃより好きなら、カサカサ鳴る布で"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }

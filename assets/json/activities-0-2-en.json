@@ -3795,6 +3795,109 @@
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z",
       "stage": 1
+    },
+    {
+      "id": "d0005",
+      "title": "Nappy Change Chat",
+      "description": "Prop one picture by the changing mat and chat about it while you change your baby. A routine moment becomes a little conversation.",
+      "instructions": [
+        "1. Before you start, put a picture card, a board book or a family photo where your baby can see it",
+        "2. Point to it and name one thing: 'Look, a duck!'",
+        "3. Pause and let your baby answer with a look, a sound or a kick",
+        "4. Answer back, as if they had spoken",
+        "5. No need to teach anything: one picture and a few words are enough"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "a picture card, a board book or a family photo"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "diaper-change",
+        "normal"
+      ],
+      "skills": [
+        "language"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Keep one hand on or very close to your baby, and don't let the picture distract you from safe changing.",
+      "parentTips": "Same picture for a few days, then change it: your baby enjoys recognising it.",
+      "variations": [
+        "Talk about their hands or socks if there's no picture nearby",
+        "Sing one line about the picture instead"
+      ],
+      "source": "traditional",
+      "tags": [
+        "calm",
+        "language"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z",
+      "stage": 0
+    },
+    {
+      "id": "d0006",
+      "title": "Roll to the Toy",
+      "description": "Put a favourite toy just to one side and let your baby roll towards it. A clear reason to move, and a big smile when they get there.",
+      "instructions": [
+        "1. Lay your baby on a play mat",
+        "2. Show them a favourite toy, then put it just out of reach, to one side",
+        "3. Encourage them with your voice: 'Where's the bear? Can you get it?'",
+        "4. Let them try; help a little with a hand on the hip if they get frustrated",
+        "5. Celebrate when they reach it, and let them play with it"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "a favourite toy",
+        "a play mat or blanket"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "On the floor only, on a clear, soft surface, and stay right beside them.",
+      "parentTips": "Close enough to feel possible: the aim is to invite movement, not to make it hard.",
+      "variations": [
+        "Next time, put the toy on the other side",
+        "A crinkly cloth if that motivates them more than a toy"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z",
+      "stage": 1
     }
   ]
 }
