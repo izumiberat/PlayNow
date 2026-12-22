@@ -27,7 +27,8 @@
         "normal",
         "jour de pluie",
         "salle d'attente",
-        "video-call"
+        "video-call",
+        "travel"
       ],
       "skills": [
         "cognitif",
@@ -924,7 +925,9 @@
       "noiseLevel": "modéré",
       "situations": [
         "normal",
-        "video-call"
+        "video-call",
+        "travel",
+        "waiting-room"
       ],
       "skills": [
         "social",
@@ -973,7 +976,9 @@
       "noiseLevel": "modéré",
       "situations": [
         "normal",
-        "bedtime"
+        "bedtime",
+        "travel",
+        "waiting-room"
       ],
       "skills": [
         "cognitif",
@@ -1464,7 +1469,9 @@
       "situations": [
         "normal",
         "salle d'attente",
-        "video-call"
+        "video-call",
+        "travel",
+        "restaurant"
       ],
       "skills": [
         "social",
@@ -2361,7 +2368,9 @@
       "situations": [
         "trajet en voiture",
         "salle d'attente",
-        "supermarché"
+        "supermarché",
+        "restaurant",
+        "voyage"
       ],
       "skills": [
         "social",
@@ -2561,7 +2570,9 @@
       "situations": [
         "trajet en voiture",
         "salle d'attente",
-        "video-call"
+        "video-call",
+        "restaurant",
+        "voyage"
       ],
       "skills": [
         "social",
@@ -3375,6 +3386,338 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-20T00:00:00Z"
+    },
+    {
+      "id": "j0001",
+      "title": "Le panier à trésors",
+      "description": "Un panier d'objets du quotidien, bébé assis devant, et vous à côté. C'est lui qui choisit, touche et recommence.",
+      "instructions": [
+        "1. Remplissez un panier bas d'une dizaine d'objets : cuillère en bois, fouet, éponge neuve, foulard, gros bouchon de bain",
+        "2. Installez bébé assis devant, assez près pour se servir tout seul",
+        "3. Asseyez-vous à côté et laissez-le faire, sans montrer ni proposer",
+        "4. Quand il vous regarde ou vous tend un objet, répondez-lui d'un sourire ou d'un mot",
+        "5. Rangez dès qu'il se lasse, et changez deux ou trois objets la fois suivante"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "Un panier ou une bassine basse",
+        "Une dizaine d'objets du quotidien, propres et variés"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day"
+      ],
+      "skills": [
+        "sensory",
+        "cognitive",
+        "motor"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Rien qui passe dans un rouleau de papier toilette, rien de pointu ni de cassable, pas de cordon long. Restez à côté.",
+      "parentTips": "Ne rien faire est ici le plus beau cadeau : bébé se concentre bien plus longtemps quand on ne l'interrompt pas.",
+      "variations": [
+        "Un panier tout doux, ou tout en bois",
+        "Dehors, sur une couverture"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0002",
+      "title": "Le petit plongeur",
+      "description": "Une bassine, un fond d'eau tiède et trois gobelets : votre tout-petit fait la vaisselle, très sérieusement.",
+      "instructions": [
+        "1. Étalez une grande serviette par terre et posez la bassine dessus, avec deux doigts d'eau tiède",
+        "2. Donnez des gobelets, une éponge et une cuillère en plastique",
+        "3. Lavez un gobelet lentement, puis laissez-le prendre la suite",
+        "4. Versez, videz, recommencez. Mettez des mots sur ce qu'il fait : « Tu verses, ça coule ! »",
+        "5. À la fin, essuyez ensemble avec un torchon"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Une bassine et un peu d'eau tiède",
+        "Gobelets, éponge et cuillère en plastique",
+        "Une grande serviette"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "sensory",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Restez à portée de main sans jamais vous éloigner, même un instant. Videz la bassine aussitôt fini.",
+      "parentTips": "Il va mouiller partout, c'est prévu : la serviette est là pour ça. Faire « comme les grands » lui donne une vraie fierté.",
+      "variations": [
+        "Laver les animaux en plastique ou les légumes du soir",
+        "L'été, dehors et en couche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0003",
+      "title": "Bonjour, l'arbre !",
+      "description": "Cinq minutes dehors, bébé dans les bras : on va dire bonjour à un arbre, du bout des doigts.",
+      "instructions": [
+        "1. Approchez-vous d'un arbre et dites-lui bonjour à voix haute",
+        "2. Posez votre main sur l'écorce, puis laissez bébé poser la sienne à côté",
+        "3. Levez les yeux ensemble : les feuilles bougent, la lumière passe",
+        "4. Écoutez un moment sans parler",
+        "5. « Au revoir, l'arbre ! » Revenez voir le même demain"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "park",
+        "fussy-time"
+      ],
+      "skills": [
+        "sensory",
+        "emotional",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Vérifiez qu'il n'y a ni épines ni insectes, et que rien ne finit dans la bouche.",
+      "parentTips": "Rien d'extraordinaire à faire : ralentir suffit. Prendre l'air vous fera du bien à vous aussi.",
+      "variations": [
+        "Avec un mur, une haie, une fontaine",
+        "S'il pleut : le bruit des gouttes sur le parapluie"
+      ],
+      "source": "traditional",
+      "tags": [
+        "sensory",
+        "nature",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0004",
+      "title": "Bébé m'attrape !",
+      "description": "C'est vous qui fuyez à quatre pattes, et bébé qui vous poursuit. Et il gagne toujours.",
+      "instructions": [
+        "1. Mettez-vous à quatre pattes à deux mètres de bébé",
+        "2. Regardez-le par-dessus l'épaule : « Oh non, tu vas m'attraper ! »",
+        "3. Avancez tout doucement, juste assez pour qu'il ait envie de suivre",
+        "4. Laissez-le vous rattraper et écroulez-vous : « Attrapé ! »",
+        "5. Un câlin s'il en a envie, et on repart"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Dans l'herbe ou sur un tapis, loin des escaliers et des coins de meubles.",
+      "parentTips": "Pour un tout-petit qu'on porte et qu'on déplace toute la journée, être celui qui attrape est un immense plaisir.",
+      "variations": [
+        "S'il marche déjà : reculez face à lui, les bras ouverts",
+        "Autour d'un arbre ou d'un fauteuil"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0005",
+      "title": "Où est la cuillère ?",
+      "description": "Une cuillère disparaît sous la serviette… et la voilà ! De quoi patienter à table, sans écran ni jouet.",
+      "instructions": [
+        "1. Montrez une cuillère à bébé et laissez-le la toucher",
+        "2. Cachez-la sous une serviette, sous ses yeux : « Où est la cuillère ? »",
+        "3. Attendez, le temps qu'il cherche. Laissez dépasser un bout si besoin",
+        "4. « La voilà ! » Fêtez ça avec lui",
+        "5. À son tour de cacher, s'il en a envie"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "any",
+      "materials": [
+        "Une cuillère et une serviette de table"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "restaurant",
+        "travel",
+        "waiting-room",
+        "meal"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Laissez-lui le temps : ces quelques secondes où il réfléchit sont le cœur du jeu.",
+      "variations": [
+        "Dans votre main fermée : laquelle ?",
+        "Dans le train : son doudou sous votre écharpe"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cognitive"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0028",
+      "title": "La peinture à même la table",
+      "description": "De la peinture directement sur la table, des mains dedans, et des empreintes plein le papier. Salissant, et inoubliable.",
+      "instructions": [
+        "1. Protégez la table avec une nappe en plastique bien scotchée, ou choisissez une table qui se lave",
+        "2. Déposez deux ou trois noix de peinture, directement dessus",
+        "3. L'enfant étale, mélange, dessine avec les doigts, à pleines mains",
+        "4. Il pose ses mains sur une feuille : une empreinte, puis dix",
+        "5. Posez la vôtre à côté de la sienne, et écrivez la date",
+        "6. On file au lavabo, puis on lave la table ensemble à l'éponge"
+      ],
+      "ageGroup": "0-2",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "De la peinture à doigts lavable",
+        "Une nappe en plastique et du ruban adhésif",
+        "De grandes feuilles",
+        "De vieux vêtements, une éponge et une bassine d'eau"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "constant",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sunny"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "De la peinture à doigts prévue pour son âge, pas une autre. Avec un tout-petit, gardez l'œil sur les mains qui vont à la bouche.",
+      "parentTips": "Préparez la bassine et la serviette avant de commencer : vous pourrez dire oui à tout pendant vingt minutes. Gardez une feuille par an, c'est un trésor.",
+      "variations": [
+        "Dehors l'été, en maillot, avec le tuyau d'arrosage pour finir",
+        "Transformez les empreintes : un poisson, un arbre, un lion",
+        "Pour imprimer le dessin de la table : posez une feuille dessus et soulevez"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

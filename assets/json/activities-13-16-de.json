@@ -905,6 +905,632 @@
     "Tauscht: Das Kind baut drei Fehler ein, und du musst sie finden",
     "Ohne Kissen: laut „Einspruch!“ rufen"
    ]
+  },
+  {
+   "id": "sos9012",
+   "title": "Was wäre dir lieber?",
+   "description": "Gesprächsspiel zum Nachdenken",
+   "instructions": [
+    "1. Stellt euch abwechselnd Entweder-oder-Fragen",
+    "2. Antwortet mit Begründung",
+    "3. Erfindet Was-wäre-wenn-Situationen",
+    "4. Sprecht darüber, was richtig und fair wäre"
+   ],
+   "safetyNotes": "Themen weglassen, die nicht zum Alter passen",
+   "parentTips": "Ermutige zu „Warum?“-Erklärungen",
+   "variations": [
+    "Fragen zu einem Thema",
+    "Mit Bewegungsaufgaben"
+   ]
+  },
+  {
+   "id": "n9118",
+   "title": "Zum Glück, leider",
+   "description": "Erzählt abwechselnd je einen Satz einer Geschichte, immer im Wechsel gute und schlechte Nachricht. Es wird sehr schnell absurd.",
+   "instructions": [
+    "1. Der Erste beginnt: „Eines Morgens fand ein Hund einen Luftballon.“",
+    "2. Der nächste Satz beginnt mit „Zum Glück …“ („Zum Glück konnte der Ballon fliegen.“)",
+    "3. Der nächste beginnt mit „Leider …“ („Leider flog er direkt in ein Gewitter.“)",
+    "4. Wechselt weiter ab, bis jemand ein glückliches (oder verrücktes) Ende findet",
+    "5. Wer das Ende findet, beginnt die nächste Geschichte"
+   ],
+   "parentTips": "Mach deine „Leider“ so dramatisch wie möglich. Wenn das Kind den Helden aus der Klemme holen muss, legt seine Fantasie richtig los.",
+   "variations": [
+    "Mit etwas beginnen, das heute wirklich passiert ist",
+    "Dasselbe Spiel in einer Sprache, die ihr lernt"
+   ]
+  },
+  {
+   "id": "n9115",
+   "title": "Rücken an Rücken aufstehen",
+   "description": "Setzt euch Rücken an Rücken, hakt euch unter und versucht, ohne Hände gemeinsam aufzustehen. Das klappt nur, wenn ihr zusammenarbeitet.",
+   "instructions": [
+    "1. Setzt euch Rücken an Rücken auf den Boden, Knie angewinkelt, Füße flach",
+    "2. Hakt euch an den Ellbogen unter",
+    "3. Zählt bis drei und drückt euch mit dem Rücken gegenseitig hoch",
+    "4. Fallt ihr um, lacht, findet heraus, was schiefging, und versucht es noch mal",
+    "5. Geschafft? Versucht, euch langsam wieder hinzusetzen, ohne umzufallen"
+   ],
+   "parentTips": "Es gibt keinen Gewinner: Entweder schafft ihr es beide oder keiner. Miteinander reden („drück stärker“, „warte auf mich“) ist das eigentliche Spiel.",
+   "variations": [
+    "Von Angesicht zu Angesicht, an den Händen, Zehenspitzen aneinander",
+    "Eine dritte Person dazunehmen"
+   ],
+   "safetyNotes": "Auf rutschfestem Boden oder im Gras, nicht auf einem Teppich, der wegrutschen kann."
+  },
+  {
+   "id": "n9117",
+   "title": "Knie-Sumo",
+   "description": "Kniend in einem Ring aus Kissen schiebt ihr euch sanft mit Schultern oder Händen. Wer den Ring verlässt oder umfällt, verliert die Runde. Auf den Knien seid ihr gleich groß: ein fairer Kampf.",
+   "instructions": [
+    "1. Legt auf weichem Boden einen Ring aus Kissen oder einem Seil",
+    "2. Kniet euch in der Mitte gegenüber und verbeugt euch wie Sumo-Ringer",
+    "3. Bei „Hakkeyoi!“ schiebt ihr mit Schultern oder Händen",
+    "4. Wer zuerst außerhalb des Rings den Boden berührt oder zur Seite fällt, verliert",
+    "5. Fünf Runden. Dosiere deine Kraft, damit jeder Kampf knapp ist"
+   ],
+   "materials": [
+    "eine Matratze, ein Teppich oder Kissen"
+   ],
+   "parentTips": "Auf den Knien verschwindet der Größenunterschied. Lass das Kind spüren, dass es dich wirklich bewegen kann, und sag laut, wenn es stark ist.",
+   "variations": [
+    "Jeder hält ein Kissen vor sich",
+    "Gleichgewichtsversion: in der Hocke statt kniend"
+   ],
+   "safetyNotes": "Nur Schulter an Schulter oder Hand an Hand schieben, nie den Kopf. Möbel wegräumen."
+  },
+  {
+   "id": "n9116",
+   "title": "Hände-Duell",
+   "description": "Einer hält die Hände mit den Handflächen nach oben, der andere legt seine darauf, Handflächen nach unten. Der Untere versucht, die oberen Hände zu treffen, bevor sie entwischen. Ein Reaktionsspiel für überall, sogar im Sitzen.",
+   "instructions": [
+    "1. Setzt oder stellt euch gegenüber. Du hältst die Hände hin, Handflächen nach oben",
+    "2. Das Kind legt seine Hände leicht auf deine, Handflächen nach unten",
+    "3. Wann du willst, versuchst du, auf seine Handrücken zu tippen, bevor es sie wegzieht",
+    "4. Triffst du, bist du noch mal dran. Verfehlst du, wird getauscht",
+    "5. Täuschen ist erlaubt: Zucken zählt nicht, nur Treffen"
+   ],
+   "parentTips": "Kinder haben oft schnellere Reflexe als Erwachsene. Lass es das merken und genieße das Verlieren.",
+   "variations": [
+    "Nur mit einer Hand",
+    "Bis fünf Punkte"
+   ],
+   "safetyNotes": "Nur leicht tippen: Es geht ums Treffen, nicht ums Wehtun."
+  },
+  {
+   "id": "n9111",
+   "title": "E-S-E-L",
+   "description": "Ein Wurfspiel mit dem Basketball (oder Fußball) zu zweit: Mach den Wurf des anderen nach oder kassier einen Buchstaben.",
+   "instructions": [
+    "1. Spieler 1 wählt einen Wurf und sagt ihn an („mit links, von der Bank aus“)",
+    "2. Trifft er, muss Spieler 2 genau denselben Wurf nachmachen",
+    "3. Wer beim Nachmachen verfehlt, bekommt einen Buchstaben: E, dann S…",
+    "4. Wer zuerst ESEL hat, verliert",
+    "5. Revanche: Der Verlierer wählt den ersten Wurf"
+   ],
+   "materials": [
+    "ein Ball (Basketball, Fußball…)"
+   ],
+   "parentTips": "Lass dein Kind die verrücktesten Würfe erfinden. Es ist sein Spiel, du bist der Herausforderer.",
+   "variations": [
+    "Mit dem Fußball: auf ein Ziel an der Wand zielen",
+    "Euren Familiennamen statt ESEL nehmen, dann dauert es länger"
+   ]
+  },
+  {
+   "id": "sos9005",
+   "title": "Wortketten",
+   "description": "Spiel mit Gedankenverbindungen",
+   "instructions": [
+    "1. Setzt euch gegenüber",
+    "2. Sag irgendein Wort",
+    "3. Die andere Person sagt das erste Wort, das ihr dazu einfällt",
+    "4. Macht 2 Minuten so weiter",
+    "5. Sprecht darüber, wie die Wörter zusammenhängen"
+   ],
+   "parentTips": "Zeig auch überraschende Verbindungen",
+   "variations": [
+    "Nur Wörter zu einem Thema",
+    "Geschichten mit einem Wort pro Person"
+   ]
+  },
+  {
+   "id": "n9110",
+   "title": "Gehen und reden",
+   "description": "Ein Spaziergang nur zu zweit, zum Bäcker oder um den Block. Nebeneinander kommen Gespräche leichter.",
+   "instructions": [
+    "1. Schlag eine kleine gemeinsame Besorgung vor (Brot, Post, ein Snack)",
+    "2. Lass dein Kind den Weg wählen",
+    "3. Geht nebeneinander, ohne Handy in der Hand",
+    "4. Stell eine offene Frage und lass dann die Stille zu",
+    "5. Gönnt euch auf dem Rückweg eine Kleinigkeit"
+   ],
+   "materials": [
+    "Handy für Musik (optional)"
+   ],
+   "parentTips": "Viele Kinder reden mehr, wenn sie dir nicht in die Augen schauen müssen. Gehen ist perfekt dafür.",
+   "variations": [
+    "Jeder spielt unterwegs ein Lied vor",
+    "Fotografiert etwas Lustiges, das ihr seht"
+   ]
+  },
+  {
+   "id": "n9113",
+   "title": "Musik-Tausch",
+   "description": "Jeder spielt 3 Lieder, die er liebt, und sagt, warum. Urteilen verboten.",
+   "instructions": [
+    "1. Jeder wählt 3 Lieder (das Kind zuerst)",
+    "2. Hört richtig zu, ohne nebenbei etwas anderes zu tun",
+    "3. Nach jedem Lied sagt der, dem es gehört, was er daran mag",
+    "4. Der andere sagt eine Sache, die ihm gefallen hat, auch eine kleine",
+    "5. Macht eine gemeinsame Playlist mit euren Favoriten"
+   ],
+   "materials": [
+    "Handy oder Lautsprecher"
+   ],
+   "parentTips": "Stell Fragen, statt deine Meinung zu seiner Musik zu sagen. Du erfährst viel darüber, was dein Kind gerade erlebt.",
+   "variations": [
+    "Themenabend: Lieder fürs Auto, für den Sport, für traurige Momente",
+    "Ratet das Erscheinungsjahr der Lieder des anderen"
+   ]
+  },
+  {
+   "id": "bday9017",
+   "title": "Kategorien-Sprint",
+   "description": "Ein schnelles Wortspiel fürs flinke Denken. Perfekt, um die Wartezeit auf die Pizza zu überbrücken.",
+   "instructions": [
+    "1. Ein Spieler wählt eine Kategorie (z. B. „Pizzabeläge“, „Videospiele“, „Länder“).",
+    "2. Reihum nennt jeder etwas aus dieser Kategorie.",
+    "3. Nichts darf doppelt genannt werden.",
+    "4. Zählt gemeinsam mit: Schafft ihr 20, bevor jemandem nichts mehr einfällt?",
+    "5. Dann wählt der Nächste eine Kategorie und ihr versucht, euren Rekord zu schlagen"
+   ],
+   "parentTips": "Am Anfang breite Kategorien nehmen. Der Druck in der Runde macht es spannend.",
+   "variations": [
+    "3 Sekunden pro Antwort.",
+    "In Teams spielen, dann ist der Druck geringer."
+   ]
+  },
+  {
+   "id": "gp9001",
+   "title": "Diktat-Zeichnen",
+   "description": "Einer beschreibt eine einfache Zeichnung, der andere zeichnet sie nach, ohne sie zu sehen. Dann wird verglichen.",
+   "instructions": [
+    "1. Setzt euch Rücken an Rücken, jeder mit einem Blatt Papier und einem Stift",
+    "2. Dein Kind zeichnet heimlich ein einfaches Bild aus ein paar Formen (ein Haus, eine Sonne, ein Strichmännchen)",
+    "3. Es beschreibt das Bild, ohne zu sagen, was es ist: „Zeichne ein Quadrat in die Mitte, dann ein Dreieck obendrauf…“",
+    "4. Der Erwachsene zeichnet nach der Beschreibung, dann vergleicht ihr. Lacht über die Unterschiede und tauscht die Rollen"
+   ],
+   "materials": [
+    "Papier",
+    "Stifte"
+   ],
+   "parentTips": "Beim Zeichnen nicht schummeln: Der Spaß liegt in der Überraschung am Ende.",
+   "variations": [
+    "Nur Formen und Richtungen verwenden (links, rechts, oben, unten)",
+    "Höchstens 2 Minuten pro Zeichnung",
+    "Aus der Ferne: per Videoanruf spielen und die Blätter am Ende in die Kamera halten"
+   ]
+  },
+  {
+   "id": "n9101",
+   "title": "Einen Kartentrick lernen",
+   "description": "Lern einen einfachen Kartentrick, übe ihn und führ ihn der Familie vor wie ein echter Zauberer.",
+   "instructions": [
+    "1. Misch die Karten und schau dir heimlich die unterste Karte an (das ist deine „Schlüsselkarte“)",
+    "2. Lass jemanden eine Karte ziehen, sie sich merken und oben auf den Stapel legen",
+    "3. Heb den Stapel einmal ab: Deine Schlüsselkarte liegt jetzt direkt über der gezogenen Karte",
+    "4. Leg die Karten offen aus und finde die Karte direkt nach deiner Schlüsselkarte",
+    "5. Übe 5-mal allein und führ den Trick dann mit einer kleinen Geschichte vor"
+   ],
+   "materials": [
+    "ein Kartenspiel"
+   ],
+   "parentTips": "Lass dein Kind das Geheimnis für sich behalten, auch vor dir. Der Spaß liegt in der Show: ein Zauberername und eine Verbeugung gehören dazu.",
+   "variations": [
+    "Jede Woche ein neuer Trick",
+    "Bei einem Videoanruf den Großeltern vorführen"
+   ]
+  },
+  {
+   "id": "m9001",
+   "title": "Der Museumswächter",
+   "description": "Nachts im Museum bewegen sich die Statuen… aber nur, wenn der Wächter den Rücken zudreht. Ein Statuenspiel für die ganze Familie, voller unterdrückter Lacher.",
+   "instructions": [
+    "1. Einer ist der Wächter, die anderen sind Statuen im Zimmer",
+    "2. Wenn der Wächter sich umdreht, ändern die Statuen ihre Pose, langsam und lautlos",
+    "3. Wenn er wieder hinschaut, erstarren alle",
+    "4. Der Wächter geht zwischen den Statuen herum und versucht, sie zum Lachen zu bringen, ohne sie zu berühren",
+    "5. Eine Statue, die sich bewegt oder lacht, wird der neue Wächter"
+   ],
+   "materials": [],
+   "safetyNotes": "Räum Zerbrechliches weg, bevor die Statuen loslegen.",
+   "parentTips": "Zu zweit geht es auch: ein Wächter, eine Statue, und bei jedem Lachanfall wird getauscht. Die Grimassen des erwachsenen Wächters sind oft das Beste.",
+   "variations": [
+    "Posen zu einem Thema: Sport, Tiere, Superhelden",
+    "Licht aus, der Wächter macht seine Runde mit einer Taschenlampe"
+   ]
+  },
+  {
+   "id": "j0011",
+   "title": "Der menschliche Knoten",
+   "description": "Alle fassen kreuz und quer nach Händen. Dann heißt es entwirren, ohne loszulassen.",
+   "instructions": [
+    "1. Stellt euch zu fünft oder mehr eng im Kreis auf und streckt die Hände in die Mitte",
+    "2. Jeder greift zwei Hände von zwei verschiedenen Leuten, nie die des Nachbarn",
+    "3. Entwirrt euch, ohne loszulassen: drunter durch, drüber weg, umdrehen",
+    "4. Sprecht euch ab: Wer bewegt sich zuerst?",
+    "5. Ein Kreis, manchmal auch zwei: Das ganze Team hat es geschafft"
+   ],
+   "materials": [],
+   "safetyNotes": "Langsam bewegen und nicht ziehen: Tut etwas weh, sofort loslassen.",
+   "parentTips": "Manche Knoten sind unlösbar, also erlaubt einmal Loslassen als „Joker“. Überlass den Jüngeren das Kommando und mach, was sie sagen.",
+   "variations": [
+    "Nur zu dritt oder viert: Tücher statt Hände halten",
+    "Ohne zu sprechen",
+    "Eine Person gibt von außen Anweisungen"
+   ]
+  },
+  {
+   "id": "j0012",
+   "title": "Gemeinsam bis zwanzig",
+   "description": "Zählt zusammen bis zwanzig, ohne abzusprechen, wer dran ist. Klingt leicht? Probiert es.",
+   "instructions": [
+    "1. Jemand sagt „eins“, der Rest kommt, wann er kommt",
+    "2. Jede Zahl sagt nur eine Person, ohne Zeichen und ohne feste Reihenfolge",
+    "3. Zwei Stimmen gleichzeitig? Lachen und wieder bei eins anfangen",
+    "4. Atmet, hört aufeinander, lasst Pausen",
+    "5. Zwanzig! Und jetzt mit geschlossenen Augen"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Es klappt, wenn man ruhiger wird, nicht wenn man sich anstrengt. Schön, um eine wilde Tischrunde zur Ruhe zu bringen.",
+   "variations": [
+    "Zu zweit oder dritt: bis zehn",
+    "Mit dem Alphabet oder in einer Sprache, die ihr lernt"
+   ]
+  },
+  {
+   "id": "j0013",
+   "title": "Augen zu, ich führe dich",
+   "description": "Einer schließt die Augen, der andere führt. Und zuerst führt das Kind dich.",
+   "instructions": [
+    "1. Schließ die Augen. Das Kind legt deine Hand auf seine Schulter",
+    "2. Es führt dich durchs Zimmer oder den Garten und sagt alles an: „Eine Stufe … stopp!“",
+    "3. Es lässt dich drei Dinge berühren, und du rätst",
+    "4. Sag ihm, was dir Sicherheit gegeben hat",
+    "5. Tauscht, aber nur, wenn es möchte"
+   ],
+   "materials": [],
+   "safetyNotes": "Eine Strecke ohne Treppen, weg von Straße und Wasser. Gehen, nicht rennen.",
+   "parentTips": "Lass dich wirklich führen, ohne zu blinzeln. Zu spüren, dass ein Erwachsener ihm vertraut, lässt ein Kind wachsen.",
+   "variations": [
+    "Ohne Berührung: nur mit der Stimme",
+    "Mit Code: einmal drücken für rechts, zweimal für links"
+   ]
+  },
+  {
+   "id": "j0014",
+   "title": "Der fallende Stab",
+   "description": "Jeder hält einen Stab senkrecht. Auf Kommando lasst ihr los und fangt den des Nachbarn, bevor er umfällt.",
+   "instructions": [
+    "1. Stellt euch im Kreis oder zu zweit gegenüber auf, zwei Schritte Abstand, jeder mit einem senkrechten Stab vor sich",
+    "2. Zählt „eins, zwei, drei“: Alle lassen gleichzeitig los",
+    "3. Fang den Stab rechts von dir, bevor er den Boden berührt",
+    "4. Alle gefangen? Einen kleinen Schritt zurück",
+    "5. Welchen Abstand schafft euer Team?"
+   ],
+   "materials": [
+    "Pro Person ein Stab oder Besenstiel, etwa brusthoch"
+   ],
+   "safetyNotes": "Stumpfe Stäbe, auf Rasen. Mit der Hand fangen, nicht kopfüber hechten.",
+   "parentTips": "Allein gewinnt hier niemand: Verfehlt dein Nachbar den Stab, stand er vielleicht schief. Findet zusammen heraus, wie er gerade stehen bleibt.",
+   "variations": [
+    "Auf Zuruf die Richtung wechseln: „Links!“",
+    "Zu zweit: vor dem Fangen einmal klatschen"
+   ]
+  },
+  {
+   "id": "j0015",
+   "title": "Unser Rekord",
+   "description": "Wie viele Pässe schafft ihr, bevor der Ball fällt? Es gibt nur ein Team: eures.",
+   "instructions": [
+    "1. Das Kind sucht Ball und Passart aus: Hand, Fuß, mit Aufprall",
+    "2. Zählt zusammen laut mit",
+    "3. Der Ball fällt? Zurück auf null, und jeder gibt einen Tipp",
+    "4. Rekord geknackt: etwas schwerer machen (ein Schritt zurück, linke Hand)",
+    "5. Schreibt euren Rekord auf, fürs nächste Mal"
+   ],
+   "materials": [
+    "Ein Ball oder eine Frisbee"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Ohne Gegner gibt es keine Verlierer: Auch unterschiedlich große Geschwister spielen richtig miteinander. Nimm deine eigenen Patzer mit Humor.",
+   "variations": [
+    "Im Gehen, am Park entlang",
+    "Zu dritt oder viert: vor jedem Pass den Namen rufen"
+   ]
+  },
+  {
+   "id": "j0017",
+   "title": "Der Held bist du",
+   "description": "Du erzählst, das Kind entscheidet. An jeder Weggabelung geht die Geschichte dorthin, wo es will.",
+   "instructions": [
+    "1. Frag: „Wer bist du, und wo bist du?“ Pirat, Spionin, Katze auf dem Dach",
+    "2. Beschreib die Szene in zwei Sätzen und frag dann: „Was tust du?“",
+    "3. Egal, was kommt: Sag Ja und erzähl, was daraus wird",
+    "4. Bei riskanten Aktionen wirfst du eine Münze: Es klappt, oder es wird kompliziert",
+    "5. Hör an der spannendsten Stelle auf: Fortsetzung morgen"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Du brauchst keine blühende Fantasie: Greif die Ideen des Kindes auf. Rette es immer in letzter Sekunde, außer es wünscht sich das Gegenteil.",
+   "variations": [
+    "Das Kind erzählt, und du bist der Held",
+    "Zu mehreren: Jeder hat eine Figur, und ihr entscheidet gemeinsam"
+   ]
+  },
+  {
+   "id": "j0018",
+   "title": "Drei Dinge, die ich gesehen habe",
+   "description": "Sag dem Kind drei konkrete Dinge, die du bei ihm gesehen hast und die dir gefallen haben. Das dauert nicht lang und bleibt lange.",
+   "instructions": [
+    "1. Such einen entspannten Moment aus: im Auto, auf der Bettkante",
+    "2. „Diese Woche habe ich gesehen, wie du …“, und dann ein konkreter Moment, keine allgemeine Eigenschaft",
+    "3. Sag, was es in dir ausgelöst hat: „Als du auf deinen Bruder gewartet hast, hat mich das berührt“",
+    "4. Noch zwei, dann ist Schluss. Kein „aber“",
+    "5. Möchte es dir auch etwas sagen, hör einfach zu"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "„Ich habe gesehen, dass du es dreimal versucht hast“ wirkt viel stärker als „Du bist toll“. Auch wenn es mit den Schultern zuckt: Es ist angekommen.",
+   "variations": [
+    "Schriftlich: ein Zettel in der Tasche",
+    "In der Familie: Jeder sagt seinem Sitznachbarn eine Sache"
+   ]
+  },
+  {
+   "id": "j0019",
+   "title": "Wer bin ich?",
+   "description": "Auf deiner Stirn klebt ein Name, den alle sehen, nur du nicht. Finde heraus, wer du bist.",
+   "instructions": [
+    "1. Jeder schreibt heimlich eine Figur auf: Star, Held oder jemand aus der Familie",
+    "2. Klebt den Zettel dem Nachbarn auf die Stirn, ohne dass er ihn liest",
+    "3. Stellt reihum Fragen, die man mit Ja oder Nein beantworten kann",
+    "4. Bei Ja darfst du weiterfragen, bei Nein ist der Nächste dran",
+    "5. Wer es erraten hat, hilft den anderen"
+   ],
+   "materials": [
+    "Zettel und Stift",
+    "Klebeband oder Haftnotizen"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Nehmt Figuren aus der Welt der Kinder: Dann bist ausnahmsweise du ahnungslos.",
+   "variations": [
+    "Ohne Zettel: an jemanden denken, die anderen haben zwanzig Fragen",
+    "Für Jüngere mit Tieren oder Gegenständen"
+   ]
+  },
+  {
+   "id": "j0020",
+   "title": "Zwei Wahrheiten, eine Lüge",
+   "description": "Drei Sätze über dich, einer davon ist falsch. Welcher? Man glaubt, sich in- und auswendig zu kennen … und liegt daneben.",
+   "instructions": [
+    "1. Jeder überlegt sich zwei wahre Dinge über sich und ein erfundenes",
+    "2. Sagt die drei Sätze in beliebiger Reihenfolge, immer mit demselben ernsten Gesicht",
+    "3. Die anderen stellen zwei oder drei Fragen und stimmen dann ab",
+    "4. Löst auf und erzählt die Geschichte hinter einer der Wahrheiten",
+    "5. Der Nächste ist dran"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Misch eine echte, leicht peinliche Geschichte aus deiner Jugend darunter: Oft ist es genau die, die sie nicht glauben.",
+   "variations": [
+    "Über den Tag: zwei Dinge, die passiert sind, eins erfunden",
+    "Per Videoanruf mit den Großeltern"
+   ]
+  },
+  {
+   "id": "j0022",
+   "title": "Der Mitternachtssnack",
+   "description": "Die Küche bei Nacht, eine kleine Lampe, ein Brot für zwei. Oft fangen Teenager genau dann an zu reden.",
+   "instructions": [
+    "1. An einem Abend ohne Schule am nächsten Tag flüsterst du: „Hunger?“",
+    "2. Nur eine Lampe, keine Handys auf dem Tisch",
+    "3. Macht euch zusammen etwas ganz Einfaches: Toast, Eier, heiße Schokolade",
+    "4. Esst auf der Arbeitsplatte oder auf dem Boden, wie ihr wollt",
+    "5. Redet über alles oder nichts, und haltet auch die Stille aus"
+   ],
+   "materials": [
+    "Zutaten für Toast oder heiße Schokolade"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Erwarte nichts Bestimmtes und frag nicht nach der Schule. Das leicht Verbotene ist der halbe Spaß.",
+   "variations": [
+    "Jeder lässt den anderen seine Lieblingskombination probieren",
+    "Auf dem Balkon, mit einer Decke"
+   ]
+  },
+  {
+   "id": "j0023",
+   "title": "Wie hoch ist der Baum?",
+   "description": "Ein Stock und deine Schritte genügen, um einen Baum, einen Kirchturm oder einen Basketballkorb zu messen. Ein alter Förstertrick.",
+   "instructions": [
+    "1. Jeder schätzt laut",
+    "2. Halt einen Stock mit ausgestrecktem Arm senkrecht: Der Teil über deiner Hand soll so lang sein wie der Abstand von der Hand zum Auge",
+    "3. Geh rückwärts und peile, bis der Fuß des Baums auf Höhe deiner Hand ist und die Spitze am Ende des Stocks",
+    "4. Dein Abstand zum Baum entspricht jetzt seiner Höhe: Miss ihn in großen Schritten (etwa ein Meter)",
+    "5. Wer lag am nächsten dran? Sucht den nächsten Baum aus"
+   ],
+   "materials": [
+    "Ein gerader Stock, etwa 80 cm lang"
+   ],
+   "safetyNotes": "Schau hinter dich, bevor du rückwärtsgehst, und wähl ebenen Boden.",
+   "parentTips": "Lass das Kind selbst darauf kommen, warum das stimmt: zwei gleich lange Seiten, ein Dreieck, das ist getarnte Geometrie.",
+   "variations": [
+    "Bei Sonne: den Schatten des Baums mit dem eines ein Meter langen Stocks vergleichen",
+    "Der höchste Baum im Viertel: Welcher ist es?"
+   ]
+  },
+  {
+   "id": "j0024",
+   "title": "Die Ja-Stunde",
+   "description": "Eine Stunde lang schlägt das Kind vor, und du sagst Ja. Mit klaren Grenzen ist das viel weniger verrückt, als es klingt.",
+   "instructions": [
+    "1. Klärt vorher den Rahmen: nichts kaufen, kein Bildschirm, nichts Gefährliches, wir bleiben in der Nähe",
+    "2. Das Kind überlegt sich ein paar Ideen oder improvisiert",
+    "3. Zu jedem Vorschlag im Rahmen sagst du „Ja!“ und machst wirklich mit",
+    "4. Zögert es, warte ab: Entscheiden will geübt sein",
+    "5. Am Ende nennt jeder seinen Lieblingsmoment"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Kinder hören jeden Tag Dutzende Male „Nein“. Eine Stunde „Ja“ lädt die Batterien auf, und ihre Wünsche sind oft ganz einfach.",
+   "variations": [
+    "Kurzfassung: zehn Minuten Ja",
+    "Mit Geschwistern: reihum ein Wunsch"
+   ]
+  },
+  {
+   "id": "j0029",
+   "title": "Der Ball, der zum Reden bringt",
+   "description": "Ihr werft euch den Ball zu, und wer fängt, beantwortet eine Frage. Sind die Hände beschäftigt, kommen die Worte von allein.",
+   "instructions": [
+    "1. Fangt mit ein paar ruhigen Pässen an, ohne etwas zu fragen",
+    "2. Stell beim Werfen eine Frage: „Dein schönster Moment heute?“",
+    "3. Das Kind antwortet und wirft mit einer eigenen Frage zurück",
+    "4. Antworte ehrlich, auch wenn es ein bisschen peinlich ist",
+    "5. Jeder darf jederzeit „Joker“ sagen: werfen und weiter"
+   ],
+   "materials": [
+    "Ein Ball"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Misch Albernes und Ernstes: „Dein schlimmstes Essen?“, dann „Was hat dich diese Woche geärgert?“ Vertraut es dir etwas an, wirf weiter und gib keine Ratschläge.",
+   "variations": [
+    "Wer einen Korb trifft, darf eine beliebige Frage stellen",
+    "Mit dem Fuß, den Weg entlang"
+   ]
+  },
+  {
+   "id": "j0031",
+   "title": "Unser geheimer Handschlag",
+   "description": "Abklatschen, Sprung, Schulterstoß, Drehung: Erfindet eine Begrüßung, die sonst niemand auf der Welt kennt.",
+   "instructions": [
+    "1. Das Kind schlägt die erste Bewegung vor, du die zweite",
+    "2. Macht abwechselnd weiter, bis ihr fünf oder sechs habt",
+    "3. Ein Sprung oder eine Drehung muss dabei sein, sonst ist es zu brav",
+    "4. Übt, bis es ohne Nachdenken klappt, und dann immer schneller",
+    "5. Legt fest, wann ihr ihn macht: vor der Schule, vor einem Spiel, abends"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Vor den Freunden will ein Teenager keinen Kuss, aber das hier selten nicht. Macht es bei jedem Abschied: Es ist euer gemeinsames Zeichen.",
+   "variations": [
+    "Mit jedem Kind ein eigener Handschlag",
+    "Eine unauffällige Ein-Finger-Version für schüchterne Tage"
+   ]
+  },
+  {
+   "id": "j0032",
+   "title": "Die dritte Halbzeit",
+   "description": "Das Spiel ist aus, alle sind außer Atem. Diese drei Minuten sind die kostbarsten: Lauf nicht gleich weg.",
+   "instructions": [
+    "1. Lasst euch direkt nach einem wilden Spiel ins Gras oder auf den Teppich fallen, Kopf an Kopf",
+    "2. Hört zu, wie euer Atem ruhiger wird, ohne zu reden",
+    "3. Erzähl von einer Aktion des Kindes, die dir gefallen hat: „Wie du links angetäuscht hast …“",
+    "4. Es erzählt von seiner, von deiner oder von gar nichts",
+    "5. Zum Schluss eure eigene Geste: Faust an Faust oder einmal durchs Haar wuscheln"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Nach dem Toben ist ein Kind gelöst und dir nah: Jetzt vertraut es dir etwas an. Sprich über das, was du schön fandest, nicht über den Punktestand oder was besser werden soll.",
+   "variations": [
+    "Mit einer geteilten Trinkflasche und Orangenspalten",
+    "Nach dem Spiel im Auto, Motor aus"
+   ]
+  },
+  {
+   "id": "j0033",
+   "title": "Der Sportreporter",
+   "description": "Das Kind spielt, und du kommentierst live wie beim WM-Finale. Fünf Minuten lang gehört ihm deine ganze Aufmerksamkeit.",
+   "instructions": [
+    "1. Schnapp dir ein Mikrofon: Löffel oder Flasche",
+    "2. Das Kind macht, was es will: aufs Tor schießen, rennen, vom Sofa springen",
+    "3. Kommentiere jede Bewegung mit Leidenschaft: „Da kommt der Anlauf … der Blick … was für eine Technik!“",
+    "4. Bemerke Einsatz und Details, auch wenn es danebengeht: „Und gleich der nächste Versuch!“",
+    "5. Zum Schluss das Siegerinterview, dann tauscht ihr"
+   ],
+   "materials": [
+    "Ein Mikrofon-Ersatz: Löffel, Flasche …"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Kinder lieben es, wenn man ihnen wirklich zuschaut. Beschreib, was du siehst, ohne zu bewerten oder Tipps zu geben: Genau das bringt euch näher.",
+   "variations": [
+    "Bei ganz Alltäglichem: Schuhe anziehen, Tisch abräumen",
+    "Für Teenager: beim Kochen, im Stil einer Tierdoku"
+   ]
+  },
+  {
+   "id": "j0035",
+   "title": "Unser Heft zu zweit",
+   "description": "Ein Heft wandert von deinem Kissen zu seinem. Hinein kommt, was man sich nicht zu sagen traut, oder einfach ein Witz.",
+   "instructions": [
+    "1. Sucht zusammen ein Heft aus und gestaltet den Umschlag",
+    "2. Schreib den ersten Eintrag: etwas, das dir gefallen hat, und eine kleine Frage",
+    "3. Leg es unter das Kissen des Kindes",
+    "4. Es antwortet, wann es will, mit einem Satz, einem Bild oder nur einem Kreuzchen, und legt es unter deins zurück",
+    "5. Sonst liest es niemand"
+   ],
+   "materials": [
+    "Ein Heft und ein Stift"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Antworte, ohne Fehler zu verbessern oder Vorträge zu halten. Manche Kinder schreiben, was sie nie laut sagen würden. Steht dort etwas Ernstes, geh hin und sprich behutsam mit ihm.",
+   "variations": [
+    "Mit Teenagern: nur eine Frage pro Woche, abwechselnd gestellt",
+    "Für alle, die nicht gern schreiben: Zeichnungen oder Collagen"
+   ]
+  },
+  {
+   "id": "j0037",
+   "title": "Als ich so alt war wie du",
+   "description": "Das Kind fragt, und du erzählst, wie es wirklich war: der Unfug, die Angst, die Peinlichkeit. So lernt es das Kind kennen, das du einmal warst.",
+   "instructions": [
+    "1. Macht es euch bequem, gedämpftes Licht",
+    "2. Das Kind wählt: ein Streich, eine Angst, ein Freund, ein missglückter Tag",
+    "3. Erzähl mit Einzelheiten: wie das Klassenzimmer roch, welche Farbe das Fahrrad hatte",
+    "4. Sag, wie du dich gefühlt hast und was du damals gern gehört hättest",
+    "5. Frag „Ist dir das auch schon passiert?“ und lass kommen, was kommt"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Geschichten, in denen etwas schiefging, bringen euch näher als Erfolge. Keine Moral am Schluss: Das Kind findet sie selbst.",
+   "variations": [
+    "Mit einem zufällig gezogenen alten Foto",
+    "Am Telefon mit Oma oder Opa, über deine eigene Kindheit"
+   ]
+  },
+  {
+   "id": "j0038",
+   "title": "Das Fragenglas",
+   "description": "Ein Glas voller Fragen, von der ganzen Familie geschrieben. Zieht eine am Tisch, und ihr erfahrt etwas Neues voneinander.",
+   "instructions": [
+    "1. Jeder schreibt fünf Fragen: zwei lustige, zwei neugierige, eine tiefere",
+    "2. Falten, mischen und ab ins Glas",
+    "3. Beim Essen oder vor dem Schlafengehen zieht das Kind einen Zettel und liest vor",
+    "4. Alle antworten, auch die Erwachsenen. Passen ist erlaubt",
+    "5. Hört bis zum Ende zu, ohne zu kommentieren oder zu verbessern"
+   ],
+   "materials": [
+    "Ein Glas, Zettel und ein Stift"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Ein paar zum Anfangen: „Wann warst du mutig?“, „Was würdest du bei uns zu Hause ändern?“, „Was weiß ich noch nicht über dich?“",
+   "variations": [
+    "Auf Reisen: ein Umschlag statt eines Glases",
+    "Das Wunschglas: auf jedem Zettel etwas, das ihr zusammen machen wollt"
+   ]
   }
  ]
 }

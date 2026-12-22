@@ -507,7 +507,7 @@ var T={
  ja:{doc:"Play Now · アプリ版",agesHint:"子どもの年齢（年齢がちがえば複数えらべます）",sib:{title:"年齢のちがう子どもたちと遊ぶとき",role:"上の子に役割をあげましょう：お手本、ルールの説明、審判など。",easier:"下の子（{y}）には：はじめの手順だけにするか、大人と組んで参加。",harder:"上の子（{o}）には：タイムを計る、難しいバージョンにする、自分でアレンジを考える。",small:"3歳未満の子がいるときは、口に入れられる小さな物を片づけましょう。",solo:"ひとり用の遊びなので、順番に。上の子が先にやってお手本に。"},ages:{'0-2':"0〜2歳",'3-5':"3〜5歳",'6-8':"6〜8歳",'9-12':"9〜12歳",'13-16':"13〜16歳"},
   energy:"今日の元気度",narrow:"条件をしぼる（任意）",nw:{indoor:"🏠 室内",outdoor:"🌳 屋外",short:"⏱️ 10分以内",nomat:"✋ 道具なし"},pe:{low:"🔋 ちょっと疲れ気味",medium:"🙂 ふつう",high:"⚡ 元気いっぱい"},
   surprise:"🎲 おまかせ！",tabIdeas:"アイデア",tabPlans:"プラン",tabFavs:"お気に入り",tabSongs:"うた",songsTitle:"いっしょに歌おう",songsNote:"上手に歌えなくても大丈夫。子どもは、そばにいる人の声が大好きです。歌詞と手あそび、外国の歌には意味も紹介しています。",slAll:"すべて",lyrics:"歌詞",romaji:"読み方",meaning:"意味",gestures:"手あそび・動き",about:"豆知識",listen:"▶ YouTubeで聴く",nextSong:"ほかの歌",prot:"歌詞は著作権で保護されているため、ここには掲載していません。下のリンクから聴いて、いっしょに覚えましょう。",noSong:"この年齢・この言語の歌はまだありません。",otherAges:"ほかの歌は別の年齢に入っています。",
-  cats:{bonding:"ふれあい遊び",sensory:"感覚あそび",calm:"落ち着く遊び",quick:"すぐできる",energy:"体を動かす",pretend:"ごっこ遊び",learning:"学びの遊び",family:"家族で",alone:"ひとりで遊ぶ",challenge:"チャレンジ",friends:"友だちと"},
+  cats:{bonding:"心がつながる時間",sensory:"感覚あそび",calm:"落ち着く遊び",quick:"すぐできる",energy:"体を動かす",pretend:"ごっこ遊び",learning:"学びの遊び",family:"家族で",alone:"ひとりで遊ぶ",challenge:"チャレンジ",friends:"友だちと"},
   plansTitle:"遊びのプラン",plans:{morning:["🌅","午前のプラン","活発な遊びから静かな遊びへ、4つ"],afternoon:["🌞","午後のプラン","午後に3つ"],rainy:["🌧️","雨の日","室内で4つ"],quiet:["🤫","静かな時間","落ち着いた遊びを3つ"]},
   total:"全部で約{m}分",again:"ほかのプラン",psave:"♡ 保存",psaved:"💛 保存済み",few:"この条件ではプランを作れません。元気度の選択を外してみてください。",
   favTitle:"お気に入り",favNote:"お気に入りのリストは、この端末にだけ保存されます。💛を押しても、匿名の集計に1件加わるだけです。みんなに人気の遊びや本がわかるようになります。",favEmpty:"遊びや本、ゲームの♡を押すと、ここに保存されます。",histTitle:"最近見た遊び",histClear:"消去",remove:"削除",
@@ -686,10 +686,10 @@ var FILE_LANG={fr:'fr',en:'en',ja:'jp',de:'de',es:'es'};
 var AGES=['0-2','3-5','6-8','9-12','13-16'];
 var ICON={bonding:'💖',sensory:'🌈',calm:'😌',quick:'🚀',energy:'🔥',pretend:'🎭',learning:'📚',family:'🎪',alone:'🧒',challenge:'🏆',friends:'👫'};
 // Same quick categories as the Play Now mobile app (QuickActions.tsx)
-var AGE_CATS={'0-2':['bonding','sensory','calm','quick'],'3-5':['energy','pretend','learning','family','quick'],'6-8':['energy','alone','learning','family','quick'],'9-12':['bonding','family','challenge','alone','energy','quick'],'13-16':['family','challenge','friends','learning','quick']};
+var AGE_CATS={'0-2':['bonding','sensory','calm','quick'],'3-5':['bonding','energy','pretend','learning','family','quick'],'6-8':['bonding','energy','alone','learning','family','quick'],'9-12':['bonding','family','challenge','alone','energy','quick'],'13-16':['bonding','family','challenge','friends','learning','quick']};
 function has(a,v){return (a||[]).indexOf(v)>=0;}
 var TEST={
-  bonding:function(f){return (f.supervision==='active'||f.supervision==='constant')&&(has(f.skills,'social')||has(f.skills,'emotional'));},
+  bonding:function(f){return has(f.tags,'bonding')||(f.ageGroup==='0-2'&&(f.supervision==='active'||f.supervision==='constant')&&(has(f.skills,'social')||has(f.skills,'emotional')));},
   sensory:function(f){return has(f.tags,'sensory');},
   calm:function(f){return f.noiseLevel==='quiet'&&f.kidEnergy==='low';},
   quick:function(f){return Number(f.duration)<=15&&(f.messLevel==='none'||f.messLevel==='low')&&(f.prep==='none'||f.prep==='quick');},

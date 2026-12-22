@@ -2032,7 +2032,8 @@
       "situations": [
         "普段",
         "海",
-        "公園"
+        "公園",
+        "旅行中"
       ],
       "skills": [
         "創造性",
@@ -2181,7 +2182,9 @@
       "situations": [
         "車での移動中",
         "待合室",
-        "ビデオ通話"
+        "ビデオ通話",
+        "旅行中",
+        "レストラン"
       ],
       "skills": [
         "認知"
@@ -2376,7 +2379,8 @@
       "situations": [
         "寝る前",
         "車での移動中",
-        "ビデオ通話"
+        "ビデオ通話",
+        "旅行中"
       ],
       "skills": [
         "創造性"
@@ -3976,7 +3980,8 @@
         "car-ride",
         "waiting-room",
         "restaurant",
-        "normal"
+        "normal",
+        "travel"
       ],
       "skills": [
         "language",
@@ -4516,6 +4521,788 @@
       "tags": [
         "movement",
         "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0006",
+      "title": "おしゃべりスプーン",
+      "description": "レストランで、食器がしゃべり出します。スプーンはぶつぶつ、塩は恋をして…。たいくつする前に、料理が来ます。",
+      "instructions": [
+        "1. スプーンを持って声をつける。「はあ、またスープか…」",
+        "2. 子どもも1つえらんで、声を考える",
+        "3. 2つを出会わせる。名前は？何がしたいの？",
+        "4. こまったことが起こる。フォークは暗いのがこわい、コップはまいごになった、など",
+        "5. 料理が来たら、子どもがお話の終わりを決める"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "restaurant",
+        "waiting-room",
+        "travel",
+        "car-ride",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "お話は子どもにまかせて、いい役をゆずりましょう。ひそひそ声だと、もっとおもしろくなります。",
+      "variations": [
+        "待合室では、指を主人公に",
+        "電車では、切符、水筒、ぼうしで"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "storytelling",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0008",
+      "title": "きみが隊長のおさんぽ",
+      "description": "道も、速さも、とまる場所も、決めるのは子ども。大人はついて行くだけです。",
+      "instructions": [
+        "1. 約束は2つだけ。「道をわたるときは手をつなぐ」「帰る時間は大人が言う」",
+        "2. 曲がり角に来るたびに、子どもが行き先を決める",
+        "3. アリの前で立ちどまったら、大人も気がすむまでいっしょにとまる",
+        "4. 「隊長、ここはどこですか？」と、旅人になって聞いてみる",
+        "5. 帰り道に、いちばんよかった場所を教えてもらう"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "walking",
+        "park",
+        "travel"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "大人が車道側を歩き、道をわたるときは手をつなぎましょう。",
+      "parentTips": "家の前の道だけで終わる日もありますが、それで大成功。いつも「こっちだよ」と言われる子が、今日は道を決める人です。",
+      "variations": [
+        "隊長の木の枝と、見つけたものを入れるふくろを持って",
+        "町では、看板の数字や文字を読んでもらう"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "child-led",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0009",
+      "title": "ぬいぐるみ救出大作戦",
+      "description": "ぬいぐるみが大ピンチ！子どもがヒーロー、大人はちょっとたよりない助手です。",
+      "instructions": [
+        "1. ぬいぐるみを「あぶない場所」に置く。火山のてっぺん（ソファ）、どうくつのおく（テーブルの下）など",
+        "2. ヒーローに電話。「もしもし、大変です！」",
+        "3. ヒーローが道具と作戦を決め、助手は手伝う…けれど失敗ばかり",
+        "4. とちゅうは障害だらけ。はって、とんで、音を立てずに進む",
+        "5. 救出成功！ぬいぐるみが、ヒーローの活躍をみんなに話す"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "ぬいぐるみ",
+        "クッションと毛布（舞台づくりに）"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "park"
+      ],
+      "skills": [
+        "creative",
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "たおれそうな家具にはのぼらないこと。",
+      "parentTips": "大人はたくさん失敗しましょう。地図をさかさまに持ったり、クッションをこわがったり。「自分のほうが勇敢だ」と感じるのがうれしいのです。",
+      "variations": [
+        "外で：公園の向こうにある、大事な石を助けに行く",
+        "何人かで：ひとり1つずつ特別な力を持ち、全員の力で助ける"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0010",
+      "title": "クマさんを起こさないで",
+      "description": "大人は、ねているクマ。横になって目をとじているだけ。子どもは、クマを起こさずにハチミツをとりに行きます。",
+      "instructions": [
+        "1. 床かソファに横になり、「ハチミツ」をとなりに置く",
+        "2. 子どもは部屋のはしから、音を立てずに出発",
+        "3. 音が聞こえたら、うなって片目をあける。子どもはぴたっと止まる",
+        "4. ハチミツをとったら、自分のすみかへ持ち帰る",
+        "5. クマはおそすぎる目ざめ。さがし回って…またねてしまう"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "ハチミツ役のもの：ボール、ぬいぐるみ、箱など"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "tired",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "くたくたの日にぴったり。大人はねころんだまま、子どもは静かに動く練習ができます。大きないびきをかくと、近づきやすくなります。",
+      "variations": [
+        "ハチミツをいくつか、だんだんクマの近くに置く",
+        "かぎの束など、鳴るものにすると、ぐっとむずかしい",
+        "交代して、今度は大人がしのび足"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0021",
+      "title": "しっぽとり",
+      "description": "ズボンの後ろにくつ下をはさめば、しっぽのできあがり。自分のしっぽを守りながら、相手のしっぽをとります。",
+      "instructions": [
+        "1. くつ下かスカーフを、長くたれるようにズボンの後ろにはさむ",
+        "2. 合図で、ほかの人のしっぽをねらう",
+        "3. 自分のしっぽを手でおさえるのと、押すのはなし",
+        "4. とられたら返してもらい、3回ジャンプしてもどる",
+        "5. 2分たったら、ひと休みしてもう一度"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "長いくつ下かスカーフを人数分"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ものがない広い場所で、できれば芝生の上で。しっぽははさむだけで、結ばないこと。",
+      "parentTips": "大人はしっぽを3本つけて、とられても気づかないふりを。みんなで大人をねらいます！",
+      "variations": [
+        "チームで：赤いしっぽ対、青いしっぽ",
+        "2人なら、小さな円の中で向かい合って"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0025",
+      "title": "力を合わせて10こ見つけよう",
+      "description": "窓の外にあるものを10こ、みんなでさがします。チームは1つだけ。移動時間があっというまです。",
+      "instructions": [
+        "1. さがすものを10こ、いっしょに決める。犬、橋、黄色いもの、笑っている人など",
+        "2. 指で数えておく",
+        "3. だれかが見つけたら教えて、みんなで指を1本おる",
+        "4. 見つからないものは「こっちを見てみて」と助け合う",
+        "5. 10こ見つけたら、次のリストは子どもが決める"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "travel",
+        "car-ride",
+        "waiting-room"
+      ],
+      "skills": [
+        "cognitive",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "競争ではないので、「先に見つけられた」と泣く子もいません。大人は少し待って、子どもに先に見つけてもらいましょう。",
+      "variations": [
+        "待合室では：丸いものを10こ",
+        "大きい子には：めずらしいものや、名前の文字で始まるもの"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "observation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0026",
+      "title": "フルーツポンチのシェフ",
+      "description": "洗って、切って、まぜて、味見して。家族みんなのデザートを、はじめから終わりまで子どもが作ります。",
+      "instructions": [
+        "1. 手を洗い、くだものを3〜4種類いっしょにえらぶ",
+        "2. 子どもは、洗う、手でむけるものをむく、やわらかいものをバターナイフで切る",
+        "3. かたいものは大人が切る",
+        "4. オレンジをしぼってかけ、まぜる",
+        "5. みんなに取り分け、料理に名前をつける"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "くだもの3〜4種類（バナナ、洋なし、いちごなど、やわらかいものも）",
+        "オレンジ1個",
+        "バターナイフ、まな板、大きなボウル"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "meal"
+      ],
+      "skills": [
+        "motor",
+        "practical",
+        "sensory"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "子どもには先の丸いナイフを。アレルギーに気をつけ、小さい子にはぶどうを縦に4つに切りましょう。",
+      "parentTips": "大きさがばらばらでも、それがいいのです。食卓で「今日のシェフは？」と紹介すると、ぐんと背すじがのびます。",
+      "variations": [
+        "先の丸いくしにさして",
+        "くだものバー：それぞれ自分のうつわを作る"
+      ],
+      "source": "traditional",
+      "tags": [
+        "helping",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0027",
+      "title": "わたしのお店やさん",
+      "description": "たなの箱を3つと、低いテーブルがあれば開店。店長は子ども、大人はちょっとこまったお客さんです。",
+      "instructions": [
+        "1. 子どもが売るものを決め、商品をならべる",
+        "2. ねだんも子どもが決める。値札を書いても、口で言ってもいい",
+        "3. ボタンや紙でお金を作る",
+        "4. お客さんが来店。「うちのドラゴンにプレゼントをさがしているんですが…」",
+        "5. おすすめを聞き、お金をはらい、おつりをもらう。次は別のお客さんになって来店"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "売るもの：箱、くだもの、本、おもちゃなど",
+        "お金にする大きなボタンや紙",
+        "ふくろ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "creative",
+        "social",
+        "academic"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "小さい子とは、ボタンではなく紙のお金で。",
+      "parentTips": "大人はソファにすわったまま、配達をたのんでもかまいません。とんでもないねだんでも、口出しはなし。店長は子どもです。",
+      "variations": [
+        "パン屋さん、図書館、車の修理屋さんでも",
+        "大きい子とは：予算を1000円にして、本当に計算する"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0028",
+      "title": "テーブルにじかに絵の具！",
+      "description": "テーブルに絵の具をじかに出して、両手でぐちゃぐちゃ。紙にペタペタ手形をおします。汚れるけれど、忘れられない遊び。",
+      "instructions": [
+        "1. ビニールクロスをテープでしっかりとめるか、洗えるテーブルを使う",
+        "2. 絵の具を2〜3か所、テーブルにじかに出す",
+        "3. 指や手のひら全体で、のばす、まぜる、かく",
+        "4. 紙に手をペタン。1つ、もう1つ、どんどんおす",
+        "5. 大人の手形もとなりにおして、日付を書く",
+        "6. 手を洗ったら、スポンジでいっしょにテーブルをふく"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "洗い流せるフィンガーペイント（指絵の具）",
+        "ビニールクロスとテープ",
+        "大きな紙",
+        "汚れてもいい服、スポンジ、水を入れた洗いおけ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "constant",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sunny"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "必ず、年齢に合ったフィンガーペイントを使いましょう。小さい子は、手を口に入れないように見ていてください。",
+      "parentTips": "始める前に水とタオルを用意しておくと、20分間ずっと「いいよ」と言えます。1年に1枚とっておくと、宝物になります。",
+      "variations": [
+        "夏は外で水着になって、最後はホースで水あび",
+        "手形を変身させる：魚、木、ライオンに",
+        "テーブルの絵に紙をのせて持ち上げると、版画に"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0030",
+      "title": "電池が切れた〜！",
+      "description": "大人の電池が切れました。充電できるのは、この子の「ぎゅっ」だけ。にげる子どもを、ふらふら追いかけます。",
+      "instructions": [
+        "1. だんだんゆっくりになり、声も小さく。「電池が…あと1パーセント…」",
+        "2. 「ぎゅっ、が…ひつようです…」。にげる子どもを、よろよろ追いかける",
+        "3. 何度もつかまえそこねて、どんどん弱っていく",
+        "4. つかまってくれたら、ぎゅっ。「20、60…100パーセント！」",
+        "5. 元気いっぱいにとび上がる。次の電池切れまで！"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "park",
+        "tired"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ものがない場所で。「ストップ」と言ったら、すぐにやめましょう。",
+      "parentTips": "笑いながら、子どもは大事なことを受けとっています。「あなたが必要だよ」と。いつつかまるかは、子どもが決めます。",
+      "variations": [
+        "交代：子どもの電池が切れて、大人が充電する",
+        "ぎゅっが苦手な子とは、ハイタッチや背中合わせで"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0032",
+      "title": "試合のあとの3分間",
+      "description": "遊びが終わって、みんな息がはあはあ。じつは、ここからの3分がいちばん大切です。すぐに立ち上がらないで。",
+      "instructions": [
+        "1. たくさん動いて遊んだら、そのまま芝生や床にねころぶ。頭と頭をくっつけて",
+        "2. ふたりの息が落ち着いていくのを、だまって聞く",
+        "3. よかった場面を1つ話す。「さっき、左によけたのがよかったなあ」",
+        "4. 子どもも話したければ話す。何も言わなくてもいい",
+        "5. 最後は、ふたりのしるしで。グータッチや、頭をくしゃくしゃっと"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "思いきり動いたあとの子どもは、心もほどけています。大事な話が出てくるのは、こんなとき。点数や直すところではなく、楽しかったことを話しましょう。",
+      "variations": [
+        "水筒を回しのみして、オレンジを分け合って",
+        "試合の帰り、エンジンを切った車の中で"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0033",
+      "title": "実況アナウンサー",
+      "description": "子どものプレーを、大人が決勝戦のように生中継。5分間、大人の目は子どもだけに向いています。",
+      "instructions": [
+        "1. スプーンやペットボトルをマイクにする",
+        "2. 子どもは好きなことをする。シュート、かけっこ、ソファからジャンプなど",
+        "3. ひとつひとつ熱く実況する。「さあ近づいた…ねらって…なんというステップ！」",
+        "4. 失敗しても、がんばりや細かい動きを見のがさない。「あきらめません、もう一度行きます！」",
+        "5. 最後は優勝インタビュー。そのあと交代"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "マイクのかわり：スプーン、ペットボトルなど"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "子どもは、じっくり見てもらうのが大好き。評価やアドバイスはせず、見えたことをそのまま話すのが、心の近づくこつです。",
+      "variations": [
+        "ふつうのことを実況：くつをはく、食器を下げる",
+        "10代の子には：料理しているところを、動物番組のナレーション風に"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0034",
+      "title": "背中でピザづくり",
+      "description": "子どもの背中はピザの生地。こねて、ソースをぬって、注文の具をのせます。くすくす笑ったあと、すうっと落ち着くマッサージ。",
+      "instructions": [
+        "1. 子どもはうつぶせになって注文する。「きのこと、チーズと…マシュマロ！」",
+        "2. 生地をやさしくこね、手のひらで広げる",
+        "3. ソースは大きな円で、チーズは指先でぱらぱらと。具によって手の動きをかえる",
+        "4. オーブンへ。あたたかい両手を背中にのせ、3回呼吸するあいだ、じっと動かさない",
+        "5. 「焼けました！」味見をして、おかわりがいるか聞く"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "sick-day",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "sensory",
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "力を入れず、背骨は押さないこと。「やめて」と言われたら、すぐにやめましょう。",
+      "parentTips": "「もっと強く？もっとやさしく？」と聞いて、気持ちのよさは子どもに決めてもらいます。ねる前は、具をのせるたびにゆっくりと。",
+      "variations": [
+        "今度は子どもが、大人の背中でピザづくり",
+        "大きい子には「お天気」：雨、風、雷、そして晴れ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "calm",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0036",
+      "title": "1本のえんぴつを、ふたりで",
+      "description": "1本のえんぴつをふたりで持って、だまって絵をかきます。決めるのはだれ？だれでもない、そこがおもしろいのです。",
+      "instructions": [
+        "1. 大きな紙の前に、ならんですわる",
+        "2. 1本のえんぴつを、ふたりの手でいっしょに持つ",
+        "3. 何も言わずに動かしはじめる。相手が「こうしたい」と思った瞬間を、手で感じる",
+        "4. ふたりともかえたくなったら、色をかえる",
+        "5. できた絵をながめて、いっしょに題名をつける"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "大きな紙と色えんぴつ"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day",
+        "restaurant"
+      ],
+      "skills": [
+        "creative",
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "軽くにぎって、子どもの動きにまかせてみましょう。上手な絵をかくのが目的ではありません。でも、たいてい笑いがこぼれます。",
+      "variations": [
+        "先に「家」「かいじゅう」などテーマを決めて",
+        "静かな音楽をかけて、目をとじて"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "art",
+        "cooperative",
+        "quiet-time"
       ],
       "difficulty": 1,
       "popularity": 0.0,

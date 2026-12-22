@@ -2031,7 +2031,8 @@
       "situations": [
         "normal",
         "beach",
-        "park"
+        "park",
+        "travel"
       ],
       "skills": [
         "creative",
@@ -2180,7 +2181,9 @@
       "situations": [
         "trajet-voiture",
         "salle d'attente",
-        "video-call"
+        "video-call",
+        "voyage",
+        "restaurant"
       ],
       "skills": [
         "cognitif"
@@ -2375,7 +2378,8 @@
       "situations": [
         "heure-du-coucher",
         "trajet-voiture",
-        "video-call"
+        "video-call",
+        "voyage"
       ],
       "skills": [
         "créativité"
@@ -3975,7 +3979,8 @@
         "car-ride",
         "waiting-room",
         "restaurant",
-        "normal"
+        "normal",
+        "travel"
       ],
       "skills": [
         "language",
@@ -4515,6 +4520,788 @@
       "tags": [
         "movement",
         "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0006",
+      "title": "La cuillère qui parle",
+      "description": "Au restaurant, les couverts prennent vie : la cuillère râle, le sel est amoureux, et le repas arrive avant qu'on s'ennuie.",
+      "instructions": [
+        "1. Prenez une cuillère et donnez-lui une voix : « Pff, encore de la soupe… »",
+        "2. L'enfant choisit un autre objet et lui invente une voix",
+        "3. Faites-les se rencontrer : comment s'appellent-ils ? Que veulent-ils ?",
+        "4. Il leur arrive un problème : la fourchette a peur du noir, le verre s'est perdu",
+        "5. L'enfant décide de la fin quand les plats arrivent"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "restaurant",
+        "waiting-room",
+        "travel",
+        "car-ride",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Laissez l'enfant mener l'histoire et donnez-lui le beau rôle. Chuchoter rend le jeu encore plus drôle.",
+      "variations": [
+        "Avec les doigts, dans la salle d'attente",
+        "Dans le train : le billet, la gourde et le bonnet"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "storytelling",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0008",
+      "title": "La balade dont tu es le chef",
+      "description": "L'enfant décide du chemin, du rythme et des arrêts. Vous, vous suivez.",
+      "instructions": [
+        "1. Fixez deux règles simples : on se donne la main pour traverser, et vous dites quand il faut rentrer",
+        "2. À chaque coin de rue ou de chemin, l'enfant choisit la direction",
+        "3. S'il s'arrête devant une fourmi, vous vous arrêtez aussi, le temps qu'il faut",
+        "4. Posez des questions de voyageur : « Où sommes-nous, chef ? »",
+        "5. Au retour, il raconte le plus bel endroit de son expédition"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "walking",
+        "park",
+        "travel"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Restez côté route et tenez-vous la main pour traverser.",
+      "parentTips": "On ne va parfois pas plus loin que le bout de la rue, et c'est réussi quand même. Toute la journée, on lui dit où aller : là, c'est lui qui sait.",
+      "variations": [
+        "Avec un bâton de chef et un sac pour les trouvailles",
+        "En ville : il lit les numéros ou les lettres des panneaux"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "child-led",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0009",
+      "title": "Mission sauvetage",
+      "description": "Une peluche est en danger ! L'enfant est le héros, et vous l'assistant pas très doué.",
+      "instructions": [
+        "1. Cachez une peluche dans un endroit « dangereux » : en haut du volcan (le canapé), au fond de la grotte (sous la table)",
+        "2. Appelez le héros : « Allô ? Il y a une urgence ! »",
+        "3. Il choisit son matériel et son plan, et vous l'aidez… de travers",
+        "4. Le chemin est semé d'obstacles : ramper, sauter, passer sans bruit",
+        "5. La peluche est sauvée ! Elle raconte à tout le monde ce que le héros a fait"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "Une ou plusieurs peluches",
+        "Des coussins et une couverture pour le décor"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "park"
+      ],
+      "skills": [
+        "creative",
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Pas d'escalade sur les meubles qui peuvent basculer.",
+      "parentTips": "Trompez-vous beaucoup : tenez la carte à l'envers, ayez peur des coussins. Il sera ravi d'être le plus courageux des deux.",
+      "variations": [
+        "Dehors : sauver un caillou précieux de l'autre côté du parc",
+        "À plusieurs : chacun a un super-pouvoir, et il les faut tous"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0010",
+      "title": "Ne réveille pas l'ours",
+      "description": "Vous êtes un ours qui dort : allongé, les yeux fermés. L'enfant doit voler le miel sans vous réveiller.",
+      "instructions": [
+        "1. Allongez-vous par terre ou sur le canapé et posez le « miel » à côté de vous",
+        "2. L'enfant part de l'autre bout de la pièce, sans un bruit",
+        "3. Si vous entendez quelque chose, grognez et ouvrez un œil : il se fige",
+        "4. Il attrape le miel et le rapporte à sa tanière",
+        "5. Réveillez-vous trop tard, cherchez partout… et rendormez-vous"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Un objet pour le miel : balle, peluche, boîte"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "tired",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Le jeu parfait quand vous n'en pouvez plus : vous êtes couché, et l'enfant travaille son calme. Ronflez fort, ça l'aide à avancer.",
+      "variations": [
+        "Avec plusieurs pots de miel de plus en plus près de l'ours",
+        "Avec un objet qui sonne, comme un trousseau de clés : beaucoup plus difficile",
+        "On échange : à vous de marcher sans bruit"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0021",
+      "title": "La queue du renard",
+      "description": "Une chaussette coincée à la ceinture, et vous voilà changés en renards. Attrapez la queue des autres sans perdre la vôtre.",
+      "instructions": [
+        "1. Chacun glisse une chaussette ou un foulard dans son dos, à la ceinture, en la laissant bien dépasser",
+        "2. Au signal, chaque renard essaie d'attraper la queue des autres",
+        "3. Interdit de retenir la chaussette avec la main, et on ne pousse pas",
+        "4. Si on perd la sienne, on la récupère, on fait trois sauts et on repart",
+        "5. Au bout de deux minutes, on souffle et on recommence"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une longue chaussette ou un foulard par joueur"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Un espace dégagé, dans l'herbe si possible. On glisse la chaussette dans la ceinture, on ne la noue jamais.",
+      "parentTips": "Portez trois chaussettes à la fois et faites semblant de ne rien remarquer : tout le monde contre vous !",
+      "variations": [
+        "En équipe : les renards rouges contre les renards bleus",
+        "À deux, face à face dans un petit cercle"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0025",
+      "title": "À nous deux, on en trouve dix",
+      "description": "Dix choses à repérer par la fenêtre, et une seule équipe pour les trouver. Le trajet passe tout seul.",
+      "instructions": [
+        "1. Choisissez ensemble dix choses à trouver : un chien, un pont, du jaune, quelqu'un qui rit…",
+        "2. Comptez-les sur vos doigts",
+        "3. Dès que l'un en voit une, il le dit, et toute l'équipe baisse un doigt",
+        "4. S'il en manque une, aidez-vous : « Regarde plutôt de ce côté »",
+        "5. Dix sur dix ? L'enfant choisit la liste suivante"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "travel",
+        "car-ride",
+        "waiting-room"
+      ],
+      "skills": [
+        "cognitive",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "On ne joue pas l'un contre l'autre : personne ne pleure parce que l'autre a vu le chien en premier. Laissez-lui le temps de voir avant vous.",
+      "variations": [
+        "Dans une salle d'attente : dix choses rondes",
+        "Pour les plus grands : des choses rares, une par lettre de son prénom"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "observation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0026",
+      "title": "Les chefs de la salade de fruits",
+      "description": "Laver, couper, mélanger, goûter : l'enfant prépare le dessert de toute la famille, du début à la fin.",
+      "instructions": [
+        "1. Lavez-vous les mains et choisissez trois ou quatre fruits ensemble",
+        "2. L'enfant lave, épluche ce qui s'épluche à la main et coupe les fruits tendres avec un couteau à beurre",
+        "3. Coupez vous-même ce qui est dur",
+        "4. Il presse une orange par-dessus et mélange",
+        "5. Il sert tout le monde et donne un nom à sa recette"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Trois ou quatre fruits, dont des tendres (banane, poire, fraises)",
+        "Une orange",
+        "Un couteau à beurre, une planche et un saladier"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "meal"
+      ],
+      "skills": [
+        "motor",
+        "practical",
+        "sensory"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Un couteau à bout rond pour l'enfant. Attention aux allergies, et coupez les grains de raisin en quatre dans la longueur pour les plus jeunes.",
+      "parentTips": "Les morceaux seront tous différents, et c'est parfait. Dites à table qui a préparé le dessert, il grandira de dix centimètres.",
+      "variations": [
+        "En brochettes à bouts ronds",
+        "Un bar à fruits : chacun compose son bol"
+      ],
+      "source": "traditional",
+      "tags": [
+        "helping",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0027",
+      "title": "Mon petit magasin",
+      "description": "Trois boîtes du placard, une table basse, et la boutique est ouverte. L'enfant est le patron, vous êtes un client impossible.",
+      "instructions": [
+        "1. L'enfant choisit ce qu'il vend et installe ses rayons",
+        "2. Il fixe les prix, avec des étiquettes ou à voix haute",
+        "3. Fabriquez la monnaie : boutons, bouchons, papiers",
+        "4. Entrez : « Bonjour, je cherche un cadeau pour mon dragon… »",
+        "5. Il conseille, encaisse et rend la monnaie. Revenez déguisé en un autre client"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Des boîtes, des fruits, des livres ou des jouets à vendre",
+        "De gros boutons ou des bouts de papier pour la monnaie",
+        "Un sac"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "creative",
+        "social",
+        "academic"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Pour les plus jeunes, de la monnaie en papier plutôt que des boutons.",
+      "parentTips": "Vous pouvez rester assis dans le canapé et vous faire livrer. Laissez-le fixer des prix absurdes : c'est son magasin.",
+      "variations": [
+        "Une boulangerie, une bibliothèque ou un garage",
+        "Pour les plus grands : avec un budget de 10 et de vraies additions"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0028",
+      "title": "La peinture à même la table",
+      "description": "De la peinture directement sur la table, des mains dedans, et des empreintes plein le papier. Salissant, et inoubliable.",
+      "instructions": [
+        "1. Protégez la table avec une nappe en plastique bien scotchée, ou choisissez une table qui se lave",
+        "2. Déposez deux ou trois noix de peinture, directement dessus",
+        "3. L'enfant étale, mélange, dessine avec les doigts, à pleines mains",
+        "4. Il pose ses mains sur une feuille : une empreinte, puis dix",
+        "5. Posez la vôtre à côté de la sienne, et écrivez la date",
+        "6. On file au lavabo, puis on lave la table ensemble à l'éponge"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "De la peinture à doigts lavable",
+        "Une nappe en plastique et du ruban adhésif",
+        "De grandes feuilles",
+        "De vieux vêtements, une éponge et une bassine d'eau"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "constant",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sunny"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "De la peinture à doigts prévue pour son âge, pas une autre. Avec un tout-petit, gardez l'œil sur les mains qui vont à la bouche.",
+      "parentTips": "Préparez la bassine et la serviette avant de commencer : vous pourrez dire oui à tout pendant vingt minutes. Gardez une feuille par an, c'est un trésor.",
+      "variations": [
+        "Dehors l'été, en maillot, avec le tuyau d'arrosage pour finir",
+        "Transformez les empreintes : un poisson, un arbre, un lion",
+        "Pour imprimer le dessin de la table : posez une feuille dessus et soulevez"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0030",
+      "title": "Batterie à plat !",
+      "description": "Votre batterie est vide, et une seule chose la recharge : un câlin de cet enfant-là. Il s'enfuit, vous le poursuivez au ralenti.",
+      "instructions": [
+        "1. Ralentissez, la voix qui s'éteint : « Batterie… un pour cent… »",
+        "2. « Il me faut… un câlin ! » L'enfant se sauve, vous titubez derrière lui",
+        "3. Ratez-le plusieurs fois, en vous vidant de plus en plus",
+        "4. Quand il se laisse attraper, serrez-le : « 20 %… 60 %… 100 % ! »",
+        "5. Bondissez, plein d'énergie, jusqu'à la prochaine panne"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "park",
+        "tired"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Sur un sol dégagé. Un « stop » arrête tout, immédiatement.",
+      "parentTips": "Sous le rire, il entend l'essentiel : « J'ai besoin de toi. » C'est lui qui choisit quand il se laisse attraper.",
+      "variations": [
+        "On inverse : sa batterie est vide et c'est vous qui rechargez",
+        "S'il n'aime pas les câlins : un « tope là » ou dos contre dos"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0032",
+      "title": "La troisième mi-temps",
+      "description": "Le jeu est fini, tout le monde est essoufflé. Ces trois minutes-là sont les plus précieuses : ne filez pas tout de suite.",
+      "instructions": [
+        "1. Juste après un jeu qui bouge, laissez-vous tomber dans l'herbe ou sur le tapis, tête contre tête",
+        "2. Écoutez vos deux souffles se calmer, sans parler",
+        "3. Racontez une action de l'enfant qui vous a plu : « Quand tu as feinté à gauche… »",
+        "4. Il raconte la sienne, ou la vôtre, ou rien du tout",
+        "5. Finissez par un geste à vous : un poing contre poing, une main dans les cheveux"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Après l'effort, un enfant est détendu et proche : c'est le moment où il se confie. Parlez de ce que vous avez aimé, pas du score ni de ce qu'il faut améliorer.",
+      "variations": [
+        "Avec une gourde partagée et un quartier d'orange",
+        "Dans la voiture, au retour du match, moteur éteint"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0033",
+      "title": "Le commentateur sportif",
+      "description": "L'enfant joue, et vous commentez en direct, comme en finale de Coupe du monde. Pendant cinq minutes, toute votre attention est pour lui.",
+      "instructions": [
+        "1. Prenez un micro : une cuillère, une bouteille",
+        "2. L'enfant fait ce qu'il veut : tirer, courir, sauter du canapé",
+        "3. Commentez chaque geste avec passion : « Il s'approche… il regarde… quel appui ! »",
+        "4. Remarquez l'effort et les détails, même quand il rate : « Il y retourne ! »",
+        "5. Finissez par l'interview du champion, puis échangez les rôles"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Un micro imaginaire : cuillère, bouteille…"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Un enfant adore qu'on le regarde vraiment. Décrivez ce que vous voyez, sans juger ni conseiller : c'est ça qui rapproche.",
+      "variations": [
+        "Pour des choses toutes bêtes : mettre ses chaussures, débarrasser la table",
+        "Pour un ado : pendant qu'il cuisine, façon documentaire animalier"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0034",
+      "title": "La pizza dans le dos",
+      "description": "Le dos de l'enfant est une pâte à pizza : on pétrit, on étale la sauce, on ajoute ce qu'il commande. Un massage qui fait rire, puis qui apaise.",
+      "instructions": [
+        "1. L'enfant s'allonge sur le ventre et passe commande : « Champignons, fromage et… guimauve ! »",
+        "2. Pétrissez la pâte doucement, puis étalez-la du plat des mains",
+        "3. La sauce en grands cercles, le fromage en pluie du bout des doigts, chaque ingrédient avec son geste",
+        "4. Au four : posez vos deux mains bien chaudes sur son dos, sans bouger, le temps de trois respirations",
+        "5. « C'est cuit ! » Goûtez, et demandez s'il en veut une autre"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "sick-day",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "sensory",
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Des gestes légers, jamais sur la colonne vertébrale. On arrête dès qu'il le demande.",
+      "parentTips": "Demandez « Plus fort ? Plus doux ? » : c'est lui qui décide de ce qui est bon pour lui. Le soir, ralentissez à chaque ingrédient.",
+      "variations": [
+        "Il fait la pizza dans votre dos",
+        "Pour un plus grand : la météo, avec pluie, vent, orage et retour du soleil"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "calm",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0036",
+      "title": "Un crayon pour deux",
+      "description": "Vous tenez le même crayon, à deux mains, et vous dessinez sans parler. Qui décide ? Personne, et c'est tout le charme.",
+      "instructions": [
+        "1. Asseyez-vous côte à côte devant une grande feuille",
+        "2. Prenez le même crayon, sa main et la vôtre",
+        "3. Laissez le crayon partir, sans un mot. Sentez quand l'autre a une idée",
+        "4. Changez de couleur quand vous en avez envie tous les deux",
+        "5. Regardez le résultat et trouvez-lui un titre ensemble"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une grande feuille et des crayons"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day",
+        "restaurant"
+      ],
+      "skills": [
+        "creative",
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Tenez le crayon mollement et laissez-vous emmener. Un beau dessin n'est pas le but, votre fou rire non plus, mais il arrive souvent.",
+      "variations": [
+        "Avec un thème décidé avant : une maison, un monstre",
+        "En musique douce, les yeux fermés"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "art",
+        "cooperative",
+        "quiet-time"
       ],
       "difficulty": 1,
       "popularity": 0.0,

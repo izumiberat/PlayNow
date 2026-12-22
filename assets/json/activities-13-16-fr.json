@@ -778,7 +778,8 @@
         "jour de pluie",
         "salle d'attente",
         "restaurant",
-        "en famille"
+        "en famille",
+        "jour de maladie"
       ],
       "skills": [
         "créatif",
@@ -1201,7 +1202,8 @@
         "restaurant",
         "voyage",
         "salle d'attente",
-        "en famille"
+        "en famille",
+        "au coucher"
       ],
       "skills": [
         "social",
@@ -1526,7 +1528,9 @@
         "repas",
         "voyage",
         "en famille",
-        "jour de pluie"
+        "jour de pluie",
+        "jour de maladie",
+        "playdate"
       ],
       "skills": [
         "language",
@@ -1682,7 +1686,8 @@
         "waiting-room",
         "restaurant",
         "car-ride",
-        "family"
+        "family",
+        "travel"
       ],
       "skills": [
         "academic",
@@ -1736,7 +1741,10 @@
         "normal",
         "waiting-room",
         "restaurant",
-        "family"
+        "family",
+        "travel",
+        "sick-day",
+        "rainy-day"
       ],
       "skills": [
         "academic",
@@ -1790,7 +1798,10 @@
         "normal",
         "waiting-room",
         "restaurant",
-        "family"
+        "family",
+        "travel",
+        "sick-day",
+        "rainy-day"
       ],
       "skills": [
         "academic",
@@ -1841,7 +1852,8 @@
         "normal",
         "waiting-room",
         "car-ride",
-        "family"
+        "family",
+        "travel"
       ],
       "skills": [
         "academic",
@@ -1894,7 +1906,10 @@
         "normal",
         "waiting-room",
         "restaurant",
-        "family"
+        "family",
+        "travel",
+        "sick-day",
+        "rainy-day"
       ],
       "skills": [
         "academic",
@@ -2325,6 +2340,1731 @@
       "tags": [
         "movement",
         "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "sos9012",
+      "title": "Tu préfères ?",
+      "description": "Choisir entre deux options… et dire pourquoi",
+      "instructions": [
+        "1. Chacun son tour, proposez un choix (« Tu préfères voler ou être invisible ? »)",
+        "2. Répondez en expliquant pourquoi",
+        "3. Inventez des situations imaginaires",
+        "4. Parlez de ce qui serait juste ou pas"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "2-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "trajet en voiture",
+        "au coucher",
+        "video-call",
+        "voyage",
+        "jour de maladie",
+        "restaurant"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Évitez les sujets inadaptés à l'âge",
+      "parentTips": "Demandez souvent « pourquoi ? »",
+      "variations": [
+        "Questions sur un thème",
+        "Ajoutez des défis à faire"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "temps calme"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-19T00:00:00Z"
+    },
+    {
+      "id": "n9118",
+      "title": "Heureusement, malheureusement",
+      "description": "Construisez une histoire une phrase chacun, en alternant bonne et mauvaise nouvelle. Ça devient absurde très vite.",
+      "instructions": [
+        "1. Le premier commence : « Un matin, un chien a trouvé un ballon. »",
+        "2. La phrase suivante commence par « Heureusement… » (« Heureusement, le ballon pouvait voler. »)",
+        "3. La suivante commence par « Malheureusement… » (« Malheureusement, il a foncé droit dans un orage. »)",
+        "4. Continuez à alterner jusqu'à ce que quelqu'un trouve une fin heureuse (ou ridicule)",
+        "5. Celui qui finit commence l'histoire suivante"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "trajet en voiture",
+        "salle d'attente",
+        "restaurant",
+        "au coucher",
+        "voyage"
+      ],
+      "skills": [
+        "language",
+        "créatif"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Faites vos « malheureusement » les plus dramatiques possible. C'est en sortant le héros du pétrin que son imagination s'envole.",
+      "variations": [
+        "Partir d'un vrai moment de la journée",
+        "Le même jeu dans une langue que vous apprenez"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "histoire",
+        "langues"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n9115",
+      "title": "Debout dos à dos",
+      "description": "Asseyez-vous dos à dos, bras dessus bras dessous, et essayez de vous lever ensemble sans les mains. Ça ne marche que si vous coopérez.",
+      "instructions": [
+        "1. Asseyez-vous par terre dos à dos, genoux pliés, pieds à plat",
+        "2. Accrochez-vous par les coudes",
+        "3. Comptez jusqu'à trois et poussez l'un contre l'autre pour vous lever ensemble",
+        "4. Si vous tombez, riez, cherchez ce qui n'a pas marché et recommencez",
+        "5. Réussi ? Essayez de vous rasseoir lentement sans tomber"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "moyenne",
+      "kidCount": "2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "normal",
+        "au parc",
+        "jour de pluie",
+        "playdate"
+      ],
+      "skills": [
+        "moteur",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Sur un sol qui ne glisse pas ou dans l'herbe, pas sur un tapis qui peut glisser.",
+      "parentTips": "Il n'y a pas de gagnant : soit vous y arrivez tous les deux, soit non. Se parler (« pousse plus », « attends-moi »), c'est ça le vrai jeu.",
+      "variations": [
+        "Face à face en se tenant les mains, pointes de pieds collées",
+        "Ajouter une troisième personne"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement",
+        "complicité"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n9117",
+      "title": "Sumo à genoux",
+      "description": "À genoux dans un cercle de coussins, poussez-vous doucement avec les épaules ou les mains. Celui qui sort du cercle ou tombe perd la manche. À genoux, vous êtes à la même hauteur : le combat est équitable.",
+      "instructions": [
+        "1. Faites un cercle sur un sol souple avec des coussins ou une corde",
+        "2. À genoux face à face au milieu, saluez-vous comme des sumos",
+        "3. Au « Hakkeyoi ! », poussez avec les épaules ou les mains",
+        "4. Le premier qui touche le sol hors du cercle, ou tombe sur le côté, perd",
+        "5. En cinq manches. Dosez votre force pour que chaque combat soit serré"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "à l'intérieur",
+      "materials": [
+        "un matelas, un tapis ou des coussins"
+      ],
+      "prep": "aucune",
+      "parentEnergy": "moyenne",
+      "kidEnergy": "élevée",
+      "kidCount": "2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "bruyant",
+      "situations": [
+        "jour de pluie",
+        "normal"
+      ],
+      "skills": [
+        "moteur",
+        "émotionnel"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH",
+        "adapté aux besoins sensoriels"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "On pousse seulement épaule contre épaule ou main contre main, jamais la tête. Écartez les meubles.",
+      "parentTips": "À genoux, la différence de taille s'efface. Laissez-le sentir qu'il peut vraiment vous faire bouger, et dites-le tout haut quand il est fort.",
+      "variations": [
+        "Chacun tient un coussin devant lui",
+        "Version équilibre : accroupis au lieu d'à genoux"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement",
+        "complicité"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n9116",
+      "title": "Les mains rapides",
+      "description": "L'un tend les mains paumes vers le haut, l'autre pose les siennes dessus, paumes vers le bas. Celui du dessous essaie de taper les mains du dessus avant qu'elles s'échappent. Un jeu de réflexes qui se joue partout, même assis.",
+      "instructions": [
+        "1. Mettez-vous face à face. Vous tendez les mains, paumes vers le haut",
+        "2. Il pose ses mains sur les vôtres, paumes vers le bas, en les effleurant à peine",
+        "3. Quand vous voulez, essayez de taper le dos de ses mains avant qu'il les retire",
+        "4. Si vous touchez, vous rejouez. Si vous ratez, vous échangez",
+        "5. Les feintes sont permises : sursauter ne compte pas, seule la touche compte"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "partout",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "moyenne",
+      "kidCount": "2",
+      "supervision": "active",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "salle d'attente",
+        "restaurant",
+        "normal",
+        "voyage",
+        "fatigue"
+      ],
+      "skills": [
+        "moteur",
+        "cognitif"
+      ],
+      "specialNeeds": [
+        "adapté au TDAH"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "Tapez légèrement : le but est de toucher, pas de faire mal.",
+      "parentTips": "Les enfants ont souvent de meilleurs réflexes que les adultes. Laissez-le s'en rendre compte, et savourez vos défaites.",
+      "variations": [
+        "Avec une seule main",
+        "En cinq points"
+      ],
+      "source": "traditionnel",
+      "tags": [
+        "mouvement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "n9111",
+      "title": "Le jeu du H-O-R-S-E",
+      "description": "Un duel de tirs au basket (ou au foot) : si on rate le tir de l'autre, on prend une lettre.",
+      "instructions": [
+        "1. Le joueur 1 annonce un tir (« main gauche, depuis le banc ») et tire",
+        "2. S'il marque, le joueur 2 doit faire le même tir",
+        "3. Tir raté : une lettre, H, puis O…",
+        "4. Le premier qui forme HORSE a perdu",
+        "5. Revanche : le perdant choisit le premier tir"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "un ballon (basket, foot…)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Laissez-le inventer les tirs les plus fous : c'est son terrain, vous êtes le challenger.",
+      "variations": [
+        "Au foot : visez une cible sur un mur",
+        "Remplacez HORSE par votre nom de famille pour une partie plus longue"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "sos9005",
+      "title": "Chaîne de mots",
+      "description": "Un mot en appelle un autre",
+      "instructions": [
+        "1. Asseyez-vous face à face",
+        "2. Dites un mot, n'importe lequel",
+        "3. L'autre dit le premier mot qui lui vient",
+        "4. Continuez la chaîne pendant 2 minutes",
+        "5. Remontez la chaîne : comment est-on passé de « chat » à « fusée » ?"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "2",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "trajet en voiture",
+        "salle d'attente",
+        "video-call",
+        "voyage"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants autistes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Montrez que tous les liens sont permis",
+      "variations": [
+        "Rester sur un thème",
+        "Une histoire, un mot chacun"
+      ],
+      "source": "original",
+      "tags": [
+        "temps calme"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-08-19T00:00:00Z"
+    },
+    {
+      "id": "n9110",
+      "title": "Balade à deux",
+      "description": "Une balade rien que vous deux, jusqu'à la boulangerie ou autour du pâté de maisons. Côte à côte, on se parle plus facilement.",
+      "instructions": [
+        "1. Proposez une petite course ensemble (le pain, la poste, un goûter)",
+        "2. Laissez-le choisir le chemin",
+        "3. Marchez côte à côte, téléphone dans la poche",
+        "4. Posez une question ouverte, puis laissez le silence s'installer",
+        "5. Offrez-vous un petit quelque chose au retour"
+      ],
+      "ageGroup": "13-16",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "un téléphone pour la musique (facultatif)"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Beaucoup d'enfants parlent plus quand ils n'ont pas à vous regarder dans les yeux. La marche est parfaite pour ça.",
+      "variations": [
+        "Chacun fait écouter une chanson en route",
+        "Prenez en photo un détail rigolo du quartier"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "n9113",
+      "title": "Échange de musique",
+      "description": "Chacun fait écouter 3 chansons qu'il aime et dit pourquoi. Interdit de juger.",
+      "instructions": [
+        "1. Chacun choisit 3 chansons (lui d'abord)",
+        "2. Écoutez vraiment, sans rien faire d'autre",
+        "3. Après chaque chanson, celui qui l'a choisie dit ce qu'il aime dedans",
+        "4. L'autre dit une chose qui lui a plu, même petite",
+        "5. Faites une playlist commune avec vos préférées"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "un téléphone ou une enceinte"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "sick-day",
+        "bedtime",
+        "playdate"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Posez des questions plutôt que de donner votre avis sur sa musique : vous apprendrez beaucoup sur ce qu'il vit.",
+      "variations": [
+        "Soirée à thème : chansons pour la voiture, pour le sport, pour quand on est triste",
+        "Devinez l'année des chansons de l'autre"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "music"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "bday9017",
+      "title": "Le jeu des catégories",
+      "description": "Un jeu de mots au rythme rapide qui demande de réfléchir vite. Parfait pour patienter quelques minutes avant de passer à table.",
+      "instructions": [
+        "1. Un joueur choisit une catégorie (par exemple : « fromages », « jeux vidéo », « pays »).",
+        "2. À tour de rôle, chaque joueur doit nommer quelque chose dans cette catégorie.",
+        "3. On ne peut pas répéter une réponse.",
+        "4. Comptez vos réponses ensemble : arriverez-vous à 20 avant d'être bloqués ?",
+        "5. Le joueur suivant choisit une nouvelle catégorie : essayez de battre votre record"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "aucune",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "3+",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "modéré",
+      "situations": [
+        "anniversaire",
+        "playdate",
+        "trajet en voiture",
+        "salle d'attente",
+        "video-call"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Gardez les catégories larges pour commencer. Le rythme du tour de table fait tout le sel du jeu.",
+      "variations": [
+        "3 secondes maximum pour répondre.",
+        "Jouez en équipes pour moins de pression individuelle."
+      ],
+      "source": "traditionnel",
+      "tags": [],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2025-01-15T10:30:00Z"
+    },
+    {
+      "id": "gp9001",
+      "title": "Le dessin dicté",
+      "description": "L'un décrit un dessin simple, l'autre le reproduit sans le voir. Puis on compare.",
+      "instructions": [
+        "1. Asseyez-vous dos à dos, chacun avec une feuille et un crayon",
+        "2. L'enfant fait en cachette un dessin simple avec quelques formes (une maison, un soleil, un bonhomme)",
+        "3. Il le décrit sans dire ce que c'est : « Dessine un carré au milieu, puis un triangle dessus… »",
+        "4. L'adulte dessine en suivant les consignes, puis on compare. On rit des différences et on échange les rôles"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "du papier",
+        "des crayons"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "family",
+        "video-call"
+      ],
+      "skills": [
+        "cognitive",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "On ne regarde pas pendant qu'on dessine : tout le plaisir est dans la surprise à la fin.",
+      "variations": [
+        "Seulement des formes et des directions (gauche, droite, dessus, dessous)",
+        "2 minutes maximum par dessin",
+        "À distance : jouez-y en visio et montrez vos feuilles à la caméra à la fin"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "social"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "n9101",
+      "title": "Apprendre un tour de magie",
+      "description": "Apprenez ensemble un tour de cartes tout simple, entraînez-vous, puis présentez-le à la famille comme un vrai magicien.",
+      "instructions": [
+        "1. Mélangez le jeu et regardez en secret la carte du dessous (c'est votre « carte repère »)",
+        "2. Demandez à quelqu'un de choisir une carte, de la retenir et de la poser sur le dessus du paquet",
+        "3. Coupez le paquet une fois : votre carte repère se retrouve juste au-dessus de sa carte",
+        "4. Étalez les cartes face visible et trouvez la carte juste après votre carte repère",
+        "5. Entraînez-vous 5 fois seul, puis faites votre spectacle avec une petite histoire"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "à l'intérieur",
+      "materials": [
+        "un jeu de cartes"
+      ],
+      "prep": "rapide",
+      "parentEnergy": "faible",
+      "kidEnergy": "faible",
+      "kidCount": "1-4",
+      "supervision": "minimale",
+      "messLevel": "aucun",
+      "noiseLevel": "calme",
+      "situations": [
+        "jour de pluie",
+        "voyage",
+        "salle d'attente",
+        "video-call"
+      ],
+      "skills": [
+        "cognitif",
+        "social"
+      ],
+      "specialNeeds": [
+        "adapté aux enfants calmes"
+      ],
+      "cost": "gratuit",
+      "repeatability": "nombreuses",
+      "seasonality": "toute",
+      "safetyNotes": "",
+      "parentTips": "Laissez-le garder le secret, même pour vous. Le plaisir est dans le spectacle : proposez-lui un nom de magicien et une révérence à la fin.",
+      "variations": [
+        "Ajouter un nouveau tour chaque semaine",
+        "Faire le spectacle pour les grands-parents en appel vidéo"
+      ],
+      "source": "original",
+      "tags": [
+        "cognitif"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-11-28T00:00:00Z"
+    },
+    {
+      "id": "m9001",
+      "title": "Le gardien du musée",
+      "description": "La nuit, au musée, les statues bougent… mais seulement quand le gardien a le dos tourné. Un jeu de statues pour toute la famille, plein de fous rires retenus.",
+      "instructions": [
+        "1. Un joueur est le gardien, les autres sont des statues dans la pièce",
+        "2. Quand le gardien tourne le dos, les statues changent de pose, lentement et sans bruit",
+        "3. Quand il se retourne, tout le monde se fige",
+        "4. Le gardien passe entre les statues et essaie de les faire rire, sans les toucher",
+        "5. Une statue qui bouge ou qui rit devient le nouveau gardien"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Rangez les objets fragiles avant que les statues se mettent à bouger.",
+      "parentTips": "À deux, ça marche aussi : un gardien, une statue, et on échange à chaque fou rire. Les grimaces de l'adulte gardien sont souvent le meilleur moment.",
+      "variations": [
+        "Des poses sur un thème : sport, animaux, super-héros",
+        "Lumière éteinte, le gardien fait sa ronde avec une lampe de poche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "j0011",
+      "title": "Le nœud humain",
+      "description": "Tout le monde se donne la main dans le désordre. Il faut ensuite démêler le nœud, sans se lâcher.",
+      "instructions": [
+        "1. Serrez-vous en cercle, à cinq ou plus, et tendez les mains au milieu",
+        "2. Chacun attrape deux mains de deux personnes différentes, jamais celles de son voisin",
+        "3. Sans vous lâcher, démêlez : passez par-dessous, enjambez, tournez",
+        "4. Parlez-vous : qui bouge d'abord ?",
+        "5. Un cercle, ou parfois deux : bravo à toute l'équipe"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "playdate",
+        "birthday-party",
+        "family",
+        "park"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "On bouge lentement et on ne tire pas : dès que quelqu'un a mal, on lâche.",
+      "parentTips": "Certains nœuds sont impossibles : autorisez un lâcher de main « joker ». Laissez les jeunes diriger et faites ce qu'on vous dit.",
+      "variations": [
+        "À trois ou quatre : chacun tient des foulards à la place des mains",
+        "Sans parler",
+        "Une seule personne guide, de l'extérieur"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0012",
+      "title": "Jusqu'à vingt, ensemble",
+      "description": "Compter jusqu'à vingt à plusieurs, sans décider qui parle. Facile ? Essayez.",
+      "instructions": [
+        "1. Quelqu'un dit « un », et le reste vient quand il veut",
+        "2. Chaque nombre n'est dit que par une seule personne, sans signe ni ordre convenu",
+        "3. Deux voix en même temps ? On repart de un, en riant",
+        "4. Respirez, écoutez-vous, laissez des silences",
+        "5. Vingt ! Essayez maintenant les yeux fermés"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "3+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "restaurant",
+        "car-ride",
+        "waiting-room",
+        "travel",
+        "family",
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "social",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "On y arrive en se calmant, pas en forçant. Un joli moyen de ramener une tablée agitée au silence.",
+      "variations": [
+        "À deux ou trois : jusqu'à dix",
+        "Avec l'alphabet, ou dans une langue que vous apprenez"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0013",
+      "title": "Ferme les yeux, je te guide",
+      "description": "L'un ferme les yeux, l'autre le guide. Et c'est l'enfant qui commence par vous guider, vous.",
+      "instructions": [
+        "1. Fermez les yeux. L'enfant pose votre main sur son épaule",
+        "2. Il vous fait traverser la pièce ou le jardin en annonçant tout : « Une marche… stop ! »",
+        "3. Il vous fait toucher trois choses, à vous de deviner",
+        "4. Dites-lui ce qui vous a rassuré",
+        "5. On échange, seulement s'il en a envie"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "park",
+        "family"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "sensory"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Un parcours sans escalier, loin de la route et de l'eau. On marche, on ne court pas.",
+      "parentTips": "Laissez-vous vraiment guider, sans tricher. Sentir qu'un adulte lui fait confiance, ça fait grandir.",
+      "variations": [
+        "Sans contact : à la voix seulement",
+        "Avec un code : une pression à droite, une pression à gauche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "bonding",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0014",
+      "title": "Le bâton qui tombe",
+      "description": "Chacun tient un bâton debout. Au signal, on le lâche et on court rattraper celui du voisin avant qu'il tombe.",
+      "instructions": [
+        "1. Mettez-vous en cercle ou face à face, à deux pas, chacun avec un bâton debout devant soi",
+        "2. Comptez « un, deux, trois » : tout le monde lâche en même temps",
+        "3. Attrapez le bâton du voisin de droite avant qu'il touche le sol",
+        "4. Tous rattrapés ? Reculez d'un petit pas",
+        "5. Quelle est la plus grande distance que l'équipe peut tenir ?"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "Un bâton ou un manche à balai par joueur, à hauteur de poitrine"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Bâtons sans pointe, sur l'herbe. On attrape avec la main, on ne plonge pas tête en avant.",
+      "parentTips": "Personne ne gagne seul : si votre voisin rate, c'est peut-être que votre bâton penchait. Cherchez ensemble comment le lâcher bien droit.",
+      "variations": [
+        "En changeant de sens au signal : « Gauche ! »",
+        "À deux, avec un claquement de mains avant d'attraper"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0015",
+      "title": "Notre record",
+      "description": "Combien de passes sans que le ballon tombe ? Une seule équipe : la vôtre.",
+      "instructions": [
+        "1. L'enfant choisit le ballon et la passe : à la main, au pied, avec un rebond",
+        "2. Comptez ensemble, à voix haute",
+        "3. Le ballon tombe ? On repart à zéro, avec un conseil chacun",
+        "4. Record battu : on corse un peu (un pas en arrière, main gauche)",
+        "5. Notez votre record quelque part, pour la prochaine fois"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "Un ballon, une balle ou un frisbee"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park",
+        "playdate",
+        "beach"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Pas d'adversaire, donc pas de perdant : les frères et sœurs de tailles différentes jouent pour de vrai ensemble. Laissez passer vos propres ratés avec humour.",
+      "variations": [
+        "En marchant, le long du parc",
+        "À trois ou quatre : on dit le prénom avant chaque passe"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0017",
+      "title": "Le héros, c'est toi",
+      "description": "Vous racontez, l'enfant décide. À chaque croisement, l'histoire prend le chemin qu'il choisit.",
+      "instructions": [
+        "1. Demandez : « Qui es-tu, et où es-tu ? » Un pirate, une espionne, un chat sur un toit",
+        "2. Plantez le décor en deux phrases, puis posez la question : « Que fais-tu ? »",
+        "3. Quoi qu'il réponde, dites oui, et ajoutez une conséquence",
+        "4. Pour les actions risquées, tirez à pile ou face : ça marche, ou ça se complique",
+        "5. Arrêtez-vous sur un suspense : la suite demain"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "bedtime",
+        "sick-day",
+        "car-ride",
+        "travel",
+        "waiting-room",
+        "video-call"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Pas besoin d'imagination débordante : reprenez ses idées. Sauvez-le toujours de justesse, sauf s'il réclame le contraire.",
+      "variations": [
+        "Il raconte, et c'est vous le héros",
+        "À plusieurs : chacun a son personnage et on décide ensemble"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "storytelling",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0018",
+      "title": "Trois choses que j'ai vues",
+      "description": "Dites à l'enfant trois choses précises que vous l'avez vu faire et que vous avez aimées. C'est court, et ça reste longtemps.",
+      "instructions": [
+        "1. Choisissez un moment sans enjeu : en voiture, au bord du lit",
+        "2. « Cette semaine, je t'ai vu… » et dites un moment précis, pas une qualité générale",
+        "3. Dites ce que ça vous a fait : « Quand tu as attendu ton frère, ça m'a touché »",
+        "4. Encore deux, puis arrêtez-vous. Pas de « mais »",
+        "5. S'il a envie de vous en dire aussi, écoutez simplement"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "bedtime",
+        "sick-day",
+        "car-ride"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "« J'ai vu que tu avais recommencé trois fois » porte bien plus que « tu es génial ». S'il hausse les épaules, c'est entendu quand même.",
+      "variations": [
+        "Par écrit : un petit mot glissé dans son sac",
+        "En famille : chacun dit une chose à son voisin de table"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "conversation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0019",
+      "title": "Qui suis-je ?",
+      "description": "Un nom collé sur le front, que tout le monde voit sauf vous. À vous de deviner qui vous êtes.",
+      "instructions": [
+        "1. Chacun écrit en secret un personnage : célébrité, héros, membre de la famille",
+        "2. Collez le papier sur le front de votre voisin, sans qu'il le lise",
+        "3. À tour de rôle, posez une question à laquelle on répond par oui ou par non",
+        "4. Si c'est oui, vous continuez. Si c'est non, c'est au suivant",
+        "5. Quand quelqu'un a trouvé, il aide les autres à deviner"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Des petits papiers et un crayon",
+        "Du ruban adhésif, ou des papiers collants"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "family",
+        "restaurant",
+        "travel",
+        "sick-day",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "cognitive",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Prenez des personnages de l'univers des enfants : pour une fois, c'est vous qui ne connaîtrez personne.",
+      "variations": [
+        "Sans papier : pensez à quelqu'un, les autres posent vingt questions",
+        "Avec des animaux ou des objets, pour les plus jeunes"
+      ],
+      "source": "traditional",
+      "tags": [
+        "guessing"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0020",
+      "title": "Deux vérités, un mensonge",
+      "description": "Trois phrases sur vous, dont une fausse. Laquelle ? On croit se connaître par cœur… et on se trompe.",
+      "instructions": [
+        "1. Chacun cherche deux choses vraies et une fausse sur lui-même",
+        "2. Dites vos trois phrases dans le désordre, avec le même air sérieux",
+        "3. Les autres posent deux ou trois questions, puis votent",
+        "4. Révélez le mensonge et racontez l'histoire d'une des deux vérités",
+        "5. Au suivant"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "car-ride",
+        "restaurant",
+        "travel",
+        "sick-day",
+        "waiting-room",
+        "family",
+        "video-call",
+        "birthday-party",
+        "playdate"
+      ],
+      "skills": [
+        "social",
+        "creative",
+        "language"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Glissez une vraie histoire de votre jeunesse, un peu honteuse : c'est souvent celle-là qu'ils refusent de croire.",
+      "variations": [
+        "Sur la journée : deux choses qui sont arrivées, une inventée",
+        "En visio avec les grands-parents"
+      ],
+      "source": "traditional",
+      "tags": [
+        "conversation",
+        "guessing",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0022",
+      "title": "Le casse-croûte de minuit",
+      "description": "La cuisine le soir, une seule petite lampe, une tartine à deux. C'est souvent là que les ados se mettent à parler.",
+      "instructions": [
+        "1. Un soir sans école le lendemain, proposez à voix basse : « T'as faim ? »",
+        "2. Une seule lampe, pas de téléphone sur la table",
+        "3. Préparez ensemble quelque chose de tout simple : tartines, œufs, chocolat chaud",
+        "4. Mangez assis sur le plan de travail ou par terre, comme vous voulez",
+        "5. Parlez de tout ou de rien, et laissez les silences"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "De quoi faire une tartine ou un chocolat chaud"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "normal",
+        "meal"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "N'attendez rien de précis et ne posez pas de question sur les cours. Le côté un peu interdit fait la moitié du plaisir.",
+      "variations": [
+        "Chacun fait goûter à l'autre son mélange préféré",
+        "Sur le balcon, avec une couverture"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "conversation"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0023",
+      "title": "Quelle hauteur fait cet arbre ?",
+      "description": "Un bâton et vos pas suffisent pour mesurer un arbre, un clocher ou un panneau de basket. Un vieux truc de forestier.",
+      "instructions": [
+        "1. Chacun donne son estimation, à voix haute",
+        "2. Prenez un bâton et tenez-le debout, bras tendu : la partie qui dépasse de la main doit être aussi longue que la distance entre votre main et votre œil",
+        "3. Reculez en visant, jusqu'à ce que le bas de l'arbre soit à la hauteur de votre main et la cime au bout du bâton",
+        "4. La distance entre vous et l'arbre est égale à sa hauteur : mesurez-la en grands pas (environ un mètre)",
+        "5. Qui était le plus proche ? Choisissez l'arbre suivant"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [
+        "Un bâton droit d'environ 80 cm"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "walking",
+        "park",
+        "travel"
+      ],
+      "skills": [
+        "academic",
+        "cognitive",
+        "science"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Regardez derrière vous avant de reculer, et choisissez un terrain plat.",
+      "parentTips": "Laissez-le découvrir pourquoi ça marche avant d'expliquer : deux côtés égaux, un triangle, c'est de la géométrie sans en avoir l'air.",
+      "variations": [
+        "Au soleil : comparez l'ombre de l'arbre à celle d'un bâton d'un mètre",
+        "L'arbre le plus haut du quartier : lequel est-ce ?"
+      ],
+      "source": "traditional",
+      "tags": [
+        "nature",
+        "science"
+      ],
+      "difficulty": 3,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0024",
+      "title": "L'heure du oui",
+      "description": "Pendant une heure, l'enfant propose et vous dites oui. Avec un cadre clair, c'est bien moins fou qu'on ne le croit.",
+      "instructions": [
+        "1. Fixez le cadre avant : pas d'achat, pas d'écran, rien de dangereux, on reste à proximité",
+        "2. L'enfant prépare quelques idées, ou improvise",
+        "3. À chaque proposition dans le cadre, répondez « Oui ! » et participez vraiment",
+        "4. S'il hésite, attendez : décider s'apprend",
+        "5. À la fin, chacun dit son moment préféré"
+      ],
+      "ageGroup": "13-16",
+      "duration": 60,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "family"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "On entend « non » des dizaines de fois par jour. Une heure de « oui » recharge les batteries, et leurs demandes sont souvent toutes simples.",
+      "variations": [
+        "Version courte : dix minutes de oui",
+        "Avec des frères et sœurs : une demande chacun, à tour de rôle"
+      ],
+      "source": "traditional",
+      "tags": [
+        "child-led",
+        "bonding",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0029",
+      "title": "Le ballon qui fait parler",
+      "description": "On se fait des passes, et celui qui reçoit le ballon répond à une question. Les mains sont occupées, les mots sortent tout seuls.",
+      "instructions": [
+        "1. Commencez par quelques passes tranquilles, sans rien demander",
+        "2. Posez une question en lançant : « Le meilleur moment de ta journée ? »",
+        "3. L'enfant répond, puis renvoie le ballon avec sa question à lui",
+        "4. Répondez pour de vrai, même quand c'est un peu gênant",
+        "5. On peut toujours dire « joker » : on lance, et on passe à autre chose"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Un ballon"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Alternez le drôle et le vrai : « Ton pire repas ? », puis « Qu'est-ce qui t'a énervé cette semaine ? ». S'il se confie, continuez les passes, sans donner de conseil.",
+      "variations": [
+        "Un panier marqué donne droit à une question au choix",
+        "Au pied, le long du chemin"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement",
+        "conversation"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0031",
+      "title": "Notre poignée de main secrète",
+      "description": "Un tope là, un saut, un coup d'épaule, un tour : inventez un salut que personne d'autre au monde ne connaît.",
+      "instructions": [
+        "1. L'enfant propose le premier geste, vous ajoutez le deuxième",
+        "2. Continuez chacun votre tour, jusqu'à cinq ou six gestes",
+        "3. Mettez-y un saut ou un tour sur soi-même, sinon c'est trop sage",
+        "4. Répétez jusqu'à y arriver sans réfléchir, puis de plus en plus vite",
+        "5. Choisissez quand vous le ferez : devant l'école, avant un match, le soir"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "waiting-room",
+        "bedtime",
+        "park"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "motor",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Devant les copains, un ado refuse le bisou, mais rarement ça. Refaites-le chaque fois que vous vous quittez : c'est votre signature à tous les deux.",
+      "variations": [
+        "Une poignée différente avec chaque enfant",
+        "Version discrète, à un seul doigt, pour les jours timides"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0032",
+      "title": "La troisième mi-temps",
+      "description": "Le jeu est fini, tout le monde est essoufflé. Ces trois minutes-là sont les plus précieuses : ne filez pas tout de suite.",
+      "instructions": [
+        "1. Juste après un jeu qui bouge, laissez-vous tomber dans l'herbe ou sur le tapis, tête contre tête",
+        "2. Écoutez vos deux souffles se calmer, sans parler",
+        "3. Racontez une action de l'enfant qui vous a plu : « Quand tu as feinté à gauche… »",
+        "4. Il raconte la sienne, ou la vôtre, ou rien du tout",
+        "5. Finissez par un geste à vous : un poing contre poing, une main dans les cheveux"
+      ],
+      "ageGroup": "13-16",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Après l'effort, un enfant est détendu et proche : c'est le moment où il se confie. Parlez de ce que vous avez aimé, pas du score ni de ce qu'il faut améliorer.",
+      "variations": [
+        "Avec une gourde partagée et un quartier d'orange",
+        "Dans la voiture, au retour du match, moteur éteint"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0033",
+      "title": "Le commentateur sportif",
+      "description": "L'enfant joue, et vous commentez en direct, comme en finale de Coupe du monde. Pendant cinq minutes, toute votre attention est pour lui.",
+      "instructions": [
+        "1. Prenez un micro : une cuillère, une bouteille",
+        "2. L'enfant fait ce qu'il veut : tirer, courir, sauter du canapé",
+        "3. Commentez chaque geste avec passion : « Il s'approche… il regarde… quel appui ! »",
+        "4. Remarquez l'effort et les détails, même quand il rate : « Il y retourne ! »",
+        "5. Finissez par l'interview du champion, puis échangez les rôles"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Un micro imaginaire : cuillère, bouteille…"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Un enfant adore qu'on le regarde vraiment. Décrivez ce que vous voyez, sans juger ni conseiller : c'est ça qui rapproche.",
+      "variations": [
+        "Pour des choses toutes bêtes : mettre ses chaussures, débarrasser la table",
+        "Pour un ado : pendant qu'il cuisine, façon documentaire animalier"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0035",
+      "title": "Notre carnet à deux",
+      "description": "Un carnet qui passe de votre oreiller au sien. On y écrit ce qu'on n'ose pas dire, ou juste une blague.",
+      "instructions": [
+        "1. Choisissez ensemble un carnet et décorez la couverture",
+        "2. Écrivez le premier mot : quelque chose que vous avez aimé, et une petite question",
+        "3. Glissez-le sous son oreiller",
+        "4. Il répond quand il veut, par une phrase, un dessin ou une seule case cochée, et le remet sous le vôtre",
+        "5. Personne d'autre ne le lit"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Un carnet et un stylo"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "bedtime",
+        "sick-day"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Répondez sans corriger les fautes et sans faire la leçon. Certains enfants écrivent ce qu'ils ne diront jamais à voix haute. S'il écrit quelque chose de grave, allez lui parler, doucement.",
+      "variations": [
+        "Avec un ado : une seule question par semaine, écrite à tour de rôle",
+        "Pour qui n'aime pas écrire : des dessins ou des collages"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0037",
+      "title": "Quand j'avais ton âge",
+      "description": "L'enfant pose les questions, et vous racontez vraiment : la bêtise, la peur, la honte. Il découvre l'enfant que vous étiez.",
+      "instructions": [
+        "1. Installez-vous bien, lumière douce",
+        "2. L'enfant choisit : une bêtise, une peur, un copain, un jour raté",
+        "3. Racontez avec des détails : l'odeur de la classe, la couleur du vélo",
+        "4. Dites ce que vous avez ressenti, et ce que vous auriez aimé qu'on vous dise",
+        "5. Demandez : « Et toi, ça t'est déjà arrivé ? », puis laissez venir"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "car-ride",
+        "normal",
+        "sick-day",
+        "travel"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Les histoires où vous vous êtes trompé rapprochent bien plus que celles où vous avez réussi. Pas de morale à la fin : il l'aura trouvée tout seul.",
+      "variations": [
+        "Avec une vieille photo tirée au hasard",
+        "Par téléphone avec un grand-parent, sur votre enfance à vous"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "storytelling",
+        "conversation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0038",
+      "title": "Le bocal à questions",
+      "description": "Un bocal rempli de questions écrites par toute la famille. On en tire une à table, et on apprend quelque chose qu'on ne savait pas.",
+      "instructions": [
+        "1. Chacun écrit cinq questions : deux drôles, deux curieuses, une plus profonde",
+        "2. Pliez, mélangez, remplissez le bocal",
+        "3. À table ou avant de dormir, l'enfant tire un papier et le lit",
+        "4. Chacun répond, adultes compris. On peut passer son tour",
+        "5. On écoute jusqu'au bout, sans commenter ni corriger"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Un bocal, des petits papiers et un stylo"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "meal",
+        "family",
+        "bedtime",
+        "normal"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Quelques idées pour démarrer : « Quand t'es-tu senti courageux ? », « Que changerais-tu dans notre maison ? », « Qu'est-ce que je ne sais pas sur toi ? »",
+      "variations": [
+        "En voyage : une enveloppe à la place du bocal",
+        "Le bocal des envies : une chose à faire ensemble sur chaque papier"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "conversation"
       ],
       "difficulty": 1,
       "popularity": 0.0,

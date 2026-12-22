@@ -47,7 +47,8 @@
       ],
       "source": "original",
       "tags": [
-        "art"
+        "art",
+        "bonding"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -1252,7 +1253,8 @@
       ],
       "source": "waldorf",
       "tags": [
-        "emotional"
+        "emotional",
+        "bonding"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -2032,7 +2034,8 @@
       "situations": [
         "normal",
         "beach",
-        "park"
+        "park",
+        "travel"
       ],
       "skills": [
         "creative",
@@ -2103,7 +2106,8 @@
       "source": "waldorf",
       "tags": [
         "sensory",
-        "quiet-time"
+        "quiet-time",
+        "bonding"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -2151,7 +2155,8 @@
       "source": "montessori",
       "tags": [
         "emotional",
-        "quiet-time"
+        "quiet-time",
+        "bonding"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -2181,7 +2186,9 @@
       "situations": [
         "car-ride",
         "waiting-room",
-        "video-call"
+        "video-call",
+        "travel",
+        "restaurant"
       ],
       "skills": [
         "cognitive"
@@ -2376,7 +2383,8 @@
       "situations": [
         "bedtime",
         "car-ride",
-        "video-call"
+        "video-call",
+        "travel"
       ],
       "skills": [
         "creative"
@@ -2394,7 +2402,8 @@
       ],
       "source": "waldorf",
       "tags": [
-        "storytelling"
+        "storytelling",
+        "bonding"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -2442,7 +2451,8 @@
       ],
       "source": "original",
       "tags": [
-        "social"
+        "social",
+        "bonding"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -3978,7 +3988,8 @@
         "car-ride",
         "waiting-room",
         "restaurant",
-        "normal"
+        "normal",
+        "travel"
       ],
       "skills": [
         "language",
@@ -4518,6 +4529,788 @@
       "tags": [
         "movement",
         "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0006",
+      "title": "The Talking Spoon",
+      "description": "At the restaurant, the cutlery comes to life: the spoon grumbles, the salt is in love, and the food arrives before anyone gets bored.",
+      "instructions": [
+        "1. Pick up a spoon and give it a voice: \"Huh, soup again…\"",
+        "2. The child chooses another object and makes up a voice for it",
+        "3. Let the two meet: what are their names? What do they want?",
+        "4. Something goes wrong: the fork is afraid of the dark, the glass is lost",
+        "5. The child decides on the ending when the food arrives"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "restaurant",
+        "waiting-room",
+        "travel",
+        "car-ride",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "language",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Let the child lead the story and give them the best part. Whispering makes it even funnier.",
+      "variations": [
+        "With your fingers, in a waiting room",
+        "On the train: the ticket, the water bottle and the woolly hat"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "storytelling",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0008",
+      "title": "The Walk Where You're the Boss",
+      "description": "The child decides on the route, the pace and the stops. You just follow.",
+      "instructions": [
+        "1. Set two simple rules: hold hands to cross, and you say when it's time to go home",
+        "2. At every corner, the child chooses which way to go",
+        "3. If they stop to look at an ant, you stop too, for as long as it takes",
+        "4. Ask traveller's questions: \"Where are we, Captain?\"",
+        "5. On the way back, they tell you the best place on their expedition"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "walking",
+        "park",
+        "travel"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Walk on the traffic side and hold hands to cross.",
+      "parentTips": "Sometimes you'll get no further than the end of the road, and it's still a success. All day long people tell them where to go: here, they're the one who knows.",
+      "variations": [
+        "With a captain's stick and a bag for finds",
+        "In town: they read the numbers or letters on the signs"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "child-led",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0009",
+      "title": "Rescue Mission",
+      "description": "A soft toy is in danger! The child is the hero, and you're the rather hopeless assistant.",
+      "instructions": [
+        "1. Put a soft toy somewhere \"dangerous\": at the top of the volcano (the sofa) or the back of the cave (under the table)",
+        "2. Call the hero: \"Hello? We have an emergency!\"",
+        "3. They choose their equipment and their plan, and you help… badly",
+        "4. The way is full of obstacles: crawl, jump, tiptoe past",
+        "5. The toy is saved! It tells everyone what the hero did"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "One or more soft toys",
+        "Cushions and a blanket for scenery"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "park"
+      ],
+      "skills": [
+        "creative",
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "No climbing on furniture that could tip over.",
+      "parentTips": "Get lots of things wrong: hold the map upside down, be scared of the cushions. They'll love being the brave one.",
+      "variations": [
+        "Outdoors: rescue a precious stone from the other side of the park",
+        "With several children: each has a superpower, and you need them all"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0010",
+      "title": "Don't Wake the Bear",
+      "description": "You're a sleeping bear: lying down, eyes shut. The child has to steal the honey without waking you.",
+      "instructions": [
+        "1. Lie on the floor or the sofa and put the \"honey\" next to you",
+        "2. The child starts from the other end of the room, without a sound",
+        "3. If you hear something, growl and open one eye: they freeze",
+        "4. They grab the honey and take it back to their den",
+        "5. Wake up too late, look for it everywhere… and fall asleep again"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Something to be the honey: a ball, a soft toy, a box"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "tired",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly",
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Perfect for when you're worn out: you're lying down and the child is practising being quiet. Snore loudly, it helps them creep up.",
+      "variations": [
+        "Several pots of honey, closer and closer to the bear",
+        "With something that jingles, like a bunch of keys: much harder",
+        "Swap: now you have to creep"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0021",
+      "title": "Steal My Tail!",
+      "description": "Tuck a sock into your waistband and you've got a tail. Grab everyone else's without losing your own.",
+      "instructions": [
+        "1. Everyone tucks a sock or scarf into the back of their waistband, leaving plenty hanging out",
+        "2. On the signal, try to grab the others' tails",
+        "3. No holding on to your tail and no pushing",
+        "4. Lost yours? Get it back, do three jumps and rejoin",
+        "5. After two minutes, catch your breath and start again"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A long sock or scarf for each player"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Play in a clear space, on grass if you can. Tuck the tail in, never tie it.",
+      "parentTips": "Wear three tails at once and pretend not to notice a thing: it's everyone against you!",
+      "variations": [
+        "In teams: red tails against blue tails",
+        "With two of you: face to face in a small circle"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0025",
+      "title": "Together We Find Ten",
+      "description": "Ten things to spot through the window, and just one team to find them. The journey flies by.",
+      "instructions": [
+        "1. Choose ten things to find together: a dog, a bridge, something yellow, someone laughing…",
+        "2. Count them on your fingers",
+        "3. When one of you sees something, say so, and the whole team folds down a finger",
+        "4. One missing? Help each other: \"Try looking on this side\"",
+        "5. Ten out of ten? The child chooses the next list"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "travel",
+        "car-ride",
+        "waiting-room"
+      ],
+      "skills": [
+        "cognitive",
+        "social",
+        "language"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "You're not playing against each other, so nobody cries because someone else saw the dog first. Give them time to spot things before you do.",
+      "variations": [
+        "In a waiting room: ten round things",
+        "For older ones: rare things, one for each letter of their name"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cooperative",
+        "observation",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0026",
+      "title": "The Fruit Salad Chefs",
+      "description": "Wash, chop, mix, taste: the child makes pudding for the whole family, from start to finish.",
+      "instructions": [
+        "1. Wash your hands and choose three or four fruits together",
+        "2. The child washes, peels anything that can be peeled by hand and cuts the soft fruit with a butter knife",
+        "3. You cut anything hard",
+        "4. They squeeze an orange over the top and mix",
+        "5. They serve everyone and give their recipe a name"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Three or four fruits, including soft ones (banana, pear, strawberries)",
+        "An orange",
+        "A butter knife, a chopping board and a big bowl"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "meal"
+      ],
+      "skills": [
+        "motor",
+        "practical",
+        "sensory"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "A round-ended knife for the child. Watch out for allergies, and cut grapes lengthways into quarters for younger ones.",
+      "parentTips": "Every piece will be a different size, and that's perfect. Tell the table who made it, and watch them grow ten centimetres.",
+      "variations": [
+        "As skewers, on blunt sticks",
+        "A fruit bar: everyone makes their own bowl"
+      ],
+      "source": "traditional",
+      "tags": [
+        "helping",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0027",
+      "title": "My Little Shop",
+      "description": "Three boxes from the cupboard, a coffee table, and the shop is open. The child's the boss, and you're an impossible customer.",
+      "instructions": [
+        "1. The child chooses what to sell and sets out the shelves",
+        "2. They decide on the prices, with labels or out loud",
+        "3. Make some money: buttons, bottle tops, bits of paper",
+        "4. Walk in: \"Good morning, I'm looking for a present for my dragon…\"",
+        "5. They advise you, take your money and give you change. Come back as a different customer"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Boxes, fruit, books or toys to sell",
+        "Big buttons or bits of paper for money",
+        "A bag"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive",
+        "creative",
+        "social",
+        "academic"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "For younger ones, use paper money rather than buttons.",
+      "parentTips": "You can stay on the sofa and have everything delivered. Let them set ridiculous prices: it's their shop.",
+      "variations": [
+        "A bakery, a library or a garage",
+        "For older ones: with a budget of 10 and real sums"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0028",
+      "title": "Paint Straight on the Table",
+      "description": "Paint right on the table, hands in it, and handprints all over the paper. Messy, and unforgettable.",
+      "instructions": [
+        "1. Protect the table with a plastic tablecloth, well taped down, or use one that wipes clean",
+        "2. Squeeze two or three blobs of paint straight onto it",
+        "3. The child spreads, mixes and draws with their fingers and whole hands",
+        "4. They press their hands on a sheet of paper: one print, then ten",
+        "5. Put yours next to theirs, and write the date",
+        "6. Off to the sink, then wash the table together with a sponge"
+      ],
+      "ageGroup": "3-5",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "Washable finger paint",
+        "A plastic tablecloth and tape",
+        "Large sheets of paper",
+        "Old clothes, a sponge and a bowl of water"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "constant",
+      "messLevel": "high",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "sunny"
+      ],
+      "skills": [
+        "creative",
+        "sensory",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "low",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Use finger paint made for their age, nothing else. With a toddler, watch out for hands going into mouths.",
+      "parentTips": "Get the bowl and towel ready before you start: then you can say yes to everything for twenty minutes. Keep one sheet a year, it's a treasure.",
+      "variations": [
+        "Outdoors in summer, in swimwear, with the garden hose to finish",
+        "Turn the prints into something: a fish, a tree, a lion",
+        "To print the picture on the table: lay a sheet on top and lift"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0030",
+      "title": "Low Battery!",
+      "description": "Your battery is flat, and only one thing can charge it: a hug from this very child. They run, and you stagger after them.",
+      "instructions": [
+        "1. Slow right down, your voice fading: \"Battery… one per cent…\"",
+        "2. \"I need… a hug!\" The child runs off and you wobble after them",
+        "3. Miss them several times, getting weaker and weaker",
+        "4. When they let themselves be caught, hold them tight: \"20%… 60%… 100%!\"",
+        "5. Leap up, full of energy, until the next breakdown"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "park",
+        "tired"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "In a clear space. \"Stop\" ends it all, straight away.",
+      "parentTips": "Under the giggles they hear what matters: \"I need you.\" They're the one who decides when to be caught.",
+      "variations": [
+        "Swap: their battery is flat and you do the charging",
+        "Not a hugger? A high five, or back to back"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0032",
+      "title": "Extra Time",
+      "description": "The game is over and everyone's out of breath. These three minutes are the most precious of all, so don't rush off.",
+      "instructions": [
+        "1. Straight after an active game, flop down on the grass or the rug, heads together",
+        "2. Listen to your breathing slow down, without talking",
+        "3. Describe something the child did that you loved: \"When you dodged left…\"",
+        "4. They describe theirs, or yours, or nothing at all",
+        "5. Finish with a gesture of your own: a fist bump, a ruffle of the hair"
+      ],
+      "ageGroup": "3-5",
+      "duration": 5,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "park",
+        "playdate"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "After running about, a child is relaxed and close to you: this is when they open up. Talk about what you enjoyed, not the score or what to improve.",
+      "variations": [
+        "With a shared water bottle and some orange segments",
+        "In the car after a match, with the engine off"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0033",
+      "title": "The Sports Commentator",
+      "description": "The child plays and you commentate live, as if it were a World Cup final. For five minutes, they have all your attention.",
+      "instructions": [
+        "1. Grab a microphone: a spoon, a bottle",
+        "2. The child does whatever they like: shooting, running, jumping off the sofa",
+        "3. Describe every move with passion: \"Here they come… a look up… what footwork!\"",
+        "4. Notice effort and details, even when they miss: \"And they're going again!\"",
+        "5. Finish by interviewing the champion, then swap roles"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A pretend microphone: a spoon, a bottle…"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "park",
+        "rainy-day"
+      ],
+      "skills": [
+        "emotional",
+        "social",
+        "motor",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Children love being really watched. Describe what you see, without judging or coaching: that's what brings you closer.",
+      "variations": [
+        "For very ordinary things: putting on shoes, clearing the table",
+        "For a teenager: while they cook, in the style of a wildlife documentary"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0034",
+      "title": "Pizza on Your Back",
+      "description": "The child's back is pizza dough: knead it, spread the sauce, add whatever they order. A massage that makes them giggle, then settle.",
+      "instructions": [
+        "1. The child lies on their tummy and places an order: \"Mushrooms, cheese and… marshmallows!\"",
+        "2. Gently knead the dough, then spread it out with flat hands",
+        "3. Sauce in big circles, cheese as fingertip rain, a different touch for every topping",
+        "4. Into the oven: rest two warm hands on their back, perfectly still, for three breaths",
+        "5. \"It's ready!\" Have a taste, and ask if they'd like another"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "bedtime",
+        "sick-day",
+        "normal",
+        "tired"
+      ],
+      "skills": [
+        "sensory",
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Keep it light, and never press on the spine. Stop as soon as they ask.",
+      "parentTips": "Ask \"Harder? Softer?\": they decide what feels good. At bedtime, slow down with every topping.",
+      "variations": [
+        "They make a pizza on your back",
+        "For an older one: the weather, with rain, wind, a storm and the sun coming back"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "calm",
+        "quiet-time",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "j0036",
+      "title": "One Pencil for Two",
+      "description": "You hold the same pencil, both of you, and draw without talking. Who decides? Nobody, and that's the charm of it.",
+      "instructions": [
+        "1. Sit side by side in front of a large sheet of paper",
+        "2. Hold the same pencil, their hand and yours",
+        "3. Let the pencil set off, without a word. Feel when the other has an idea",
+        "4. Change colour when you both feel like it",
+        "5. Look at the result and find a title for it together"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A large sheet of paper and pencils"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day",
+        "restaurant"
+      ],
+      "skills": [
+        "creative",
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [
+        "quiet-child-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Hold the pencil loosely and let yourself be led. A beautiful drawing isn't the point. Nor are the giggles, but they usually turn up.",
+      "variations": [
+        "Agree a theme first: a house, a monster",
+        "To soft music, with your eyes closed"
+      ],
+      "source": "traditional",
+      "tags": [
+        "bonding",
+        "art",
+        "cooperative",
+        "quiet-time"
       ],
       "difficulty": 1,
       "popularity": 0.0,
