@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Play Now · 10 jeux dans votre langue, puis en français</title>
-<meta name="description" content="10 jeux simples et sans écran à partager avec un enfant, en arabe, ukrainien, dari, turc et portugais, puis en français d'un seul geste. Gratuit, sans publicité ni compte.">
+<title>Play Now · des jeux dans votre langue, puis en français</title>
+<meta name="description" content="10 jeux simples et sans écran pour commencer, et toutes les idées de l'appli, en arabe, ukrainien, dari, turc et portugais, puis en français d'un seul geste. Gratuit, sans publicité ni compte.">
 <link rel="canonical" href="https://play.izutech.fr/bienvenue/">
 <link rel="icon" href="../appli/icon-32.png">
 <meta name="theme-color" content="#4a6fa5">
-<meta property="og:title" content="Play Now · 10 jeux dans votre langue, puis en français">
+<meta property="og:title" content="Play Now · des jeux dans votre langue, puis en français">
 <meta property="og:description" content="العربية · Українська · دری · Türkçe · Português">
 <meta property="og:image" content="https://play.izutech.fr/appli/icon-512.png">
 <style>
@@ -47,6 +47,8 @@ summary small{color:var(--muted)}
 .save{display:inline-block;margin-top:12px;padding:6px 0}
 a{color:var(--primary-dark)}
 footer{padding:14px 0 40px;color:var(--muted)}
+.all{display:inline-block;padding:8px 0;margin-bottom:8px;font-weight:600}
+.why{margin-top:14px;font-size:.95em}
 </style>
 <!-- Anonymous visit count (GoatCounter: no cookies, no personal data). Not loaded inside the apps. -->
 <script>(function(){if(/PlayNow(Android|iOS)/.test(navigator.userAgent))return;var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://playnow-izutech.goatcounter.com/count');document.head.appendChild(g);})();</script>
@@ -61,7 +63,7 @@ footer{padding:14px 0 40px;color:var(--muted)}
 (function(){
 // Languages of this page. The first one is shown when the phone's language is not in the list.
 var LANGS = {ar:{name:'العربية',tag:'ar',rtl:true}, uk:{name:'Українська',tag:'uk'}, fa:{name:'دری',tag:'fa-AF',rtl:true}, tr:{name:'Türkçe',tag:'tr'}, pt:{name:'Português',tag:'pt-PT'}};
-var FR = {need:'Matériel', tip:'Le conseil'};
+var FR = {need:'Matériel', tip:'Le conseil', why:"Pourquoi cette page ? Quand on arrive en France sans parler français, on n'a pas toujours l'occasion de s'exercer tranquillement. Ici, on apprend un premier jeu dans sa langue, puis on le lit et on l'écoute en français, en jouant avec un enfant. Toutes les autres idées sont dans l'appli, dans la même langue. Nous espérons que cette façon ludique d'apprendre aidera chacun à se sentir chez soi ici."};
 var data, lang, frFiles = {}, main = document.getElementById('main'), talking = null;
 
 function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -144,7 +146,7 @@ function fill(card, game, french){
   text.appendChild(steps);
   var tip = el('p', 'tip'); tip.append(el('b', null, (french ? FR.tip + ' : ' : ui.tip + ': ')), x.p); text.appendChild(tip);
   body.appendChild(text);
-  var save = el('a', 'save', ui.save); save.href = '../appli/?a=' + game.file + ':' + game.id + '&lang=fr'; body.appendChild(save);
+  var save = el('a', 'save', ui.save); save.href = '../appli/?a=' + game.file + ':' + game.id + '&lang=' + lang; body.appendChild(save);
   card.appendChild(body);
 }
 
@@ -154,10 +156,13 @@ function render(){
   setLangOf(document.documentElement, lang);
   document.querySelectorAll('#langs button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang === lang); });
   main.innerHTML = '';
-  main.append(el('h1', null, ui.title), el('p', null, ui.intro), el('p', 'how', ui.how));
+  function allIdeas(){ var a = el('a', 'all', ui.more); a.href = '../appli/?lang=' + lang; return a; }
+  main.append(el('h1', null, ui.title), el('p', null, ui.intro), el('p', 'how', ui.how), allIdeas());
   data.games.forEach(function(g){ var c = el('details'); fill(c, g, null); c.addEventListener('toggle', function(){ if (!c.open) stopTalking(); }); main.appendChild(c); });
-  var foot = el('footer'), more = el('a', null, ui.more); more.href = '../appli/?lang=fr';
-  foot.append(more, el('p', null, ui.free)); main.appendChild(foot);
+  var foot = el('footer');
+  // Why this page exists: in the reader's language, then in French for the people who help them.
+  var whyFr = el('p', 'why', FR.why); setLangOf(whyFr, 'fr');
+  foot.append(allIdeas(), el('p', null, ui.free), el('p', 'why', ui.why), whyFr); main.appendChild(foot);
 }
 
 Object.keys(LANGS).forEach(function(k){
