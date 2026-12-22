@@ -8,3 +8,10 @@ CREATE TABLE IF NOT EXISTS plays (
   first_day TEXT NOT NULL,
   PRIMARY KEY (k, country)
 );
+
+-- One row per idea, book or game: how many devices keep it as a favourite.
+-- Not even the country is stored, only the running total.
+CREATE TABLE IF NOT EXISTS hearts (
+  k TEXT PRIMARY KEY,       -- "a:3002" (activity), "b:gruffalo" (book, film, show) or "g:uno" (board game)
+  n INTEGER NOT NULL DEFAULT 0
+);
