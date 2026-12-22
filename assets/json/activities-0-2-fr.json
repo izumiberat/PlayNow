@@ -854,55 +854,6 @@
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
     {
-      "id": "18",
-      "title": "Explorateur du jardin",
-      "description": "Exploration sensorielle de la nature",
-      "instructions": [
-        "1. Promenez-vous dans le jardin en portant bébé",
-        "2. Guidez ses mains pour toucher des plantes sans danger",
-        "3. Décrivez les textures et les odeurs",
-        "4. Nommez simplement les plantes et les insectes"
-      ],
-      "ageGroup": "0-2",
-      "duration": 15,
-      "location": "en extérieur",
-      "materials": [],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "faible",
-      "noiseLevel": "calme",
-      "situations": [
-        "normal"
-      ],
-      "skills": [
-        "sensoriel",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "spring,summer,fall",
-      "safetyNotes": "Évitez les plantes toxiques ; lavez-vous les mains après",
-      "parentTips": "Concentrez-vous sur les fleurs à fort contraste",
-      "variations": [
-        "Plantez un jardin sensoriel",
-        "Ramassez des pétales tombés"
-      ],
-      "source": "waldorf",
-      "tags": [
-        "nature",
-        "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "19",
       "title": "Tape, tape, petites mains",
       "description": "Comptine où l'on tape dans les mains",
@@ -1105,12 +1056,12 @@
     {
       "id": "23",
       "title": "Le moment des comptines",
-      "description": "Comptines chantées, avec les gestes",
+      "description": "Une comptine, les yeux dans les yeux",
       "instructions": [
-        "1. Choisissez 2 à 3 comptines simples",
-        "2. Chantez avec des expressions exagérées",
-        "3. Ajoutez des gestes des mains",
-        "4. Faites une pause pour laisser bébé répondre"
+        "1. Installez bébé sur vos genoux, face à vous",
+        "2. Chantez une comptine que vous connaissez, lentement, avec les gestes",
+        "3. Arrêtez-vous juste avant le dernier mot et attendez : un regard, un coup de pied ou un gazouillis, c'est sa réponse",
+        "4. Recommencez autant de fois que bébé en redemande"
       ],
       "ageGroup": "0-2",
       "duration": 10,
@@ -1137,7 +1088,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évitez la surstimulation avant la sieste",
-      "parentTips": "Répétez ses comptines préférées pour le rassurer",
+      "parentTips": "Pas besoin de bien chanter : c'est votre voix que bébé préfère. Pour les paroles, ouvrez Plus, puis Chansons.",
       "variations": [
         "Inventez des couplets avec son prénom",
         "Chuchotez pour un moment calme"
@@ -1149,7 +1100,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "24",
@@ -1200,12 +1151,12 @@
     {
       "id": "25",
       "title": "Signer avec bébé",
-      "description": "Développement précoce de la communication",
+      "description": "Quelques signes simples pour se comprendre avant les premiers mots",
       "instructions": [
-        "1. Choisissez 3 signes clés (lait, encore, fini)",
-        "2. Utilisez les signes systématiquement pendant les activités",
-        "3. Dites le mot en même temps que le signe",
-        "4. Répondez à ses tentatives"
+        "1. Choisissez un seul signe pour commencer, par exemple « encore »",
+        "2. Regardez-vous, dites le mot et faites le signe, toujours au même moment (au repas, par exemple)",
+        "3. Dès qu'une petite main essaie, même maladroitement, répondez : « Tu en veux encore ! Tiens »",
+        "4. Ajoutez « lait », puis « fini », quand le premier est devenu une habitude"
       ],
       "ageGroup": "0-2",
       "duration": 5,
@@ -1233,7 +1184,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Patience : il faut parfois des semaines avant qu'il signe à son tour",
+      "parentTips": "Il faut parfois des semaines avant que bébé signe à son tour. Chaque geste de la main est déjà une conversation.",
       "variations": [
         "Ajoutez des signes d'émotion (content, bobo)",
         "Associez les signes à un imagier"
@@ -1244,7 +1195,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "26",
@@ -1300,12 +1251,12 @@
     {
       "id": "27",
       "title": "Promenade des couleurs",
-      "description": "Apprendre à repérer les couleurs",
+      "description": "Une promenade câline dans la maison, à la recherche d'une couleur",
       "instructions": [
-        "1. Portez bébé et promenez-vous dans la pièce",
-        "2. Montrez les objets d'une seule couleur",
-        "3. Nommez la couleur à chaque fois",
-        "4. Laissez bébé toucher les objets identifiés"
+        "1. Prenez bébé dans vos bras, ou donnez-lui la main",
+        "2. « Et si on cherchait du rouge ? » Passez d'une pièce à l'autre ensemble",
+        "3. Devant chaque chose rouge, arrêtez-vous, nommez-la et laissez bébé la toucher",
+        "4. Suivez son regard : s'il part vers quelque chose de bleu, allez-y !"
       ],
       "ageGroup": "0-2",
       "duration": 10,
@@ -1332,10 +1283,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évitez les petits objets",
-      "parentTips": "Commencez avec des couleurs à fort contraste (rouge/noir)",
+      "parentTips": "La couleur n'est qu'un prétexte. Ce que bébé aime, c'est être porté et vous entendre parler.",
       "variations": [
-        "Organisez des chasses au trésor par couleur",
-        "Utilisez des foulards colorés"
+        "La prochaine fois, la couleur du doudou décide",
+        "Emportez un foulard de la même couleur"
       ],
       "source": "montessori",
       "tags": [
@@ -1343,7 +1294,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "28",
@@ -1496,55 +1447,6 @@
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
     {
-      "id": "32",
-      "title": "Où est bébé ?",
-      "description": "Comprendre que ce qui est caché existe toujours",
-      "instructions": [
-        "1. Posez un tissu léger et aéré sur le haut de la tête de bébé, juste un instant",
-        "2. Demandez « Où est bébé ? »",
-        "3. Attendez 2 à 3 secondes",
-        "4. Retirez-le, ou laissez bébé tirer dessus : « Te voilà ! »"
-      ],
-      "ageGroup": "0-2",
-      "duration": 5,
-      "location": "à l'intérieur",
-      "materials": [
-        "tissu respirant"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "constante",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "normal"
-      ],
-      "skills": [
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ne plaquez jamais le tissu sur le nez ou la bouche, et retirez-le après 2 ou 3 secondes. Rangez-le après le jeu.",
-      "parentTips": "Commencez avec des tissus translucides",
-      "variations": [
-        "Couvrez partiellement son jouet préféré",
-        "Laissez bébé retirer le tissu"
-      ],
-      "source": "traditional",
-      "tags": [
-        "cognitive"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "34",
       "title": "Roulement de tambour sur le ventre",
       "description": "Jeu d'anticipation tactile",
@@ -1642,12 +1544,12 @@
     {
       "id": "36",
       "title": "Remplir et vider",
-      "description": "Découvrir « dedans » et « dehors »",
+      "description": "Remplir, vider, recommencer, et se passer les objets",
       "instructions": [
-        "1. Proposez divers contenants",
-        "2. Montrez comment les remplir et les vider",
-        "3. Ajoutez des objets sûrs pour jouer",
-        "4. Laissez bébé explorer en autonomie"
+        "1. Asseyez-vous par terre ensemble avec quelques boîtes et de gros jouets",
+        "2. Laissez d'abord bébé tout vider : c'est le meilleur moment",
+        "3. Tendez la main : « C'est pour moi ? Merci ! » Puis rendez-lui l'objet",
+        "4. Faites tomber un jouet dans la boîte, « plouf ! », et attendez son tour"
       ],
       "ageGroup": "0-2",
       "duration": 15,
@@ -1678,7 +1580,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Tous les objets doivent être plus gros qu'un rouleau de papier toilette",
-      "parentTips": "Changez le type de contenants pour varier les plaisirs",
+      "parentTips": "Donner et reprendre, c'est sa première conversation. Si bébé joue très bien sans vous, regardez-le, tout simplement.",
       "variations": [
         "Ajoutez des matières sensorielles (papier froissé)",
         "Emboîtez les contenants"
@@ -1689,7 +1591,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "37",
@@ -1996,12 +1898,12 @@
     {
       "id": "46",
       "title": "Voiture en carton",
-      "description": "Jeu de véhicule imaginaire",
+      "description": "Un carton, un petit conducteur, et vous faites le moteur",
       "instructions": [
-        "1. Décorez une grande boîte avec des crayons",
-        "2. Découpez une ouverture (adulte uniquement) pour entrer et sortir",
-        "3. Placez bébé à l'intérieur",
-        "4. Poussez doucement en faisant des bruits de moteur"
+        "1. Vérifiez qu'il n'y a pas d'agrafes, puis dessinez les roues ensemble",
+        "2. Aidez l'enfant à s'installer, avec un coussin",
+        "3. « On va où ? Chez mamie ? À la mer ? »",
+        "4. Poussez doucement en faisant le bruit du moteur, et arrêtez-vous aux feux rouges pour un bisou"
       ],
       "ageGroup": "0-2",
       "duration": 15,
@@ -2030,7 +1932,7 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Évitez les petites décorations qui pourraient se détacher",
-      "parentTips": "Ajoutez des couvertures douces pour le confort à l'intérieur",
+      "parentTips": "Allez lentement, une main sur le carton. Quelques mètres suffisent pour un grand voyage.",
       "variations": [
         "Créez un « volant » avec une assiette en carton",
         "Ajoutez des roues en assiettes en carton"
@@ -2041,58 +1943,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "47",
-      "title": "Bataille de boules de neige en papier",
-      "description": "Jeu sensoriel tactile avec des objets mous",
-      "instructions": [
-        "1. Froissez du papier en grosses boules",
-        "2. Asseyez-vous face à bébé",
-        "3. Lancez-vous doucement les boules",
-        "4. Faites des bruitages rigolos (« pof ! »)"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "papier blanc"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "moyen",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "normal",
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur",
-        "sensoriel"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Évitez le visage ; utilisez uniquement du papier souple",
-      "parentTips": "Lancez très lentement au début",
-      "variations": [
-        "Utilisez différentes textures de papier",
-        "Ajoutez du papier coloré"
-      ],
-      "source": "original",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "48",
@@ -2147,12 +1998,12 @@
     {
       "id": "49",
       "title": "Marcher sur la ligne",
-      "description": "Marcher en équilibre, main dans la main",
+      "description": "Suivre une ligne de scotch, main dans la main",
       "instructions": [
-        "1. Créez une ligne droite avec du scotch",
-        "2. Tenez les mains de bébé",
-        "3. Marchez lentement le long de la ligne",
-        "4. Applaudissez à la fin du parcours"
+        "1. Collez une ligne de scotch au sol",
+        "2. Tenez-lui les deux mains et suivez-la ensemble, tout doucement",
+        "3. Au bout, un gros câlin ou une pirouette",
+        "4. Puis échangez : c'est vous qui marchez sur la ligne, et l'enfant vous montre le chemin"
       ],
       "ageGroup": "0-2",
       "duration": 10,
@@ -2181,7 +2032,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Prenez du scotch de peintre, facile à retirer",
-      "parentTips": "Faites des chemins larges pour les débutants",
+      "parentTips": "Pour un enfant qui commence à marcher, faites deux lignes, comme une route. Sortir du chemin fait partie du jeu.",
       "variations": [
         "Faites des chemins en courbe",
         "Ajoutez des changements de texture"
@@ -2192,7 +2043,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "50",
@@ -2748,66 +2599,14 @@
       "lastUpdated": "2025-03-15T10:05:00Z"
     },
     {
-      "id": "sos15",
-      "title": "Chaud ou froid ?",
-      "description": "Exploration des températures",
-      "instructions": [
-        "1. Préparez des bouteilles d'eau tiède et fraîche",
-        "2. Enveloppez chacune dans un tissu fin",
-        "3. Touchez doucement la peau de bébé avec chacune",
-        "4. Décrivez les températures"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "2 petites bouteilles",
-        "eau",
-        "tissus fins"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "nécessaire",
-      "messLevel": "faible",
-      "noiseLevel": "calme",
-      "situations": [
-        "jour de maladie",
-        "bedtime"
-      ],
-      "skills": [
-        "sensoriel",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Testez d'abord les températures sur votre poignet",
-      "parentTips": "Restez sur de petits écarts : tiède et frais, jamais chaud ni glacé",
-      "variations": [
-        "Essayez avec différents tissus d'emballage"
-      ],
-      "source": "montessori",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T10:10:00Z"
-    },
-    {
       "id": "bday4",
       "title": "Trier les couleurs",
-      "description": "Trier les couleurs avec de gros objets",
+      "description": "Chaque balle rentre chez elle, et « plouf ! »",
       "instructions": [
-        "1. Disposez des paniers de différentes couleurs",
-        "2. Donnez des cubes ou des balles de couleur",
-        "3. Montrez comment placer les objets dans les paniers correspondants",
-        "4. Félicitez les tentatives sans corriger"
+        "1. Posez deux paniers de couleurs différentes et de grosses balles ou de gros cubes",
+        "2. Prenez une balle rouge : « Où habite-t-elle ? Dans la maison rouge ! » Plouf !",
+        "3. Tendez la suivante et laissez l'enfant choisir le panier",
+        "4. Quand tout est rangé, renversez tout ensemble et recommencez"
       ],
       "ageGroup": "0-2",
       "duration": 15,
@@ -2839,7 +2638,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Assurez-vous que tous les objets sont trop gros pour être avalés",
-      "parentTips": "Commencez avec seulement 2 à 3 couleurs pour les jeunes tout-petits",
+      "parentTips": "Ne corrigez pas : une balle bleue en visite dans la maison rouge, c'est drôle aussi.",
       "variations": [
         "Trier par texture",
         "Ajouter des éléments sonores"
@@ -2851,7 +2650,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "bday8",
@@ -3714,6 +3513,211 @@
       "tags": [
         "art",
         "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q0001",
+      "title": "L'île sur le tapis",
+      "description": "Vous vous allongez, et vous devenez la montagne. Bébé explore tout autour.",
+      "instructions": [
+        "1. Étalez une couverture au sol avec trois ou quatre jouets : c'est votre île",
+        "2. Allongez-vous dessus, téléphone hors de portée, et laissez bébé s'installer contre vous",
+        "3. Laissez bébé vous grimper dessus, tirer votre manche, partir et revenir. Répondez à chaque regard",
+        "4. S'il s'ennuie, déplacez simplement un jouet d'un côté à l'autre de vous",
+        "5. Quand l'un de vous en a assez, « rentrez au port », bébé dans vos bras"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "Une couverture",
+        "Trois ou quatre jouets de bébé"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "tired"
+      ],
+      "skills": [
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Si vous sentez que vous allez vous endormir, mettez d'abord bébé en sécurité dans son lit.",
+      "parentTips": "Parfait les soirs d'épuisement : être là, tout simplement disponible, c'est exactement ce dont bébé a besoin.",
+      "variations": [
+        "Dehors, dans l'herbe, à l'ombre",
+        "Avec une musique douce, les yeux mi-clos"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q0002",
+      "title": "Le grand déménagement",
+      "description": "Les peluches changent de maison, un voyage après l'autre, et l'enfant est le déménageur en chef.",
+      "instructions": [
+        "1. Annoncez la nouvelle : « Aujourd'hui, Nounours déménage dans la cuisine ! »",
+        "2. L'enfant charge un carton, un sac ou une poussette de poupée",
+        "3. Faites le trajet ensemble et ouvrez les portes : « Attention, ça passe ! »",
+        "4. Déchargez, dites « Bienvenue chez toi ! », puis retournez chercher le suivant",
+        "5. Quand tout le monde est installé, fêtez ça avec un goûter par terre"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Des peluches",
+        "Un carton léger, un sac ou une poussette de poupée"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Restez au même étage, loin des escaliers. Prenez un sac à anses courtes.",
+      "parentTips": "Porter, partir, revenir : c'est ce que les tout-petits préfèrent. Rien à apprendre, il suffit de marcher à côté.",
+      "variations": [
+        "Déménager les coussins et construire une nouvelle maison pour tous",
+        "Livrer le linge propre dans chaque pièce"
+      ],
+      "source": "original",
+      "tags": [
+        "pretend-play",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q0003",
+      "title": "Regarder passer les bus",
+      "description": "Sortir juste pour voir passer les bus, les pelleteuses ou les trains. Pour un bébé, c'est un spectacle.",
+      "instructions": [
+        "1. Choisissez un endroit où il se passe quelque chose : un arrêt de bus, un chantier, une gare",
+        "2. Installez-vous, bébé sur vos genoux ou dans la poussette, tourné comme vous",
+        "3. Attendez ensemble : « Tu l'entends ? Il arrive… Le voilà ! »",
+        "4. Faites coucou au conducteur. Souvent, il répond",
+        "5. Avant de partir, dites au revoir au prochain"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "walking"
+      ],
+      "skills": [
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Restez bien en retrait de la route ou du quai, frein de la poussette serré. Éloignez les petites oreilles des engins très bruyants.",
+      "parentTips": "Vous n'avez même pas besoin de vous lever. Partager l'attente, puis la joie, c'est ce qui rapproche.",
+      "variations": [
+        "Aller voir les canards, les avions ou le camion-poubelle",
+        "Prendre le bus pour deux arrêts, et revenir"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q0004",
+      "title": "Pique-nique sur le tapis du salon",
+      "description": "Le même repas que d'habitude, mais sur une couverture, tous à la même hauteur. Ça change tout.",
+      "instructions": [
+        "1. Étalez un vieux drap au sol, et invitez une peluche",
+        "2. Posez le repas habituel au milieu, avec des morceaux adaptés à bébé",
+        "3. Asseyez-vous à sa hauteur et mangez en même temps, sans vous presser",
+        "4. Offrez un morceau, acceptez celui qu'on vous tend : « Miam, merci ! »",
+        "5. Pour ranger, repliez les quatre coins et secouez le drap dehors"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Un vieux drap ou une couverture",
+        "Le repas habituel"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "meal",
+        "rainy-day"
+      ],
+      "skills": [
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Bébé mange assis, jamais allongé ni en se déplaçant, sous le regard d'un adulte. Coupez les raisins et aliments ronds en quatre dans la longueur. Boissons chaudes hors de portée.",
+      "parentTips": "Ce n'est pas plus de travail, c'est juste plus bas. Moins de soucis pour les miettes, plus de regards échangés.",
+      "variations": [
+        "Un petit déjeuner en pyjama, le week-end",
+        "Dehors, ou devant la fenêtre quand il pleut"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding"
       ],
       "difficulty": 1,
       "popularity": 0.0,

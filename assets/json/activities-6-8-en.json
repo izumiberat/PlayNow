@@ -1,69 +1,14 @@
 {
   "activities": [
     {
-      "id": "6000",
-      "title": "Alphabet Ball",
-      "description": "Letter recognition game with ball tossing",
-      "instructions": [
-        "1. Stand in a circle outdoors",
-        "2. Toss a soft ball while calling out letters in sequence",
-        "3. For advanced play: Spell whole words by having each player say the next letter",
-        "4. Retrieve dropped balls immediately"
-      ],
-      "ageGroup": "6-8",
-      "duration": 5,
-      "location": "outdoor",
-      "materials": [
-        "soft ball"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "normal",
-        "playdate"
-      ],
-      "skills": [
-        "academic",
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure open space clear of obstacles",
-      "parentTips": "Start with uppercase letters, progress to lowercase. Praise effort over accuracy",
-      "variations": [
-        "Sitting circle for smaller spaces",
-        "Number/counting version",
-        "Theme words (animals/foods)"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement",
-        "academic"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "6001",
-      "title": "Paper Chain Challenge",
-      "description": "Make the longest paper chain before time runs out",
+      "title": "Memory Chain",
+      "description": "A paper chain where every link is a good memory",
       "instructions": [
-        "1. Cut paper into strips about 2.5 × 15 cm",
-        "2. Set timer (10-15 mins)",
-        "3. Form loops by taping ends",
-        "4. Connect chains through previous loops",
-        "5. Measure the chain when time is up"
+        "1. Cut strips of coloured paper together",
+        "2. On each strip, write or draw something you enjoyed together: the beach, pancakes, a silly laugh",
+        "3. Close the strip into a ring through the one before, and tell each other the memory",
+        "4. Hang it up, and add a link whenever something good happens"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -97,11 +42,10 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Supervise scissor use",
-      "parentTips": "Pre-cut strips for beginners. Use recycled paper",
+      "parentTips": "Not keen on writing? Your child tells you, you write. A tiny drawing works too.",
       "variations": [
-        "Colour pattern challenges",
-        "Collaborative family chain",
-        "Holiday decorations"
+        "A chain for someone's birthday: one thing you love about them per link",
+        "A countdown chain before a holiday"
       ],
       "source": "traditional",
       "tags": [
@@ -110,7 +54,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6002",
@@ -228,13 +172,12 @@
     {
       "id": "6004",
       "title": "Chalk Obstacle Course",
-      "description": "A chalk course outside to hop, balance and zigzag along",
+      "description": "You each draw half of the course, then follow each other",
       "instructions": [
-        "1. Draw 10-15 connected movements on pavement",
-        "2. Include: hopping stones, balance lines, zig-zags",
-        "3. Demonstrate each movement",
-        "4. Time completing the course",
-        "5. Erase/reposition elements for new challenges"
+        "1. One draws the first half: jumps, zigzags, a line to balance on",
+        "2. The other adds the second half, with one crazy step",
+        "3. Your child goes first and shows you how it's done",
+        "4. You follow, doing exactly the same, moans and groans included"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -262,7 +205,7 @@
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "Avoid slippery surfaces. Wear closed-toe shoes",
-      "parentTips": "Incorporate learning: Number hopscotch, shape jumps",
+      "parentTips": "No stopwatch. The crazy step (spin like a washing machine?) is what everyone will remember.",
       "variations": [
         "Colour-coded movements",
         "Follow-the-leader version",
@@ -274,7 +217,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6005",
@@ -553,13 +496,12 @@
     {
       "id": "6010",
       "title": "Comic Strip Creation",
-      "description": "Visual storytelling in panels",
+      "description": "One comic, two authors: you draw a panel each, in turn",
       "instructions": [
-        "1. Fold paper into 4 sections",
-        "2. Sketch characters in first panel",
-        "3. Progress action left-to-right",
-        "4. Add speech bubbles/thoughts",
-        "5. Share finished stories"
+        "1. Fold a sheet into four and choose a hero together",
+        "2. One draws the first panel, without explaining it",
+        "3. The other draws what happens next, and so on",
+        "4. Read it aloud together, doing the voices"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -591,7 +533,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Provide story starters. Embrace stick figures",
+      "parentTips": "Can't draw? Perfect: stick figures make children feel at ease.",
       "variations": [
         "Family adventure series",
         "Superhero origins",
@@ -604,7 +546,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6011",
@@ -768,13 +710,12 @@
     {
       "id": "6014",
       "title": "Paper Plate Masks",
-      "description": "Make masks from paper plates and put on a play",
+      "description": "Make a mask of each other, then swap roles",
       "instructions": [
-        "1. Cut eye holes safely",
-        "2. Decorate with markers/paint",
-        "3. Add yarn hair/paper ears",
-        "4. Attach craft stick handle",
-        "5. Host impromptu plays"
+        "1. Sit face to face and look at each other closely",
+        "2. Each decorates a plate to look like the other: hair, freckles, glasses",
+        "3. The adult cuts the eye holes; tape on a stick to hold it",
+        "4. Put on the masks and be each other for five minutes: \"Did you brush your teeth?\""
       ],
       "ageGroup": "6-8",
       "duration": 20,
@@ -804,7 +745,7 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Supervise eye hole cutting. Avoid elastic straps",
-      "parentTips": "Provide character examples. Use washable paints",
+      "parentTips": "You'll find out how your child sees you. Laugh first, think about it later.",
       "variations": [
         "Animal family sets",
         "Emotion masks",
@@ -817,7 +758,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6015",
@@ -871,60 +812,6 @@
         "science"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "6016",
-      "title": "Geometric String Art",
-      "description": "Make big shapes on the floor with string",
-      "instructions": [
-        "1. Unroll yarn on flat surface",
-        "2. Form straight lines between anchor points",
-        "3. Create intersecting shapes",
-        "4. Photograph finished designs",
-        "5. Wind yarn for reuse"
-      ],
-      "ageGroup": "6-8",
-      "duration": 15,
-      "location": "indoor",
-      "materials": [
-        "coloured yarn"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "low",
-      "noiseLevel": "quiet",
-      "situations": [
-        "rainy-day",
-        "sick-day"
-      ],
-      "skills": [
-        "cognitive",
-        "creative"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly",
-        "autism-friendly"
-      ],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Prevent tripping hazards",
-      "parentTips": "Start with basic shapes. Use painter's tape for anchors",
-      "variations": [
-        "3D structures with straws",
-        "Collaborative murals",
-        "Nature string art outdoors"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "art"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
@@ -1153,14 +1040,13 @@
     },
     {
       "id": "6023",
-      "title": "Brick Challenge Builds",
-      "description": "Draw a challenge card, then build it with bricks",
+      "title": "Brick Surprise",
+      "description": "Each builds a surprise for the other",
       "instructions": [
-        "1. Prepare category cards (vehicles, buildings)",
-        "2. Set timer (15-20 mins)",
-        "3. Draw random challenge card",
-        "4. Build creation matching prompt",
-        "5. Present designs with creative backstories"
+        "1. Share out the bricks and sit back to back",
+        "2. Each secretly builds something the other would love",
+        "3. Turn round and guess: \"Is it a boat? For fishing?\"",
+        "4. Tell each other why you chose it, then join the two into one world"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -1192,7 +1078,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Watch for small pieces with younger children",
-      "parentTips": "Photograph creations before disassembly; use household items for extra materials",
+      "parentTips": "What your child builds for you says a lot. Ask to keep it on your bedside table tonight.",
       "variations": [
         "Blindfolded partner builds",
         "Miniature scale challenges",
@@ -1204,7 +1090,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6024",
@@ -1312,13 +1198,12 @@
     {
       "id": "6026",
       "title": "Obstacle Course Designer",
-      "description": "Create movement challenges using household items",
+      "description": "Your child designs the course, and you're the test pilot",
       "instructions": [
-        "1. Identify safe furniture anchors",
-        "2. Design sequence: crawl under, jump over, balance",
-        "3. Time each participant's run",
-        "4. Redesign layout for new challenges",
-        "5. Award best creative obstacle"
+        "1. Give your child the cushions, chairs and tape, and let them plan",
+        "2. Check together that nothing slides or tips over",
+        "3. You go first, following every instruction to the letter",
+        "4. Then you both do it, side by side or holding hands"
       ],
       "ageGroup": "6-8",
       "duration": 45,
@@ -1350,7 +1235,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Pad sharp corners; maintain clear paths between obstacles",
-      "parentTips": "Use painter's tape for floor markers; incorporate learning (count jumps)",
+      "parentTips": "Resist improving the plan. Being the boss of a grown-up is the whole point.",
       "variations": [
         "Themed courses (spy training)",
         "Blindfolded with verbal guidance",
@@ -1362,7 +1247,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6028",
@@ -1528,14 +1413,13 @@
     },
     {
       "id": "6031",
-      "title": "Target Toss Tournament",
-      "description": "Precision throwing game with scoring zones",
+      "title": "Silly Throws",
+      "description": "A throwing game where you beat the target together",
       "instructions": [
-        "1. Arrange hoops/containers at varying distances",
-        "2. Assign point values to targets",
-        "3. Take turns tossing bean bags",
-        "4. Keep cumulative scores",
-        "5. Rotate throwing lines for difficulty levels"
+        "1. Put out a few hoops or boxes, near and far",
+        "2. Before each throw, your partner decides how: with the other hand, sitting down, over the shoulder",
+        "3. Cheer every throw, especially the terrible ones",
+        "4. Try to fill every target together before the sun moves off the rug"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -1563,11 +1447,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Establish safe throwing lines and retrieval rules",
-      "parentTips": "Adjust distances for age/skill; use laundry baskets as targets",
+      "parentTips": "Let your child set your throws: the harder they make them, the more they'll laugh.",
       "variations": [
-        "Blindfolded throws with verbal guidance",
-        "Moving targets",
-        "Maths twist (multiply the scores)"
+        "Throw both at the same time at the same target",
+        "Eyes closed, guided by the other's voice"
       ],
       "source": "traditional",
       "tags": [
@@ -1575,7 +1458,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6032",
@@ -1631,22 +1514,18 @@
     },
     {
       "id": "6033",
-      "title": "Maths Scavenger Hunt",
-      "description": "Hunt for shapes and patterns around the neighbourhood",
+      "title": "Shape Walk",
+      "description": "A walk where you look at your street as if it were new",
       "instructions": [
-        "1. Create checklist of shapes/patterns",
-        "2. Explore neighbourhood documenting findings",
-        "3. Photograph geometric examples",
-        "4. Categorise findings",
-        "5. Create collage of mathematical discoveries"
+        "1. Each chooses a shape for the other: circles, triangles, stripes",
+        "2. Walk and point them out: a manhole cover, a roof, a zebra crossing",
+        "3. Look up and down: the best ones are never at eye level",
+        "4. At home, each says which find was their favourite"
       ],
       "ageGroup": "6-8",
       "duration": 30,
       "location": "outdoor",
-      "materials": [
-        "camera/phone",
-        "notebook"
-      ],
+      "materials": [],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "medium",
@@ -1667,11 +1546,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Establish safe exploration boundaries",
-      "parentTips": "Make the list easier or harder to suit the child; add some measuring",
+      "parentTips": "It turns the way back from school into a game. One street is plenty.",
       "variations": [
-        "Architectural angles hunt",
-        "Supermarket maths challenges",
-        "Symmetry searches"
+        "Look for letters or numbers instead",
+        "Take three photos and make the family guess where they are"
       ],
       "source": "montessori",
       "tags": [
@@ -1680,74 +1558,17 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "6035",
-      "title": "Sensory Texture Boards",
-      "description": "Make touch boards with different textures",
-      "instructions": [
-        "1. Cut cardboard into palm-sized squares",
-        "2. Glue varied textures (sandpaper, velvet)",
-        "3. Arrange in grid pattern",
-        "4. Blindfolded texture identification",
-        "5. Match textures to natural sources"
-      ],
-      "ageGroup": "6-8",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "cardboard",
-        "fabric scraps",
-        "natural objects"
-      ],
-      "prep": "extended",
-      "parentEnergy": "medium",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "medium",
-      "noiseLevel": "quiet",
-      "situations": [
-        "sick-day",
-        "bedtime"
-      ],
-      "skills": [
-        "sensory",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Ensure materials are securely glued; avoid small loose items",
-      "parentTips": "Incorporate household textures (bubble wrap); discuss sensory vocabulary",
-      "variations": [
-        "Thermal contrast boards",
-        "Scent matching panels",
-        "Auditory sound boards"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6036",
       "title": "Rain Gauge Challenge",
-      "description": "Make a rain gauge from a bottle and measure the rain",
+      "description": "Make a rain gauge, then bet on it together every evening",
       "instructions": [
-        "1. Cut top off plastic bottle",
-        "2. Invert top into base to create funnel",
-        "3. Mark measurement lines with permanent marker",
-        "4. Place in open outdoor area",
-        "5. Record daily rainfall measurements"
+        "1. The adult cuts off the top of the bottle and turns it upside down like a funnel",
+        "2. Mark a line every centimetre together, and put it outside, away from trees",
+        "3. Each evening, both guess: \"How high will it be tomorrow?\"",
+        "4. Go and look together in the morning, in your pyjamas and boots"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -1776,7 +1597,7 @@
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "Adult handles bottle cutting; supervise marker use",
-      "parentTips": "Compare with weather reports; create data charts",
+      "parentTips": "The two-minute visit outside every morning is the real activity.",
       "variations": [
         "Anemometer construction",
         "Weather journaling",
@@ -1788,61 +1609,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "6039",
-      "title": "Code Your Dance",
-      "description": "Program a dance with arrow cards, like coding",
-      "instructions": [
-        "1. Create arrow command cards (←→↑↓)",
-        "2. Sequence 5-8 commands",
-        "3. Perform movement sequence",
-        "4. Debug missteps",
-        "5. Compose group synchronised routines"
-      ],
-      "ageGroup": "6-8",
-      "duration": 20,
-      "location": "indoor",
-      "materials": [
-        "arrow cards (←→↑↓)",
-        "music player"
-      ],
-      "prep": "quick",
-      "parentEnergy": "high",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "loud",
-      "situations": [
-        "rainy-day",
-        "playdate"
-      ],
-      "skills": [
-        "cognitive",
-        "motor"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Clear ample space; remove fragile items",
-      "parentTips": "Start with basic moves; add tempo challenges",
-      "variations": [
-        "Obstacle course navigation",
-        "Mirror partner coding",
-        "Add a 'repeat' card"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6040",
@@ -2006,20 +1773,17 @@
     {
       "id": "6044",
       "title": "Emotion Charades",
-      "description": "Act out feelings without words and guess them",
+      "description": "Act out a feeling, guess it, and tell when you last felt it",
       "instructions": [
-        "1. Create emotion cards (excited, frustrated)",
-        "2. Take turns selecting cards",
-        "3. Act out feeling without words",
-        "4. Guessers identify emotion",
-        "5. Discuss physical cues for each feeling"
+        "1. One thinks of a feeling and acts it out without words",
+        "2. The other guesses",
+        "3. The actor tells: \"I felt like that on Monday, when I lost my keys\"",
+        "4. Swap. Go for the funny ones too: proud, bored, jealous of the cat"
       ],
       "ageGroup": "6-8",
       "duration": 15,
       "location": "indoor",
-      "materials": [
-        "emotion cards"
-      ],
+      "materials": [],
       "prep": "quick",
       "parentEnergy": "medium",
       "kidEnergy": "medium",
@@ -2041,7 +1805,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Choose feelings that aren't too heavy and keep it light",
-      "parentTips": "Demonstrate subtle expressions; link to personal experiences",
+      "parentTips": "Start with a real, small feeling of your own. That's what gives your child permission to share theirs.",
       "variations": [
         "Show what helps when you feel that way",
         "Situation-based feelings",
@@ -2054,7 +1818,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6045",
@@ -2106,62 +1870,6 @@
         "pretend-play"
       ],
       "difficulty": 4,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "6046",
-      "title": "Weather Journaling",
-      "description": "Keep a weather diary together",
-      "instructions": [
-        "1. Create weather chart template",
-        "2. Record daily temperature/conditions",
-        "3. Sketch cloud formations",
-        "4. Note wind direction",
-        "5. Compare weekly patterns"
-      ],
-      "ageGroup": "6-8",
-      "duration": 10,
-      "location": "outdoor",
-      "materials": [
-        "notebook",
-        "pencils",
-        "thermometer"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "normal",
-        "morning"
-      ],
-      "skills": [
-        "academic",
-        "science"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Establish safe outdoor observation spots",
-      "parentTips": "Talk about the seasons and the climate as you go",
-      "variations": [
-        "Track how one tree changes through the seasons",
-        "Weather prediction challenges",
-        "Microclimate comparisons"
-      ],
-      "source": "montessori",
-      "tags": [
-        "science",
-        "nature"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
@@ -2327,105 +2035,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos6103",
-      "title": "Alphabet Story",
-      "description": "Collaborative storytelling with letter prompts",
-      "instructions": [
-        "1. Start with 'A' sentence (e.g., 'A bear...')",
-        "2. Next person continues with 'B' sentence",
-        "3. Continue through the alphabet",
-        "4. Build a silly story together"
-      ],
-      "ageGroup": "6-8",
-      "duration": 10,
-      "location": "any",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "car-ride",
-        "waiting-room",
-        "video-call"
-      ],
-      "skills": [
-        "cognitive",
-        "creative"
-      ],
-      "specialNeeds": [
-        "autism-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Allow nonsense words for hard letters",
-      "variations": [
-        "Use only nouns/adjectives",
-        "Time limit per letter"
-      ],
-      "source": "original",
-      "tags": [
-        "storytelling"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
-      "id": "sos6105",
-      "title": "Texture Hunt",
-      "description": "Sensory exploration with household items",
-      "instructions": [
-        "1. Choose a texture (bumpy, smooth, fuzzy)",
-        "2. Set timer for 3 minutes",
-        "3. Find matching items around house",
-        "4. Compare discoveries"
-      ],
-      "ageGroup": "6-8",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "normal",
-        "rainy-day"
-      ],
-      "skills": [
-        "cognitive",
-        "sensory"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Avoid fragile/dangerous items",
-      "parentTips": "Start with easy textures",
-      "variations": [
-        "Temperature hunt",
-        "Colour grouping"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos6106",
       "title": "Breathing Buddies",
       "description": "Calming breathing exercise with soft toys",
@@ -2581,56 +2190,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos6109",
-      "title": "Quiet High-Five",
-      "description": "Silent coordination game with hand gestures",
-      "instructions": [
-        "1. Create 5 silent hand signals (e.g. wave, thumbs up)",
-        "2. Take turns mirroring gestures",
-        "3. Add new signals gradually",
-        "4. Build sequence to repeat"
-      ],
-      "ageGroup": "6-8",
-      "duration": 5,
-      "location": "any",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "grocery-store",
-        "car-ride"
-      ],
-      "skills": [
-        "social",
-        "motor"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Maintain personal space",
-      "parentTips": "Start with basic gestures",
-      "variations": [
-        "Emotion charades",
-        "Speed challenge"
-      ],
-      "source": "original",
-      "tags": [
-        "social",
-        "bonding"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos6110",
       "title": "Cloud Stories",
       "description": "Imagination game observing clouds/shadows",
@@ -2731,13 +2290,12 @@
     {
       "id": "sos6113",
       "title": "Gratitude Web",
-      "description": "Quiet connection activity sharing appreciation",
+      "description": "A ball of wool goes from hand to hand with a thank you",
       "instructions": [
-        "1. Sit in circle holding yarn ball",
-        "2. First person shares gratitude",
-        "3. Hold yarn end, toss ball to another",
-        "4. Continue until web forms",
-        "5. Gently tug web while sharing"
+        "1. Sit on the floor and hold the end of the wool",
+        "2. \"Thank you for waiting for me this morning.\" Then roll the ball to someone, keeping hold of the thread",
+        "3. That person thanks someone in turn, and the web grows",
+        "4. When it's done, everyone pulls gently: feel how you're all joined"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2767,7 +2325,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid trip hazards with yarn",
-      "parentTips": "Model specific appreciations",
+      "parentTips": "Small and precise works best: \"for lending me your blue pen\" goes further than \"for being kind\".",
       "variations": [
         "Theme rounds (family, nature)",
         "One-word gratitude"
@@ -2779,7 +2337,7 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos6114",
@@ -2834,19 +2392,20 @@
     },
     {
       "id": "sos6115",
-      "title": "Sock Match Relay",
-      "description": "Quiet sorting game turning chore into play",
+      "title": "Sock Twins by Touch",
+      "description": "Finding matching socks by touch, chatting in the dark",
       "instructions": [
-        "1. Place mixed socks in basket",
-        "2. Set timer for 3 minutes",
-        "3. Race to match pairs",
-        "4. Stack matched pairs neatly"
+        "1. Tip the clean socks into a pillowcase",
+        "2. One holds a sock and closes their eyes, then feels in the pillowcase for its twin",
+        "3. The other gives hints: \"Warmer... It's the scratchy one!\"",
+        "4. Swap until the basket is folded, or until you've had enough"
       ],
       "ageGroup": "6-8",
       "duration": 10,
       "location": "indoor",
       "materials": [
-        "basket of clean socks"
+        "clean socks",
+        "a pillowcase"
       ],
       "prep": "none",
       "parentEnergy": "low",
@@ -2870,10 +2429,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Use socks with distinct patterns",
+      "parentTips": "Busy hands loosen tongues: folding side by side is a great time for a chat.",
       "variations": [
-        "Blindfolded challenge",
-        "Sort by family member"
+        "Sort them by member of the family",
+        "Both search at the same time in the same pillowcase"
       ],
       "source": "original",
       "tags": [
@@ -2881,7 +2440,7 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "bday6006",
@@ -3198,54 +2757,6 @@
       ],
       "source": "traditional",
       "tags": [],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday6019",
-      "title": "Simon Says",
-      "description": "The ultimate listening and following directions game.",
-      "instructions": [
-        "1. Choose one player to be 'Simon'.",
-        "2. Simon gives commands starting with 'Simon says...' (e.g., 'Simon says touch your nose').",
-        "3. Players must only follow commands that begin with 'Simon says...'.",
-        "4. If Simon gives an order without the phrase and someone does it, they do a silly forfeit and join back in. Nobody is out."
-      ],
-      "ageGroup": "6-8",
-      "duration": 10,
-      "location": "any",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "loud",
-      "situations": [
-        "birthday-party",
-        "playdate",
-        "video-call"
-      ],
-      "skills": [
-        "cognitive",
-        "motor"
-      ],
-      "specialNeeds": [],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Be the first Simon to model the game. Encourage silly commands to keep it fun.",
-      "variations": [
-        "Play 'Captain Says' or '[Birthday Kid's Name] Says'.",
-        "Increase the speed of commands."
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"

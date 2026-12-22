@@ -187,7 +187,7 @@ details.more{margin-top:14px}details.more summary{cursor:pointer;font-weight:700
 .ask{font-size:1.3rem;font-weight:800;margin:2px 0 10px;line-height:1.3}
 .times{display:grid;gap:10px}
 .tbtn{border:0;border-radius:18px;padding:16px 18px;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;box-shadow:0 5px 12px rgba(0,0,0,.12);min-height:64px}
-.tbtn b{font-size:1.25rem;font-weight:800}.tbtn small{font-size:.9rem;opacity:.95;font-weight:600;text-align:right}
+.tbtn b{font-size:1.25rem;font-weight:800;white-space:nowrap}.tbtn small{font-size:.9rem;opacity:.95;font-weight:600;text-align:right}
 .tbtn:active{transform:scale(.97)}
 .tb1{background:linear-gradient(135deg,#b9550c,#d9731c)}.tb2{background:linear-gradient(135deg,#c2416f,#e07a5f)}.tb3{background:linear-gradient(135deg,#21867a,#2fae94)}
 .quiet2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 4px}
@@ -248,6 +248,10 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
     <button type="button" class="age" data-age="9-12"><span class="e">🧑</span><span></span></button>
     <button type="button" class="age" data-age="13-16"><span class="e">🧑‍🎤</span><span></span></button>
   </div>
+  <div id="stagebox" hidden>
+    <p class="label" data-t="stageQ" style="margin:12px 0 6px"></p>
+    <div class="chips"><button type="button" class="chip" data-stage="0"></button><button type="button" class="chip" data-stage="1"></button><button type="button" class="chip" data-stage="2"></button><button type="button" class="chip" data-stage="3"></button></div>
+  </div>
   <button type="button" class="big" id="welcome-go" data-t="go" hidden></button>
   </div>
 
@@ -292,16 +296,11 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
   <section id="p-together" role="tabpanel" hidden>
     <h2 data-t="togTitle"></h2>
     <p class="note" data-t="togNote"></p>
-    <p class="note" data-t="togAim"></p>
     <button type="button" class="special" id="special"><span class="e" aria-hidden="true">⏳</span><span><b data-t="spTitle"></b><small data-t="spSub"></small></span></button>
     <button type="button" class="special duo" id="duo" hidden><span class="e" aria-hidden="true">🤝</span><span><b data-t="duoTitle"></b><small data-t="duoSub"></small></span></button>
-    <div class="chal" id="chal" hidden><p class="label" data-t="chalLabel"></p><p id="chal-text"></p></div>
-    <details class="card focus" id="focus"><summary><span class="e" aria-hidden="true">📵</span><span><b data-t="fcT"></b><small data-t="fcW"></small></span></summary>
-      <p data-t="fcIntro"></p><p class="fcos" id="fc-ios"><b>iPhone</b> · <span data-t="fcIos"></span></p><p class="fcos" id="fc-and"><b>Android</b> · <span data-t="fcAnd"></span></p><p data-t="fcBox"></p><p class="box tip" data-t="fcEnd"></p></details>
-    <details class="card focus" id="letdo"><summary><span class="e" aria-hidden="true">🌱</span><span><b data-t="lfT"></b><small data-t="lfW"></small></span></summary>
-      <p data-t="lfIntro"></p><ul><li data-t="lf1"></li><li data-t="lf2"></li><li data-t="lf3"></li></ul><p class="box tip" data-t="lfEnd"></p></details>
     <p class="label" style="margin-top:16px" data-t="momLabel"></p>
     <div class="moments" id="moments"></div>
+    <button type="button" class="planbtn" id="tog-stuck" data-go="stuck" style="margin-top:14px;width:100%"><span class="e" aria-hidden="true">🧭</span><span><b data-t="tabStuck"></b><small data-t="moreStuck"></small></span></button>
     <div class="gpcard" id="gpcard" hidden><p data-t="gpCard"></p><div class="row"><button type="button" class="btn btn-g" data-gpgo="home" data-t="gpGoHome"></button><button type="button" class="btn btn-g" data-gpgo="video" data-t="gpGoVideo"></button></div><button type="button" class="x" id="gpcard-x">×</button></div>
     <p class="note world" id="world" hidden></p>
     <div class="hist-head"><h2 data-t="jTitle"></h2></div>
@@ -316,6 +315,13 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
     <div id="jlist" class="list" style="margin-top:12px"></div>
     <p class="muted" style="font-size:.85rem;margin-top:8px" data-t="jPrivate"></p>
     <p class="note" id="ioswarn" hidden><span data-t="iosWarn"></span> <button type="button" class="linkbtn" id="ioswarn-go" data-t="iosWarnBtn"></button></p>
+    <details class="card focus" id="extra" style="margin-top:20px"><summary><span class="e" aria-hidden="true">🌿</span><span><b data-t="exT"></b><small data-t="exW"></small></span></summary>
+    <p class="note" data-t="togAim"></p>
+    <div class="chal" id="chal" hidden><p class="label" data-t="chalLabel"></p><p id="chal-text"></p></div>
+    <details class="card focus" id="focus"><summary><span class="e" aria-hidden="true">📵</span><span><b data-t="fcT"></b><small data-t="fcW"></small></span></summary>
+      <p data-t="fcIntro"></p><p class="fcos" id="fc-ios"><b>iPhone</b> · <span data-t="fcIos"></span></p><p class="fcos" id="fc-and"><b>Android</b> · <span data-t="fcAnd"></span></p><p data-t="fcBox"></p><p class="box tip" data-t="fcEnd"></p></details>
+    <details class="card focus" id="letdo"><summary><span class="e" aria-hidden="true">🌱</span><span><b data-t="lfT"></b><small data-t="lfW"></small></span></summary>
+      <p data-t="lfIntro"></p><ul><li data-t="lf1"></li><li data-t="lf2"></li><li data-t="lf3"></li></ul><p class="box tip" data-t="lfEnd"></p></details>
     <div class="remind" id="remind" hidden>
       <p class="label" data-t="remLabel" style="margin-bottom:4px"></p>
       <p class="muted" id="rem-hint" style="font-size:.9rem"></p>
@@ -329,6 +335,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
       </div>
       <p class="muted" id="rem-state" style="margin-top:8px" aria-live="polite"></p>
     </div>
+    </details>
   </section>
 
   <!-- More: plans, songs, language, links -->
@@ -677,6 +684,8 @@ var G6={
  de:{"rcT": "🗓️ Im {m}: {n} gemeinsame Momente 💛", "rcT1": "🗓️ Im {m}: 1 gemeinsamer Moment 💛", "rcEnd": "Danke, dass du dir diese Zeit genommen hast. Genau daran werden sie sich erinnern.", "rcHide": "Ausblenden"},
  es:{"rcT": "🗓️ En {m}: {n} momentos juntos 💛", "rcT1": "🗓️ En {m}: 1 momento juntos 💛", "rcEnd": "Gracias por sacar ese tiempo. Es lo que recordarán.", "rcHide": "Ocultar"}};
 Object.keys(G6).forEach(function(k){Object.keys(G6[k]).forEach(function(n){T[k][n]=G6[k][n];});});
+var G7={"fr": {"stageQ": "Où en est bébé ? (facultatif)", "stage": ["Pas encore assis", "Tient assis", "À quatre pattes", "Marche"], "stageTag": ["Dès la naissance", "Quand bébé tient assis", "Quand bébé va à quatre pattes", "Quand bébé marche"], "exT": "Pour aller plus loin", "exW": "Rappel, téléphone en pause, laisser faire, petit défi"}, "en": {"stageQ": "What can baby do? (optional)", "stage": ["Not sitting yet", "Sits up", "Crawls", "Walks"], "stageTag": ["From birth", "Once baby sits up", "Once baby crawls", "Once baby walks"], "exT": "A little extra", "exW": "Reminder, phone on pause, letting them try, weekly challenge"}, "ja": {"stageQ": "赤ちゃんは今どのくらい？（任意）", "stage": ["おすわり前", "おすわり", "はいはい", "あんよ"], "stageTag": ["生まれてすぐから", "おすわりができたら", "はいはいができたら", "歩けるようになったら"], "exT": "もう少し続けたいときに", "exW": "リマインダー、スマホのお休み、見守るコツ、今週のチャレンジ"}, "de": {"stageQ": "Was kann dein Baby schon? (freiwillig)", "stage": ["Sitzt noch nicht", "Sitzt", "Krabbelt", "Läuft"], "stageTag": ["Ab der Geburt", "Sobald Baby sitzt", "Sobald Baby krabbelt", "Sobald Baby läuft"], "exT": "Wenn du noch mehr möchtest", "exW": "Erinnerung, Handypause, machen lassen, Idee der Woche"}, "es": {"stageQ": "¿Qué hace ya el bebé? (opcional)", "stage": ["Aún no se sienta", "Se sienta", "Gatea", "Camina"], "stageTag": ["Desde el nacimiento", "Cuando ya se sienta", "Cuando ya gatea", "Cuando ya camina"], "exT": "Un poco más", "exW": "Recordatorio, móvil en pausa, dejar hacer, pequeño reto"}};
+Object.keys(G7).forEach(function(k){Object.keys(G7[k]).forEach(function(n){T[k][n]=G7[k][n];});});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -724,7 +733,7 @@ function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localSto
 function getList(k){try{return JSON.parse(store(k)||'[]');}catch(e){return [];}}
 var $=function(id){return document.getElementById(id);};
 function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
-var MERGED={"9-12:sos9009":"k9004","0-2:sos4":"1","0-2:bday3":"1","0-2:45":"8","0-2:bday15":"8","0-2:31":"7","0-2:sos10":"17","0-2:sos7":"20","0-2:38":"42","0-2:44":"sos11","0-2:sos12":"37","0-2:33":"21","0-2:bday10":"bday13","0-2:bday1":"4","0-2:bday6":"29","3-5:3030":"3003","3-5:bday3007":"3003","3-5:sos3003":"3003","3-5:sos3005":"3005","3-5:bday3001":"3024","3-5:3019":"3008","3-5:3011":"3015","3-5:3020":"3018","3-5:3017":"3004","3-5:sos3007":"3028","3-5:sos3008":"3038","3-5:3016":"sos3010","3-5:play3002":"3001","6-8:sos6104":"6012","6-8:bday6005":"6012","6-8:bday6009":"6042","6-8:bday6012":"6002","6-8:6018":"6021","6-8:bday6001":"6021","6-8:sos6112":"6001","6-8:bday6018":"sos6108","6-8:6041":"6019","6-8:6022":"bday6008","6-8:bday6014":"6020","6-8:bday6004":"sos6102","6-8:bday6003":"6024","6-8:bday6002":"6026","6-8:6034":"bday6006","6-8:6027":"bday6011","9-12:bday9013":"9005","9-12:bday9007":"9013","9-12:9028":"bday9011","9-12:sos9007":"9024","9-12:sos9014":"9004","9-12:bday9016":"9003","9-12:9016":"9022"};
+var MERGED={"9-12:sos9009":"k9004","0-2:sos4":"1","0-2:bday3":"1","0-2:45":"8","0-2:bday15":"8","0-2:31":"7","0-2:sos10":"17","0-2:sos7":"20","0-2:38":"42","0-2:44":"sos11","0-2:sos12":"37","0-2:33":"21","0-2:bday10":"bday13","0-2:bday1":"4","0-2:bday6":"29","3-5:3030":"3003","3-5:bday3007":"3003","3-5:sos3003":"3003","3-5:sos3005":"3005","3-5:bday3001":"3024","3-5:3019":"3008","3-5:3011":"3015","3-5:3020":"3018","3-5:3017":"3004","3-5:sos3007":"3028","3-5:sos3008":"3038","3-5:3016":"sos3010","3-5:play3002":"3001","6-8:sos6104":"6012","6-8:bday6005":"6012","6-8:bday6009":"6042","6-8:bday6012":"6002","6-8:6018":"6021","6-8:bday6001":"6021","6-8:sos6112":"6001","6-8:bday6018":"sos6108","6-8:6041":"6019","6-8:6022":"bday6008","6-8:bday6014":"6020","6-8:bday6004":"sos6102","6-8:bday6003":"6024","6-8:bday6002":"6026","6-8:6034":"bday6006","6-8:6027":"bday6011","9-12:bday9013":"9005","9-12:bday9007":"9013","9-12:9028":"bday9011","9-12:sos9007":"9024","9-12:sos9014":"9004","9-12:bday9016":"9003","9-12:9016":"9022","0-2:32":"1","0-2:18":"6","0-2:47":"43","0-2:sos15":"sos5","3-5:3034":"3008","3-5:3032":"3024","3-5:3037":"3026","3-5:3046":"d3012","3-5:3007":"3018","3-5:sos3011":"3009","6-8:6000":"h0018","6-8:6016":"6019","6-8:6035":"6006","6-8:sos6105":"6006","6-8:6039":"d6016","6-8:6046":"6036","6-8:bday6019":"m6001","6-8:sos6109":"j0031","6-8:sos6103":"6008","9-12:sos9001":"gp9001","9-12:9002":"n9118","9-12:9012":"n9111","9-12:sos9006":"9029","9-12:9020":"n9119","9-12:9000":"h0018"};
 // Activities merged on 16 Dec 2026: point saved favourites, history and plans to the idea that was kept.
 // Activities with a drawing in assets/img/act/<age>-<id>.svg (no words in the drawings: they work in every language)
 var ACT_IMG=['0-2:bday14','13-16:t13016','13-16:t13018','13-16:t13020','3-5:3002','3-5:3026','3-5:3027','6-8:6005','6-8:6007','6-8:6013','6-8:6024','6-8:6036','6-8:6040','6-8:6042','6-8:6043','6-8:sos6101','9-12:9015','9-12:9018','9-12:9022','9-12:n9101','9-12:n9102','9-12:n9107'];
@@ -737,7 +746,8 @@ function pickLang(){var p=params.get('lang');if(T[p])return p;var s=store('play.
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
   if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';if(n.indexOf('de')===0)return 'de';if(n.indexOf('es')===0)return 'es';return 'en';}
 function initAges(){var a=getList('play.ages').filter(function(x){return AGES.indexOf(x)>=0;});if(a.length)return a;var o=store('play.age');return [AGES.indexOf(o)>=0?o:'3-5'];}
-var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,gp:params.get('gp')==='home'||params.get('gp')==='video'?params.get('gp'):(params.get('pour')==='grands-parents'||params.get('for')==='grandparents'?'home':null),tab:['ideas','together','plans','songs','books','games','bday','stuck','favs','more'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null,bk:'all',gm:'all',ba:null,bn:6,bt:120,bin:new Date().getMonth()>9||new Date().getMonth()<2,bkShowDone:false,first:false,agesOpen:false}
+var S={lang:pickLang(),ages:initAges(),pe:null,where:null,short:false,nomat:false,gp:params.get('gp')==='home'||params.get('gp')==='video'?params.get('gp'):(params.get('pour')==='grands-parents'||params.get('for')==='grandparents'?'home':null),tab:['ideas','together','plans','songs','books','games','bday','stuck','favs','more'].indexOf(params.get('tab'))>=0?params.get('tab'):'ideas',sl:null,bk:'all',gm:'all',ba:null,bn:6,bt:120,bin:new Date().getMonth()>9||new Date().getMonth()<2,bkShowDone:false,first:false,agesOpen:false,stage:null}
+var st0=store('play.stage');if(/^[0-3]$/.test(st0||''))S.stage=Number(st0)
 // First visit: ask the children's ages once (not when a shared link opens a tab or an idea)
 S.first=!store('play.ages')&&!store('play.age')&&!params.get('tab')&&!params.get('a')&&!params.get('m')&&!params.get('gp')&&!params.get('pour')&&!params.get('for');
 if(S.first)S.ages=[];;
@@ -762,13 +772,22 @@ function getAge(age){
 }
 // A game can sit under several ages (same id): keep it once, in the wording of the youngest chosen age
 function once(l){var s={};return l.filter(function(a){var k=a.f.id;if(s[k])return false;s[k]=1;return true;});}
+// The same game often exists for two neighbouring ages under different ids. When a family picks several ages,
+// it is suggested once, in the version for the youngest chosen age.
+var SAME=[['bday8','3003','sos6102'],['sos11','3005','sos6107','6042','sos9003'],['9','3044'],['sos2','sos3004','sos6106'],['37','3025'],['43','3004'],['49','3023'],['46','q3001'],
+  ['12','sos3001','9019'],['3001','6026','bday9002'],['3012','6012'],['3013','m6001'],['3015','sos6108'],['3026','6021'],['3027','6017'],['3028','sos6114'],['3006','sos6115'],['3045','6030','9011'],['sos3010','6044','9008'],['sos3013','j0031'],
+  ['6002','9001'],['6005','9027'],['6009','9004'],['6011','9010'],['6019','9026'],['6023','9025'],['6024','9013'],['6032','bday9004'],['6040','9022'],['6045','9009'],['bday6006','9024']],SAME_OF={};
+SAME.forEach(function(g){g.forEach(function(id){SAME_OF[id]=g[0];});});
+function sameGame(l){var s={};return l.filter(function(a){var g=SAME_OF[a.f.id];if(!g)return true;if(s[g]&&s[g]!==a.age)return false;s[g]=a.age;return true;});}
 // What may be suggested at random: ideas that need more players than there are here (one adult + the ages chosen)
 // and homework games stay out, unless the button asks for them. Search, favourites, birthday and « Quand ça coince » still show everything.
 var HOMEWORK=['h0012','h0013','h0018','h0019','h0020','h0021','h0022','h0023'];
 function everyday(f,k,several){var m=/^(\d+)(\+?)$/.exec(String(f.kidCount)),need=m&&(m[2]||+m[1]>2)?+m[1]:1;
   if(need>(several?3:2)&&k!=='family'&&k!=='friends')return false;
   return k==='learning'||HOMEWORK.indexOf(f.id)<0;}
-function list(k){var r=[];AGES.forEach(function(a){if(S.ages.indexOf(a)>=0)r=r.concat(byAge[a]||[]);});return once(r).filter(function(a){return everyday(a.f,k,multi());});}
+// 0-2 only: "stage" in the English file says from when an idea works (0 from birth, 1 sits, 2 crawls, 3 walks)
+function stageOk(a){return S.stage==null||a.age!=='0-2'||!(a.f.stage>S.stage);}
+function list(k){var r=[];AGES.forEach(function(a){if(S.ages.indexOf(a)>=0)r=r.concat(byAge[a]||[]);});return sameGame(once(r).filter(function(a){return stageOk(a)&&everyday(a.f,k,multi());}));}
 // Same rule as the site's "Great for grandparents" filter: calm, little mess, not tiring for the adult
 function gpHome(f){return f.parentEnergy==='low'&&f.kidEnergy!=='high'&&(f.messLevel==='none'||f.messLevel==='low');}
 function energyOk(f){
@@ -789,6 +808,7 @@ function applyLang(){
   document.querySelectorAll('[data-pe]').forEach(function(b){b.textContent=l.pe[b.dataset.pe];});
   document.querySelectorAll('[data-where]').forEach(function(b){b.textContent=l.nw[b.dataset.where];});
   document.querySelectorAll('[data-opt]').forEach(function(b){b.textContent=l.nw[b.dataset.opt];});
+  document.querySelectorAll('[data-stage]').forEach(function(b){b.textContent=l.stage[b.dataset.stage];});
   document.querySelectorAll('[data-gp]').forEach(function(b){b.textContent=l.gp[b.dataset.gp];});$('gpcard-x').setAttribute('aria-label',l.gpHide);
   $('lang0').value=S.lang;$('refine-s').textContent=refineLbl();$('s-close').setAttribute('aria-label',l.close);
   $('plan-again').textContent=l.again;$('s-next').textContent=l.next;
@@ -804,6 +824,7 @@ function sync(){
   document.querySelectorAll('[data-pe]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.pe===S.pe);});
   document.querySelectorAll('[data-where]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.where===S.where);});
   document.querySelectorAll('[data-opt]').forEach(function(b){b.setAttribute('aria-pressed',!!S[b.dataset.opt]);});
+  document.querySelectorAll('[data-stage]').forEach(function(b){b.setAttribute('aria-pressed',Number(b.dataset.stage)===S.stage);});$('stagebox').hidden=S.first||S.ages.indexOf('0-2')<0;
   document.querySelectorAll('[data-gp]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.gp===S.gp);});
   $('pehint').hidden=S.pe!=='low';$('refine-s').textContent=refineLbl();
   var tabOn=S.tab==='plans'||S.tab==='songs'||S.tab==='books'||S.tab==='games'||S.tab==='bday'||S.tab==='stuck'?'more':S.tab;
@@ -824,7 +845,7 @@ function syncFirst(){var l=L(),f=S.first;
   document.body.classList.toggle('first',f);$('welcome').hidden=!f;$('welcome-go').hidden=!f;$('welcome-go').disabled=!S.ages.length;
   $('lang0').hidden=!f;document.querySelector('.tabs').hidden=f;$('foot').hidden=f||S.tab==='more'||/PlayNow(Android|iOS)/.test(navigator.userAgent);$('more-site').hidden=/PlayNow(Android|iOS)/.test(navigator.userAgent);
   $('ages-hint').hidden=f;$('forline').hidden=f||S.tab!=='ideas';$('agebox').hidden=!f&&!S.agesOpen;
-  $('forline-t').innerHTML='';$('forline-t').appendChild(document.createTextNode(l.forLbl));$('forline-t').appendChild(el('b',null,S.ages.map(function(a){return l.ages[a];}).join(' + ')));
+  $('forline-t').innerHTML='';$('forline-t').appendChild(document.createTextNode(l.forLbl));$('forline-t').appendChild(el('b',null,S.ages.map(function(a){return l.ages[a]+(a==='0-2'&&S.stage!=null?' ('+l.stage[S.stage].toLowerCase()+')':'');}).join(' + ')));
   $('forline-e').textContent=S.agesOpen?l.ok:l.edit;$('forline').setAttribute('aria-expanded',S.agesOpen);
   var tOpen=!$('types').hidden;$('types-btn').textContent=tOpen?l.typesOpen:l.types;$('types-btn').setAttribute('aria-expanded',tOpen);}
 function refineLbl(){var n=(S.pe?1:0)+(S.where?1:0)+(S.short?1:0)+(S.nomat?1:0)+(S.gp?1:0);return '⚙️ '+L().refine+(n?' ('+n+')':'');}
@@ -879,7 +900,7 @@ function idea(k){
 }
 // "5 minutes": short activities and everyday micro-moments (few activities last 5 minutes past age 3)
 function timeIdea(k){
-  if(k!=='t5'){idea(k);return;}
+  if(k!=='t5'||(S.stage===0&&S.ages.length===1)){idea(k);return;}// everyday moments (meals, bath) suit babies who sit up
   var all=list();if(!all.length){whenReady(function(){timeIdea(k);});return;}
   getMoments().then(function(ms){
     var acts=all.filter(function(a){return TEST.t5(a.f)&&energyOk(a.f);}).length,mom=[];
@@ -954,7 +975,7 @@ function open(a){
   if(mode)settleNudge(b);
   var h=el('h2',null,x.title);h.id='s-title';b.appendChild(h);
   b.appendChild(el('p','muted',x.description));
-  var tg=el('div','tags');tg.appendChild(el('span','tag',l.ages[a.age]));tg.appendChild(el('span','tag',(a.f.duration||'?')+l.min));
+  var tg=el('div','tags');tg.appendChild(el('span','tag',l.ages[a.age]));if(a.f.stage!=null)tg.appendChild(el('span','tag',l.stageTag[a.f.stage]));tg.appendChild(el('span','tag',(a.f.duration||'?')+l.min));
   if(a.f.location==='indoor'||a.f.location==='outdoor')tg.appendChild(el('span','tag',l[a.f.location]));
   tg.appendChild(PNHearts.badge(favK,l.heartBy,'tag'));b.appendChild(tg);
   if(a.f.suggested)b.appendChild(el('p','suggested',l.suggested));
@@ -1570,7 +1591,7 @@ function syncSpecial(){var big=S.ages.some(function(a){return a==='9-12'||a==='1
   $('special').hidden=!small;$('duo').hidden=!big;}
 function renderGpCard(){var d=new Date().getDay();$('gpcard').hidden=!(d===5||d===6||d===0)||store('play.gpcard')===String(weekNo());}
 function goGp(v){S.gp=v;S.tab='ideas';$('types').hidden=false;$('refine').open=true;sync();window.scrollTo(0,0);whenReady(function(){idea('surprise');});}
-function renderTogether(){$('ioswarn').hidden=!(isIOS()&&!standalone());renderGpCard();syncSpecial();renderMoments();renderWorld();renderChallenge();renderJournal();renderRecap();renderRem();}
+function renderTogether(){$('ioswarn').hidden=!(isIOS()&&!standalone()&&(getList('play.journal').length||getList('play.favs').length));renderGpCard();syncSpecial();renderMoments();renderWorld();renderChallenge();renderJournal();renderRecap();renderRem();}
 
 // Daily reminder: only inside the Android app 2.1+, which schedules it (see App.tsx in playideas-app)
 var rem={on:false,h:18,m:30,denied:false,known:false};
@@ -1724,6 +1745,7 @@ document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('c
 document.querySelectorAll('[data-pe]').forEach(function(b){b.addEventListener('click',function(){S.pe=S.pe===b.dataset.pe?null:b.dataset.pe;sync();});});
 document.querySelectorAll('[data-where]').forEach(function(b){b.addEventListener('click',function(){S.where=S.where===b.dataset.where?null:b.dataset.where;sync();});});
 document.querySelectorAll('[data-opt]').forEach(function(b){b.addEventListener('click',function(){S[b.dataset.opt]=!S[b.dataset.opt];sync();});});
+document.querySelectorAll('[data-stage]').forEach(function(b){b.addEventListener('click',function(){var v=Number(b.dataset.stage);S.stage=S.stage===v?null:v;store('play.stage',S.stage==null?'':String(S.stage));sync();});});
 document.querySelectorAll('[data-gp]').forEach(function(b){b.addEventListener('click',function(){S.gp=S.gp===b.dataset.gp?null:b.dataset.gp;sync();});});
 document.querySelectorAll('[data-gpgo]').forEach(function(b){b.addEventListener('click',function(){goGp(b.dataset.gpgo);});});
 $('gpcard-x').addEventListener('click',function(){store('play.gpcard',String(weekNo()));$('gpcard').hidden=true;});

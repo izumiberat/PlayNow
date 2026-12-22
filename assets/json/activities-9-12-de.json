@@ -1,62 +1,23 @@
 {
  "activities": [
   {
-   "id": "9000",
-   "title": "Buchstabier-Ball",
-   "description": "Wirf einen Ball und buchstabiere dabei schwierige Wörter! Später mit langen Wörtern oder Themen.",
-   "instructions": [
-    "1. Stellt euch im Kreis auf",
-    "2. Wählt ein Thema (z. B. Tiere, Wörter aus der Wissenschaft)",
-    "3. Werft den Ball, jeder sagt den nächsten Buchstaben",
-    "4. Der Buchstabe muss vor dem Fangen gesagt werden",
-    "5. Bei einem Fehler oder wenn der Ball fällt: Wort von vorn"
-   ],
-   "materials": [
-    "weicher Schaumstoffball"
-   ],
-   "safetyNotes": "Genug Platz lassen, damit niemand zusammenstößt",
-   "parentTips": "Mit bekannten Wörtern anfangen, dann steigern. Themen wählen, die die Kinder mögen",
-   "variations": [
-    "Mathe-Version: Beim Werfen das Einmaleins lösen",
-    "Wortschatz-Version: Nach dem Buchstabieren das Wort erklären"
-   ]
-  },
-  {
    "id": "9001",
-   "title": "Scharade für Fortgeschrittene",
-   "description": "Stellt Buchfiguren, historische Ereignisse oder Gefühle dar, ohne zu sprechen!",
+   "title": "Familien-Scharade",
+   "description": "Scharade mit euren eigenen Familiengeschichten",
    "instructions": [
-    "1. Schreibt Begriffe auf Zettel",
-    "2. Bildet Teams",
-    "3. Eine Person stellt den Begriff 1 Minute lang stumm dar",
-    "4. Errät das Team ihn, gibt es einen Punkt",
-    "5. Jede Runde stellt jemand anderes dar"
+    "1. Jeder schreibt fünf Szenen auf, die nur eure Familie kennt: der verbrannte Kuchen, Opa schlafend auf dem Sofa",
+    "2. Faltet die Zettel und mischt sie",
+    "3. Spielt eine ohne Worte vor, die anderen raten",
+    "4. Ist sie erraten, erzählt die Geschichte: Jeder erinnert sich anders"
    ],
    "materials": [
     "Papier",
     "Stifte"
    ],
-   "parentTips": "Nehmt Figuren und Themen, die die Kinder kennen. Wenn Frust aufkommt, sind geflüsterte Tipps erlaubt",
+   "parentTips": "Nimm auch ein paar, in denen du dich blamiert hast. Punkte braucht ihr nicht: Die Geschichten übernehmen.",
    "variations": [
     "Version mit Geräuschen (ohne Wörter)",
     "Umgekehrt: Das Team spielt vor, eine Person rät"
-   ]
-  },
-  {
-   "id": "9002",
-   "title": "Endlos-Geschichte",
-   "description": "Erfindet gemeinsam verzwickte Geschichten! Jeder fügt einen Satz mit einer Wendung hinzu.",
-   "instructions": [
-    "1. Setzt euch in einen Kreis",
-    "2. Beginnt mit einem ersten Satz (z. B. „Zischend öffnete sich die Tür des Raumschiffs…“)",
-    "3. Jeder fügt einen Satz hinzu",
-    "4. Baut Pflicht-Elemente ein (geheimnisvolle Kiste, sprechendes Tier)",
-    "5. Nehmt die Geschichte auf, um sie später anzuhören"
-   ],
-   "parentTips": "Geschichtenwürfel geben Ideen. Verrückte Wendungen halten alle bei der Sache",
-   "variations": [
-    "Nur ein Genre: Grusel oder Science-Fiction",
-    "Ein-Wort-Version für schnelle Runden"
    ]
   },
   {
@@ -83,19 +44,18 @@
   {
    "id": "9004",
    "title": "Geheimcode-Profis",
-   "description": "Erfindet unknackbare Codes mit Symbolen und Verschlüsselungsregeln! Schickt euch Geheimbotschaften.",
+   "description": "Erfindet zusammen einen Code und hinterlasst euch die ganze Woche Nachrichten",
    "instructions": [
-    "1. Erstellt einen Schlüssel: Buchstabe → Symbol",
-    "2. Erfindet Regeln (Buchstaben verschieben, rückwärts schreiben)",
-    "3. Schreibt verschlüsselte Botschaften",
-    "4. Tauscht sie aus und entschlüsselt sie",
-    "5. Punkte für Codes, die niemand knackt"
+    "1. Denkt euch zusammen für jeden Buchstaben ein Zeichen aus und schreibt den Schlüssel zweimal auf",
+    "2. Jeder schreibt eine kurze Geheimnachricht",
+    "3. Tauscht und entziffert sie mit dem Schlüssel",
+    "4. Versteckt diese Woche Nachrichten füreinander: in der Brotdose, im Schuh, unter dem Kissen"
    ],
    "materials": [
     "Papier",
     "Bleistifte"
    ],
-   "parentTips": "Zeig Beispiele berühmter Codes aus der Geschichte. Kariertes Papier hilft bei komplizierten Codes",
+   "parentTips": "Ein verschlüsseltes „Ich bin stolz auf dich“ nimmt man in diesem Alter leichter an als ein laut gesagtes.",
    "variations": [
     "Geheimtinte mit Zitronensaft",
     "Version mit Emoji-Codes"
@@ -149,20 +109,16 @@
   },
   {
    "id": "9008",
-   "title": "Gefühle-Pantomime",
-   "description": "Stellt feine Gefühle nur mit dem Gesicht dar! Erratet die kleinen Unterschiede.",
+   "title": "Nur mit dem Gesicht",
+   "description": "Gefühle nur mit dem Gesicht gespielt, und die Geschichten dahinter",
    "instructions": [
-    "1. Schreibt Gefühlskarten (Frust, Vorfreude)",
-    "2. Wer dran ist, zieht verdeckt eine Karte",
-    "3. Zeigt das Gefühl nur mit dem Gesicht",
-    "4. Die anderen erraten das genaue Gefühl",
-    "5. Sprecht zwischen den Runden über die Anzeichen im Körper"
+    "1. Denk an ein feines Gefühl: erleichtert, verlegen, ungeduldig, gerührt",
+    "2. Zeig es nur mit dem Gesicht, der andere rät",
+    "3. Nicht erraten? Gib einen Tipp: „So ging es mir bei deiner Aufführung“",
+    "4. Tauscht, und zum Schluss sucht jeder das Gefühl aus, das zu seinem Tag passt"
    ],
-   "materials": [
-    "Karteikarten",
-    "Stifte"
-   ],
-   "parentTips": "Nehmt angenehme und schwierige Gefühle. Mach es zuerst vor",
+   "materials": [],
+   "parentTips": "Bohr nie nach, wie der Tag war. Erzähl von deinem und lass eine Pause.",
    "variations": [
     "Nur mit dem Körper (ohne Gesicht)",
     "Zwei Gefühle kombinieren (aufgeregt + nervös)"
@@ -194,19 +150,18 @@
   {
    "id": "9010",
    "title": "Kreide-Großstadt 2.0",
-   "description": "Entwerft Zukunftsstädte mit Nahverkehr! Und löst gemeinsam Stadtprobleme.",
+   "description": "Die Stadt malen, in der ihr beide gern leben würdet",
    "instructions": [
-    "1. Zeichnet den Stadtplan mit Straßen",
-    "2. Fügt Umwelt-Ideen hinzu (Solarfelder, Parks)",
-    "3. Zeichnet Bus- und Bahnlinien",
-    "4. Baut Probleme ein (Stau, Luftverschmutzung)",
-    "5. Sucht gemeinsam Lösungen"
+    "1. Fangt mit euren zwei Häusern an: Wie weit auseinander, und was liegt dazwischen?",
+    "2. Ergänzt, was ihr wirklich gern hättet: ein Nachtschwimmbad, eine Schule, die um zehn anfängt",
+    "3. Jeder erfindet ein Problem, das der andere lösen muss: „Der Fluss tritt über die Ufer!“",
+    "4. Besucht die Stadt zusammen und geht durch die Straßen"
    ],
    "materials": [
     "Straßenkreide"
    ],
    "safetyNotes": "Abwaschbare Kreide verwenden. Keine frisch versiegelten Flächen",
-   "parentTips": "Vor dem Regen Fotos machen. Jedem ein Stadtviertel geben",
+   "parentTips": "Achte darauf, was dein Kind in diese Stadt malt: Es erzählt, was ihm fehlt und wovon es träumt.",
    "variations": [
     "Mini-Version mit Papier und Filzstiften",
     "3D-Version mit Kartons"
@@ -215,43 +170,20 @@
   {
    "id": "9011",
    "title": "Becher-Turm-Challenge",
-   "description": "Baut erdbebensichere Türme! Testet sie, indem ihr am Tisch rüttelt.",
+   "description": "Ein Turm für euch beide, gegen ein Erdbeben",
    "instructions": [
-    "1. Nehmt 30 Plastikbecher",
-    "2. Baut in 10 Min. den höchsten stabilen Turm",
-    "3. Test mit „Erdbeben“ (leicht am Tisch rütteln)",
-    "4. Verbessert die Bauweise",
-    "5. Punkte für Höhe + Überleben"
+    "1. Baut zusammen einen einzigen Turm, mit allen Bechern, die ihr habt",
+    "2. Einigt euch, wo die Schwachstelle ist, und verstärkt sie",
+    "3. Rüttelt sanft am Tisch und haltet beide die Luft an",
+    "4. Umgefallen? Jeder schlägt eine Änderung vor, und ihr probiert es noch einmal"
    ],
    "materials": [
     "Plastikbecher"
    ],
-   "parentTips": "Sprecht darüber, warum Dreiecke so stabil sind. Ein Timer hilft beim Konzentrieren",
+   "parentTips": "Probiert zuerst die Idee deines Kindes, auch wenn du nicht daran glaubst. Manchmal wirst du staunen.",
    "variations": [
     "Brücke zwischen zwei Stühlen",
     "Tempo-Challenge: die meisten Becher in 3 Minuten"
-   ]
-  },
-  {
-   "id": "9012",
-   "title": "Ziel-Wurf-Turnier",
-   "description": "Punkte mit gezielten Würfen! Mit beweglichen Zielen oder Bonus-Aufgaben.",
-   "instructions": [
-    "1. Legt Punktzonen an (Reifen, Eimer)",
-    "2. Gebt jeder Zone einen anderen Punktwert",
-    "3. Werft abwechselnd Bohnensäckchen",
-    "4. Zählt die Punkte zusammen",
-    "5. Extra-Aufgaben: blind werfen, mit der anderen Hand"
-   ],
-   "materials": [
-    "Hula-Hoop-Reifen",
-    "Bohnensäckchen"
-   ],
-   "safetyNotes": "Die Wurfbahnen müssen frei sein",
-   "parentTips": "Abstände je nach Alter anpassen. Notfalls zusammengerollte Socken als Säckchen",
-   "variations": [
-    "Bewegliches Ziel (Reifen langsam schwingen)",
-    "Als Hindernisparcours"
    ]
   },
   {
@@ -279,19 +211,18 @@
   {
    "id": "9014",
    "title": "Muster-Jäger",
-   "description": "Fotografiert Fibonacci-Folgen in der Natur! Sprecht über mathematische Muster.",
+   "description": "Versteckte Muster fotografieren und gegenseitig erraten",
    "instructions": [
-    "1. Schaut Beispiele für Fibonacci an (Tannenzapfen, Blüten)",
-    "2. Erkundet draußen die Umgebung mit Kamera",
-    "3. Fotografiert 5 Muster aus der Natur",
-    "4. Bestimmt zu Hause die Art der Muster",
-    "5. Macht eine Collage aus Naturmustern"
+    "1. Geht mit einem Handy oder Heft nach draußen und sucht Spiralen, Streifen und Sterne",
+    "2. Jeder macht drei Bilder ganz aus der Nähe, ohne sie zu zeigen",
+    "3. Tauscht: „Was ist das? Wo war das?“",
+    "4. Geht noch einmal zum schönsten und schaut es euch zusammen an"
    ],
    "materials": [
     "Kamera oder Handy"
    ],
    "safetyNotes": "Auf sicheren Wegen bleiben",
-   "parentTips": "Lade vorher Übersichten zu Mustern herunter. Beobachten, nicht sammeln",
+   "parentTips": "Ein Tannenzapfen, eine Schnecke, ein aufgeschnittener Kohl: Wer sucht, findet überall Spiralen.",
    "variations": [
     "Zeichnen statt fotografieren",
     "Muster von Menschenhand suchen (Gebäude)"
@@ -300,13 +231,12 @@
   {
    "id": "9015",
    "title": "Sonnenuhr-Bauer",
-   "description": "Baut eine genaue Sonnenuhr! Verfolgt den Schatten Stunde für Stunde.",
+   "description": "Eine Verabredung für den ganzen Tag: jede Stunde zwei Minuten zusammen",
    "instructions": [
-    "1. Steckt einen Bleistift senkrecht in einen Pappteller",
-    "2. Stellt ihn um 9 Uhr an einen sonnigen Platz",
-    "3. Markiert die Schattenspitze und die Uhrzeit",
-    "4. Jede Stunde wiederholen, bis 15 Uhr",
-    "5. Prüft am nächsten Tag die Genauigkeit"
+    "1. Steckt an einem sonnigen Morgen zu Hause einen Stift senkrecht in einen Pappteller, draußen oder am Fenster",
+    "2. Markiert die Spitze des Schattens und schreibt die Uhrzeit dazu",
+    "3. Stellt jede Stunde einen Wecker: Lasst alles liegen und schaut zusammen nach",
+    "4. Bevor ihr hinschaut, zeigt jeder, wo der Schatten sein wird"
    ],
    "materials": [
     "Pappteller",
@@ -314,7 +244,7 @@
     "Knete"
    ],
    "safetyNotes": "Beim Beobachten vor der Sonne schützen",
-   "parentTips": "Mit der Uhr vergleichen. Sprecht über die Drehung der Erde",
+   "parentTips": "Für einen Tag zu Hause. Die kleine Verabredung jede Stunde zählt mehr als die Sonnenuhr.",
    "variations": [
     "Menschliche Sonnenuhr mit dem eigenen Schatten",
     "Vergleich über die Jahreszeiten"
@@ -346,46 +276,20 @@
   },
   {
    "id": "9019",
-   "title": "Wolken bestimmen",
-   "description": "Erkennt und dokumentiert Wolkenarten! Sagt das Wetter voraus.",
+   "title": "Wolken-Wetterfrösche",
+   "description": "Hinlegen, hochschauen und zusammen das Wetter vorhersagen",
    "instructions": [
-    "1. Ladet einen Wolken-Bestimmungsführer herunter",
-    "2. Zeichnet oder fotografiert die Wolken jede Stunde",
-    "3. Notiert Art und Bedeckung",
-    "4. Haltet Wetteränderungen fest",
-    "5. Sagt das Wetter für morgen voraus"
+    "1. Legt euch nebeneinander und schaut eine Minute schweigend hoch",
+    "2. Jeder sagt, was er sieht: Tiere, Gesichter, Inseln",
+    "3. Jetzt seid ihr die Wetterfrösche: „Die grauen da, heißt das Regen heute Abend?“",
+    "4. Jeder macht eine Vorhersage, und morgen schaut ihr zusammen nach"
    ],
-   "materials": [
-    "Heft",
-    "Bleistift"
-   ],
-   "safetyNotes": "Beim Beobachten vor der Sonne schützen",
-   "parentTips": "Wetter-Apps können helfen. Führt das Tagebuch über längere Zeit",
+   "materials": [],
+   "safetyNotes": "Schaut nie direkt in die Sonne",
+   "parentTips": "Nebeneinander liegen, ohne sich anzusehen: Da fangen viele Kinder an zu erzählen.",
    "variations": [
     "Fantasiegeschichten zu Wolken",
     "Wettertagebuch"
-   ]
-  },
-  {
-   "id": "9020",
-   "title": "Algorithmus-Tanzparty",
-   "description": "Programmiert Tanzschritte mit Richtungskarten! Tanzt die Abfolge zur Musik.",
-   "instructions": [
-    "1. Ordnet den Pfeilkarten Bewegungen zu (↑ = springen)",
-    "2. Legt eine Abfolge aus 8 Schritten",
-    "3. Tanzt sie zur Musik",
-    "4. Findet und behebt Fehler",
-    "5. Wettbewerb: die schwierigste fehlerfreie Choreo"
-   ],
-   "materials": [
-    "Pfeilkarten",
-    "Musik"
-   ],
-   "safetyNotes": "Platz zum Bewegen schaffen",
-   "parentTips": "Langsam anfangen. Erklärt dabei einfache Ideen des Programmierens",
-   "variations": [
-    "Schleifenkarten für Wiederholungen",
-    "Bedingungskarten (WENN Drehung, DANN klatschen)"
    ]
   },
   {
@@ -472,19 +376,18 @@
   },
   {
    "id": "9025",
-   "title": "Blitz-Prototyp-Challenge",
-   "description": "Baut in 10 Minuten funktionierende Maschinen! Testen und verbessern.",
+   "title": "Die getauschte Maschine",
+   "description": "Eine Maschine anfangen, tauschen und die des anderen verbessern",
    "instructions": [
-    "1. Legt die Aufgabe fest (z. B. „Aufzug“, „Katapult“)",
-    "2. Startet den Timer: 10 Minuten bauen",
-    "3. Testet, ob der Prototyp funktioniert",
-    "4. Findet eine Verbesserung",
-    "5. Baut in 5 Minuten neu"
+    "1. Sucht euch zusammen eine Aufgabe: einen Eierbecher heben, eine Papierkugel schleudern",
+    "2. Jeder baut fünf Minuten, dann tauscht ihr die Maschinen",
+    "3. Verbessert die Maschine des anderen, ohne sie auseinanderzunehmen",
+    "4. Testet beide, und für den schönsten Reinfall gibt es eine Verbeugung"
    ],
    "materials": [
     "Bausteine"
    ],
-   "parentTips": "Fotografiert jede Version. Aus Fehlern lernen ist das Ziel",
+   "parentTips": "Sag, was dir an der Idee deines Kindes gefällt, bevor du sie anfasst. Es macht es dann bei deiner genauso.",
    "variations": [
     "Mit wenigen Teilen (höchstens 20 Steine)",
     "Gemeinsam im Team bauen"
@@ -492,20 +395,19 @@
   },
   {
    "id": "9026",
-   "title": "Symmetrie-Kunst aus der Natur",
-   "description": "Legt kunstvolle symmetrische Muster! Fotografiert die vergängliche Kunst.",
+   "title": "Der Blätterspiegel",
+   "description": "Einer legt ein Blatt, der andere ist der Spiegel",
    "instructions": [
-    "1. Sammelt Naturmaterial (Blätter, Steine)",
-    "2. Legt mit einem Stock oder einer Schnur eine Mittellinie",
-    "3. Legt auf beide Seiten gleiche Dinge",
-    "4. Erweitert das Muster nach außen",
-    "5. Fotografiert es, bevor ihr es abbaut"
+    "1. Sammelt zusammen Blätter, Steine und Zweige und legt einen Stock als Mittellinie hin",
+    "2. Setzt euch auf beide Seiten, einander gegenüber",
+    "3. Einer legt etwas hin, der andere legt den Zwilling auf seine Seite",
+    "4. Führt abwechselnd, möglichst ohne zu sprechen"
    ],
    "materials": [
     "Naturmaterial"
    ],
    "safetyNotes": "Keine giftigen Pflanzen. Danach Hände waschen",
-   "parentTips": "Sprecht über Spiegel- und Kreissymmetrie. Ein Raster hilft bei der Genauigkeit",
+   "parentTips": "Die Stille wird schnell wohltuend. Macht zusammen ein Foto, bevor der Wind mitmischt.",
    "variations": [
     "Fraktale Muster",
     "Kleine Freiluft-Galerie zum Anschauen"
@@ -549,40 +451,19 @@
    ]
   },
   {
-   "id": "sos9001",
-   "title": "Stumme Formen",
-   "description": "Spiel ohne Worte mit geometrischen Formen",
-   "instructions": [
-    "1. Setzt euch einander gegenüber, jeder versteckt sein Blatt",
-    "2. Jeder zeichnet eine einfache Form auf Papier",
-    "3. Lasst den anderen eure Form abwechselnd NUR mit Gesten erraten: in die Luft malen, mit den Armen formen",
-    "4. Der andere zeichnet, was er gesehen hat. Zeigt beide Blätter und vergleicht"
-   ],
-   "materials": [
-    "Papier",
-    "Bleistift"
-   ],
-   "safetyNotes": "Mit den Stiften vorsichtig umgehen",
-   "parentTips": "Mach zuerst übertriebene Gesten vor",
-   "variations": [
-    "Mit 3D-Gegenständen",
-    "Mit Zeitdruck"
-   ]
-  },
-  {
    "id": "sos9002",
-   "title": "Gedächtnispalast-Spaziergang",
-   "description": "Spiel zum Vorstellen und Erinnern",
+   "title": "Mein altes Kinderzimmer",
+   "description": "Mit geschlossenen Augen dein altes Kinderzimmer besuchen",
    "instructions": [
-    "1. Legt euch bequem hin und schließt die Augen",
-    "2. Beschreib ein vertrautes Zimmer eurer Wohnung",
-    "3. Dein Kind stellt sich vor, hindurchzugehen",
-    "4. Fordere es heraus, sich an Einzelheiten zu erinnern"
+    "1. Legt euch nebeneinander und macht die Augen zu",
+    "2. „Komm rein, das ist mein Zimmer, als ich so alt war wie du.“ Beschreib die Tür, das Bett, den Geruch",
+    "3. Dein Kind fragt: „Was liegt unter dem Bett? Wer schläft nebenan?“",
+    "4. Dann führt dein Kind dich durch einen Ort, den es liebt"
    ],
-   "parentTips": "Mit 5 Gegenständen anfangen, dann langsam steigern",
+   "parentTips": "Kinder lieben es zu hören, dass du einmal klein warst. Ein Streich oder etwas Trauriges darf ruhig vorkommen.",
    "variations": [
-    "Fantasie-Orte nehmen",
-    "Eine Geschichte einbauen"
+    "Die Küche der Großeltern besuchen",
+    "Deine alte Schule besuchen, bis zum Pausenhof"
    ]
   },
   {
@@ -643,26 +524,6 @@
    ]
   },
   {
-   "id": "sos9006",
-   "title": "Ruhige Beobachtung",
-   "description": "Übung in Achtsamkeit",
-   "instructions": [
-    "1. Stell einen Timer auf 5 Minuten",
-    "2. Wählt einen Gegenstand im Raum",
-    "3. Schreibt oder erzählt Details, die euch nie aufgefallen sind",
-    "4. Sprecht über eure Entdeckungen"
-   ],
-   "materials": [
-    "Papier",
-    "Stift"
-   ],
-   "parentTips": "Mit Gegenständen beginnen, die eine spannende Oberfläche haben",
-   "variations": [
-    "Draußen beobachten",
-    "Gedächtnis-Version"
-   ]
-  },
-  {
    "id": "sos9008",
    "title": "Farben-Atmung",
    "description": "Angeleitete Entspannung",
@@ -682,19 +543,16 @@
   },
   {
    "id": "sos9010",
-   "title": "Dankbarkeits-Schatzsuche",
-   "description": "Achtsame Wertschätzung",
+   "title": "Der Danke-Gegenstand",
+   "description": "Einen Gegenstand finden, der Danke sagt, und den anderen raten lassen, warum",
    "instructions": [
-    "1. Schreibt eine Liste mit 5 Dingen, für die ihr dankbar seid",
-    "2. Findet zu jedem einen Gegenstand",
-    "3. Zeigt eure Funde in 5 Minuten",
-    "4. Erzählt, warum ihr sie gewählt habt"
+    "1. Jeder sucht in der Wohnung einen Gegenstand, der mit etwas Schönem zu tun hat",
+    "2. Kommt zurück und legt beide nebeneinander, ohne etwas zu erklären",
+    "3. Ratet: „Deine Schlüssel … weil wir vor dem Regen zu Hause waren?“",
+    "4. Erzählt die wahre Geschichte und sucht dann den nächsten"
    ],
-   "materials": [
-    "Papier",
-    "Stift"
-   ],
-   "parentTips": "Zeig auch abstrakte Dinge (z. B. „das Zuhause, das uns trägt“)",
+   "materials": [],
+   "parentTips": "Dein Gegenstand kann von deinem Kind erzählen: die selbst gemachte Tasse, eine Zeichnung am Kühlschrank.",
    "variations": [
     "Mit Fotos festhalten",
     "Suche zu einem Thema"
@@ -760,11 +618,12 @@
   {
    "id": "bday9002",
    "title": "Selbstgebauter Hindernisparcours",
-   "description": "Die Kinder bauen gemeinsam einen Parcours aus Haushaltssachen und laufen ihn auf Zeit.",
+   "description": "Die Kinder planen den Parcours, und die Erwachsenen müssen durch",
    "instructions": [
-    "1. Sammelt Material: Kissen, Stühle, Decken, Klebeband, Kartons.",
-    "2. Plant zusammen einen Parcours (unter Stühlen durchkriechen, von Kissen zu Kissen hüpfen, ein Buch auf dem Kopf balancieren).",
-    "3. Stoppt die Zeit für jeden Läufer. Die schnellste Zeit gewinnt!"
+    "1. Gebt ihnen Kissen, Stühle, Decken und Klebeband: Die Kinder planen gemeinsam",
+    "2. Prüft mit ihnen, dass alles stabil ist und keine spitzen Ecken in der Nähe sind",
+    "3. Die Kinder machen es vor, alle feuern sie an",
+    "4. Dann sind die Erwachsenen dran, und die Kinder rufen die Anweisungen"
    ],
    "materials": [
     "Kissen",
@@ -774,7 +633,7 @@
     "Kartons"
    ],
    "safetyNotes": "Der Parcours muss stabil sein und weg von scharfen Ecken. Auf glatten Böden Teppiche oder Matten verwenden.",
-   "parentTips": "Toll, weil die Kinder fast alles selbst planen. Legt eine „Bauzone“ fest, damit das Chaos begrenzt bleibt.",
+   "parentTips": "Lass sie ohne dich planen: gut fünfzehn Minuten Ruhe, bevor du zum Star der Show wirst.",
    "variations": [
     "Jedem Abschnitt eine Aufgabe geben (ein Lied singen, das Alphabet rückwärts aufsagen).",
     "Mit verbundenen Augen, ein Partner gibt Anweisungen."
@@ -783,12 +642,12 @@
   {
    "id": "bday9004",
    "title": "Zeitungsturm-Challenge",
-   "description": "Ein Klassiker der Ingenieurskunst: Welches Team baut aus Zeitung und Klebeband den höchsten freistehenden Turm?",
+   "description": "Alle in einem Team, gegen die Schwerkraft",
    "instructions": [
-    "1. Bildet Teams. Jedes bekommt einen Stapel Zeitungen und eine Rolle Klebeband.",
-    "2. Legt eine Zeit fest (z. B. 15 Minuten).",
-    "3. Jedes Team baut den höchsten Turm, der allein steht.",
-    "4. Am Ende wird gemessen. Der höchste gewinnt!"
+    "1. Schaut euch den Zeitungsstapel an und ratet zusammen: Wie hoch schaffen wir es?",
+    "2. Rollen, falten, kleben: Alle bauen am selben Turm",
+    "3. Wenn er sich neigt, haltet an und hört euch jede Idee an",
+    "4. Unterschreibt auf dem obersten Blatt und vergleicht den Turm mit der größten Person im Raum"
    ],
    "materials": [
     "Zeitungen oder alte Zeitschriften",
@@ -796,7 +655,7 @@
     "Maßband"
    ],
    "safetyNotes": "Aufpassen, dass niemand über herumliegende Zeitungen stolpert.",
-   "parentTips": "Erklärt vorher ein paar Grundregeln: Breite Sockel sind stabil, Dreiecke sind stark. Den Rest finden sie selbst heraus.",
+   "parentTips": "Halte den Turm und lass die Kinder entscheiden. Zwei zusätzliche Hände sind die beste Rolle für Erwachsene.",
    "variations": [
     "Der Turm muss ein kleines Kuscheltier tragen.",
     "Nur begrenzt Klebeband erlauben."

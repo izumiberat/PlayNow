@@ -107,13 +107,12 @@
     {
       "id": "3002",
       "title": "Formes en scotch au sol",
-      "description": "Sauter, marcher, viser : des formes en scotch au sol",
+      "description": "Des formes au sol, et chacun donne les ordres à son tour",
       "instructions": [
-        "1. Créez des formes avec du scotch de masquage",
-        "2. Donnez des instructions : « Saute dans le carré »",
-        "3. « Marche en équilibre sur la ligne du triangle »",
-        "4. « Saute de cercle en cercle »",
-        "5. Inventez de nouvelles combinaisons"
+        "1. Collez un grand rond, un carré et un triangle au sol",
+        "2. Vous annoncez : « Saute dans le carré comme une grenouille ! »",
+        "3. Puis c'est l'enfant qui commande, et vous faites tout ce qu'il demande",
+        "4. Pour finir, serrez-vous à deux dans la plus petite forme"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -140,7 +139,7 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Prenez du scotch peu collant (de peintre)",
-      "parentTips": "Faites des formes assez grandes pour sauter en sécurité",
+      "parentTips": "Le meilleur moment, c'est de vous voir sauter comme une grenouille : jouez le jeu à fond.",
       "variations": [
         "Reconnaître les couleurs",
         "Formes de lettres"
@@ -151,7 +150,7 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3003",
@@ -204,13 +203,13 @@
     },
     {
       "id": "3004",
-      "title": "Lancer de chaussettes",
-      "description": "Jeu de précision avec des chaussettes roulées en boule",
+      "title": "Attrape-chaussettes",
+      "description": "L'un lance, l'autre rattrape avec le panier",
       "instructions": [
-        "1. Roulez les chaussettes pour en faire des balles",
-        "2. Placez des paniers à différentes distances",
-        "4. Lancez à tour de rôle",
-        "5. Comptez les points avec des traits"
+        "1. Roulez les chaussettes en boules, ensemble",
+        "2. Prenez le panier à linge et déplacez-le pour rattraper les lancers de l'enfant",
+        "3. Ratez-en quelques-unes, de façon très théâtrale",
+        "4. Échangez : c'est l'enfant qui rattrape avec le panier"
       ],
       "ageGroup": "3-5",
       "duration": 10,
@@ -240,10 +239,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Enlevez les objets fragiles de la zone de jeu",
-      "parentTips": "Commencez avec des cibles faciles pour qu'il réussisse",
+      "parentTips": "Pas de points : comptez ensemble combien de chaussettes arrivent dans le panier, sur dix.",
       "variations": [
-        "Utilisez des contenants de différentes tailles",
-        "Défi les yeux fermés"
+        "Lancer tous les deux en même temps",
+        "Lancer caché derrière le canapé"
       ],
       "source": "original",
       "tags": [
@@ -251,7 +250,7 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3005",
@@ -306,13 +305,12 @@
     {
       "id": "3006",
       "title": "Mission chaussettes",
-      "description": "Trier et associer les paires de chaussettes propres",
+      "description": "Chaque chaussette cherche son amie",
       "instructions": [
-        "1. Mélangez les chaussettes propres en un tas",
-        "2. Trouvez les paires assorties",
-        "3. Roulez les paires ensemble",
-        "4. Triez par couleur ou par propriétaire",
-        "5. Rangez-les dans le bon tiroir"
+        "1. Renversez les chaussettes propres sur le lit",
+        "2. Enfilez-en une sur votre main et faites-la parler : « J'ai perdu mon amie, tu m'aides ? »",
+        "3. Quand l'enfant trouve la bonne, les deux chaussettes se font un câlin",
+        "4. Faites les voix chacun votre tour, jusqu'à ce que chaque chaussette ait retrouvé son amie"
       ],
       "ageGroup": "3-5",
       "duration": 10,
@@ -340,7 +338,7 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Évitez les chaussettes avec de petits accessoires",
-      "parentTips": "Faites une course contre la montre pour le motiver",
+      "parentTips": "Le linge avance, et vous avez ri ensemble. Si trois paires suffisent pour aujourd'hui, c'est très bien.",
       "variations": [
         "Triez par taille",
         "Associez les motifs"
@@ -351,55 +349,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3007",
-      "title": "Imite les animaux sauvages",
-      "description": "Imiter les actions et les mouvements des animaux",
-      "instructions": [
-        "1. Libérez l'espace pour bouger",
-        "2. Annoncez un animal à imiter",
-        "3. « Avance comme un pingouin ! »",
-        "4. « Saute comme un kangourou ! »",
-        "5. Choisissez les animaux à tour de rôle"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "élevée",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assurez-vous que le sol n'est pas glissant",
-      "parentTips": "Glissez une info sur chaque animal (« le kangourou porte son bébé dans sa poche »)",
-      "variations": [
-        "Partez dans la jungle, la banquise, la savane",
-        "Combinez avec les cris des animaux"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3008",
@@ -653,19 +603,19 @@
     {
       "id": "3014",
       "title": "Chasse aux lettres",
-      "description": "Chasse au trésor pour reconnaître les lettres",
+      "description": "Chercher les lettres de vos prénoms dans la maison",
       "instructions": [
-        "1. Choisissez une lettre cible",
-        "2. « Trouve un objet qui commence par le B ! »",
-        "3. Cherchez dans la zone définie",
-        "4. Montrez ou rapportez les objets trouvés",
-        "5. Discutez du son de la lettre"
+        "1. Écrivez la première lettre de son prénom sur un papier",
+        "2. Cherchez-la ensemble : sur un livre, un paquet de céréales, un pull",
+        "3. À chaque trouvaille : « Encore elle ! »",
+        "4. Cherchez ensuite la première lettre de votre prénom, ou de celui de papi"
       ],
       "ageGroup": "3-5",
       "duration": 15,
       "location": "à l'intérieur",
       "materials": [
-        "cartes de l'alphabet (facultatif)"
+        "papier",
+        "crayon"
       ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
@@ -685,7 +635,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Définissez des limites claires pour la recherche",
-      "parentTips": "Insistez sur le son de la lettre (« bbb ») plutôt que sur son nom",
+      "parentTips": "C'est une chasse au trésor, pas une leçon : arrêtez dès que ce n'est plus drôle.",
       "variations": [
         "Lettres majuscules/minuscules",
         "Dessinez la lettre"
@@ -696,7 +646,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3015",
@@ -800,13 +750,12 @@
     {
       "id": "3021",
       "title": "L'école des peluches",
-      "description": "Jeu de rôle où l'on enseigne à ses jouets",
+      "description": "L'enfant fait la classe, et vous êtes assis parmi les élèves",
       "instructions": [
-        "1. Installez les peluches comme des élèves",
-        "2. Préparez une leçon simple (lettres, chiffres)",
-        "3. Faites une ardoise et une règle avec ce que vous avez",
-        "4. Posez des questions aux élèves-jouets",
-        "5. Donnez des « notes » ou des autocollants"
+        "1. Installez les peluches en rang, et asseyez-vous avec elles",
+        "2. L'enfant enseigne ce qu'il veut : une chanson, les couleurs, comment sauter",
+        "3. Levez la main, posez des questions farfelues, trompez-vous",
+        "4. À la récré, tout le monde prend un goûter"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -836,7 +785,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Vérifiez qu'aucun jouet n'a de petites pièces qui se détachent",
-      "parentTips": "Laissez l'enfant décider du programme",
+      "parentTips": "En jouant à l'école, l'enfant rejoue sa journée. Écoutez bien : vous apprendrez peut-être comment elle s'est passée.",
       "variations": [
         "Cours de dessin ou de musique",
         "Remise des diplômes de fin d'année"
@@ -847,7 +796,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3022",
@@ -901,21 +850,19 @@
     },
     {
       "id": "3023",
-      "title": "Marcher sur la ligne",
-      "description": "Marcher en équilibre sur une ligne de scotch",
+      "title": "Le pont aux crocodiles",
+      "description": "La ligne est un pont, et le tapis est plein de crocodiles",
       "instructions": [
-        "1. Créez une ligne droite avec du scotch",
-        "2. Entraînez-vous à marcher talon-pointe",
-        "3. Corsez le défi avec un petit sac de riz sur la tête",
-        "4. Essayez de marcher à reculons ou sur le côté",
-        "5. Créez des parcours en zigzag"
+        "1. Collez une ligne de scotch au sol : c'est le pont sur la rivière",
+        "2. Traversez ensemble, main dans la main, très prudemment",
+        "3. Maintenant, vous vacillez : « Au secours, un crocodile ! » L'enfant vous tient la main pour vous sauver",
+        "4. Essayez à reculons, sur la pointe des pieds, ou en ramenant une peluche saine et sauve"
       ],
       "ageGroup": "3-5",
       "duration": 10,
       "location": "any",
       "materials": [
-        "scotch de masquage",
-        "petit sac de riz"
+        "scotch de masquage"
       ],
       "prep": "rapide",
       "parentEnergy": "faible",
@@ -935,10 +882,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Prenez du scotch peu collant (de peintre)",
-      "parentTips": "Commencez avec des lignes larges pour les débutants",
+      "parentTips": "À cet âge, sauver un adulte, c'est un sentiment formidable.",
       "variations": [
-        "Concours d'équilibre",
-        "Ajouter des obstacles"
+        "Faire un pont qui tourne",
+        "Ajouter des coussins : ce sont des îles pour se reposer"
       ],
       "source": "original",
       "tags": [
@@ -946,7 +893,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3024",
@@ -1002,13 +949,12 @@
     {
       "id": "3025",
       "title": "Chemin des textures",
-      "description": "Un parcours pieds nus pour découvrir les matières",
+      "description": "Un chemin à sentir avec les pieds, guidé par l'enfant",
       "instructions": [
-        "1. Fixez des matériaux au sol avec du scotch",
-        "2. Alignez les matières les unes après les autres",
-        "3. Marchez pieds nus lentement",
-        "4. Décrivez chaque sensation",
-        "5. Comparez les différentes textures"
+        "1. Posez une serviette, du papier alu et du tissu en ligne, et scotchez-les au sol",
+        "2. Marchez dessus pieds nus, main dans la main : « C'est doux ? Ça chatouille ? C'est froid ? »",
+        "3. Échangez : vous fermez les yeux et l'enfant vous guide, doucement",
+        "4. Choisissez votre étape préférée et posez-y vos pieds, ensemble"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -1039,7 +985,7 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Vérifiez l'absence de bords coupants sur les matériaux",
-      "parentTips": "Donnez des mots pour les sensations (rugueux, lisse, piquant)",
+      "parentTips": "Il n'y a pas de bon mot : « on dirait du pain grillé » est une réponse parfaite.",
       "variations": [
         "Devinez les textures les yeux bandés",
         "Version avec les mains"
@@ -1050,7 +996,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3026",
@@ -1209,13 +1155,12 @@
     {
       "id": "3029",
       "title": "La météo des émotions",
-      "description": "Dire ce qu'on ressent avec la météo : soleil, nuage, orage",
+      "description": "Se raconter comment on se sent, avec le soleil, les nuages et l'orage",
       "instructions": [
-        "1. Expliquez : « Quand je suis content, il fait soleil en moi »",
-        "2. « Quel temps fait-il dans ton cœur ? »",
-        "3. Dessinez le temps correspondant",
-        "4. Mimez les mouvements de la météo",
-        "5. Parlez de comment votre météo change dans la journée"
+        "1. Commencez : « Moi, aujourd'hui, c'est un peu nuageux, parce que j'ai mal dormi »",
+        "2. « Et toi, quel temps fait-il à l'intérieur ? »",
+        "3. Dessinez vos deux météos côte à côte, ou mimez-les",
+        "4. Pour finir : « Qu'est-ce qui ferait venir un peu de soleil ? » Souvent, un câlin"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -1244,7 +1189,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Accueillez toutes les émotions, sans les juger",
-      "parentTips": "Montrez l'exemple en partageant votre propre météo intérieure",
+      "parentTips": "Ne cherchez pas à chasser l'orage. Dire « ça gronde, je suis là » suffit.",
       "variations": [
         "Bulletin météo de la journée",
         "Carte des émotions de la famille"
@@ -1255,7 +1200,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3031",
@@ -1305,58 +1250,6 @@
         "movement"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3032",
-      "title": "La route en papier bulle",
-      "description": "Jeu sensoriel avec des véhicules sur du papier bulle",
-      "instructions": [
-        "1. Déroulez le papier bulle sur le sol",
-        "2. Fixez les bords avec du scotch",
-        "3. Faites rouler les véhicules-jouets dessus",
-        "4. Créez des routes et des villes",
-        "5. Écoutez les petits « pop » sous les roues"
-      ],
-      "ageGroup": "3-5",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [
-        "papier bulle",
-        "véhicules-jouets"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "minimal",
-      "messLevel": "faible",
-      "noiseLevel": "modéré",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "sensoriel"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Surveillez pour éviter que le papier bulle ne soit mis à la bouche",
-      "parentTips": "Ajoutez des cubes pour construire une ville",
-      "variations": [
-        "Comparer avec d'autres matières",
-        "Jeu de loto sonore"
-      ],
-      "source": "sensory",
-      "tags": [
-        "sensory",
-        "pretend-play"
-      ],
-      "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -1413,63 +1306,14 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "3034",
-      "title": "Les icebergs",
-      "description": "Défi d'équilibre sur des assiettes en carton",
-      "instructions": [
-        "1. Placez les assiettes au sol comme des « icebergs »",
-        "2. Avancez d'assiette en assiette",
-        "3. Enlevez des assiettes pour augmenter la difficulté",
-        "4. « Ne tombe pas dans l'océan ! »",
-        "5. Essayez de porter des objets en équilibre"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "assiettes en carton"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "faible",
-      "noiseLevel": "modéré",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Sur un sol glissant, fixez les assiettes avec du scotch",
-      "parentTips": "Avec des assiettes de couleur : « Saute sur une bleue ! »",
-      "variations": [
-        "Icebergs musicaux",
-        "Version relais par équipe"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "3035",
       "title": "Chasse à l'aimant",
-      "description": "Qu'est-ce qui colle à l'aimant ?",
+      "description": "Un jeu de devinettes avec un aimant, chacun son tour",
       "instructions": [
-        "1. Devinez si c'est magnétique ou non",
-        "2. Testez les objets de la maison avec un aimant",
-        "3. Faites deux tas : ça colle / ça ne colle pas",
-        "4. Parlez de vos découvertes",
-        "5. Cachez un objet dans une boîte : collera ou pas ?"
+        "1. Prenez la baguette aimantée et faites le tour de la cuisine ensemble",
+        "2. Avant chaque essai, chacun devine : « Ça va coller ? »",
+        "3. Trompez-vous de temps en temps : « Oh ! J'aurais parié que la cuillère en bois collerait ! »",
+        "4. Chacun cache un objet sous un torchon, et l'autre le teste"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -1495,7 +1339,7 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Utilisez uniquement une grosse baguette aimantée, jamais de petits aimants : avaler des aimants est une urgence médicale. Tenez-la à l'écart des appareils électroniques.",
-      "parentTips": "Commencez avec des objets métalliques évidents",
+      "parentTips": "Laissez l'enfant tenir l'aimant. Demander « Et toi, tu en penses quoi ? » vaut mieux qu'expliquer.",
       "variations": [
         "Jeu de pêche magnétique",
         "Combien de trombones l'aimant soulève-t-il ?"
@@ -1506,7 +1350,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3036",
@@ -1556,56 +1400,6 @@
         "pretend-play"
       ],
       "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3037",
-      "title": "Volley-ballon",
-      "description": "Échanges coopératifs de ballon",
-      "instructions": [
-        "1. Tendez de la ficelle entre des chaises comme filet",
-        "2. Gonflez un ballon de baudruche",
-        "3. Faites des échanges par-dessus le filet",
-        "4. Comptez les passes consécutives",
-        "5. Essayez de taper avec la tête, le coude, le genou"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "ballons de baudruche",
-        "ficelle"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "faible",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Les ballons de baudruche présentent un risque d'étouffement avant 8 ans : c'est l'adulte qui les gonfle, et on ramasse tout de suite les morceaux d'un ballon éclaté.",
-      "parentTips": "Baissez le filet pour les jeunes enfants",
-      "variations": [
-        "Plusieurs ballons",
-        "Défis à une main"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -1758,21 +1552,20 @@
     },
     {
       "id": "3042",
-      "title": "Relais de la cuillère",
-      "description": "Défi d'équilibre et de coordination",
+      "title": "Patate à la mer !",
+      "description": "Une pomme de terre voyage de cuillère en cuillère, sans les mains",
       "instructions": [
-        "1. Marquez le départ et l'arrivée",
-        "2. Posez un objet sur la cuillère",
-        "3. Marchez prudemment jusqu'à l'arrivée",
-        "4. Passez la cuillère au joueur suivant",
-        "5. Faites la course sans faire tomber l'objet"
+        "1. Prenez chacun une grande cuillère, et posez une petite pomme de terre sur l'une d'elles",
+        "2. Passez-la dans l'autre cuillère sans la toucher",
+        "3. Quand elle tombe : « Patate à la mer ! », et on recommence en riant",
+        "4. Traversez toute la pièce comme ça, ensemble"
       ],
       "ageGroup": "3-5",
       "duration": 10,
       "location": "à l'intérieur",
       "materials": [
-        "cuillères",
-        "petits objets"
+        "grandes cuillères",
+        "une petite pomme de terre (plus de 4 cm)"
       ],
       "prep": "rapide",
       "parentEnergy": "moyenne",
@@ -1792,10 +1585,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilisez des objets de plus de 4 cm",
-      "parentTips": "Commencez avec des objets légers",
+      "parentTips": "Vous êtes dans la même équipe : seule la patate peut perdre.",
       "variations": [
-        "Parcours d'obstacles",
-        "Porter la cuillère dans la bouche ou à l'envers"
+        "Contourner une chaise, enjamber un coussin",
+        "Essayer avec une boule de chaussettes"
       ],
       "source": "original",
       "tags": [
@@ -1803,18 +1596,17 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3043",
-      "title": "Transvaser à la pince",
-      "description": "Attraper de petits objets avec une pince",
+      "title": "Le nounours affamé",
+      "description": "Une peluche affamée, nourrie à la pince",
       "instructions": [
-        "1. Préparez des bols avec de petits objets",
-        "2. Montrez comment utiliser les pinces",
-        "3. Transférez les objets entre les bols",
-        "4. Faites une course contre la montre",
-        "5. Essayez la pince à linge ou la pince à sucre"
+        "1. Installez une peluche devant un bol vide : elle meurt de faim",
+        "2. L'enfant la nourrit avec la pince : boules de chaussettes, gros cubes, un citron",
+        "3. Vous faites sa voix : « Miam ! Encore ! Oh non, pas le citron ! »",
+        "4. Puis échangez : l'enfant fait la voix et vous servez"
       ],
       "ageGroup": "3-5",
       "duration": 10,
@@ -1844,7 +1636,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Utilisez des objets de plus de 4 cm",
-      "parentTips": "Commencez avec des objets faciles à attraper",
+      "parentTips": "Plus la voix est drôle, plus le jeu dure, et les mains travaillent sans s'en apercevoir.",
       "variations": [
         "Tri par couleur",
         "Créer des motifs"
@@ -1855,18 +1647,17 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3044",
       "title": "La parade des jouets",
-      "description": "Organiser un grand défilé de jouets",
+      "description": "Un défilé de jouets, et vous êtes au micro",
       "instructions": [
-        "1. Alignez les jouets le long du « parcours du défilé »",
-        "2. Ajoutez des décorations (guirlandes, drapeaux)",
-        "3. Mettez une musique de fanfare",
-        "4. Déplacez les jouets le long du parcours",
-        "5. Commentez le défilé comme à la radio"
+        "1. Alignez les jouets ensemble, dans le couloir ou sur le tapis",
+        "2. L'enfant les fait avancer, l'un après l'autre",
+        "3. Vous commentez en direct : « Et voici l'éléphant, venu tout droit de la chambre ! »",
+        "4. Pour finir, défilez vous-mêmes en saluant la foule"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -1895,7 +1686,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Dégagez le passage pour ne pas trébucher",
-      "parentTips": "Utilisez du scotch de masquage pour tracer le parcours",
+      "parentTips": "Demandez une interview : « Dites-nous, comment l'éléphant s'est-il préparé ? » L'enfant fera le reste.",
       "variations": [
         "Défilés à thème",
         "Une tribune de peluches spectatrices"
@@ -1906,18 +1697,17 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "3045",
-      "title": "La plus haute tour",
-      "description": "Qui construira la tour la plus haute ?",
+      "title": "Notre tour à deux",
+      "description": "Une seule tour, construite à deux, cube après cube",
       "instructions": [
-        "1. Donnez à chacun le même nombre de cubes",
-        "2. Chronométrez (3 à 5 minutes)",
-        "3. Construisez la tour la plus haute qui tienne debout",
-        "4. Mesurez la hauteur à la fin du temps",
-        "5. Cherchez ensemble ce qui fait tenir une tour"
+        "1. Ajoutez chacun votre tour un cube sur la même tour",
+        "2. Retenez votre souffle et chuchotez : « Attention, elle bouge… »",
+        "3. Quand elle tombe, criez ensemble « Badaboum ! »",
+        "4. Recommencez : arrivera-t-elle au genou de l'enfant, au ventre, puis au nez ?"
       ],
       "ageGroup": "3-5",
       "duration": 15,
@@ -1944,7 +1734,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Prenez des cubes de plus de 4 cm",
-      "parentTips": "Mettez l'accent sur la coopération dans les manches suivantes",
+      "parentTips": "La chute est le meilleur moment. Laissez l'enfant décider quand la faire tomber.",
       "variations": [
         "Construire un château, un pont",
         "Test de stabilité « tremblement de terre »"
@@ -1955,57 +1745,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "3046",
-      "title": "Glissade sur le tapis",
-      "description": "Une course en glissant sur des taies d'oreiller",
-      "instructions": [
-        "1. Dégagez un couloir de parquet ou de lino",
-        "2. Asseyez-vous sur des taies d'oreiller",
-        "3. Avancez en vous poussant jusqu'à la ligne d'arrivée",
-        "4. Faites la course, chacun dans son couloir",
-        "5. Essayez différentes techniques de glisse"
-      ],
-      "ageGroup": "3-5",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "taies d'oreiller"
-      ],
-      "prep": "none",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "faible",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jour de pluie"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Évitez le carrelage : on peut se cogner",
-      "parentTips": "Utilisez des taies d'oreiller à fond lisse",
-      "variations": [
-        "Parcours d'obstacles",
-        "Course de relais"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos3001",
@@ -2307,54 +2047,6 @@
       "lastUpdated": "2025-08-19T10:00:00Z"
     },
     {
-      "id": "sos3011",
-      "title": "Chasse aux nombres",
-      "description": "Cherchez et comptez des objets du quotidien",
-      "instructions": [
-        "1. Choisissez une catégorie (par exemple « les choses bleues »)",
-        "2. Réglez un minuteur sur 2 minutes",
-        "3. Trouvez et comptez les objets de cette catégorie",
-        "4. Comparez vos résultats"
-      ],
-      "ageGroup": "3-5",
-      "duration": 7,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "aucun",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "supermarché",
-        "salle d'attente"
-      ],
-      "skills": [
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "adapté-TDAH"
-      ],
-      "cost": "gratuit",
-      "repeatability": "souvent",
-      "seasonality": "any",
-      "safetyNotes": "Définissez les limites de l'espace de jeu",
-      "parentTips": "Adaptez la difficulté (jusqu'à 5 pour les plus jeunes)",
-      "variations": [
-        "Chasse aux textures",
-        "Chasse aux formes"
-      ],
-      "source": "montessori",
-      "tags": [
-        "cognitif"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
-    },
-    {
       "id": "sos3012",
       "title": "Histoire à deux voix",
       "description": "On construit une histoire en alternance",
@@ -2406,12 +2098,12 @@
     {
       "id": "sos3013",
       "title": "Tope-là silencieux",
-      "description": "Un code secret rien qu'à vous",
+      "description": "Un salut silencieux que vous êtes seuls à connaître",
       "instructions": [
-        "1. Inventez une poignée de main silencieuse",
-        "2. Créez 3 à 5 gestes à enchaîner",
-        "3. Entraînez-vous lentement",
-        "4. Faites votre « célébration silencieuse » finale"
+        "1. L'enfant invente un geste : deux doigts, la paume, le coude",
+        "2. Vous en ajoutez un, sans un mot",
+        "3. Refaites le tout lentement, jusqu'à le connaître par cœur",
+        "4. Resservez-vous-en plus tard : devant l'école, avant de dormir"
       ],
       "ageGroup": "3-5",
       "duration": 6,
@@ -2438,7 +2130,7 @@
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Évitez les zones sensibles",
-      "parentTips": "Ajoutez ses gestes préférés",
+      "parentTips": "Trois gestes suffisent. Ce qui compte, c'est qu'il n'appartienne qu'à vous.",
       "variations": [
         "Ajoutez des tapes de pied",
         "Créez une poignée de main familiale secrète"
@@ -2449,17 +2141,17 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos3014",
       "title": "Orchestre corporel",
-      "description": "Faites de la musique avec votre corps",
+      "description": "Le corps fait la musique, et l'enfant est le chef d'orchestre",
       "instructions": [
-        "1. Associez un son à une partie du corps (mains qui claquent = batterie)",
-        "2. Commencez un rythme simple ensemble",
-        "3. Ajoutez de la complexité petit à petit",
-        "4. Terminez par un « crescendo de l'orchestre »"
+        "1. Cherchez des sons ensemble : taper des mains, des pieds, claquer la langue, tapoter le ventre",
+        "2. L'enfant vous montre du doigt : vous jouez. Il baisse les mains : vous arrêtez",
+        "3. Doucement, fort, vite, lentement : suivez le chef à la lettre",
+        "4. Échangez, puis finissez par une grande révérence"
       ],
       "ageGroup": "3-5",
       "duration": 8,
@@ -2487,7 +2179,7 @@
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Évitez de claquer fort près des oreilles",
-      "parentTips": "Ajoutez des sons rigolos (bruits de bouche, prouts sous le bras)",
+      "parentTips": "Dans une salle d'attente, jouez du bout des doigts : c'est un concert secret.",
       "variations": [
         "Jouer des chansons connues",
         "Jouer tout doux, puis très fort"
@@ -2498,17 +2190,17 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos3015",
       "title": "La cabane imaginaire",
-      "description": "Construire une cabane… invisible",
+      "description": "Construire une cabane douillette à deux, rien qu'avec l'imagination",
       "instructions": [
-        "1. Décrivez des matériaux de construction imaginaires",
-        "2. « Construisez » la cabane avec des gestes",
-        "3. Décrivez les détails douillets de l'intérieur",
-        "4. Faites semblant de faire la sieste ou de lire dedans"
+        "1. Blottissez-vous : « On construit une cabane. Les murs sont en quoi ? »",
+        "2. Construisez-la avec les mains, en ajoutant chacun votre tour quelque chose : un tapis de mousse, une lampe-lune",
+        "3. Décidez qui a le droit d'entrer, et fermez la porte invisible",
+        "4. Chuchotez un moment à l'intérieur, ou fermez les yeux ensemble"
       ],
       "ageGroup": "3-5",
       "duration": 10,
@@ -2535,7 +2227,7 @@
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Assurez-vous d'avoir de la place pour les gestes",
-      "parentTips": "Utilisez un langage descriptif et apaisant",
+      "parentTips": "Ça marche au lit, dans le train ou un jour de rhume. Dites oui à toutes les idées, même au toit en chocolat.",
       "variations": [
         "Version fusée spatiale",
         "Version grotte sous-marine"
@@ -2546,7 +2238,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T10:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "bday3002",
@@ -2658,12 +2350,12 @@
     {
       "id": "play3001",
       "title": "Bac sensoriel",
-      "description": "Exploration tactile avec des matériaux du quotidien",
+      "description": "Les mains dans le riz, côte à côte",
       "instructions": [
-        "1. Remplissez un bac avec une base (riz, haricots, pâtes)",
-        "2. Ajoutez des gobelets, des cuillères et petits jouets",
-        "3. Laissez les enfants explorer les textures librement",
-        "4. Mettez une vieille nappe en dessous pour ranger plus vite"
+        "1. Posez un drap au sol, et dessus un bac de riz ou de pâtes",
+        "2. Plongez-y aussi vos mains, et faites couler les grains sur les doigts de l'autre",
+        "3. Cachez une petite voiture ou une cuillère, et cherchez-la du bout des doigts",
+        "4. Suivez l'idée de l'enfant : une soupe, un chantier, la pluie"
       ],
       "ageGroup": "3-5",
       "duration": 20,
@@ -2697,7 +2389,7 @@
       "repeatability": "souvent",
       "seasonality": "any",
       "safetyNotes": "Surveillez pour éviter que les petits éléments ne soient portés à la bouche.",
-      "parentTips": "Utilisez des matériaux plus gros pour les enfants qui portent encore tout à la bouche.",
+      "parentTips": "Vous n'avez rien à animer. Être là, les mains dedans, suffit.",
       "variations": [
         "Bacs à thème (chantier, océan)",
         "Bacs saisonniers"
@@ -2708,7 +2400,7 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "play3003",
@@ -5302,6 +4994,272 @@
         "art",
         "cooperative",
         "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q3001",
+      "title": "Le train du salon",
+      "description": "Des chaises en file, un petit conducteur, et vous êtes le voyageur aux cent questions.",
+      "instructions": [
+        "1. Alignez quelques chaises et dessinez les billets ensemble",
+        "2. L'enfant conduit, contrôle les billets et annonce les arrêts",
+        "3. Vous êtes le voyageur : « Pardon, ce train va bien sur la Lune ? »",
+        "4. À chaque arrêt, descendez une minute pour explorer : la plage (le tapis), la jungle (le couloir)",
+        "5. Au dernier trajet, tout le monde rentre, et le conducteur souhaite bonne nuit"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Quelques chaises",
+        "Du papier et des crayons"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "social",
+        "language",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Vous restez assis presque tout le jeu, et l'enfant décide de tout. Tout le monde y gagne.",
+      "variations": [
+        "Un avion, avec un goûter servi à bord",
+        "Un train de nuit : couvertures, lampe de poche et une histoire"
+      ],
+      "source": "original",
+      "tags": [
+        "pretend-play"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q3002",
+      "title": "Le salon de bain des animaux",
+      "description": "Les animaux en plastique viennent se laver, l'un après l'autre, et chacun a une histoire à raconter.",
+      "instructions": [
+        "1. Posez une bassine d'eau tiède sur une serviette, avec une éponge et une vieille brosse à dents",
+        "2. Vous amenez le premier client : « Bonjour, ce rhinocéros s'est roulé dans la boue »",
+        "3. L'enfant le lave pendant que vous faites sa voix : « Oh oui, derrière les oreilles ! »",
+        "4. Séchez chaque animal ensemble et alignez-les au soleil ou sur la serviette",
+        "5. Échangez : l'enfant amène les clients et fait les voix"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "Des animaux en plastique",
+        "Une bassine d'eau tiède",
+        "Une éponge et une vieille brosse à dents",
+        "Une serviette"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "medium",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "sensory",
+        "language"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Restez à côté de l'eau tout le temps, et videz la bassine dès que c'est fini.",
+      "parentTips": "L'eau apaise beaucoup d'enfants. Si vous n'avez plus d'idées de voix, lavez côte à côte, en silence.",
+      "variations": [
+        "Dehors l'été, avec de la vraie boue avant",
+        "Une station de lavage pour petites voitures"
+      ],
+      "source": "original",
+      "tags": [
+        "pretend-play",
+        "sensory"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q3003",
+      "title": "Moi, en grand",
+      "description": "Tracez-vous l'un l'autre sur une grande feuille, puis remplissez-la de tout ce qui vous rend unique.",
+      "instructions": [
+        "1. Scotchez des feuilles ensemble au sol, de la longueur de l'enfant",
+        "2. L'enfant s'allonge, bras écartés, et vous tracez doucement son contour",
+        "3. Remplissez-le côte à côte : les habits, le sourire, puis ce qu'il aime, dessiné dans le ventre",
+        "4. À vous : l'enfant trace votre main ou votre pied à côté des siens",
+        "5. Accrochez-le à une porte et présentez-le à la famille"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "De grandes feuilles ou du papier peint retourné",
+        "Des crayons ou feutres lavables",
+        "Du scotch"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "creative",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Dites ce que vous voyez : « Ces bras font de très bons câlins. » Les enfants retiennent ces mots-là.",
+      "variations": [
+        "Dehors, à la craie sur le sol",
+        "Recommencer l'an prochain, et comparer"
+      ],
+      "source": "original",
+      "tags": [
+        "art",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q3004",
+      "title": "La balade à la lampe de poche",
+      "description": "Une petite balade à la tombée de la nuit, main dans la main, et c'est l'enfant qui éclaire.",
+      "instructions": [
+        "1. Enfilez les manteaux par-dessus les pyjamas et confiez la lampe à l'enfant",
+        "2. C'est l'enfant qui guide et qui éclaire : une flaque, un chat, un numéro de maison",
+        "3. Arrêtez-vous, éteignez dix secondes et écoutez : « Tu entends quoi ? »",
+        "4. Cherchez la lune, ou comptez les fenêtres allumées",
+        "5. De retour, racontez-vous le meilleur moment, autour d'une boisson tiède"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [
+        "Une lampe de poche"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "walking",
+        "bedtime"
+      ],
+      "skills": [
+        "emotional",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Donnez-vous la main près de la route, et portez du clair ou du réfléchissant. N'éclairez jamais les yeux de quelqu'un.",
+      "parentTips": "Le noir fait moins peur quand on tient la lampe et une main. Dix minutes suffisent ce soir ? C'est très bien aussi.",
+      "variations": [
+        "Dans le jardin ou la cour, pour ne pas aller loin",
+        "Emmener une peluche qui a peur du noir, et la rassurer"
+      ],
+      "source": "original",
+      "tags": [
+        "nature",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "q3005",
+      "title": "Les pizzas rigolotes",
+      "description": "Chacun prépare une pizza à la tête de l'autre. Le dîner est prêt, et les fous rires aussi.",
+      "instructions": [
+        "1. Lavez-vous les mains, mettez un tablier et sortez deux petites pâtes et les garnitures",
+        "2. Regardez-vous bien : « Mes cheveux, c'est quoi ? Du fromage râpé ! »",
+        "3. Chacun fait le visage de l'autre : des olives pour les yeux, un poivron pour le sourire",
+        "4. L'adulte enfourne, et vous les regardez changer à travers la vitre",
+        "5. Dégustez-vous : « Je peux te croquer l'oreille ? »"
+      ],
+      "ageGroup": "3-5",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Deux petites pâtes à pizza (ou des tranches de pain)",
+        "Sauce tomate et fromage râpé",
+        "Olives dénoyautées, poivron, maïs"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "meal",
+        "rainy-day"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "L'adulte coupe et s'occupe du four. Coupez les olives en quatre dans la longueur. Laissez tiédir, et pensez aux allergies.",
+      "parentTips": "Il fallait bien faire à manger. Acceptez un nez bizarre et du fromage par terre.",
+      "variations": [
+        "Sur du pain de mie, en version express",
+        "Faire toute la famille, et deviner qui est qui"
+      ],
+      "source": "original",
+      "tags": [
+        "baking",
+        "bonding"
       ],
       "difficulty": 1,
       "popularity": 0.0,

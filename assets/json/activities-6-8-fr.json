@@ -1,69 +1,14 @@
 {
   "activities": [
     {
-      "id": "6000",
-      "title": "Ballon alphabet",
-      "description": "On se lance le ballon en récitant l'alphabet",
-      "instructions": [
-        "1. Mettez-vous en cercle, en extérieur",
-        "2. Lancez un ballon doux en disant les lettres dans l'ordre",
-        "3. Pour corser le jeu : épelez des mots entiers en demandant à chaque joueur de dire la lettre suivante",
-        "4. Si le ballon tombe, on reprend à la lettre où l'on s'était arrêté"
-      ],
-      "ageGroup": "6-8",
-      "duration": 5,
-      "location": "en extérieur",
-      "materials": [
-        "ballon doux"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "normal",
-        "playdate"
-      ],
-      "skills": [
-        "académique",
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assurez-vous que l'espace est dégagé et sans obstacles",
-      "parentTips": "Commencez par l'alphabet, puis passez aux mots. Félicitez l'effort plus que la réussite",
-      "variations": [
-        "En cercle assis s'il y a peu de place",
-        "Version avec les chiffres ou les tables",
-        "Mots sur un thème (animaux, aliments)"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement",
-        "academic"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
       "id": "6001",
-      "title": "Chaîne de papier",
-      "description": "Qui fera la plus longue guirlande en papier ?",
+      "title": "La guirlande des souvenirs",
+      "description": "Une guirlande où chaque anneau est un bon souvenir",
       "instructions": [
-        "1. Découpez le papier en bandes de 2,5 × 15 cm",
-        "2. Réglez un minuteur (10 à 15 min)",
-        "3. Formez des boucles en scotchant les extrémités",
-        "4. Passez chaque nouvelle bande dans la boucle précédente avant de la fermer",
-        "5. Mesurez la longueur totale quand le temps est écoulé"
+        "1. Découpez des bandes de papier de couleur ensemble",
+        "2. Sur chaque bande, écrivez ou dessinez un moment que vous avez aimé ensemble : la plage, les crêpes, un fou rire",
+        "3. Fermez la bande en anneau dans la précédente, en vous racontant le souvenir",
+        "4. Accrochez la guirlande, et ajoutez un anneau à chaque bon moment"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -97,11 +42,10 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Surveillez l'utilisation des ciseaux",
-      "parentTips": "Prédécoupez les bandes pour les débutants. Utilisez du papier recyclé",
+      "parentTips": "L'enfant n'aime pas écrire ? Il raconte, vous écrivez. Un petit dessin suffit aussi.",
       "variations": [
-        "Suites de couleurs imposées",
-        "Une guirlande géante en famille",
-        "Guirlande pour une fête"
+        "Une guirlande d'anniversaire : à chaque anneau, une chose qu'on aime chez la personne",
+        "Une guirlande pour compter les jours avant les vacances"
       ],
       "source": "traditional",
       "tags": [
@@ -110,7 +54,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6002",
@@ -228,13 +172,12 @@
     {
       "id": "6004",
       "title": "Parcours à la craie",
-      "description": "Un parcours dessiné à la craie dans la cour ou l'allée",
+      "description": "Chacun dessine la moitié du parcours, puis on se suit",
       "instructions": [
-        "1. Dessinez au sol un parcours de 10 à 15 étapes",
-        "2. Par exemple : des ronds où sauter, des lignes d'équilibre, des zigzags",
-        "3. Montrez chaque mouvement",
-        "4. Chronométrez le temps pour finir le parcours",
-        "5. Effacez et redessinez des étapes pour de nouveaux défis"
+        "1. L'un dessine la première moitié : des sauts, des zigzags, une ligne d'équilibre",
+        "2. L'autre ajoute la suite, avec une étape loufoque",
+        "3. L'enfant passe en premier et vous montre comment faire",
+        "4. Vous le suivez en faisant exactement pareil, soupirs compris"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -262,7 +205,7 @@
       "repeatability": "many",
       "seasonality": "spring|summer|fall",
       "safetyNotes": "Évitez les surfaces glissantes. Portez des chaussures fermées",
-      "parentTips": "Glissez des apprentissages : marelle avec des chiffres, sauts sur des formes",
+      "parentTips": "Pas de chrono. C'est l'étape loufoque (tourner comme une machine à laver ?) dont tout le monde se souviendra.",
       "variations": [
         "Une couleur = un mouvement",
         "Version « suivez le chef »",
@@ -274,7 +217,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6005",
@@ -553,13 +496,12 @@
     {
       "id": "6010",
       "title": "Ma bande dessinée",
-      "description": "Raconter une histoire en images",
+      "description": "Une BD, deux auteurs : une case chacun, à tour de rôle",
       "instructions": [
-        "1. Pliez une feuille de papier en 4 cases",
-        "2. Dessinez vos personnages dans la première case",
-        "3. Faites avancer l'histoire de case en case",
-        "4. Ajoutez des bulles de dialogue ou de pensée",
-        "5. Lisez-vous vos BD terminées"
+        "1. Pliez une feuille en quatre et choisissez un héros ensemble",
+        "2. L'un dessine la première case, sans rien expliquer",
+        "3. L'autre dessine la suite, et ainsi de suite",
+        "4. Lisez-la à voix haute ensemble, en faisant les voix"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -591,7 +533,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Proposez un début d'histoire. Des bonshommes bâtons, c'est parfait !",
+      "parentTips": "Vous ne savez pas dessiner ? Tant mieux : des bonshommes bâtons, ça met l'enfant à l'aise.",
       "variations": [
         "Les aventures de la famille, en plusieurs épisodes",
         "Comment est né votre super-héros",
@@ -604,7 +546,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6011",
@@ -768,13 +710,12 @@
     {
       "id": "6014",
       "title": "Masques en assiette en carton",
-      "description": "Fabriquer un masque avec une assiette en carton",
+      "description": "Chacun fait le masque de l'autre, puis on échange les rôles",
       "instructions": [
-        "1. Découpez les trous des yeux (adulte)",
-        "2. Décorez avec des feutres ou de la peinture",
-        "3. Ajoutez des cheveux en laine ou des oreilles en papier",
-        "4. Collez un bâtonnet de glace comme manche",
-        "5. Organisez une petite pièce de théâtre improvisée"
+        "1. Asseyez-vous face à face et regardez-vous bien",
+        "2. Chacun décore une assiette à la tête de l'autre : cheveux, taches de rousseur, lunettes",
+        "3. L'adulte découpe les yeux ; scotchez un bâton pour tenir le masque",
+        "4. Mettez les masques et soyez l'autre pendant cinq minutes : « Tu t'es brossé les dents ? »"
       ],
       "ageGroup": "6-8",
       "duration": 20,
@@ -804,7 +745,7 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "L'adulte découpe les yeux. Préférez un manche à un élastique",
-      "parentTips": "Montrez des exemples de personnages. Utilisez de la peinture lavable",
+      "parentTips": "Vous découvrirez comment l'enfant vous voit. Riez d'abord, réfléchissez-y plus tard.",
       "variations": [
         "Une famille d'animaux",
         "Masques d'émotions",
@@ -817,7 +758,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6015",
@@ -871,60 +812,6 @@
         "science"
       ],
       "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "6016",
-      "title": "Formes en laine",
-      "description": "Dessiner au sol avec un fil de laine",
-      "instructions": [
-        "1. Déroulez de la laine sur une surface plane",
-        "2. Tendez la laine entre des points fixes (pieds de chaise, pots)",
-        "3. Créez des formes qui s'entrecroisent",
-        "4. Prenez en photo vos formes terminées",
-        "5. Enroulez la laine pour la réutiliser"
-      ],
-      "ageGroup": "6-8",
-      "duration": 15,
-      "location": "à l'intérieur",
-      "materials": [
-        "laine colorée"
-      ],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "minimale",
-      "messLevel": "faible",
-      "noiseLevel": "calme",
-      "situations": [
-        "jour de pluie",
-        "jour de maladie"
-      ],
-      "skills": [
-        "cognitif",
-        "créatif"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly",
-        "autism-friendly"
-      ],
-      "cost": "faible",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Attention aux risques de trébuchement",
-      "parentTips": "Commencez par des formes simples. Utilisez du scotch de peintre pour les points d'ancrage",
-      "variations": [
-        "Formes en relief avec des pailles",
-        "Une grande fresque à plusieurs",
-        "Dessins de laine entre les arbres"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "art"
-      ],
-      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
@@ -1153,14 +1040,13 @@
     },
     {
       "id": "6023",
-      "title": "Défis de construction en briques",
-      "description": "Construire sur un thème tiré au sort",
+      "title": "Surprise en briques",
+      "description": "Chacun construit une surprise pour l'autre",
       "instructions": [
-        "1. Préparez des cartes de catégories (véhicules, bâtiments)",
-        "2. Réglez un minuteur (15 à 20 min)",
-        "3. Piochez une carte défi au hasard",
-        "4. Construisez quelque chose sur ce thème",
-        "5. Présentez vos créations en racontant leur histoire"
+        "1. Partagez les briques et asseyez-vous dos à dos",
+        "2. Chacun construit en secret quelque chose qui plairait à l'autre",
+        "3. Retournez-vous et devinez : « C'est un bateau ? Pour aller pêcher ? »",
+        "4. Dites-vous pourquoi vous l'avez choisi, puis réunissez les deux dans un même monde"
       ],
       "ageGroup": "6-8",
       "duration": 30,
@@ -1192,7 +1078,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Attention aux petites pièces si des tout-petits sont là",
-      "parentTips": "Prenez les créations en photo avant de les démonter ; ajoutez des objets du quotidien comme matériaux",
+      "parentTips": "Ce que l'enfant construit pour vous en dit long. Demandez à le garder sur votre table de nuit ce soir.",
       "variations": [
         "À deux : l'un construit les yeux fermés, l'autre guide",
         "La plus petite construction possible",
@@ -1204,7 +1090,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6024",
@@ -1312,13 +1198,12 @@
     {
       "id": "6026",
       "title": "Parcours d'obstacles à inventer",
-      "description": "Inventez un parcours avec ce qu'il y a à la maison",
+      "description": "L'enfant dessine le parcours, et vous êtes le pilote d'essai",
       "instructions": [
-        "1. Repérez des meubles stables pour le parcours",
-        "2. Concevez un enchaînement : ramper sous, sauter par-dessus, tenir en équilibre",
-        "3. Chronométrez le parcours de chaque participant",
-        "4. Modifiez le parcours pour de nouveaux défis",
-        "5. Récompensez l'obstacle le plus créatif"
+        "1. Confiez à l'enfant les coussins, les chaises et le scotch, et laissez-le imaginer",
+        "2. Vérifiez ensemble que rien ne glisse ni ne bascule",
+        "3. Passez en premier, en suivant ses consignes à la lettre",
+        "4. Puis faites-le tous les deux, côte à côte ou main dans la main"
       ],
       "ageGroup": "6-8",
       "duration": 45,
@@ -1350,7 +1235,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Protégez les angles pointus ; laissez de la place entre les obstacles",
-      "parentTips": "Utilisez du scotch de peintre pour les marques au sol ; glissez un peu de calcul (comptez les sauts)",
+      "parentTips": "Résistez à l'envie d'améliorer son plan. Commander un adulte, c'est tout l'intérêt du jeu.",
       "variations": [
         "Parcours à thème (école d'espions)",
         "Les yeux fermés, guidé par la voix d'un autre",
@@ -1362,7 +1247,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6028",
@@ -1528,14 +1413,13 @@
     },
     {
       "id": "6031",
-      "title": "Lancer de précision",
-      "description": "Viser des cibles qui rapportent des points",
+      "title": "Lancers loufoques",
+      "description": "Un jeu de lancer où l'on remplit les cibles ensemble",
       "instructions": [
-        "1. Disposez des cerceaux ou contenants à différentes distances",
-        "2. Donnez une valeur en points à chaque cible",
-        "3. Lancez à tour de rôle les petits sacs",
-        "4. Additionnez les scores",
-        "5. Reculez la ligne de lancer pour corser le jeu"
+        "1. Posez quelques cerceaux ou des boîtes, tout près et plus loin",
+        "2. Avant chaque lancer, l'autre décide comment : de l'autre main, assis, par-dessus l'épaule",
+        "3. Applaudissez chaque lancer, surtout les plus ratés",
+        "4. Essayez de remplir toutes les cibles à vous deux"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -1563,11 +1447,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Fixez une règle : on ramasse seulement quand tout le monde a lancé",
-      "parentTips": "Ajustez les distances selon l'âge et les compétences ; utilisez des paniers à linge comme cibles",
+      "parentTips": "Laissez l'enfant choisir vos lancers : plus ils sont difficiles, plus il rira.",
       "variations": [
-        "Lancer les yeux fermés, guidé par la voix",
-        "Cibles mouvantes",
-        "Un peu de calcul (on double les points)"
+        "Lancer tous les deux en même temps sur la même cible",
+        "Lancer les yeux fermés, guidé par la voix de l'autre"
       ],
       "source": "traditional",
       "tags": [
@@ -1575,7 +1458,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6032",
@@ -1631,22 +1514,18 @@
     },
     {
       "id": "6033",
-      "title": "Chasse aux maths",
-      "description": "Chercher des formes et des chiffres autour de soi",
+      "title": "La promenade des formes",
+      "description": "Une promenade où l'on regarde sa rue comme si elle était nouvelle",
       "instructions": [
-        "1. Créez une liste de formes et de motifs à trouver",
-        "2. Promenez-vous dans le quartier et notez vos découvertes",
-        "3. Photographiez les formes trouvées",
-        "4. Classez vos trouvailles",
-        "5. Créez un collage de vos découvertes mathématiques"
+        "1. Chacun choisit une forme pour l'autre : ronds, triangles, rayures",
+        "2. Marchez et montrez-les : une plaque d'égout, un toit, un passage piéton",
+        "3. Regardez en l'air et par terre : les plus belles ne sont jamais à hauteur des yeux",
+        "4. À la maison, chacun dit quelle trouvaille il a préférée"
       ],
       "ageGroup": "6-8",
       "duration": 30,
       "location": "en extérieur",
-      "materials": [
-        "appareil photo ou téléphone",
-        "carnet"
-      ],
+      "materials": [],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "moyenne",
@@ -1667,11 +1546,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Restez ensemble",
-      "parentTips": "Adaptez la liste à son âge ; ajoutez des choses à mesurer en pas",
+      "parentTips": "Le retour de l'école devient un jeu. Une seule rue suffit largement.",
       "variations": [
-        "Chasse aux angles des bâtiments",
-        "Défis calcul au marché ou au supermarché",
-        "Chercher des choses symétriques"
+        "Chercher plutôt des lettres ou des chiffres",
+        "Prendre trois photos et faire deviner l'endroit à la famille"
       ],
       "source": "montessori",
       "tags": [
@@ -1680,74 +1558,17 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "6035",
-      "title": "Planches à toucher",
-      "description": "Des cartes à toucher de toutes les matières",
-      "instructions": [
-        "1. Découpez du carton en carrés de la taille d'une main",
-        "2. Collez différentes textures (papier de verre, velours)",
-        "3. Disposez-les en grille",
-        "4. Les yeux fermés, devinez chaque matière au toucher",
-        "5. Retrouvez d'où vient chaque matière"
-      ],
-      "ageGroup": "6-8",
-      "duration": 30,
-      "location": "à l'intérieur",
-      "materials": [
-        "carton",
-        "chutes de tissu",
-        "objets naturels"
-      ],
-      "prep": "extended",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "minimale",
-      "messLevel": "moyen",
-      "noiseLevel": "calme",
-      "situations": [
-        "jour de maladie",
-        "au coucher"
-      ],
-      "skills": [
-        "sensory",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "sensory-friendly",
-        "autism-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "few",
-      "seasonality": "any",
-      "safetyNotes": "Assurez-vous que les matériaux sont bien collés ; évitez les petits objets détachés",
-      "parentTips": "Ajoutez des matières de la maison (papier bulle) ; cherchez les mots justes (rugueux, soyeux)",
-      "variations": [
-        "Matières chaudes ou froides au toucher",
-        "Associer des odeurs",
-        "Matières qui font du bruit"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6036",
       "title": "Mon pluviomètre",
-      "description": "Fabriquer un pluviomètre pour mesurer la pluie",
+      "description": "Fabriquer un pluviomètre, puis parier ensemble chaque soir",
       "instructions": [
-        "1. Coupez le haut d'une bouteille en plastique",
-        "2. Inversez le haut dans la base pour créer un entonnoir",
-        "3. Marquez des lignes de mesure avec un marqueur permanent",
-        "4. Posez-le dehors, dans un endroit dégagé",
-        "5. Notez chaque jour la hauteur d'eau"
+        "1. L'adulte coupe le haut de la bouteille et le retourne comme un entonnoir",
+        "2. Tracez ensemble un trait par centimètre, et posez-la dehors, loin des arbres",
+        "3. Chaque soir, chacun devine : « Ça montera jusqu'où, demain ? »",
+        "4. Allez voir ensemble le matin, en pyjama et en bottes"
       ],
       "ageGroup": "6-8",
       "duration": 15,
@@ -1776,7 +1597,7 @@
       "repeatability": "many",
       "seasonality": "spring|summer|fall",
       "safetyNotes": "Un adulte doit couper la bouteille ; surveillez l'utilisation du marqueur",
-      "parentTips": "Comparez avec la météo annoncée ; faites un petit graphique",
+      "parentTips": "Cette visite de deux minutes dehors, chaque matin, c'est elle la vraie activité.",
       "variations": [
         "Fabriquer une manche à air",
         "Tenir un carnet météo",
@@ -1788,61 +1609,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "6039",
-      "title": "Programme ta danse",
-      "description": "Une danse « codée » avec des cartes flèches",
-      "instructions": [
-        "1. Faites des cartes avec des flèches (←→↑↓)",
-        "2. Alignez 5 à 8 cartes",
-        "3. Dansez la suite de mouvements",
-        "4. Corrigez les erreurs",
-        "5. Inventez une chorégraphie à plusieurs"
-      ],
-      "ageGroup": "6-8",
-      "duration": 20,
-      "location": "à l'intérieur",
-      "materials": [
-        "cartes avec flèches (←→↑↓)",
-        "lecteur de musique"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "élevée",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jour de pluie",
-        "playdate"
-      ],
-      "skills": [
-        "cognitif",
-        "moteur"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Dégagez un grand espace ; retirez les objets fragiles",
-      "parentTips": "Commencez par des mouvements simples ; puis accélérez le rythme",
-      "variations": [
-        "Guider quelqu'un dans un parcours avec les cartes",
-        "À deux, en miroir",
-        "Ajouter une carte « répéter 3 fois »"
-      ],
-      "source": "original",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6040",
@@ -2006,20 +1773,17 @@
     {
       "id": "6044",
       "title": "Charades des émotions",
-      "description": "Mimer des émotions sans parler",
+      "description": "Mimer une émotion, la deviner, et raconter la dernière fois",
       "instructions": [
-        "1. Écrivez des émotions sur des cartes (joyeux, déçu, fier)",
-        "2. Piochez une carte chacun son tour",
-        "3. Mimez l'émotion sans parler",
-        "4. Les autres devinent l'émotion",
-        "5. Parlez de ce qui montre chaque émotion (sourcils, épaules)"
+        "1. L'un pense à une émotion et la mime, sans un mot",
+        "2. L'autre devine",
+        "3. Celui qui a mimé raconte : « J'étais comme ça lundi, quand j'ai perdu mes clés »",
+        "4. Échangez. Pensez aussi aux plus drôles : fier, blasé, jaloux du chat"
       ],
       "ageGroup": "6-8",
       "duration": 15,
       "location": "à l'intérieur",
-      "materials": [
-        "cartes d'émotions"
-      ],
+      "materials": [],
       "prep": "rapide",
       "parentEnergy": "moyenne",
       "kidEnergy": "moyenne",
@@ -2041,7 +1805,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Évitez les émotions trop fortes ; gardez un ton positif",
-      "parentTips": "Montrez des expressions subtiles ; faites le lien avec ce que vous vivez",
+      "parentTips": "Commencez par une vraie petite émotion à vous. C'est ce qui autorise l'enfant à raconter les siennes.",
       "variations": [
         "Mimer ce qui aide à se calmer",
         "Mimer une situation (on a perdu son doudou)",
@@ -2054,7 +1818,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "6045",
@@ -2106,62 +1870,6 @@
         "pretend-play"
       ],
       "difficulty": 4,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "6046",
-      "title": "Carnet météo",
-      "description": "Observer et noter la météo chaque jour",
-      "instructions": [
-        "1. Préparez un tableau météo",
-        "2. Notez chaque jour la température et le temps",
-        "3. Dessinez les nuages",
-        "4. Notez la direction du vent",
-        "5. Comparez d'une semaine à l'autre"
-      ],
-      "ageGroup": "6-8",
-      "duration": 10,
-      "location": "en extérieur",
-      "materials": [
-        "carnet",
-        "crayons",
-        "thermomètre"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "normal",
-        "morning"
-      ],
-      "skills": [
-        "académique",
-        "science"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Observez depuis un endroit sûr (balcon, jardin)",
-      "parentTips": "Gardez le carnet près de la fenêtre ; parlez des saisons et du climat",
-      "variations": [
-        "Suivre un arbre au fil des saisons",
-        "Jouer à prévoir la météo du lendemain",
-        "Comparer le soleil et l'ombre"
-      ],
-      "source": "montessori",
-      "tags": [
-        "science",
-        "nature"
-      ],
-      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"
     },
@@ -2327,105 +2035,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos6103",
-      "title": "Histoire de A à Z",
-      "description": "Une histoire où chaque phrase suit l'alphabet",
-      "instructions": [
-        "1. Commencez par une phrase en A (« Alors, un ours arriva… »)",
-        "2. La personne suivante continue avec une phrase en B",
-        "3. Continuez jusqu'au bout de l'alphabet",
-        "4. Construisez une histoire amusante ensemble"
-      ],
-      "ageGroup": "6-8",
-      "duration": 10,
-      "location": "any",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "trajet en voiture",
-        "salle d'attente",
-        "video-call"
-      ],
-      "skills": [
-        "cognitif",
-        "créatif"
-      ],
-      "specialNeeds": [
-        "autism-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Acceptez les mots inventés pour les lettres difficiles (K, W, Y)",
-      "variations": [
-        "Un seul mot par lettre",
-        "Limitez le temps par lettre"
-      ],
-      "source": "original",
-      "tags": [
-        "storytelling"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
-      "id": "sos6105",
-      "title": "Chasse aux textures",
-      "description": "Exploration sensorielle avec des objets du quotidien",
-      "instructions": [
-        "1. Choisissez une matière à trouver (rugueux, lisse, tout doux)",
-        "2. Réglez un minuteur sur 3 minutes",
-        "3. Trouvez des objets correspondants dans la maison",
-        "4. Comparez vos découvertes"
-      ],
-      "ageGroup": "6-8",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "normal",
-        "jour de pluie"
-      ],
-      "skills": [
-        "cognitif",
-        "sensory"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Pas d'objets fragiles ou dangereux",
-      "parentTips": "Commencez par des matières faciles",
-      "variations": [
-        "Chasse au chaud et au froid",
-        "Chasse aux couleurs"
-      ],
-      "source": "reggio-emilia",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos6106",
       "title": "Respire avec ton doudou",
       "description": "Respirer calmement avec une peluche sur le ventre",
@@ -2580,55 +2189,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos6109",
-      "title": "Gestes secrets",
-      "description": "Inventer un langage secret avec les mains",
-      "instructions": [
-        "1. Inventez 5 signes de la main (par exemple : coucou, pouce levé)",
-        "2. Face à face, reproduisez les gestes",
-        "3. Ajoutez de nouveaux signes progressivement",
-        "4. Enchaînez-les dans un ordre à retenir"
-      ],
-      "ageGroup": "6-8",
-      "duration": 5,
-      "location": "any",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "grocery-store",
-        "trajet en voiture"
-      ],
-      "skills": [
-        "social",
-        "moteur"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Respectez l'espace personnel",
-      "parentTips": "Commencez par des gestes simples",
-      "variations": [
-        "Mimer des émotions",
-        "Défi de vitesse"
-      ],
-      "source": "original",
-      "tags": [
-        "social"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos6110",
       "title": "Histoires de nuages",
       "description": "Jeu d'imagination en observant les nuages et les ombres",
@@ -2729,13 +2289,12 @@
     {
       "id": "sos6113",
       "title": "La toile des mercis",
-      "description": "Une toile de laine pour dire merci",
+      "description": "Une pelote passe de main en main, avec un merci",
       "instructions": [
-        "1. Asseyez-vous en cercle en tenant une pelote de laine",
-        "2. La première personne dit ce qui lui a fait plaisir aujourd'hui",
-        "3. Gardez le bout de laine, lancez la pelote à quelqu'un d'autre",
-        "4. Continuez jusqu'à former une toile",
-        "5. Tirez doucement pour sentir que tout est relié"
+        "1. Asseyez-vous par terre et tenez le bout de la laine",
+        "2. « Merci de m'avoir attendu ce matin. » Puis faites rouler la pelote vers quelqu'un, sans lâcher le fil",
+        "3. Cette personne dit merci à son tour, et la toile grandit",
+        "4. À la fin, tirez tous doucement : sentez comme vous êtes reliés"
       ],
       "ageGroup": "6-8",
       "duration": 10,
@@ -2765,7 +2324,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Attention aux risques de trébuchement avec la laine",
-      "parentTips": "Montrez l'exemple avec un merci précis",
+      "parentTips": "Petit et précis, c'est le mieux : « pour le stylo bleu que tu m'as prêté » touche plus que « pour ta gentillesse ».",
       "variations": [
         "Un thème par tour (famille, nature)",
         "Un seul mot chacun"
@@ -2776,7 +2335,7 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos6114",
@@ -2830,19 +2389,20 @@
     },
     {
       "id": "sos6115",
-      "title": "Relais des chaussettes",
-      "description": "Trier les chaussettes devient une course",
+      "title": "Les chaussettes jumelles",
+      "description": "Retrouver les paires au toucher, en bavardant",
       "instructions": [
-        "1. Placez des chaussettes mélangées dans un panier",
-        "2. Réglez un minuteur sur 3 minutes",
-        "3. Faites la course pour retrouver les paires",
-        "4. Empilez les paires bien rangées"
+        "1. Renversez les chaussettes propres dans une taie d'oreiller",
+        "2. L'un prend une chaussette, ferme les yeux et cherche sa jumelle en tâtonnant dans la taie",
+        "3. L'autre donne des indices : « Tu chauffes… C'est celle qui gratte ! »",
+        "4. Échangez jusqu'à ce que tout soit plié, ou que vous en ayez assez"
       ],
       "ageGroup": "6-8",
       "duration": 10,
       "location": "à l'intérieur",
       "materials": [
-        "panier de chaussettes propres"
+        "chaussettes propres",
+        "une taie d'oreiller"
       ],
       "prep": "none",
       "parentEnergy": "faible",
@@ -2866,10 +2426,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Choisissez des chaussettes aux motifs bien différents",
+      "parentTips": "Les mains occupées délient les langues : plier côte à côte, c'est un bon moment pour discuter.",
       "variations": [
-        "Défi les yeux fermés, au toucher",
-        "Triez par membre de la famille"
+        "Trier par membre de la famille",
+        "Chercher tous les deux en même temps dans la même taie"
       ],
       "source": "original",
       "tags": [
@@ -2877,7 +2437,7 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "bday6006",
@@ -3194,54 +2754,6 @@
       ],
       "source": "traditional",
       "tags": [],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "bday6019",
-      "title": "Jacques a dit",
-      "description": "Le grand classique pour écouter… et ne pas se faire piéger.",
-      "instructions": [
-        "1. Choisissez qui fait « Jacques ».",
-        "2. Jacques donne des ordres commençant par « Jacques a dit… » (par exemple « Jacques a dit : touche ton nez »).",
-        "3. Les joueurs ne doivent suivre que les ordres qui commencent par « Jacques a dit… ».",
-        "4. Si Jacques donne un ordre sans la phrase et qu'un joueur l'exécute, il fait un gage rigolo et revient dans le jeu."
-      ],
-      "ageGroup": "6-8",
-      "duration": 10,
-      "location": "any",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "anniversaire",
-        "rendez-vous jeu",
-        "video-call"
-      ],
-      "skills": [
-        "cognitif",
-        "moteur"
-      ],
-      "specialNeeds": [],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Soyez le premier Jacques pour montrer l'exemple. Des ordres absurdes rendent le jeu encore plus drôle.",
-      "variations": [
-        "Remplacez « Jacques » par le prénom de l'enfant fêté.",
-        "Augmentez la vitesse des ordres."
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-01-15T10:30:00Z"

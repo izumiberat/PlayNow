@@ -53,7 +53,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "2",
@@ -105,7 +106,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "3",
@@ -155,7 +157,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "4",
@@ -206,7 +209,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "5",
@@ -257,7 +261,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "6",
@@ -306,7 +311,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "7",
@@ -358,7 +364,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "8",
@@ -409,7 +416,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "9",
@@ -460,7 +468,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "10",
@@ -510,7 +519,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "11",
@@ -564,7 +574,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "12",
@@ -615,7 +626,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "13",
@@ -660,7 +672,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "14",
@@ -706,7 +719,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "15",
@@ -754,7 +768,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "16",
@@ -802,7 +817,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "17",
@@ -851,56 +867,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "18",
-      "title": "Garden explorer",
-      "description": "Sensory nature exploration",
-      "instructions": [
-        "1. Walk through garden holding baby",
-        "2. Guide hands to touch safe plants",
-        "3. Describe textures/smells",
-        "4. Name plants/insects simply"
-      ],
-      "ageGroup": "0-2",
-      "duration": 15,
-      "location": "outdoor",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "low",
-      "noiseLevel": "quiet",
-      "situations": [
-        "normal"
-      ],
-      "skills": [
-        "sensory",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "spring,summer,fall",
-      "safetyNotes": "Avoid toxic plants; wash hands after",
-      "parentTips": "Focus on high-contrast flowers",
-      "variations": [
-        "Plant sensory garden",
-        "Collect fallen petals"
-      ],
-      "source": "waldorf",
-      "tags": [
-        "nature",
-        "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "19",
@@ -951,7 +919,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "20",
@@ -1001,7 +970,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "21",
@@ -1050,7 +1020,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "22",
@@ -1100,17 +1071,18 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "23",
       "title": "Nursery rhyme time",
-      "description": "Musical storytelling with motions",
+      "description": "Songs and rhymes, face to face",
       "instructions": [
-        "1. Choose 2-3 simple rhymes",
-        "2. Sing with exaggerated expressions",
-        "3. Add hand motions",
-        "4. Pause for baby to respond"
+        "1. Sit baby on your lap, facing you",
+        "2. Sing a rhyme you know, slowly, with the actions",
+        "3. Stop just before the last word and wait: a look, a kick or a babble is an answer",
+        "4. Do it again as many times as baby asks"
       ],
       "ageGroup": "0-2",
       "duration": 10,
@@ -1137,7 +1109,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid overstimulation before naps",
-      "parentTips": "Repeat favourites for familiarity",
+      "parentTips": "No need to sing well: your voice is the favourite one. For words, open More, then Songs.",
       "variations": [
         "Invent verses with baby's name",
         "Whisper-sing for calm time"
@@ -1149,7 +1121,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 0
     },
     {
       "id": "24",
@@ -1195,17 +1168,18 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "25",
       "title": "Baby sign language",
-      "description": "A few simple signs before baby can talk",
+      "description": "A few simple signs, so you understand each other before the first words",
       "instructions": [
-        "1. Choose 3 key signs (milk, more, done)",
-        "2. Consistently sign during activities",
-        "3. Say word while signing",
-        "4. Respond to baby's attempts"
+        "1. Pick one sign to start with, such as \"more\"",
+        "2. Look at each other, say the word and make the sign, always at the same moment (at meals, for example)",
+        "3. When a little hand tries, even clumsily, answer straight away: \"You want more! Here you are\"",
+        "4. Add \"milk\", then \"all done\", when the first one has become your habit"
       ],
       "ageGroup": "0-2",
       "duration": 5,
@@ -1233,7 +1207,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Be patient - may take weeks for response",
+      "parentTips": "It can take weeks before baby signs back. Any wave of the hand is already a conversation.",
       "variations": [
         "Add emotion signs (happy, hurt)",
         "Combine with picture cards"
@@ -1244,7 +1218,8 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 1
     },
     {
       "id": "26",
@@ -1295,17 +1270,18 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "27",
       "title": "Colour tour",
-      "description": "Finding and naming one colour around the room",
+      "description": "A cuddly walk around the home, looking for one colour",
       "instructions": [
-        "1. Carry baby around room",
-        "2. Point to objects of one colour",
-        "3. Name colour repeatedly",
-        "4. Let baby touch identified items"
+        "1. Take baby in your arms, or hold a little hand",
+        "2. \"What if we looked for red?\" Go from room to room together",
+        "3. At each red thing, stop, name it and let baby touch it",
+        "4. Watch where baby's eyes go: if it's towards something blue, go there instead"
       ],
       "ageGroup": "0-2",
       "duration": 10,
@@ -1332,10 +1308,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Avoid small objects",
-      "parentTips": "Start with high-contrast colours (red/black)",
+      "parentTips": "The colour is only an excuse. What baby enjoys is being carried and hearing you talk.",
       "variations": [
-        "Create colour treasure hunts",
-        "Use coloured scarves"
+        "Next time, let baby's favourite toy choose the colour",
+        "Wave a scarf of the same colour as you go"
       ],
       "source": "montessori",
       "tags": [
@@ -1343,7 +1319,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 0
     },
     {
       "id": "28",
@@ -1392,7 +1369,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "29",
@@ -1443,7 +1421,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "30",
@@ -1493,56 +1472,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "32",
-      "title": "Where's baby?",
-      "description": "Peekaboo where baby is the one hiding",
-      "instructions": [
-        "1. Lay a light, airy cloth over the top of baby's head, for a moment only",
-        "2. Ask 'Where's baby?'",
-        "3. Wait 2-3 seconds",
-        "4. Whisk it away, or let baby pull it off: 'There you are!'"
-      ],
-      "ageGroup": "0-2",
-      "duration": 5,
-      "location": "indoor",
-      "materials": [
-        "breathable cloth"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "constant",
-      "messLevel": "none",
-      "noiseLevel": "loud",
-      "situations": [
-        "normal"
-      ],
-      "skills": [
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Never press the cloth on the nose or mouth, and take it off after 2 or 3 seconds. Put it away after playing.",
-      "parentTips": "Use translucent fabrics first",
-      "variations": [
-        "Partially cover favourite toy",
-        "Let baby pull cloth off"
-      ],
-      "source": "traditional",
-      "tags": [
-        "cognitive"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "34",
@@ -1589,7 +1520,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "35",
@@ -1637,17 +1569,18 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "36",
       "title": "Container play",
-      "description": "Filling, emptying and stacking containers",
+      "description": "Fill, empty, start again, and hand each other things",
       "instructions": [
-        "1. Provide various containers",
-        "2. Demonstrate filling/dumping",
-        "3. Add safe objects for play",
-        "4. Let baby explore independently"
+        "1. Sit on the floor together with a few boxes and some large toys",
+        "2. Let baby empty everything first: that's the best part",
+        "3. Hold out your hand: \"For me? Thank you!\" Then give it back",
+        "4. Drop a toy in with a \"plop!\" and wait for baby's turn"
       ],
       "ageGroup": "0-2",
       "duration": 15,
@@ -1678,7 +1611,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "All items must be too big to fit through a toilet roll tube",
-      "parentTips": "Rotate container types for novelty",
+      "parentTips": "Giving and taking back is baby's first conversation game. If baby is busy alone, just watch and enjoy.",
       "variations": [
         "Add sensory materials (crumpled paper)",
         "Nest containers"
@@ -1689,7 +1622,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 1
     },
     {
       "id": "37",
@@ -1741,7 +1675,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 3
     },
     {
       "id": "39",
@@ -1791,7 +1726,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "40",
@@ -1840,7 +1776,8 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 2
     },
     {
       "id": "41",
@@ -1890,7 +1827,8 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 2
     },
     {
       "id": "42",
@@ -1941,7 +1879,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 2
     },
     {
       "id": "43",
@@ -1991,17 +1930,18 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 3
     },
     {
       "id": "46",
       "title": "Cardboard box car",
-      "description": "Imaginative vehicle play",
+      "description": "A box, a little driver, and you as the engine",
       "instructions": [
-        "1. Decorate large box with crayons",
-        "2. Cut safe entry/exit openings",
-        "3. Place baby inside",
-        "4. Push gently while making engine sounds"
+        "1. Check the box for staples, then draw wheels on it together",
+        "2. Help your little driver climb in, with a cushion",
+        "3. \"Where are we going? To Grandma's? To the sea?\"",
+        "4. Push gently, making the engine noise, and stop at the red lights for a kiss"
       ],
       "ageGroup": "0-2",
       "duration": 15,
@@ -2030,7 +1970,7 @@
       "repeatability": "few",
       "seasonality": "any",
       "safetyNotes": "Avoid small decorations that could detach",
-      "parentTips": "Add soft blankets for comfort inside",
+      "parentTips": "Go slowly and keep a hand on the box. A few metres are enough for a big journey.",
       "variations": [
         "Create 'steering wheel' from paper plate",
         "Add paper plate wheels"
@@ -2041,58 +1981,8 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
-    },
-    {
-      "id": "47",
-      "title": "Indoor \"snowball\" fight",
-      "description": "Tactile sensory play with soft objects",
-      "instructions": [
-        "1. Crumple paper into large balls",
-        "2. Sit facing baby",
-        "3. Gently toss balls back and forth",
-        "4. Make soft impact sounds"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "white paper"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "medium",
-      "noiseLevel": "loud",
-      "situations": [
-        "normal",
-        "rainy-day"
-      ],
-      "skills": [
-        "motor",
-        "sensory"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Avoid face; use soft paper only",
-      "parentTips": "Start with slow-motion throws",
-      "variations": [
-        "Use different paper textures",
-        "Add coloured paper"
-      ],
-      "source": "original",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 3
     },
     {
       "id": "48",
@@ -2142,17 +2032,18 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "49",
       "title": "Sensory balance beam",
-      "description": "Walking along a tape line, holding hands",
+      "description": "Following a line of tape, hand in hand",
       "instructions": [
-        "1. Create straight line with tape",
-        "2. Hold baby's hands",
-        "3. Walk slowly along line",
-        "4. Cheer at completion"
+        "1. Stick a line of tape on the floor",
+        "2. Hold both hands and walk along it together, very slowly",
+        "3. At the end, a big hug or a twirl",
+        "4. Then swap: you walk the line and your little one shows you the way"
       ],
       "ageGroup": "0-2",
       "duration": 10,
@@ -2181,7 +2072,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Use painter's tape for easy removal",
-      "parentTips": "Make wide paths for beginners",
+      "parentTips": "For a child who is just starting to walk, make two lines like a road. Stepping off is part of the game.",
       "variations": [
         "Create curved paths",
         "Add texture changes"
@@ -2192,7 +2083,8 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 3
     },
     {
       "id": "50",
@@ -2243,7 +2135,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2025-01-15T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "sos1",
@@ -2293,7 +2186,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:00:00Z"
+      "lastUpdated": "2025-03-15T09:00:00Z",
+      "stage": 0
     },
     {
       "id": "sos2",
@@ -2342,7 +2236,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:05:00Z"
+      "lastUpdated": "2025-03-15T09:05:00Z",
+      "stage": 0
     },
     {
       "id": "sos3",
@@ -2393,7 +2288,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:10:00Z"
+      "lastUpdated": "2025-03-15T09:10:00Z",
+      "stage": 0
     },
     {
       "id": "sos5",
@@ -2442,7 +2338,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:20:00Z"
+      "lastUpdated": "2025-03-15T09:20:00Z",
+      "stage": 0
     },
     {
       "id": "sos6",
@@ -2494,7 +2391,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:25:00Z"
+      "lastUpdated": "2025-03-15T09:25:00Z",
+      "stage": 1
     },
     {
       "id": "sos8",
@@ -2544,7 +2442,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:35:00Z"
+      "lastUpdated": "2025-03-15T09:35:00Z",
+      "stage": 1
     },
     {
       "id": "sos9",
@@ -2595,7 +2494,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:40:00Z"
+      "lastUpdated": "2025-03-15T09:40:00Z",
+      "stage": 0
     },
     {
       "id": "sos11",
@@ -2645,7 +2545,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T09:50:00Z"
+      "lastUpdated": "2025-03-15T09:50:00Z",
+      "stage": 1
     },
     {
       "id": "sos13",
@@ -2695,7 +2596,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T10:00:00Z"
+      "lastUpdated": "2025-03-15T10:00:00Z",
+      "stage": 1
     },
     {
       "id": "sos14",
@@ -2745,69 +2647,18 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-03-15T10:05:00Z"
-    },
-    {
-      "id": "sos15",
-      "title": "Bottle Touch",
-      "description": "Temperature exploration",
-      "instructions": [
-        "1. Prepare warm and cool water bottles",
-        "2. Wrap each in thin cloth",
-        "3. Gently touch baby's skin with each",
-        "4. Describe temperatures"
-      ],
-      "ageGroup": "0-2",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "2 small bottles",
-        "water",
-        "thin cloths"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1",
-      "supervision": "active",
-      "messLevel": "low",
-      "noiseLevel": "quiet",
-      "situations": [
-        "sick-day",
-        "bedtime"
-      ],
-      "skills": [
-        "sensory",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Test temperatures on inner wrist first",
-      "parentTips": "Use mild temperature differences",
-      "variations": [
-        "Try different textured wraps"
-      ],
-      "source": "montessori",
-      "tags": [
-        "sensory"
-      ],
-      "difficulty": 1,
-      "popularity": 0.0,
-      "lastUpdated": "2025-03-15T10:10:00Z"
+      "lastUpdated": "2025-03-15T10:05:00Z",
+      "stage": 1
     },
     {
       "id": "bday4",
       "title": "Simple Colour Sorting",
-      "description": "Basic colour matching with large, chunky items",
+      "description": "Every ball goes home, with a big \"plop!\"",
       "instructions": [
-        "1. Set out different-coloured baskets",
-        "2. Provide coloured blocks or balls",
-        "3. Demonstrate placing items in matching baskets",
-        "4. Praise attempts without correction"
+        "1. Put out two baskets of different colours and some large balls or blocks",
+        "2. Pick up a red one: \"Where does it live? In the red house!\" Plop!",
+        "3. Hold out the next one and let your toddler choose the basket",
+        "4. When everything is in, tip it all out together and start again"
       ],
       "ageGroup": "0-2",
       "duration": 15,
@@ -2839,7 +2690,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure all items are too large to choke on",
-      "parentTips": "Start with just 2-3 colours for younger toddlers",
+      "parentTips": "Don't correct: a blue ball visiting the red house is funny too.",
       "variations": [
         "Sorting by texture",
         "Adding sound elements"
@@ -2851,7 +2702,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 3
     },
     {
       "id": "bday8",
@@ -2904,7 +2756,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2025-08-20T10:30:00Z",
+      "stage": 3
     },
     {
       "id": "bday9",
@@ -2957,7 +2810,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2025-08-20T10:30:00Z",
+      "stage": 3
     },
     {
       "id": "bday11",
@@ -3011,7 +2865,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2025-08-20T10:30:00Z",
+      "stage": 2
     },
     {
       "id": "bday12",
@@ -3064,7 +2919,8 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2025-08-20T10:30:00Z",
+      "stage": 0
     },
     {
       "id": "bday13",
@@ -3116,7 +2972,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2025-08-20T10:30:00Z",
+      "stage": 3
     },
     {
       "id": "bday14",
@@ -3170,7 +3027,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-20T10:30:00Z"
+      "lastUpdated": "2025-08-20T10:30:00Z",
+      "stage": 1
     },
     {
       "id": "d0001",
@@ -3223,7 +3081,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-20T00:00:00Z"
+      "lastUpdated": "2026-12-20T00:00:00Z",
+      "stage": 0
     },
     {
       "id": "d0002",
@@ -3276,7 +3135,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-20T00:00:00Z"
+      "lastUpdated": "2026-12-20T00:00:00Z",
+      "stage": 0
     },
     {
       "id": "d0003",
@@ -3328,7 +3188,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-20T00:00:00Z"
+      "lastUpdated": "2026-12-20T00:00:00Z",
+      "stage": 0
     },
     {
       "id": "d0004",
@@ -3385,7 +3246,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-20T00:00:00Z"
+      "lastUpdated": "2026-12-20T00:00:00Z",
+      "stage": 3
     },
     {
       "id": "j0001",
@@ -3441,7 +3303,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-22T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 1
     },
     {
       "id": "j0002",
@@ -3496,7 +3359,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-22T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 3
     },
     {
       "id": "j0003",
@@ -3550,7 +3414,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-22T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 0
     },
     {
       "id": "j0004",
@@ -3603,7 +3468,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-22T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 2
     },
     {
       "id": "j0005",
@@ -3658,7 +3524,8 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-22T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 1
     },
     {
       "id": "j0028",
@@ -3717,7 +3584,217 @@
       ],
       "difficulty": 1,
       "popularity": 0.0,
-      "lastUpdated": "2026-12-22T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 3
+    },
+    {
+      "id": "q0001",
+      "title": "The Island on the Rug",
+      "description": "You lie down, and you become the mountain. Baby explores all around you.",
+      "instructions": [
+        "1. Spread a blanket on the floor with three or four toys: that's your island",
+        "2. Lie down on it, phone out of reach, and let baby settle against you",
+        "3. Let baby climb on you, pull your sleeve, come and go. Answer each look",
+        "4. If boredom comes, just move one toy from one side of you to the other",
+        "5. When one of you has had enough, \"sail home\" with baby in your arms"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "A blanket",
+        "Three or four baby toys"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "tired"
+      ],
+      "skills": [
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "If you feel you might fall asleep, put baby safely in their cot first.",
+      "parentTips": "Perfect for evenings when you're worn out: lying there, available, is exactly what baby needs.",
+      "variations": [
+        "Outside, on the grass, in the shade",
+        "With soft music, eyes half closed"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 1
+    },
+    {
+      "id": "q0002",
+      "title": "Moving Day",
+      "description": "The soft toys are moving house, one journey at a time, and your toddler is the removal firm.",
+      "instructions": [
+        "1. Announce it: \"Teddy is moving to the kitchen today!\"",
+        "2. Your toddler loads a box, a bag or a doll's pushchair",
+        "3. Go along together, and open the doors: \"Mind your backs, coming through!\"",
+        "4. Unload, say \"Welcome home!\", then go back for the next one",
+        "5. When everyone has moved in, celebrate with a snack on the floor"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Soft toys",
+        "A light box, a bag or a doll's pushchair"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Keep to one floor, away from the stairs. Use a bag with short handles.",
+      "parentTips": "Carrying, going and coming back is what toddlers love most. There's nothing to teach: just walk alongside.",
+      "variations": [
+        "Move the cushions and build a new home for everyone",
+        "Deliver the clean laundry to each room"
+      ],
+      "source": "original",
+      "tags": [
+        "pretend-play",
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 3
+    },
+    {
+      "id": "q0003",
+      "title": "Bus Spotting",
+      "description": "Go out just to watch the buses, diggers or trains go by. For a baby, it's a show.",
+      "instructions": [
+        "1. Choose a spot with something to see: a bus stop, a building site, a station",
+        "2. Settle in, with baby on your lap or in the pushchair, facing the same way as you",
+        "3. Wait together: \"Can you hear it? It's coming... There it is!\"",
+        "4. Wave to the driver. Often, they wave back",
+        "5. Before leaving, say goodbye to the next one"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "walking"
+      ],
+      "skills": [
+        "language",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Stay well back from the road or the platform edge, brake on. Keep little ears away from very loud machines.",
+      "parentTips": "You can sit the whole time. Sharing the wait, then the joy, is what brings you together.",
+      "variations": [
+        "Watch the ducks, the planes or the bin lorry instead",
+        "Take the bus for two stops and come back"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "nature"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 1
+    },
+    {
+      "id": "q0004",
+      "title": "Picnic on the Living-Room Floor",
+      "description": "The same meal as usual, but on a blanket, all at the same height. Everything changes.",
+      "instructions": [
+        "1. Spread an old sheet on the floor, and invite one soft toy",
+        "2. Put the usual meal in the middle, with pieces suited to your baby",
+        "3. Sit down at baby's height and eat at the same time, without hurrying",
+        "4. Offer a piece, accept the one you're handed: \"Mmm, thank you!\"",
+        "5. To clean up, fold in the four corners and shake it outside"
+      ],
+      "ageGroup": "0-2",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "An old sheet or a blanket",
+        "The usual meal"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "constant",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "meal",
+        "rainy-day"
+      ],
+      "skills": [
+        "social",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Baby eats sitting up, never lying down or crawling, with an adult watching. Cut grapes and other round foods lengthways into quarters. Keep hot drinks out of reach.",
+      "parentTips": "The meal isn't more work, it's just lower down. Less fuss about crumbs, more eye contact.",
+      "variations": [
+        "Breakfast picnic in pyjamas, at the weekend",
+        "Outside, or by the window when it rains"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z",
+      "stage": 1
     }
   ]
 }
