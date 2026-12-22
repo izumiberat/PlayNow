@@ -236,7 +236,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
   <div class="top">
     <div class="brand" role="heading" aria-level="1"><img src="icon-192.png" alt="" width="32" height="32">Play Now</div>
     <select class="lang" id="lang0" aria-label="Langue / Language / 言語" hidden>
-      <option value="fr">FR</option><option value="en">EN</option><option value="ja">日本語</option><option value="de">DE</option><option value="es">ES</option><option value="ar">العربية</option><option value="uk">Українська</option>
+      <option value="fr">FR</option><option value="en">EN</option><option value="ja">日本語</option><option value="de">DE</option><option value="es">ES</option><option value="ar">العربية</option><option value="uk">Українська</option><option value="fa">دری</option>
     </select>
   </div>
 
@@ -359,7 +359,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
       <button type="button" class="planbtn" data-go="games"><span class="e" aria-hidden="true">🎲</span><span><b data-t="tabGames"></b><small data-t="moreGames"></small></span></button>
       <label class="planbtn" for="lang"><span class="e" aria-hidden="true">🌐</span><span><b data-t="langLbl"></b></span>
         <select class="lang" id="lang" aria-label="Langue / Language / 言語">
-          <option value="fr">Français</option><option value="en">English</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="es">Español</option><option value="ar">العربية</option><option value="uk">Українська</option>
+          <option value="fr">Français</option><option value="en">English</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="es">Español</option><option value="ar">العربية</option><option value="uk">Українська</option><option value="fa">دری</option>
         </select></label>
       <a class="planbtn" id="more-site" href="../" style="text-decoration:none;color:inherit"><span class="e" aria-hidden="true">🔗</span><span><b data-t="site"></b></span></a>
       <a class="planbtn" id="more-idea" href="../submit-activity.html?from=app" style="text-decoration:none;color:inherit"><span class="e" aria-hidden="true">✍️</span><span><b data-t="idea"></b></span></a>
@@ -700,10 +700,11 @@ Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k]
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
 function fillFrom(t,e){Object.keys(e).forEach(function(k){if(t[k]==null)t[k]=e[k];else if(e[k]&&typeof e[k]==='object'&&!Array.isArray(e[k]))fillFrom(t[k],e[k]);});}
 ['de','es'].forEach(function(l){fillFrom(T[l],T.en);});
-var FILE_LANG={fr:'fr',en:'en',ja:'jp',de:'de',es:'es',ar:'ar',uk:'uk'};
+var FILE_LANG={fr:'fr',en:'en',ja:'jp',de:'de',es:'es',ar:'ar',uk:'uk',fa:'fa'};
 // Languages for families who are learning French. Their menus are in assets/json/ui-<lang>.json, loaded only when needed.
 // Anything not translated yet shows in French, and translated ideas get a « Français » button (not shown in the other languages).
-var EXTRA={ar:{rtl:true,ui:null},uk:{ui:null}};
+// fewVoices: many phones have no voice for it, so « Écouter » shows only when one is found (French always has one)
+var EXTRA={ar:{rtl:true,ui:null},uk:{ui:null},fa:{rtl:true,ui:null,fewVoices:true}};
 Object.keys(EXTRA).forEach(function(l){T[l]=JSON.parse(JSON.stringify(T.fr));});
 function mergeUi(t,u){Object.keys(u).forEach(function(k){if(u[k]&&typeof u[k]==='object'&&!Array.isArray(u[k])&&t[k])mergeUi(t[k],u[k]);else t[k]=u[k];});}
 function loadUi(){var l=S.lang,e=EXTRA[l];if(!e)return Promise.resolve();
@@ -711,7 +712,7 @@ function loadUi(){var l=S.lang,e=EXTRA[l];if(!e)return Promise.resolve();
   return e.ui;}
 // Text in the chosen language, or in French for the languages above when it is not translated yet
 function loc(o){return o?(asFr?o.fr:o[S.lang]||(EXTRA[S.lang]&&o.fr)):undefined;}
-function dateLang(){return S.lang==='ja'?'ja-JP':S.lang==='ar'?'ar-u-nu-latn':S.lang;}
+function dateLang(){return S.lang==='ja'?'ja-JP':S.lang==='ar'?'ar-u-nu-latn':S.lang==='fa'?'fa-AF-u-ca-gregory-nu-latn':S.lang;}
 // The website and the idea form are not translated into the EXTRA languages: open them in French
 function siteLang(){return EXTRA[S.lang]?'fr':S.lang;}
 var AGES=['0-2','3-5','6-8','9-12','13-16'];
@@ -937,7 +938,7 @@ function timeIdea(k){
 var speaking=false,speakId=0,speakParts=[];
 function nativeSpeech(){return !!(window.pnApp&&window.pnApp.speech&&window.ReactNativeWebView);}
 function canSpeak(){return nativeSpeech()||('speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined');}
-var VOICE_LANG={fr:'fr-FR',en:'en-GB',ja:'ja-JP',de:'de-DE',es:'es-ES',ar:'ar-SA',uk:'uk-UA'};
+var VOICE_LANG={fr:'fr-FR',en:'en-GB',ja:'ja-JP',de:'de-DE',es:'es-ES',ar:'ar-SA',uk:'uk-UA',fa:'fa-IR'};
 // Most natural voice first: installed "enhanced/premium" voices, then the phone's default for the language.
 function pickVoice(lang){try{var vs=speechSynthesis.getVoices()||[],want=VOICE_LANG[lang],base=want.slice(0,2);
   var same=vs.filter(function(v){return v.lang&&v.lang.replace('_','-').slice(0,2).toLowerCase()===base;});if(!same.length)return null;
@@ -970,6 +971,7 @@ function syncSpeak(b){var l=T[b.lang]||L();var hn=b.nextElementSibling;if(hn&&hn
 // parts: [text, element to highlight or null]
 function speakBtn(b,parts,lang){
   lang=lang||S.lang;if(!canSpeak())return;
+  if(EXTRA[lang]&&EXTRA[lang].fewVoices&&!pickVoice(lang))return;
   if(EXTRA[lang]&&!nativeSpeech()&&speechSynthesis.getVoices().length&&!pickVoice(lang))return;// no voice for this language on this device
   var btn=el('button','speak');btn.type='button';btn.id='speak';btn.lang=lang;
   var e=el('span','e','🔊');e.setAttribute('aria-hidden','true');btn.appendChild(e);var d=el('span');d.appendChild(el('b'));d.appendChild(el('small'));btn.appendChild(d);
@@ -1091,7 +1093,7 @@ function syncPlan(){var b=$('plan-save'),on=plan&&getList('play.plans').indexOf(
 function togglePlan(){var l=getList('play.plans'),k=pkey(plan),i=l.indexOf(k);if(i>=0)l.splice(i,1);else l.unshift(k);store('play.plans',JSON.stringify(l.slice(0,20)));syncPlan();renderFavs();}
 
 // Find a game by a word in its title or description, across all ages (chosen ages first). Accents and case ignored.
-function norm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u0640\u064b-\u065f]/g,'').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[-'’_.,!?«»“”،؟]+/g,' ').replace(/\s+/g,' ');}
+function norm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u0640\u064b-\u065f]/g,'').replace(/ة/g,'ه').replace(/[ىی]/g,'ي').replace(/ک/g,'ك').replace(/[-\u200c'’_.,!?«»“”،؟]+/g,' ').replace(/\s+/g,' ');}
 function runSearch(){
   var q=norm($('q').value.trim()),box=$('q-list');box.innerHTML='';if(q.length<2&&!/[\u3040-\u9fff]/.test(q))return;// one kana/kanji is a real word in Japanese
   var lang=S.lang;
