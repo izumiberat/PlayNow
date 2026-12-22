@@ -23,9 +23,15 @@ header{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.05);position:sticky;top:
 .head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;max-width:1100px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--text);font-weight:700;font-size:1.15rem}
 .logo svg{width:30px;height:30px;flex-shrink:0}
-.langs{display:flex;border:1px solid var(--border);border-radius:999px;overflow:hidden}
-.langs button{background:none;border:0;padding:6px 11px;font:inherit;font-size:.85rem;cursor:pointer;color:var(--muted)}
-.langs button[aria-pressed="true"]{background:var(--primary);color:#fff}
+/* Language menu: the visible label is drawn here, the list itself is the phone's or browser's own */
+.lang-pick{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:36px;border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:.88rem;font-weight:600;white-space:nowrap}
+.lang-pick svg{width:17px;height:17px;flex-shrink:0;fill:none;stroke:var(--muted);stroke-width:1.7}
+.lang-pick i{width:7px;height:7px;margin-top:-4px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.lang-pick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;cursor:pointer}
+.lang-pick:hover{border-color:var(--primary)}
+.lang-pick:focus-within{outline:2px solid var(--primary);outline-offset:2px}
+@media (max-width:440px){.lang-pick{min-height:40px;padding:6px 10px}}
+@media (max-width:370px){.lang-pick svg{display:none}}
 .hero{text-align:center;padding:30px 0 14px}
 .hero h1{font-size:clamp(1.6rem,5vw,2.2rem);line-height:1.2;margin-bottom:10px}
 .hero p{color:var(--muted)}
@@ -60,7 +66,6 @@ input:focus,textarea:focus,select:focus{outline:3px solid #f4b860;outline-offset
 .gotcha{position:absolute;left:-5000px}
 footer{background:#2b2d42;color:#d9dbe4;padding:24px 0;font-size:.92rem;text-align:center}
 footer a{color:#fff}
-@media (max-width:370px){.langs:has(.lang-more:not([hidden])) button{padding:6px 4px;font-size:.8rem}}
 [dir=rtl] .gotcha{left:auto;right:0;width:1px;height:1px;opacity:0;pointer-events:none}
 [dir=rtl] input[type=email]{direction:ltr;text-align:right}
 </style>
@@ -72,18 +77,20 @@ footer a{color:#fff}
       <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#4a6fa5"/><path d="M40 30 L72 50 L40 70 Z" fill="#fff"/></svg>
       Play Now
     </a>
-    <div class="langs" role="group" aria-label="Langue / Language / 言語">
-      <button type="button" data-lang="fr" lang="fr">FR</button>
-      <button type="button" data-lang="en" lang="en">EN</button>
-      <button type="button" data-lang="ja" lang="ja">日本語</button>
-      <button type="button" data-lang="de" lang="de" class="lang-more" hidden>DE</button>
-      <button type="button" data-lang="es" lang="es" class="lang-more" hidden>ES</button>
-      <button type="button" data-lang="ar" lang="ar" class="lang-more" hidden>العربية</button>
-      <button type="button" data-lang="uk" lang="uk" class="lang-more" hidden>УКР</button>
-      <button type="button" data-lang="fa" lang="fa" class="lang-more" hidden>دری</button>
-      <button type="button" data-lang="tr" lang="tr" class="lang-more" hidden>TR</button>
-      <button type="button" data-lang="pt" lang="pt" class="lang-more" hidden>PT</button>
-    </div>
+    <label class="lang-pick"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span id="lang-now" aria-hidden="true">Français</span><i aria-hidden="true"></i>
+      <select id="lang-pick" aria-label="Langue / Language / 言語">
+        <option value="fr" lang="fr">Français</option>
+        <option value="en" lang="en">English</option>
+        <option value="ja" lang="ja">日本語</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="es" lang="es">Español</option>
+        <option value="ar" lang="ar">العربية</option>
+        <option value="uk" lang="uk">Українська</option>
+        <option value="fa" lang="fa">دری</option>
+        <option value="tr" lang="tr">Türkçe</option>
+        <option value="pt" lang="pt">Português</option>
+      </select>
+    </label>
   </div>
 </header>
 
@@ -239,6 +246,9 @@ function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localSto
 var params=new URLSearchParams(location.search);
 // Languages for families learning French (same list as the app): their texts are loaded only when one of them is chosen.
 var EXTRA={ar:{rtl:true},uk:{},fa:{rtl:true},tr:{},pt:{}},SUBJ={ar:'AR',uk:'UK',fa:'FA',tr:'TR',pt:'PT'};
+// Same names as on the home page: how each of them is called in the reader's language.
+var LANG_NAMES = {ja:{fr:'japonais',en:'Japanese',de:'Japanisch',es:'japonés'}, ar:{fr:'arabe',en:'Arabic',ja:'アラビア語',de:'Arabisch',es:'árabe'}, uk:{fr:'ukrainien',en:'Ukrainian',ja:'ウクライナ語',de:'Ukrainisch',es:'ucraniano'},
+  fa:{fr:'dari',en:'Dari',ja:'ダリー語',de:'Dari',es:'dari'}, tr:{fr:'turc',en:'Turkish',ja:'トルコ語',de:'Türkisch',es:'turco'}, pt:{fr:'portugais',en:'Portuguese',ja:'ポルトガル語',de:'Portugiesisch',es:'portugués'}};
 function loadLang(l){if(T[l])return Promise.resolve(true);
   return fetch('assets/json/site-'+l+'.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){
     var x=d.submit;Object.keys(T.en).forEach(function(k){if(x[k]==null)x[k]=T.en[k];});x.subject='Play Now : nouvelle idée de jeu ('+SUBJ[l]+')';T[l]=x;APPBACK[l]=x.appBack;return true;}).catch(function(){return false;});}
@@ -257,14 +267,16 @@ function apply(){
   document.querySelectorAll('[data-i18n]').forEach(function(e){var v=L[e.getAttribute('data-i18n')];if(typeof v==='string')e.textContent=v;});
   document.querySelectorAll('[data-ph]').forEach(function(e){e.placeholder=L[e.getAttribute('data-ph')];});
   document.querySelectorAll('[data-age]').forEach(function(e){e.textContent=L.ages[e.getAttribute('data-age')];});
-  document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang);});
-  document.querySelectorAll('.langs .lang-more').forEach(function(b){b.hidden=b.dataset.lang!==lang;});
+  var nl=EXTRA[lang]?'fr':lang;
+  Array.prototype.forEach.call($('lang-pick').options,function(o){var own=o.dataset.name||(o.dataset.name=o.textContent),n=LANG_NAMES[o.value]&&LANG_NAMES[o.value][nl];
+    o.textContent=n&&n.toLowerCase()!==own.toLowerCase()?own+' ('+n+')':own;if(o.value===lang)$('lang-now').textContent=own;});
+  $('lang-pick').value=lang;
   $('lang-field').value=lang;document.querySelector('[name=_subject]').value=L.subject;
   // Opened from the app (Plus > Proposer une idée, or inside the Android/iPhone app): every "back" link returns to the app
   document.querySelectorAll('a[data-home]').forEach(function(a){a.href=fromApp?'appli/?lang='+appLang():'./?lang='+lang;});
   if(fromApp){var ab=APPBACK[lang]||APPBACK.en;document.querySelectorAll('[data-i18n="back"]').forEach(function(e){e.textContent=(document.documentElement.dir==='rtl'?'→ ':'← ')+ab;});document.querySelectorAll('[data-i18n="backBtn"]').forEach(function(e){e.textContent=ab;});}
 }
-document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.lang;picked=true;loadLang(l).then(function(ok){if(!ok)return;lang=l;store('play.lang',l);apply();});});});
+$('lang-pick').addEventListener('change',function(){var l=this.value;loadLang(l).then(function(ok){if(!ok){$('lang-pick').value=lang;return;}picked=true;lang=l;store('play.lang',l);apply();});});
 function showErr(msg,focus){var e=$('err');e.textContent=msg;e.hidden=false;if(focus)focus.focus();}
 $('form').addEventListener('submit',function(ev){
   ev.preventDefault();var f=this,L=T[lang];$('err').hidden=true;

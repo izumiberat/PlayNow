@@ -43,9 +43,15 @@ header{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.05);position:sticky;top:
 .logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--text);font-weight:700;font-size:1.15rem}
 .logo svg{width:30px;height:30px;flex-shrink:0}
 .head-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-.langs{display:flex;border:1px solid var(--border);border-radius:999px;overflow:hidden}
-.langs button{background:none;border:0;padding:6px 11px;font:inherit;font-size:.85rem;cursor:pointer;color:var(--muted)}
-.langs button[aria-pressed="true"]{background:var(--primary);color:#fff}
+/* Language menu: the visible label is drawn here, the list itself is the phone's or browser's own */
+.lang-pick{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:36px;border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:.88rem;font-weight:600;white-space:nowrap}
+.lang-pick svg{width:17px;height:17px;flex-shrink:0;fill:none;stroke:var(--muted);stroke-width:1.7}
+.lang-pick i{width:7px;height:7px;margin-top:-4px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.lang-pick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;cursor:pointer}
+.lang-pick:hover{border-color:var(--primary)}
+.lang-pick:focus-within{outline:2px solid var(--primary);outline-offset:2px}
+@media (max-width:440px){.lang-pick{min-height:40px;padding:6px 10px}}
+@media (max-width:370px){.lang-pick svg{display:none}}
 .head-link{font-size:.9rem;text-decoration:none;color:var(--accent-dark);font-weight:600;white-space:nowrap}
 .sibs ul{padding-left:18px;margin:0}.sibs li{margin-bottom:4px}
 .applink{display:flex;align-items:center;gap:14px;margin:0 0 22px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#4a6fa5,#6b8cc4);color:#fff;text-decoration:none;box-shadow:0 6px 18px rgba(74,111,165,.25)}
@@ -68,19 +74,16 @@ html{scroll-padding-top:70px}
 .menu-btn[aria-expanded="true"] .menu-bars::after{top:0;transform:rotate(-45deg)}
 .menu-panel{position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 12px 24px rgba(0,0,0,.12);padding:4px 16px 12px;max-height:calc(100vh - 60px);overflow-y:auto}
 .menu-panel[hidden]{display:none}
-.menu-langs{max-width:1100px;margin:0 auto;padding:11px 0;border-bottom:1px solid var(--border);color:var(--muted);font-size:.92rem}
-.menu-langs button{background:none;border:0;padding:4px 6px;font:inherit;color:var(--text);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.menu-langs button[aria-pressed="true"]{color:var(--primary);text-decoration:none}
 .menu-panel a{display:block;max-width:1100px;margin:0 auto;padding:13px 0;border-bottom:1px solid var(--border);color:var(--text);text-decoration:none;font-weight:600}
 .menu-panel a:last-child{border-bottom:0;color:var(--accent-dark)}
-@media (max-width:400px){.head{padding:8px 12px}.langs button{padding:6px 8px}.logo{font-size:1.05rem}}
-.logo,.langs button{white-space:nowrap}
+@media (max-width:400px){.head{padding:8px 12px}.logo{font-size:1.05rem}}
+.logo{white-space:nowrap}
 header{transition:transform .25s ease}
 header.is-hidden{transform:translateY(-110%)}
 @media (prefers-reduced-motion:reduce){header{transition:none}}
 @media (max-width:560px){#nav-fav{display:none}}
 @media (max-width:560px){.head-right{flex-wrap:nowrap}}
-@media (max-width:370px){.head{gap:8px}.head-right{gap:6px}.logo{font-size:1rem;gap:6px}.logo svg{width:26px;height:26px}.langs button{padding:6px 7px}}
+@media (max-width:370px){.head{gap:8px}.head-right{gap:6px}.logo{font-size:1rem;gap:6px}.logo svg{width:26px;height:26px}}
 @media (max-width:440px){.menu-btn{padding:6px 10px;min-width:40px;min-height:40px;justify-content:center}.menu-btn span[data-i18n]{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 
 /* Hero */
@@ -220,7 +223,6 @@ footer ul{list-style:none}
 footer li{margin-bottom:6px}
 .copy{margin-top:18px;font-size:.85rem;opacity:.75}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
-@media (max-width:370px){.langs:has(.lang-more:not([hidden])) button{padding:6px 4px;font-size:.8rem}}
 /* Right-to-left languages (Arabic, Dari) */
 [dir=rtl] .skip{left:auto;right:-999px}[dir=rtl] .skip:focus{left:auto;right:16px}
 [dir=rtl] :is(p,li,h1,h2,h3,b,small,button,summary,option){unicode-bidi:plaintext}
@@ -245,18 +247,20 @@ footer li{margin-bottom:6px}
     <div class="head-right">
       <a class="head-link" href="#favoris" id="nav-fav" hidden></a>
       <a class="head-link" href="#appli" data-i18n="nav.app">L'appli</a>
-      <div class="langs" role="group" aria-label="Langue / Language / 言語">
-        <button type="button" data-lang="fr" lang="fr">FR</button>
-        <button type="button" data-lang="en" lang="en">EN</button>
-        <button type="button" data-lang="ja" lang="ja">日本語</button>
-        <button type="button" data-lang="de" lang="de" class="lang-more" hidden>DE</button>
-        <button type="button" data-lang="es" lang="es" class="lang-more" hidden>ES</button>
-        <button type="button" data-lang="ar" lang="ar" class="lang-more" hidden>العربية</button>
-        <button type="button" data-lang="uk" lang="uk" class="lang-more" hidden>УКР</button>
-        <button type="button" data-lang="fa" lang="fa" class="lang-more" hidden>دری</button>
-        <button type="button" data-lang="tr" lang="tr" class="lang-more" hidden>TR</button>
-        <button type="button" data-lang="pt" lang="pt" class="lang-more" hidden>PT</button>
-      </div>
+      <label class="lang-pick"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span id="lang-now" aria-hidden="true">Français</span><i aria-hidden="true"></i>
+        <select id="lang-pick" aria-label="Langue / Language / 言語">
+          <option value="fr" lang="fr">Français</option>
+          <option value="en" lang="en">English</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="de" lang="de">Deutsch</option>
+          <option value="es" lang="es">Español</option>
+          <option value="ar" lang="ar">العربية</option>
+          <option value="uk" lang="uk">Українська</option>
+          <option value="fa" lang="fa">دری</option>
+          <option value="tr" lang="tr">Türkçe</option>
+          <option value="pt" lang="pt">Português</option>
+        </select>
+      </label>
       <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-panel"><span class="menu-bars" aria-hidden="true"></span><span data-i18n="nav.menu">Menu</span></button>
     </div>
   </div>
@@ -271,7 +275,6 @@ footer li{margin-bottom:6px}
     <a href="#appli" data-i18n="nav.app">L'appli</a>
     <a href="#histoire" data-i18n="nav.story">D'où vient Play Now</a>
     <a href="#grands-parents" data-i18n="nav.gp">Avec les grands-parents</a>
-    <div class="menu-langs" role="group" aria-label="Weitere Sprachen / Otros idiomas / Autres langues"><span aria-hidden="true">🌐</span> <button type="button" data-lang="de" lang="de">Deutsch</button> · <button type="button" data-lang="es" lang="es">Español</button> · <button type="button" data-lang="ar" data-own="العربية">العربية</button> · <button type="button" data-lang="uk" data-own="Українська">Українська</button> · <button type="button" data-lang="fa" data-own="دری">دری</button> · <button type="button" data-lang="tr" data-own="Türkçe">Türkçe</button> · <button type="button" data-lang="pt" data-own="Português">Português</button></div>
     <a href="submit-activity.html" data-i18n="nav.submit">Proposer une idée</a>
   </nav>
 </header>
@@ -677,7 +680,7 @@ var FILE_LANG = {fr:'fr', en:'en', ja:'jp', de:'de', es:'es', ar:'ar', uk:'uk', 
 // loaded only when one of them is chosen; anything missing falls back to English. fmt: how dates are written.
 var EXTRA = {ar:{rtl:true, fmt:'ar-u-ca-gregory-nu-latn'}, uk:{fmt:'uk'}, fa:{rtl:true, fmt:'fa-AF-u-ca-gregory-nu-latn'}, tr:{fmt:'tr'}, pt:{fmt:'pt-PT'}};
 // A readable name beside each of them, in the reader's language (in French when reading one of the five), as in the app.
-var LANG_NAMES = {ar:{fr:'arabe',en:'Arabic',ja:'アラビア語',de:'Arabisch',es:'árabe'}, uk:{fr:'ukrainien',en:'Ukrainian',ja:'ウクライナ語',de:'Ukrainisch',es:'ucraniano'},
+var LANG_NAMES = {ja:{fr:'japonais',en:'Japanese',de:'Japanisch',es:'japonés'}, ar:{fr:'arabe',en:'Arabic',ja:'アラビア語',de:'Arabisch',es:'árabe'}, uk:{fr:'ukrainien',en:'Ukrainian',ja:'ウクライナ語',de:'Ukrainisch',es:'ucraniano'},
   fa:{fr:'dari',en:'Dari',ja:'ダリー語',de:'Dari',es:'dari'}, tr:{fr:'turc',en:'Turkish',ja:'トルコ語',de:'Türkisch',es:'turco'}, pt:{fr:'portugais',en:'Portuguese',ja:'ポルトガル語',de:'Portugiesisch',es:'portugués'}};
 function loadLang(l){
   if (T[l]) return Promise.resolve(true);
@@ -807,14 +810,17 @@ function applyLang(){
   });
   // Some resources have French pages: link to them only on the French version.
   document.querySelectorAll('[data-href-fr]').forEach(function(a){ a.href = state.lang==='fr' || EXTRA[state.lang] ? a.dataset.hrefFr : a.dataset.hrefOther; });
-  document.querySelectorAll('.langs button, .menu-langs button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===state.lang); });
-  // German and Spanish are secondary: they only show in the header while chosen (otherwise in the menu and footer).
-  document.querySelectorAll('.langs .lang-more').forEach(function(b){ b.hidden = b.dataset.lang!==state.lang; });
   var nl = EXTRA[state.lang] ? 'fr' : state.lang;
   document.querySelectorAll('[data-own]').forEach(function(b){
     b.textContent = ''; var o = el('bdi',null,b.dataset.own); o.lang = b.dataset.lang; b.appendChild(o);
     if (LANG_NAMES[b.dataset.lang][nl].toLowerCase()!==b.dataset.own.toLowerCase()) b.appendChild(document.createTextNode(' ('+LANG_NAMES[b.dataset.lang][nl]+')'));
   });
+  Array.prototype.forEach.call($('lang-pick').options, function(o){
+    var own = o.dataset.name || (o.dataset.name = o.textContent), n = LANG_NAMES[o.value] && LANG_NAMES[o.value][nl];
+    o.textContent = n && n.toLowerCase()!==own.toLowerCase() ? own+' ('+n+')' : own;
+    if (o.value===state.lang) $('lang-now').textContent = own;
+  });
+  $('lang-pick').value = state.lang;
   document.querySelectorAll('.age-chips .chip').forEach(function(b){ b.textContent = L.ages[b.dataset.age]; });
   var sel = $('situation'); sel.innerHTML='';
   SITS.forEach(function(s){ var o=document.createElement('option'); o.value=s; o.textContent=L.sit[s]; sel.appendChild(o); });
@@ -1200,18 +1206,16 @@ function reset(){
 }
 
 // Events
-document.querySelectorAll('.langs button, .menu-langs button, .foot-langs a').forEach(function(b){
-  b.addEventListener('click', function(e){
-    if (e) e.preventDefault();
-    var l = b.dataset.lang; picked=true;
-    loadLang(l).then(function(ok){
-      if (!ok) return;
-      state.lang=l; store('play.lang',l);
-      var u = new URL(location.href); u.searchParams.set('lang',l); history.replaceState(null,'',u);
-      applyLang(); load(); renderWorld();
-    });
+function chooseLang(l){
+  loadLang(l).then(function(ok){
+    if (!ok){ $('lang-pick').value = state.lang; return; }
+    picked=true; state.lang=l; store('play.lang',l);
+    var u = new URL(location.href); u.searchParams.set('lang',l); history.replaceState(null,'',u);
+    applyLang(); load(); renderWorld();
   });
-});
+}
+$('lang-pick').addEventListener('change', function(){ chooseLang(this.value); });
+document.querySelectorAll('.foot-langs a').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); chooseLang(a.dataset.lang); }); });
 document.querySelectorAll('.age-chips .chip').forEach(function(b){
   b.addEventListener('click', function(){
     var a = b.dataset.age, i = state.ages.indexOf(a);
