@@ -707,6 +707,16 @@ function pickLang(){
   if (n.indexOf('es')===0) return 'es';
   return 'en';
 }
+// The app also has languages for families learning French; this page doesn't. Links to the app open in one of them
+// when it was chosen in the app, or when the phone is set to it, unless another language was chosen here.
+var APP_ONLY = ['ar','uk','fa','tr','pt'], picked = false;
+function appLang(){
+  var s = store('play.lang');
+  if (picked || T[s]) return state.lang;
+  if (APP_ONLY.indexOf(s)>=0) return s;
+  var n = (navigator.languages && navigator.languages[0] || navigator.language || '').toLowerCase().slice(0,2);
+  return APP_ONLY.indexOf(n)>=0 ? n : state.lang;
+}
 var state = {
   lang: pickLang(),
   ages: (function(){
@@ -771,10 +781,10 @@ function applyLang(){
   sel.value = state.situation;
   $('m-close').setAttribute('aria-label', L['m.close']);
   var inst = (!PLAT && window.matchMedia && matchMedia('(pointer:coarse)').matches) ? 'install=1&' : '';
-  var webUrl = 'appli/?'+inst+'lang='+state.lang;
+  var webUrl = 'appli/?'+inst+'lang='+appLang();
   $('applink').href = webUrl;
   $('web-link').href = webUrl;
-  document.querySelectorAll('[data-tab-link]').forEach(function(a){ a.href = 'appli/?tab='+a.dataset.tabLink+'&lang='+state.lang; });
+  document.querySelectorAll('[data-tab-link]').forEach(function(a){ a.href = 'appli/?tab='+a.dataset.tabLink+'&lang='+appLang(); });
   applyPlatform(webUrl);
   // Seniors link per language
   var sl = state.lang==='fr' ? 'https://seniors.izutech.fr/' : 'https://seniors.izutech.fr/'+(state.lang==='ja'?'ja':'en')+'/';
@@ -855,7 +865,7 @@ function card(a, onOpen){
   return c;
 }
 function extraCard(k, x){
-  var c = el('a','card'), l = state.lang; c.href = 'appli/?a='+encodeURIComponent(k)+'&lang='+l; c.style.textDecoration = 'none';
+  var c = el('a','card'), l = state.lang; c.href = 'appli/?a='+encodeURIComponent(k)+'&lang='+appLang(); c.style.textDecoration = 'none';
   c.appendChild(el('h3',null,(x.icon||{book:'📖',show:'📺',film:'🎬'}[x.kind]||'🎲')+' '+((x.t&&x.t[l])||x.title)));
   c.appendChild(el('p',null,x.about[l]||x.about.en)); c.appendChild(PNHearts.badge(k, t('heart.n'))); return c;
 }
@@ -1018,7 +1028,7 @@ function worldIdea(k){
     var q = /^(.+)-(\d+)$/.exec(p[1] || ''); if (!q) return Promise.resolve(null);
     return (momentsData || (momentsData = fetch('assets/json/moments.json').then(function(r){ return r.json(); }).then(function(d){ return d.moments || []; })))
       .then(function(all){ var m = all.filter(function(x){ return x.id === q[1]; })[0], it = m && m.items[+q[2]];
-        return it ? {t: m.icon + ' ' + shortIdea(it[state.lang] || it.fr), href: 'appli/?tab=together&lang=' + state.lang + '&m=' + q[1] + '-' + q[2]} : null; });
+        return it ? {t: m.icon + ' ' + shortIdea(it[state.lang] || it.fr), href: 'appli/?tab=together&lang=' + appLang() + '&m=' + q[1] + '-' + q[2]} : null; });
   }
   if (!/^\d{1,2}-\d{1,2}$/.test(p[0])) return Promise.resolve(null);
   return getAge(p[0]).then(function(l){ var x = l.filter(function(y){ return String(y.f.id) === p[1]; })[0];
@@ -1148,7 +1158,7 @@ function reset(){
 document.querySelectorAll('.langs button, .menu-langs button, .foot-langs a').forEach(function(b){
   b.addEventListener('click', function(e){
     if (e) e.preventDefault();
-    state.lang=b.dataset.lang; store('play.lang',state.lang);
+    state.lang=b.dataset.lang; picked=true; store('play.lang',state.lang);
     var u = new URL(location.href); u.searchParams.set('lang',state.lang); history.replaceState(null,'',u);
     applyLang(); load(); renderWorld();
   });
