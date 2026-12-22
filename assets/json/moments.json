@@ -11,7 +11,8 @@
     "es": "Estoy sin fuerzas",
     "ar": "نفدت طاقتي",
     "uk": "Я без сил",
-    "fa": "بسیار مانده‌ام"
+    "fa": "بسیار مانده‌ام",
+    "tr": "Çok yorgunum"
    },
    "hint": {
     "fr": "Des jeux où vous pouvez rester assis ou allongé. L'enfant bouge, vous, vous vous reposez.",
@@ -21,7 +22,8 @@
     "es": "Juegos en los que no hace falta levantarse. El niño se mueve, tú descansas.",
     "ar": "ألعاب يمكنكم فيها البقاء جالسين أو مستلقين. الطفل يتحرّك، وأنتم ترتاحون.",
     "uk": "Ігри, у яких можна сидіти або лежати. Дитина рухається, а ви відпочиваєте.",
-    "fa": "بازی‌هایی که در آن می‌توانید بنشینید یا دراز بکشید. طفل حرکت می‌کند و شما استراحت می‌کنید."
+    "fa": "بازی‌هایی که در آن می‌توانید بنشینید یا دراز بکشید. طفل حرکت می‌کند و شما استراحت می‌کنید.",
+    "tr": "Oturarak ya da uzanarak oynayabileceğiniz oyunlar. Çocuk hareket eder, siz dinlenirsiniz."
    },
    "items": [
     {
@@ -36,7 +38,8 @@
      "es": "La montaña: túmbate boca arriba y deja que el niño trepe por encima de ti, pase gateando bajo tus piernas, incluso que se quede dormido encima. Tú solo respiras.",
      "ar": "السجادة الجبل: استلقوا على ظهركم، يتسلّق الطفل فوقكم، ويمرّ من تحتكم، وقد ينام عليكم أحيانًا. ليس عليكم إلا أن تتنفّسوا.",
      "uk": "Килимок-гора: ляжте на спину, дитина лізе на вас, пролазить під вами, а часом і засинає зверху. Вам треба лише дихати.",
-     "fa": "قالین کوهی: به پشت دراز بکشید، طفل روی شما بالا می‌شود، از زیرتان می‌گذرد، و گاهی همان جا خوابش می‌برد. شما تنها نفس بکشید."
+     "fa": "قالین کوهی: به پشت دراز بکشید، طفل روی شما بالا می‌شود، از زیرتان می‌گذرد، و گاهی همان جا خوابش می‌برد. شما تنها نفس بکشید.",
+     "tr": "Dağ-halı: sırtüstü uzanın, çocuk üzerinize tırmansın, altınızdan geçsin, bazen de uyuyakalsın. Size düşen yalnızca nefes almak."
     },
     {
      "ages": [
@@ -49,7 +52,8 @@
      "es": "Cucú con la manta: desde el sofá o el suelo, tápate la cara con una manta y luego «¡cucú!». Repite mientras se ría.",
      "ar": "لعبة البطانية: وأنتم مستلقون، غطّوا وجهكم ببطانية، ثم «ها أنا!». أعيدوها ما دام يضحك.",
      "uk": "Ку-ку під ковдрою: лежачи, сховайте обличчя під плед, а потім — «Ку-ку!». Повторюйте, поки дитина сміється.",
-     "fa": "بکو زیر کمپل: دراز کشیده، روی خود را زیر کمپل پنهان کنید، بعد «بکو!». تا وقتی می‌خندد تکرار کنید."
+     "fa": "بکو زیر کمپل: دراز کشیده، روی خود را زیر کمپل پنهان کنید، بعد «بکو!». تا وقتی می‌خندد تکرار کنید.",
+     "tr": "Battaniyeli ce-e: uzanmışken yüzünüzü battaniyeyle örtün, sonra “Ce-e!” O güldükçe yeniden yapın."
     },
     {
      "ages": [
@@ -63,7 +67,8 @@
      "es": "Masaje del tiempo: dibuja el tiempo en su espalda: sol (círculos), lluvia (dedos que tamborilean), viento (pasadas largas), trueno (palmaditas). Luego cambiáis.",
      "ar": "تدليك الطقس: ارسموا على ظهره الشمس (دوائر)، والمطر (نقر بالأصابع)، والريح (تمرير اليد)، والعاصفة (ربتات خفيفة). ثم تبادلوا.",
      "uk": "Масаж-погода: малюйте на спині сонце (кола), дощ (пальцями, як на піаніно), вітер (ковзайте), грозу (легенько постукуйте). Потім поміняйтеся.",
-     "fa": "مساژ هوا: روی پشتش آفتاب بکشید (دایره‌ها)، باران (ضربه‌های خُرد انگشت)، باد (دست را بلغزانید)، رعد و برق (تک‌تک آرام). بعد نوبت را عوض می‌کنیم."
+     "fa": "مساژ هوا: روی پشتش آفتاب بکشید (دایره‌ها)، باران (ضربه‌های خُرد انگشت)، باد (دست را بلغزانید)، رعد و برق (تک‌تک آرام). بعد نوبت را عوض می‌کنیم.",
+     "tr": "Hava durumu masajı: sırtına güneş (daireler), yağmur (parmak uçları), rüzgâr (kaydırma), fırtına (hafif vuruşlar) çizin. Sonra yer değiştirin."
     },
     {
      "ages": [
@@ -79,7 +84,8 @@
      "es": "El restaurante: tú eres el cliente, cómodamente en el sofá. Tu peque toma nota, cocina de mentira y te trae los platos. Tú solo pruebas y das las gracias.",
      "ar": "المطعم: أنتم الزبون، جالسون براحة على الأريكة. يأخذ الطفل الطلب، ويطبخ في الخيال ويحضر لكم الأطباق. ليس عليكم إلا أن تتذوّقوا وتقولوا شكرًا.",
      "uk": "Ресторан: ви — відвідувач, що зручно вмостився на дивані. Дитина приймає замовлення, готує «ніби насправді» і приносить страви. Вам лише куштувати й дякувати.",
-     "fa": "رستورانت: شما مشتری هستید و راحت روی کوچ نشسته‌اید. طفل فرمایش می‌گیرد، به خیال خود می‌پزد و غذا را می‌آورد. شما تنها بچشید و تشکر کنید."
+     "fa": "رستورانت: شما مشتری هستید و راحت روی کوچ نشسته‌اید. طفل فرمایش می‌گیرد، به خیال خود می‌پزد و غذا را می‌آورد. شما تنها بچشید و تشکر کنید.",
+     "tr": "Restoran: siz kanepeye güzelce yerleşmiş müşterisiniz. Çocuk siparişi alır, yalancıktan pişirir ve yemekleri getirir. Size düşen, tatmak ve teşekkür etmek."
     },
     {
      "ages": [
@@ -93,7 +99,8 @@
      "es": "El mando a distancia: sin moverte del sofá, diriges al niño con palabras: «salta como una rana», «camina como un gigante», «¡estatua!».",
      "ar": "قائد الأوركسترا: وأنتم مستلقون، «حرّكوا» الطفل بالكلمات: «اقفز مثل الضفدع»، «امشِ مثل العملاق»، «تمثال!».",
      "uk": "Диригент: лежачи, керуйте дитиною словами: «стрибай, як жаба», «іди, як велетень», «замри!».",
-     "fa": "رهبر ارکستر: دراز کشیده، طفل را با کلمه‌ها «حرکت» بدهید: «مثل بقه خیز بزن»، «مثل دیو راه برو»، «مجسمه!»."
+     "fa": "رهبر ارکستر: دراز کشیده، طفل را با کلمه‌ها «حرکت» بدهید: «مثل بقه خیز بزن»، «مثل دیو راه برو»، «مجسمه!».",
+     "tr": "Orkestra şefi: uzandığınız yerden çocuğu sözlerinizle “hareket ettirin”: “kurbağa gibi zıpla”, “dev gibi yürü”, “heykel ol!”"
     },
     {
      "ages": [
@@ -109,7 +116,8 @@
      "es": "Cuento a dos voces: tú empiezas una frase («Había una vez un gato que…») y él la termina. Por turnos, con los ojos cerrados si queréis.",
      "ar": "قصة بصوتين: تبدؤون جملة («كان يا ما كان قطة…»)، وهو يكملها. كلٌّ بدوره، وعيونكم مغمضة إن شئتم.",
      "uk": "Казка на два голоси: ви починаєте речення («Жив собі кіт, який…»), дитина закінчує. По черзі, можна й із заплющеними очима.",
-     "fa": "قصه با دو صدا: شما جمله را شروع می‌کنید («بود نبود، یک پشک بود که…») و او تمامش می‌کند. به نوبت، اگر خواستید با چشمان بسته."
+     "fa": "قصه با دو صدا: شما جمله را شروع می‌کنید («بود نبود، یک پشک بود که…») و او تمامش می‌کند. به نوبت، اگر خواستید با چشمان بسته.",
+     "tr": "İki sesli hikâye: siz bir cümleye başlayın (“Bir varmış bir yokmuş, bir kedi varmış…”), o bitirsin. Sırayla, isterseniz gözleriniz kapalı."
     },
     {
      "ages": [
@@ -123,7 +131,8 @@
      "es": "Dibujos en la espalda: con el dedo, dibuja un objeto o una letra en su espalda. Lo adivina y luego le toca a él.",
      "ar": "احزر ما أرسم: بطرف الإصبع، ارسموا على ظهره شيئًا أو حرفًا. يحزر، ثم يأتي دوره.",
      "uk": "Вгадай, що я малюю: кінчиком пальця намалюйте на спині дитини предмет або літеру. Вона вгадує, а потім її черга.",
-     "fa": "بگو چه می‌کشم: با سر انگشت روی پشتش یک چیز یا یک حرف بکشید. او حدس می‌زند، بعد نوبت اوست."
+     "fa": "بگو چه می‌کشم: با سر انگشت روی پشتش یک چیز یا یک حرف بکشید. او حدس می‌زند، بعد نوبت اوست.",
+     "tr": "Ne çiziyorum, bil: parmağınızın ucuyla sırtına bir eşya ya da bir harf çizin. O bilsin, sonra sıra onda."
     },
     {
      "ages": [
@@ -139,7 +148,8 @@
      "es": "¿Quién soy?: piensa en un animal o un personaje y tú haces preguntas de sí o no hasta adivinarlo.",
      "ar": "لعبة «من أنا؟»: يفكّر في حيوان أو شخصية، وتسألونه أسئلة يجيب عنها بنعم أو لا.",
      "uk": "Гра «Хто я?»: дитина загадує тварину чи персонажа, ви ставите запитання, а вона відповідає лише «так» або «ні».",
-     "fa": "بازی «من کی هستم؟»: او یک حیوان یا یک شخصیت را در دل می‌گیرد، شما سؤال می‌کنید و او با بلی یا نه جواب می‌دهد."
+     "fa": "بازی «من کی هستم؟»: او یک حیوان یا یک شخصیت را در دل می‌گیرد، شما سؤال می‌کنید و او با بلی یا نه جواب می‌دهد.",
+     "tr": "“Ben kimim?” oyunu: o bir hayvan ya da bir kahraman düşünür, siz sorular sorarsınız, o evet ya da hayır der."
     },
     {
      "ages": [
@@ -153,7 +163,8 @@
      "es": "Enséñame tu música: te pone 3 canciones que le encantan y te cuenta por qué. Tú solo escuchas, sin moverte y sin juzgar.",
      "ar": "أسمعني موسيقاك: يُسمعكم 3 أغانٍ يحبّها ويقول لكم لماذا. وأنتم تستمعون، مستلقين، من دون حكم.",
      "uk": "Покажи мені свою музику: дитина дає вам послухати 3 улюблені пісні й пояснює, чому вони їй подобаються. А ви лежите й слухаєте, не оцінюючи.",
-     "fa": "موسیقی‌ات را نشانم بده: 3 آهنگی را که دوست دارد می‌شنواند و می‌گوید چرا. شما دراز کشیده گوش می‌دهید، بدون قضاوت."
+     "fa": "موسیقی‌ات را نشانم بده: 3 آهنگی را که دوست دارد می‌شنواند و می‌گوید چرا. شما دراز کشیده گوش می‌دهید، بدون قضاوت.",
+     "tr": "Bana müziğini göster: sevdiği 3 parçayı size dinletsin ve nedenini anlatsın. Siz de uzanıp dinleyin, yargılamadan."
     },
     {
      "ages": [
@@ -166,7 +177,8 @@
      "es": "Pregunta al experto: pídele que te enseñe algo que se le da bien (un juego, un truco, una habilidad). A los adolescentes les encanta hacer de profe.",
      "ar": "نصيحة الخبير: اطلبوا منه أن يعلّمكم شيئًا يتقنه (لعبة، تطبيق، حيلة). يحبّ المراهقون دور المعلّم.",
      "uk": "Порада від знавця: попросіть навчити вас того, що дитина добре вміє (гра, застосунок, якась хитрість). Підлітки обожнюють бути вчителями.",
-     "fa": "مشورهٔ استاد: از او بخواهید چیزی را که خوب بلد است به شما یاد بدهد (یک بازی، یک برنامه، یک چال). نوجوان‌ها دوست دارند معلم باشند."
+     "fa": "مشورهٔ استاد: از او بخواهید چیزی را که خوب بلد است به شما یاد بدهد (یک بازی، یک برنامه، یک چال). نوجوان‌ها دوست دارند معلم باشند.",
+     "tr": "Uzman tavsiyesi: iyi bildiği bir şeyi size öğretmesini isteyin (bir oyun, bir uygulama, bir püf noktası). Ergenler öğretmen olmaya bayılır."
     },
     {
      "ages": [
@@ -179,7 +191,8 @@
      "es": "Tambor de barriga: túmbate y que se siente en tu tripa. Da un ritmo suave en tu barriga y él lo repite en la suya.",
      "ar": "البطن الطبلة: استلقوا، ويجلس على بطنكم. انقروا إيقاعًا قصيرًا على بطنكم، ويعيده على بطنه.",
      "uk": "Живіт-барабан: ляжте, дитина сідає вам на живіт. Вистукайте на своєму животі короткий ритм, а вона повторить на своєму.",
-     "fa": "شکم طبله: دراز بکشید، او روی شکم شما می‌نشیند. یک ریتم کوتاه روی شکم خود بزنید، او روی شکم خودش تکرار می‌کند."
+     "fa": "شکم طبله: دراز بکشید، او روی شکم شما می‌نشیند. یک ریتم کوتاه روی شکم خود بزنید، او روی شکم خودش تکرار می‌کند.",
+     "tr": "Davul karın: uzanın, o karnınıza otursun. Kendi karnınızda küçük bir ritim tutun, o da kendi karnında tekrarlasın."
     },
     {
      "ages": [
@@ -194,7 +207,8 @@
      "es": "Tumbaos uno al lado del otro y respirad juntos: primero a su ritmo, luego un poco más despacio. Así descansáis los dos.",
      "ar": "استلقوا جنبًا إلى جنب وتنفّسوا معًا: على إيقاعه أولًا، ثم أبطأ قليلًا. فترتاحون أنتم وهو.",
      "uk": "Ляжте поруч і дихайте разом: спершу в її темпі, потім трохи повільніше. Так заспокоюєтеся ви обоє.",
-     "fa": "پهلوی هم دراز بکشید و با هم نفس بکشید: اول به سرعت او، بعد کمی آهسته‌تر. هر دوی شما آرام می‌شوید."
+     "fa": "پهلوی هم دراز بکشید و با هم نفس بکشید: اول به سرعت او، بعد کمی آهسته‌تر. هر دوی شما آرام می‌شوید.",
+     "tr": "Yan yana uzanın ve birlikte nefes alın: önce onun ritminde, sonra biraz daha yavaş. İkiniz de durulursunuz."
     }
    ]
   },
@@ -209,7 +223,8 @@
     "es": "En el coche o andando",
     "ar": "في السيارة أو سيرًا",
     "uk": "У машині чи пішки",
-    "fa": "در موتر یا پیاده"
+    "fa": "در موتر یا پیاده",
+    "tr": "Arabada ya da yürürken"
    },
    "hint": {
     "fr": "Le trajet devient un moment à deux, sans rien à sortir du sac.",
@@ -219,7 +234,8 @@
     "es": "El trayecto se convierte en tiempo juntos, sin sacar nada del bolso.",
     "ar": "يصبح الطريق لحظة معًا، من دون إخراج شيء من الحقيبة.",
     "uk": "Дорога стає спільною миттю, і нічого не треба діставати із сумки.",
-    "fa": "راه یک لحظهٔ دونفری می‌شود، بدون این که چیزی از بکس بکشید."
+    "fa": "راه یک لحظهٔ دونفری می‌شود، بدون این که چیزی از بکس بکشید.",
+    "tr": "Yol, çantadan hiçbir şey çıkarmadan baş başa bir ana dönüşür."
    },
    "items": [
     {
@@ -234,7 +250,8 @@
      "es": "Canta su nombre con la melodía de una canción infantil que conozca, luego el tuyo, luego el del perro o el de su peluche.",
      "ar": "غنّوا اسمه على لحن أغنية يعرفها، ثم اسمكم، ثم اسم القطة أو الدمية.",
      "uk": "Проспівайте ім’я дитини на мелодію знайомої їй пісеньки, потім своє, потім ім’я собаки чи улюбленої іграшки.",
-     "fa": "نامش را به آهنگ یک ترانه که بلد است بخوانید، بعد نام خود را، بعد نام سگ یا گُدی‌اش را."
+     "fa": "نامش را به آهنگ یک ترانه که بلد است بخوانید، بعد نام خود را، بعد نام سگ یا گُدی‌اش را.",
+     "tr": "Onun adını bildiği bir çocuk şarkısının ezgisiyle söyleyin, sonra sizinkini, sonra köpeğin ya da oyuncak ayının adını."
     },
     {
      "ages": [
@@ -248,7 +265,8 @@
      "es": "Veo, veo… ¿qué ves? ¡Una cosita de color rojo! Lo busca. Luego elige él.",
      "ar": "أرى، أرى… شيئًا أحمر! يبحث عمّا رأيتموه. ثم يأتي دوره ليجعلكم تحزرون.",
      "uk": "Бачу, бачу… щось червоне! Дитина шукає, що ви побачили. А потім загадує сама.",
-     "fa": "می‌بینم، می‌بینم… یک چیز سرخ! او می‌پالد که شما چه دیدید. بعد نوبت اوست."
+     "fa": "می‌بینم، می‌بینم… یک چیز سرخ! او می‌پالد که شما چه دیدید. بعد نوبت اوست.",
+     "tr": "Gözlerimle bir şey görüyorum… kırmızı bir şey! O, ne gördüğünüzü arar. Sonra sıra onda, o sorar."
     },
     {
      "ages": [
@@ -262,7 +280,8 @@
      "es": "Categorías: por turnos, decid un animal (o una fruta, un país…) hasta que a alguien no se le ocurra nada.",
      "ar": "لعبة الفئات: كلٌّ بدوره، اذكروا حيوانًا (أو فاكهة، أو بلدًا…) حتى لا يجد أحدكم جوابًا.",
      "uk": "Гра в категорії: по черзі називайте тварин (або фрукти, країни…), доки хтось не запнеться.",
-     "fa": "بازی دسته‌ها: به نوبت یک حیوان بگویید (یا میوه، یا کشور…) تا وقتی یکی چیزی نیابد."
+     "fa": "بازی دسته‌ها: به نوبت یک حیوان بگویید (یا میوه، یا کشور…) تا وقتی یکی چیزی نیابد.",
+     "tr": "Kategoriler oyunu: sırayla bir hayvan (ya da meyve, ülke…) söyleyin, ta ki birinin aklına gelmeyene kadar."
     },
     {
      "ages": [
@@ -276,7 +295,8 @@
      "es": "Cuento de viaje: cada uno añade una frase a una historia, con algo que se vea por la ventanilla.",
      "ar": "قصة على الطريق: يضيف كل واحد جملة إلى القصة، وفيها شيء يراه من النافذة.",
      "uk": "Казка в дорозі: кожен додає до казки одне речення і вставляє в нього щось побачене у вікні.",
-     "fa": "قصه در راه: هر کس یک جمله به قصه اضافه می‌کند و چیزی را که از کلکین می‌بیند در آن می‌آورد."
+     "fa": "قصه در راه: هر کس یک جمله به قصه اضافه می‌کند و چیزی را که از کلکین می‌بیند در آن می‌آورد.",
+     "tr": "Yolda hikâye: herkes hikâyeye bir cümle ekler ve içine pencereden gördüğü bir şeyi katar."
     },
     {
      "ages": [
@@ -292,7 +312,8 @@
      "es": "¿Qué prefieres? «¿Volar o ser invisible?», «¿Vivir bajo el mar o en el bosque?». Cada uno explica por qué.",
      "ar": "هذا أم ذاك؟ «أن تطير أم أن تصبح خفيًا؟»، «أن تعيش في البحر أم في الغابة؟». يشرح كل واحد اختياره.",
      "uk": "Краще це чи те? «Краще літати чи бути невидимим?», «Краще жити в морі чи в лісі?». Кожен пояснює свій вибір.",
-     "fa": "این یا آن؟ «پرواز کردن یا نامرئی شدن؟»، «زندگی در دریا یا در جنگل؟». هر کس می‌گوید چرا."
+     "fa": "این یا آن؟ «پرواز کردن یا نامرئی شدن؟»، «زندگی در دریا یا در جنگل؟». هر کس می‌گوید چرا.",
+     "tr": "Hangisi? “Uçmak mı, görünmez olmak mı?”, “Denizde mi yaşamak, ormanda mı?” Herkes seçimini anlatır."
     },
     {
      "ages": [
@@ -306,7 +327,8 @@
      "es": "Lista compartida: por turnos, elegid una canción y contad un recuerdo que vaya con ella.",
      "ar": "قائمة أغانينا: يختار كل واحد بدوره أغنية ويحكي ذكرى مرتبطة بها.",
      "uk": "Плейлист на двох: по черзі вибирайте пісню й розповідайте спогад, який із нею пов’язаний.",
-     "fa": "لست آهنگ دونفری: هر کس به نوبت یک آهنگ انتخاب می‌کند و خاطره‌ای را که با آن دارد قصه می‌کند."
+     "fa": "لست آهنگ دونفری: هر کس به نوبت یک آهنگ انتخاب می‌کند و خاطره‌ای را که با آن دارد قصه می‌کند.",
+     "tr": "İki kişilik çalma listesi: sırayla bir şarkı seçin ve onunla ilgili bir anı anlatın."
     },
     {
      "ages": [
@@ -319,7 +341,8 @@
      "es": "Tampoco pantalla para ti: haz una pregunta de verdad («¿Qué te ha hecho reír esta semana?») y deja que el silencio haga su trabajo; muchas veces acaba hablando.",
      "ar": "لا شاشة لكم أيضًا: اسألوا سؤالًا حقيقيًا («ما الذي أضحكك هذا الأسبوع؟») ودعوا الصمت يعمل: كثيرًا ما ينتهي الأمر بأن يتكلّم.",
      "uk": "Без екрана і для вас: поставте справжнє запитання («Що тебе розсмішило цього тижня?») і дайте тиші зробити своє: часто дитина зрештою заговорить.",
-     "fa": "بدون موبایل، برای شما هم: یک سؤال واقعی بپرسید («این هفته چه تو را خنداند؟») و بگذارید سکوت باشد: بسیار وقت خودش گپ را شروع می‌کند."
+     "fa": "بدون موبایل، برای شما هم: یک سؤال واقعی بپرسید («این هفته چه تو را خنداند؟») و بگذارید سکوت باشد: بسیار وقت خودش گپ را شروع می‌کند.",
+     "tr": "Siz de ekransız: gerçek bir soru sorun (“Bu hafta seni ne güldürdü?”) ve sessizliğe izin verin: çoğu zaman sonunda konuşur."
     },
     {
      "ages": [
@@ -333,7 +356,8 @@
      "es": "Andando: caminad como animales durante 10 pasos (pingüino, elefante, ratón) y luego que elija él el siguiente.",
      "ar": "سيرًا: امشوا مثل الحيوانات 10 خطوات (بطريق، فيل، فأر)، ثم يختار هو.",
      "uk": "Пішки: пройдіть 10 кроків, як тварини (пінгвін, слон, миша), а далі вибирає дитина.",
-     "fa": "پیاده: 10 قدم مثل حیوان‌ها بروید (پنگوین، فیل، موش)، بعد نوبت اوست که انتخاب کند."
+     "fa": "پیاده: 10 قدم مثل حیوان‌ها بروید (پنگوین، فیل، موش)، بعد نوبت اوست که انتخاب کند.",
+     "tr": "Yürürken: 10 adım boyunca hayvanlar gibi yürüyün (penguen, fil, fare), sonra o seçsin."
     },
     {
      "ages": [
@@ -346,7 +370,8 @@
      "es": "Cuenta el paseo: a pie o en el carrito, nombra lo que ves: «un perro… un autobús rojo grande… ¡un árbol!». Haz una pausa y deja que señale.",
      "ar": "احكوا النزهة: سيرًا أو في عربة الطفل، سمّوا ما ترونه: «كلب… حافلة حمراء كبيرة… شجرة!». توقّفوا قليلًا ودعوه يشير بإصبعه.",
      "uk": "Розповідайте прогулянку: пішки чи з візочком, називайте те, що бачите: «собака… великий червоний автобус… дерево!». Зробіть паузу, нехай дитина покаже пальцем.",
-     "fa": "راه را قصه کنید: پیاده یا با گادی طفل، نام چیزهایی را که می‌بینید بگویید: «یک سگ… یک بس کلان سرخ… یک درخت!». کمی صبر کنید و بگذارید با انگشت نشان بدهد."
+     "fa": "راه را قصه کنید: پیاده یا با گادی طفل، نام چیزهایی را که می‌بینید بگویید: «یک سگ… یک بس کلان سرخ… یک درخت!». کمی صبر کنید و بگذارید با انگشت نشان بدهد.",
+     "tr": "Gezintiyi anlatın: yürüyerek ya da bebek arabasıyla, gördüklerinizin adını söyleyin: “bir köpek… kocaman kırmızı bir otobüs… bir ağaç!” Durun ve parmağıyla göstermesini bekleyin."
     },
     {
      "ages": [
@@ -359,7 +384,8 @@
      "es": "El juego del eco: haz un sonido (brrr, pop, la-la) y espera. Cuando responda con un sonido, imita el suyo: es una conversación de verdad.",
      "ar": "لعبة الصدى: أصدروا صوتًا (بررر، بوب، لا لا) وانتظروا. عندما يجيب بصوت، أعيدوا صوته: إنها محادثة حقيقية.",
      "uk": "Гра в луну: видайте звук (бррр, поп, ля-ля) і зачекайте. Коли малюк відповість звуком, повторіть його: це справжня розмова.",
-     "fa": "بازی پژواک: یک صدا بکشید (بررر، پاپ، لا لا) و منتظر باشید. وقتی با صدا جواب داد، صدای او را تکرار کنید: این یک صحبت واقعی است."
+     "fa": "بازی پژواک: یک صدا بکشید (بررر، پاپ، لا لا) و منتظر باشید. وقتی با صدا جواب داد، صدای او را تکرار کنید: این یک صحبت واقعی است.",
+     "tr": "Yankı oyunu: bir ses çıkarın (brrr, pop, la-la) ve bekleyin. O bir sesle yanıt verince onun sesini tekrarlayın: bu gerçek bir sohbettir."
     }
    ]
   },
@@ -374,7 +400,8 @@
     "es": "A la hora del baño",
     "ar": "في الحمّام",
     "uk": "У ванні",
-    "fa": "در حمام"
+    "fa": "در حمام",
+    "tr": "Banyoda"
    },
    "hint": {
     "fr": "Vous êtes là de toute façon : quelques minutes de jeu, et le bain devient un rendez-vous.",
@@ -384,7 +411,8 @@
     "es": "Ya estás ahí: unos minutos de juego y el baño se convierte en una pequeña cita.",
     "ar": "أنتم هناك على كل حال: دقائق من اللعب، ويصبح الحمّام موعدًا جميلًا.",
     "uk": "Ви й так тут: кілька хвилин гри — і купання стає побаченням.",
-    "fa": "شما که همان جا هستید: چند دقیقه بازی، و حمام یک وعدهٔ خوش می‌شود."
+    "fa": "شما که همان جا هستید: چند دقیقه بازی، و حمام یک وعدهٔ خوش می‌شود.",
+    "tr": "Zaten yanındasınız: birkaç dakikalık oyunla banyo bir buluşmaya dönüşür."
    },
    "items": [
     {
@@ -398,7 +426,8 @@
      "es": "Echa agua suavemente sobre su mano, su pie, su barriga, nombrando cada parte del cuerpo.",
      "ar": "اسكبوا الماء بلطف على يده وقدمه وبطنه، وأنتم تسمّون كل جزء من الجسم.",
      "uk": "Потихеньку лийте воду дитині на долоню, на ніжку, на животик і називайте кожну частину тіла.",
-     "fa": "آب را به نرمی روی دست، پا و شکمش بریزید و نام هر عضو را بگویید."
+     "fa": "آب را به نرمی روی دست، پا و شکمش بریزید و نام هر عضو را بگویید.",
+     "tr": "Suyu yavaşça eline, ayağına, karnına dökün ve her yerin adını söyleyin."
     },
     {
      "ages": [
@@ -412,7 +441,8 @@
      "es": "¿Flota o se hunde? Antes de meter un juguete en el agua (corcho, cuchara, patito), adivinad juntos si se hundirá.",
      "ar": "يغرق أم يطفو؟ قبل أن تتركوا شيئًا في الماء (غطاء، ملعقة، بطة)، اسألوا بعضكم هل سيغرق.",
      "uk": "Тоне чи плаває? Перш ніж кинути щось у воду (кришечку, ложку, качечку), подумайте разом, чи воно потоне.",
-     "fa": "غرق می‌شود یا روی آب می‌ماند؟ پیش از انداختن هر چیز در آب (سرپوش، قاشق، مرغابی)، حدس بزنید."
+     "fa": "غرق می‌شود یا روی آب می‌ماند؟ پیش از انداختن هر چیز در آب (سرپوش، قاشق، مرغابی)، حدس بزنید.",
+     "tr": "Batar mı, yüzer mi? Bir şeyi suya bırakmadan önce (tıpa, kaşık, ördek) batıp batmayacağını birlikte tahmin edin."
     },
     {
      "ages": [
@@ -426,7 +456,8 @@
      "es": "Peluquería: con la espuma del champú haced peinados locos y enseñádselos en un espejo.",
      "ar": "صالون الحلاقة: برغوة الشامبو، اصنعوا له تسريحات مجنونة وأروه إياها في المرآة.",
      "uk": "Перукарня: з піни від шампуню робіть божевільні зачіски й показуйте їх дитині в дзеркалі.",
-     "fa": "سلمانی: با کف شامپو برایش موهای عجیب بسازید و در آیینه نشانش بدهید."
+     "fa": "سلمانی: با کف شامپو برایش موهای عجیب بسازید و در آیینه نشانش بدهید.",
+     "tr": "Kuaför salonu: şampuan köpüğüyle ona çılgın saçlar yapın ve aynada gösterin."
     },
     {
      "ages": [
@@ -440,7 +471,8 @@
      "es": "Dibujos en los azulejos: con el dedo mojado o con espuma, por turnos, dibujad un sol, una casa, una letra.",
      "ar": "رسوم على البلاط: بإصبع مبلّل أو بالرغوة، ارسموا بالدور شمسًا أو بيتًا أو حرفًا.",
      "uk": "Малюнки на кахлях: мокрим пальцем або піною по черзі малюйте сонце, будинок, літеру.",
-     "fa": "رسم روی کاشی: با انگشت تر یا با کف، به نوبت آفتاب، خانه و یک حرف بکشید."
+     "fa": "رسم روی کاشی: با انگشت تر یا با کف، به نوبت آفتاب، خانه و یک حرف بکشید.",
+     "tr": "Fayansta resimler: ıslak parmakla ya da köpükle sırayla bir güneş, bir ev, bir harf çizin."
     },
     {
      "ages": [
@@ -454,7 +486,8 @@
      "es": "Atrapa burbujas: tú soplas pompas y él intenta atraparlas antes de que toquen el agua, o las cuenta.",
      "ar": "لعبة الفقاعات: انفخوا فقاعات، وعليه أن يمسكها قبل أن تلمس الماء، أو أن يعدّها.",
      "uk": "Гра з бульбашками: ви пускаєте бульбашки, а дитина ловить їх, перш ніж вони торкнуться води, або рахує.",
-     "fa": "بازی پوقانهٔ صابون: پوقانه بسازید، او باید پیش از رسیدن به آب آنها را بگیرد یا بشمارد."
+     "fa": "بازی پوقانهٔ صابون: پوقانه بسازید، او باید پیش از رسیدن به آب آنها را بگیرد یا بشمارد.",
+     "tr": "Baloncuk oyunu: siz baloncuk üfleyin, o suya değmeden yakalasın ya da saysın."
     },
     {
      "ages": [
@@ -468,7 +501,8 @@
      "es": "Fiesta de animales en la bañera: cada juguete cuenta su día con una voz graciosa. Tú empiezas, él sigue.",
      "ar": "حمّام الحيوانات: تحكي كل لعبة عن يومها بصوت صغير. تبدؤون أنتم ويكمل هو.",
      "uk": "Купання звірів: кожна іграшка тоненьким голосом розповідає про свій день. Ви починаєте, дитина продовжує.",
-     "fa": "حمام حیوان‌ها: هر بازیچه با صدای نازک روز خود را قصه می‌کند. شما شروع می‌کنید، او ادامه می‌دهد."
+     "fa": "حمام حیوان‌ها: هر بازیچه با صدای نازک روز خود را قصه می‌کند. شما شروع می‌کنید، او ادامه می‌دهد.",
+     "tr": "Hayvanların banyosu: her oyuncak ince bir sesle gününü anlatır. Siz başlayın, o devam etsin."
     },
     {
      "ages": [
@@ -482,7 +516,8 @@
      "es": "Barba de espuma: ponte espuma en la barbilla, pon una cara graciosa y deja que la explote.",
      "ar": "لحية الرغوة: ضعوا رغوة على ذقنكم، واصنعوا وجهًا مضحكًا، ودعوه يفرقعها.",
      "uk": "Борода з піни: нанесіть піну собі на підборіддя, скорчіть смішну міну, і нехай дитина її «лускає».",
-     "fa": "ریش کفی: روی الاشهٔ خود کف بگذارید، روی خود را خنده‌دار بسازید و بگذارید او کف را بزند."
+     "fa": "ریش کفی: روی الاشهٔ خود کف بگذارید، روی خود را خنده‌دار بسازید و بگذارید او کف را بزند.",
+     "tr": "Köpük sakal: çenenize köpük sürün, komik bir surat yapın ve onu patlatmasına izin verin."
     }
    ]
   },
@@ -497,7 +532,8 @@
     "es": "A la hora de comer",
     "ar": "على المائدة",
     "uk": "За столом",
-    "fa": "سر دسترخوان"
+    "fa": "سر دسترخوان",
+    "tr": "Sofrada"
    },
    "hint": {
     "fr": "Une seule question par repas suffit. Répondez aussi : il a envie de vous connaître.",
@@ -507,7 +543,8 @@
     "es": "Con una pregunta por comida basta. Contesta tú también: ellos también quieren conocerte.",
     "ar": "سؤال واحد في كل وجبة يكفي. أجيبوا أنتم أيضًا: إنه يرغب في أن يعرفكم.",
     "uk": "Одного запитання за обід досить. Відповідайте й ви: дитині цікаво вас пізнавати.",
-    "fa": "در هر وعده یک سؤال کافی است. خود شما هم جواب بدهید: دلش می‌خواهد شما را بشناسد."
+    "fa": "در هر وعده یک سؤال کافی است. خود شما هم جواب بدهید: دلش می‌خواهد شما را بشناسد.",
+    "tr": "Her yemekte tek soru yeter. Siz de yanıtlayın: sizi tanımak istiyor."
    },
    "items": [
     {
@@ -522,7 +559,8 @@
      "es": "¿Rico o puaj? Probad cada alimento poniendo una cara exagerada de «¡mmm!» o de «¡puaj!». Él te imita.",
      "ar": "لذيذ أم لا؟ تذوّقوا كل طعام مع تعبير وجه مبالغ فيه: «لذيذ» أو «لا أحبّه». وهو يقلّدكم.",
      "uk": "Ням чи фе? Куштуйте кожну страву й корчіть перебільшену міну «ням» або «фе». Дитина повторює за вами.",
-     "fa": "مزه‌دار یا بی‌مزه؟ هر خوراک را بچشید و روی خود را بسیار زیاد «مزه‌دار» یا «بی‌مزه» نشان بدهید. او تقلید می‌کند."
+     "fa": "مزه‌دار یا بی‌مزه؟ هر خوراک را بچشید و روی خود را بسیار زیاد «مزه‌دار» یا «بی‌مزه» نشان بدهید. او تقلید می‌کند.",
+     "tr": "Nam nam mı, ıyy mı? Her yiyeceği abartılı bir “nam nam” ya da “ıyy” yüzüyle tadın. O sizi taklit eder."
     },
     {
      "ages": [
@@ -535,7 +573,8 @@
      "es": "¿Qué colores hay en tu plato? Buscad juntos algo verde, rojo, amarillo.",
      "ar": "ما الألوان في صحنك؟ ابحثوا معًا عن شيء أخضر، وأحمر، وأصفر.",
      "uk": "Який колір у твоїй тарілці? Шукайте разом щось зелене, червоне, жовте.",
-     "fa": "در بشقابت چه رنگ است؟ با هم چیزی سبز، سرخ و زرد بیابید."
+     "fa": "در بشقابت چه رنگ است؟ با هم چیزی سبز، سرخ و زرد بیابید.",
+     "tr": "Tabağında hangi renk var? Birlikte yeşil, kırmızı, sarı bir şey arayın."
     },
     {
      "ages": [
@@ -551,7 +590,8 @@
      "es": "¿Qué te ha hecho reír hoy?",
      "ar": "ما الذي أضحكك اليوم؟",
      "uk": "Що тебе сьогодні розсмішило?",
-     "fa": "امروز چه تو را خنداند؟"
+     "fa": "امروز چه تو را خنداند؟",
+     "tr": "Bugün seni ne güldürdü?"
     },
     {
      "ages": [
@@ -567,7 +607,8 @@
      "es": "¿El mejor momento y el no tan bueno de tu día? Tú también cuentas los dos.",
      "ar": "ما أجمل لحظة في يومك، وما أصعبها؟ (احكوا أنتم أيضًا عن اللحظتين.)",
      "uk": "Яка мить сьогодні була найкраща, а яка — не дуже? (Розкажіть про обидві й ви.)",
-     "fa": "بهترین لحظهٔ روزت کدام بود و کدام خوب نبود؟ (شما هم هر دو را بگویید.)"
+     "fa": "بهترین لحظهٔ روزت کدام بود و کدام خوب نبود؟ (شما هم هر دو را بگویید.)",
+     "tr": "Gününün en güzel anı ve en az güzel anı? (Siz de ikisini anlatın.)"
     },
     {
      "ages": [
@@ -582,7 +623,8 @@
      "es": "Si tuvieras un superpoder durante un día, ¿cuál sería?",
      "ar": "لو كانت لديك قوة خارقة ليوم واحد، فما هي؟",
      "uk": "Якби ти мав чи мала суперсилу на один день, то яку?",
-     "fa": "اگر یک روز قدرت جادویی می‌داشتی، کدام می‌بود؟"
+     "fa": "اگر یک روز قدرت جادویی می‌داشتی، کدام می‌بود؟",
+     "tr": "Bir günlüğüne süper gücün olsaydı hangisi olurdu?"
     },
     {
      "ages": [
@@ -598,7 +640,8 @@
      "es": "¿Qué has aprendido hoy que yo quizá no sepa?",
      "ar": "ماذا تعلّمت اليوم وربما لا أعرفه أنا؟",
      "uk": "Чого ти сьогодні навчився чи навчилася, чого я, може, не знаю?",
-     "fa": "امروز چه یاد گرفتی که شاید من ندانم؟"
+     "fa": "امروز چه یاد گرفتی که شاید من ندانم؟",
+     "tr": "Bugün benim belki de bilmediğim ne öğrendin?"
     },
     {
      "ages": [
@@ -612,7 +655,8 @@
      "es": "Si mañana nos fuéramos todos de viaje, ¿adónde irías y por qué?",
      "ar": "لو سافرنا كلنا غدًا، فإلى أين تذهب ولماذا؟",
      "uk": "Якби ми завтра всі поїхали в подорож, куди б ти хотів чи хотіла і чому?",
-     "fa": "اگر فردا همه سفر می‌رفتیم، کجا می‌رفتی و چرا؟"
+     "fa": "اگر فردا همه سفر می‌رفتیم، کجا می‌رفتی و چرا؟",
+     "tr": "Yarın hep birlikte yolculuğa çıksak nereye giderdin, neden?"
     },
     {
      "ages": [
@@ -628,7 +672,8 @@
      "es": "¿Quién ha sido amable contigo hoy? ¿Y con quién has sido amable tú?",
      "ar": "من كان لطيفًا معك اليوم؟ وأنت، مع من كنت لطيفًا؟",
      "uk": "Хто був сьогодні добрий до тебе? А до кого — ти?",
-     "fa": "امروز کی با تو مهربان بود؟ و تو با کی؟"
+     "fa": "امروز کی با تو مهربان بود؟ و تو با کی؟",
+     "tr": "Bugün sana kim iyi davrandı? Ya sen kime?"
     },
     {
      "ages": [
@@ -642,7 +687,8 @@
      "es": "¿Qué te agobia un poco últimamente? (Solo escucha, no hace falta solucionarlo enseguida.)",
      "ar": "ما الذي يقلقك قليلًا هذه الأيام؟ (أصغوا، من دون محاولة حلّ كل شيء فورًا.)",
      "uk": "Що тебе зараз трохи хвилює? (Слухайте й не намагайтеся одразу все вирішити.)",
-     "fa": "این روزها چه کمی پریشانت می‌سازد؟ (گوش بدهید، بدون این که همه چیز را فوری حل کنید.)"
+     "fa": "این روزها چه کمی پریشانت می‌سازد؟ (گوش بدهید، بدون این که همه چیز را فوری حل کنید.)",
+     "tr": "Bu aralar seni biraz ne strese sokuyor? (Dinleyin, her şeyi hemen çözmeye çalışmadan.)"
     },
     {
      "ages": [
@@ -656,7 +702,8 @@
      "es": "Si pudieras cambiar una norma de casa, ¿cuál sería? Habladlo en serio.",
      "ar": "لو استطعت أن تغيّر قاعدة في البيت، فما هي؟ (وتناقشوا فيها حقًا.)",
      "uk": "Якби можна було змінити одне правило вдома, то яке? (І обговоріть це по-справжньому.)",
-     "fa": "اگر می‌توانستی یک قاعدهٔ خانه را عوض کنی، کدام می‌بود؟ (و واقعاً دربارهٔ آن گپ بزنید.)"
+     "fa": "اگر می‌توانستی یک قاعدهٔ خانه را عوض کنی، کدام می‌بود؟ (و واقعاً دربارهٔ آن گپ بزنید.)",
+     "tr": "Evde bir kuralı değiştirebilseydin hangisi olurdu? (Ve gerçekten konuşun.)"
     },
     {
      "ages": [
@@ -669,7 +716,8 @@
      "es": "¿Qué te gustaría que entendiera mejor de tu vida?",
      "ar": "ما الذي تودّ أن أفهمه أكثر عن حياتك؟",
      "uk": "Що б ти хотів чи хотіла, щоб я краще розумів чи розуміла у твоєму житті?",
-     "fa": "چه را دربارهٔ زندگی‌ات دوست داری که من بهتر بفهمم؟"
+     "fa": "چه را دربارهٔ زندگی‌ات دوست داری که من بهتر بفهمم؟",
+     "tr": "Hayatınla ilgili neyi daha iyi anlamamı isterdin?"
     },
     {
      "ages": [
@@ -682,7 +730,8 @@
      "es": "¿Qué has hecho últimamente de lo que te sientas orgulloso?",
      "ar": "ما الشيء الذي فعلته مؤخرًا وتفخر به؟",
      "uk": "Чим із того, що ти нещодавно зробив чи зробила, ти пишаєшся?",
-     "fa": "این روزها کدام کاری کرده‌ای که به آن افتخار می‌کنی؟"
+     "fa": "این روزها کدام کاری کرده‌ای که به آن افتخار می‌کنی؟",
+     "tr": "Son zamanlarda yaptığın ve gurur duyduğun şey ne?"
     },
     {
      "ages": [
@@ -695,7 +744,8 @@
      "es": "Palabras de sabor: ponle una palabra a cada bocado: «crujiente», «frío», «blandito». Aprende las palabras mientras come.",
      "ar": "كلمات الطعم: أعطوا كلمة لكل لقمة: «مقرمش»، «بارد»، «ناعم جدًا». يتعلّم الكلمات وهو يأكل.",
      "uk": "Слова смаку: дайте слово кожному шматочку: «хрумкий», «холодний», «ніжний». Так дитина вчить слова за їжею.",
-     "fa": "کلمه‌های مزه: برای هر لقمه یک کلمه بگویید: «قرچ‌قرچی»، «سرد»، «بسیار نرم». هنگام خوردن، کلمه‌ها را یاد می‌گیرد."
+     "fa": "کلمه‌های مزه: برای هر لقمه یک کلمه بگویید: «قرچ‌قرچی»، «سرد»، «بسیار نرم». هنگام خوردن، کلمه‌ها را یاد می‌گیرد.",
+     "tr": "Tat kelimeleri: her lokmaya bir kelime verin: “çıtır çıtır”, “soğuk”, “yumuşacık”. Yerken kelime öğrenir."
     },
     {
      "ages": [
@@ -708,7 +758,8 @@
      "es": "¿Dónde está?: esconde un trocito de comida bajo un vaso y levántalo: «¡Aquí está!». Luego lo esconde él.",
      "ar": "أين اللقمة؟ خبّئوا قطعة تحت كوب، ثم ارفعوه: «ها هي!». ثم يأتي دوره ليخبّئها.",
      "uk": "Ку-ку, шматочок: сховайте шматочок їжі під чашку, а потім підніміть: «Ось він!». Тепер ховає дитина.",
-     "fa": "بکو لقمه: یک لقمه را زیر گیلاس پنهان کنید، بعد بالا کنید: «اینه!». حالا نوبت اوست که پنهان کند."
+     "fa": "بکو لقمه: یک لقمه را زیر گیلاس پنهان کنید، بعد بالا کنید: «اینه!». حالا نوبت اوست که پنهان کند.",
+     "tr": "Lokma saklambacı: bir lokmayı bardağın altına saklayın, sonra kaldırın: “İşte burada!” Saklama sırası onda."
     },
     {
      "ages": [
@@ -723,7 +774,8 @@
      "es": "En el restaurante: tu peque toma nota («¿Y para beber?») y sirve el agua. Tú eres un cliente muy elegante, o muy quisquilloso.",
      "ar": "في المطعم: يأخذ الطفل الطلبات («وماذا تشربون؟») ويقدّم الماء. وأنتم الزبون الأنيق جدًا، أو الصعب جدًا.",
      "uk": "У ресторані: дитина приймає замовлення («А що питимете?») і наливає воду. Ви — дуже вишуканий або дуже вередливий гість.",
-     "fa": "در رستورانت: طفل فرمایش می‌گیرد («چه می‌نوشید؟») و آب می‌آورد. شما مشتری بسیار شیک، یا بسیار سخت‌گیر هستید."
+     "fa": "در رستورانت: طفل فرمایش می‌گیرد («چه می‌نوشید؟») و آب می‌آورد. شما مشتری بسیار شیک، یا بسیار سخت‌گیر هستید.",
+     "tr": "Restoranda: çocuk siparişleri alır (“İçecek ne alırdınız?”) ve su servisi yapar. Siz çok şık ya da çok zor bir müşterisiniz."
     },
     {
      "ages": [
@@ -739,7 +791,8 @@
      "es": "Ronda de gracias: cada uno dice un gracias o un cumplido a alguien de la mesa. Empieza tú.",
      "ar": "دورة الشكر: يقول كل واحد كلمة شكر أو كلمة جميلة لشخص على المائدة. ابدؤوا أنتم.",
      "uk": "Коло подяк: кожен каже комусь за столом «дякую» або щось приємне. Починайте ви.",
-     "fa": "دور تشکر: هر کس به یک نفر سر دسترخوان یک تشکر یا یک گپ خوب می‌گوید. شما شروع کنید."
+     "fa": "دور تشکر: هر کس به یک نفر سر دسترخوان یک تشکر یا یک گپ خوب می‌گوید. شما شروع کنید.",
+     "tr": "Teşekkür turu: herkes sofradaki birine bir teşekkür ya da güzel bir söz söyler. İlk siz başlayın."
     },
     {
      "ages": [
@@ -754,7 +807,8 @@
      "es": "Top 3: tus 3 lugares soñados, 3 platos favoritos, 3 animales ideales. Cada uno dice los suyos y comparáis.",
      "ar": "أفضل 3: ثلاثة أماكن تحلم بها، ثلاثة أطباق تفضّلها، ثلاثة حيوانات تحبّها. يقول كل واحد اختياراته ونقارن.",
      "uk": "Топ-3: твої 3 місця мрії, 3 улюблені страви, 3 ідеальні тварини. Кожен називає свої, і порівнюємо.",
-     "fa": "سه تای اول: 3 جایی که در خواب می‌بینی، 3 غذای دلخواهت، 3 حیوان دلخواهت. هر کس مال خود را می‌گوید و مقایسه می‌کنیم."
+     "fa": "سه تای اول: 3 جایی که در خواب می‌بینی، 3 غذای دلخواهت، 3 حیوان دلخواهت. هر کس مال خود را می‌گوید و مقایسه می‌کنیم.",
+     "tr": "İlk 3: hayalindeki 3 yer, en sevdiğin 3 yemek, en güzel 3 hayvan. Herkes kendininkini söyler, karşılaştırırsınız."
     },
     {
      "ages": [
@@ -769,7 +823,8 @@
      "es": "¿Y si…? Empieza con «¿Y si los zapatos pudieran hablar?» y cada uno añade una frase a la historia.",
      "ar": "ماذا لو…؟ ابدؤوا بـ «ماذا لو كانت الأحذية تتكلّم؟»، ثم يضيف كل واحد جملة إلى القصة.",
      "uk": "А якби…? Почніть: «А якби черевики вміли говорити?», і нехай кожен додає до історії речення.",
-     "fa": "و اگر…؟ بگویید «و اگر بوت‌ها گپ می‌زدند؟»، بعد هر کس یک جمله به قصه اضافه می‌کند."
+     "fa": "و اگر…؟ بگویید «و اگر بوت‌ها گپ می‌زدند؟»، بعد هر کس یک جمله به قصه اضافه می‌کند.",
+     "tr": "Ya şöyle olsaydı? “Ya ayakkabılar konuşabilseydi?” diye başlayın, sonra herkes hikâyeye bir cümle eklesin."
     },
     {
      "ages": [
@@ -783,7 +838,8 @@
      "es": "Postre misterioso: da tres pistas («está frío, es rosa…») y lo adivina antes de verlo.",
      "ar": "الحلوى الغامضة: أعطوا ثلاثة تلميحات («باردة، وردية…»)، فيحزر قبل أن يراها.",
      "uk": "Таємничий десерт: дайте три підказки («холодний, рожевий…»), і дитина вгадує, перш ніж побачить.",
-     "fa": "شیرینی مرموز: سه نشانی بدهید («سرد است، گلابی است…»)، پیش از دیدن حدس می‌زند."
+     "fa": "شیرینی مرموز: سه نشانی بدهید («سرد است، گلابی است…»)، پیش از دیدن حدس می‌زند.",
+     "tr": "Gizemli tatlı: üç ipucu verin (“soğuk, pembe…”), görmeden önce bilsin."
     }
    ]
   },
@@ -798,7 +854,8 @@
     "es": "Antes de dormir",
     "ar": "عند النوم",
     "uk": "Перед сном",
-    "fa": "وقت خواب"
+    "fa": "وقت خواب",
+    "tr": "Uyku vakti"
    },
    "hint": {
     "fr": "5 minutes, toujours le même petit rituel : c'est ce dont ils se souviennent.",
@@ -808,7 +865,8 @@
     "es": "5 minutos, siempre el mismo pequeño ritual: eso es lo que recuerdan.",
     "ar": "5 دقائق، والعادة الصغيرة نفسها دائمًا: هذا ما يتذكّرونه.",
     "uk": "5 хвилин, завжди той самий маленький ритуал: саме його вони пам’ятатимуть.",
-    "fa": "5 دقیقه، همیشه همان عادت کوچک: همین به یادشان می‌ماند."
+    "fa": "5 دقیقه، همیشه همان عادت کوچک: همین به یادشان می‌ماند.",
+    "tr": "5 dakika, hep aynı küçük alışkanlık: hatırladıkları şey budur."
    },
    "items": [
     {
@@ -822,7 +880,8 @@
      "es": "Buenas noches a todo: «Buenas noches, lámpara, buenas noches, osito, buenas noches, ventana…», susurrando cada vez más bajito.",
      "ar": "تصبح على خير لكل شيء: «تصبح على خير أيها المصباح، تصبحين على خير أيتها الدمية، أيتها النافذة…» بهمس يخفت أكثر فأكثر.",
      "uk": "Добраніч усьому: «Добраніч, лампо, добраніч, ведмедику, добраніч, вікно…» — дедалі тихіше, пошепки.",
-     "fa": "شب خوش به همه: «شب خوش چراغ، شب خوش گُدی، شب خوش کلکین…» و هر بار آهسته‌تر."
+     "fa": "شب خوش به همه: «شب خوش چراغ، شب خوش گُدی، شب خوش کلکین…» و هر بار آهسته‌تر.",
+     "tr": "Her şeye iyi geceler: “İyi geceler lamba, iyi geceler ayıcık, iyi geceler pencere…” Sesiniz gittikçe alçalsın."
     },
     {
      "ages": [
@@ -836,7 +895,8 @@
      "es": "Tres besos: uno en la frente para los sueños bonitos, uno en la mejilla para el valor, uno en la mano para mañana.",
      "ar": "القبلات الثلاث: واحدة على الجبين للأحلام الجميلة، وواحدة على الخد للشجاعة، وواحدة على اليد للغد.",
      "uk": "Три поцілунки: у чоло — для гарних снів, у щічку — для сміливості, у долоньку — на завтра.",
-     "fa": "سه بوسه: یکی روی پیشانی برای خواب‌های خوش، یکی روی رخسار برای شجاعت، یکی روی دست برای فردا."
+     "fa": "سه بوسه: یکی روی پیشانی برای خواب‌های خوش، یکی روی رخسار برای شجاعت، یکی روی دست برای فردا.",
+     "tr": "Üç öpücük: alnına güzel rüyalar için, yanağına cesaret için, eline yarın için."
     },
     {
      "ages": [
@@ -852,7 +912,8 @@
      "es": "Tres gracias: cada uno dice tres cosas bonitas de su día.",
      "ar": "ثلاث كلمات شكر: يذكر كل واحد ثلاثة أشياء صغيرة جميلة من يومه.",
      "uk": "Три «дякую»: кожен називає три маленькі приємні речі свого дня.",
-     "fa": "سه تشکر: هر کس سه چیز کوچک خوب روز خود را می‌گوید."
+     "fa": "سه تشکر: هر کس سه چیز کوچک خوب روز خود را می‌گوید.",
+     "tr": "Üç teşekkür: herkes gününden üç küçük güzel şey söyler."
     },
     {
      "ages": [
@@ -866,7 +927,8 @@
      "es": "Un cuento en el que él es el héroe: inventa una historia de 3 minutos en la que salva a su peluche o a su cole.",
      "ar": "قصة هو بطلها: اخترعوا قصة من 3 دقائق ينقذ فيها دميته أو مدرسته.",
      "uk": "Казка, де герой — дитина: придумайте історію на 3 хвилини, у якій вона рятує свою іграшку чи школу.",
-     "fa": "قصه‌ای که قهرمانش خودش است: 3 دقیقه قصه بسازید که در آن گُدی یا مکتب خود را نجات می‌دهد."
+     "fa": "قصه‌ای که قهرمانش خودش است: 3 دقیقه قصه بسازید که در آن گُدی یا مکتب خود را نجات می‌دهد.",
+     "tr": "Kahramanı o olan hikâye: oyuncak ayısını ya da okulunu kurtardığı 3 dakikalık bir hikâye uydurun."
     },
     {
      "ages": [
@@ -880,7 +942,8 @@
      "es": "Respiración del globo: pon un peluche sobre su barriga; lo hace subir y bajar respirando despacio.",
      "ar": "تنفّس البالون: ضعوا دمية على بطنه، فيرفعها وينزلها وهو يتنفّس ببطء.",
      "uk": "Дихання повітряної кулі: покладіть іграшку дитині на живіт, і нехай вона піднімає й опускає її повільним диханням.",
-     "fa": "نفس پوقانه‌ای: یک گُدی نرم روی شکمش بگذارید، با نفس آهسته آن را بالا و پایین می‌برد."
+     "fa": "نفس پوقانه‌ای: یک گُدی نرم روی شکمش بگذارید، با نفس آهسته آن را بالا و پایین می‌برد.",
+     "tr": "Balon nefesi: karnına yumuşak bir oyuncak koyun, yavaşça nefes alıp vererek onu yükseltip alçaltsın."
     },
     {
      "ages": [
@@ -894,7 +957,8 @@
      "es": "El recuerdo del día: «Si pudieras guardar una imagen de hoy en una caja, ¿cuál sería?»",
      "ar": "ذكرى اليوم: «لو احتفظت بصورة واحدة من يومك في علبة، فما هي؟»",
      "uk": "Спогад дня: «Якби треба було зберегти в коробочці лише одну картинку сьогоднішнього дня, то яку?»",
-     "fa": "یاد امروز: «اگر تنها یک تصویر امروز را در یک صندوقچه نگاه می‌کردی، کدام می‌بود؟»"
+     "fa": "یاد امروز: «اگر تنها یک تصویر امروز را در یک صندوقچه نگاه می‌کردی، کدام می‌بود؟»",
+     "tr": "Günün hatırası: “Gününden tek bir resmi bir kutuda saklayacak olsan hangisi olurdu?”"
     },
     {
      "ages": [
@@ -908,7 +972,8 @@
      "es": "Mensaje en la espalda: escribe una palabra con el dedo en su espalda («te quiero», «bien hecho»). Lo adivina.",
      "ar": "رسالة على الظهر: اكتبوا كلمة بإصبعكم على ظهره («أحبّك»، «أحسنت»). وهو يحزر.",
      "uk": "Лист на спині: напишіть пальцем на спині слово («люблю», «молодець»). Дитина вгадує.",
-     "fa": "پیام روی پشت: با انگشت روی پشتش یک کلمه بنویسید («دوستت دارم»، «آفرین»). او حدس می‌زند."
+     "fa": "پیام روی پشت: با انگشت روی پشتش یک کلمه بنویسید («دوستت دارم»، «آفرین»). او حدس می‌زند.",
+     "tr": "Sırttaki mesaj: parmağınızla sırtına bir söz yazın (“seni seviyorum”, “aferin”). O bilsin."
     },
     {
      "ages": [
@@ -922,7 +987,8 @@
      "es": "Siéntate 5 minutos en el borde de la cama sin preguntar nada. Muchos niños hablan más justo cuando se apaga la luz.",
      "ar": "اجلسوا 5 دقائق على طرف السرير، من دون أن تسألوا شيئًا. كثير من الأطفال يتكلّمون أكثر عندما ينطفئ الضوء.",
      "uk": "Посидьте 5 хвилин на краю ліжка й нічого не питайте. Багато дітей говорять найбільше саме тоді, коли гасне світло.",
-     "fa": "5 دقیقه کنار بسترش بنشینید و هیچ نپرسید. بسیاری اطفال وقتی چراغ خاموش می‌شود، بیشتر گپ می‌زنند."
+     "fa": "5 دقیقه کنار بسترش بنشینید و هیچ نپرسید. بسیاری اطفال وقتی چراغ خاموش می‌شود، بیشتر گپ می‌زنند.",
+     "tr": "Yatağın kenarında 5 dakika oturun, hiçbir şey sormadan. Pek çok çocuk en çok ışık sönerken konuşur."
     },
     {
      "ages": [
@@ -935,7 +1001,8 @@
      "es": "Nana tarareada: mejilla con mejilla, tararea cada noche la misma melodía para que sienta vibrar tu voz.",
      "ar": "التهويدة الهامسة: خدًّا إلى خد، دندنوا دائمًا اللحن نفسه ليشعر باهتزاز صوتكم.",
      "uk": "Колискова без слів: щока до щоки, наспівуйте завжди ту саму мелодію, щоб дитина відчувала тремтіння вашого голосу.",
-     "fa": "لالایی زیر لب: روی به روی چسپیده، همیشه همان آهنگ را زیر لب بخوانید تا لرزش صدای شما را حس کند."
+     "fa": "لالایی زیر لب: روی به روی چسپیده، همیشه همان آهنگ را زیر لب بخوانید تا لرزش صدای شما را حس کند.",
+     "tr": "Mırıldanan ninni: yanak yanağa, hep aynı ezgiyi mırıldanın ki sesinizin titreşimini hissetsin."
     },
     {
      "ages": [
@@ -949,7 +1016,8 @@
      "es": "¿Y mañana?: pregúntale qué le hace ilusión (o qué le preocupa) de mañana, y ofrécele una pequeña ayuda.",
      "ar": "وغدًا؟ اسألوه عمّا ينتظره (أو يخشاه) غدًا، واقترحوا شيئًا صغيرًا يساعده.",
      "uk": "А завтра?: запитайте, чого дитина чекає завтра (або чого боїться), і запропонуйте щось маленьке на допомогу.",
-     "fa": "و فردا؟: بپرسید برای فردا منتظر چه است (یا از چه می‌ترسد)، و یک چیز کوچک پیشنهاد کنید که کمکش کند."
+     "fa": "و فردا؟: بپرسید برای فردا منتظر چه است (یا از چه می‌ترسد)، و یک چیز کوچک پیشنهاد کنید که کمکش کند.",
+     "tr": "Ya yarın?: yarın neyi beklediğini (ya da neden çekindiğini) sorun ve yardımı olacak küçük bir şey önerin."
     },
     {
      "ages": [
@@ -964,7 +1032,8 @@
      "es": "Respirar juntos: tumbado a su lado, acompasa tu respiración a la suya y luego hazla poco a poco más lenta y profunda. A menudo te sigue sin darse cuenta.",
      "ar": "نتنفّس معًا: وأنتم مستلقون بقربه، اتبعوا إيقاع تنفّسه، ثم أبطئوا شيئًا فشيئًا وتنفّسوا بعمق أكبر. كثيرًا ما يتبعكم من دون أن ينتبه.",
      "uk": "Дихати разом: лежачи поруч, підлаштуйте своє дихання під дитяче, а потім потроху сповільнюйте його й дихайте глибше. Часто дитина йде за вами, сама того не помічаючи.",
-     "fa": "با هم نفس کشیدن: پهلویش دراز بکشید و نفس خود را با نفس او برابر کنید، بعد کم‌کم آهسته‌تر و عمیق‌تر نفس بکشید. بسیار وقت، بدون این که بفهمد، همراه شما می‌شود."
+     "fa": "با هم نفس کشیدن: پهلویش دراز بکشید و نفس خود را با نفس او برابر کنید، بعد کم‌کم آهسته‌تر و عمیق‌تر نفس بکشید. بسیار وقت، بدون این که بفهمد، همراه شما می‌شود.",
+     "tr": "Birlikte nefes: yanına uzanın, nefesinizi onunkine uydurun, sonra yavaş yavaş ağırlaştırıp derinleştirin. Çoğu zaman farkına varmadan size uyar."
     }
    ]
   },
@@ -979,7 +1048,8 @@
     "es": "Mientras esperáis",
     "ar": "أثناء الانتظار",
     "uk": "Поки чекаємо",
-    "fa": "تا منتظر هستیم"
+    "fa": "تا منتظر هستیم",
+    "tr": "Beklerken"
    },
    "hint": {
     "fr": "Salle d'attente, file, restaurant : des jeux avec rien du tout.",
@@ -989,7 +1059,8 @@
     "es": "Sala de espera, cola, restaurante: juegos sin nada de nada.",
     "ar": "قاعة انتظار، طابور، مطعم: ألعاب لا تحتاج إلى أي شيء.",
     "uk": "Кабінет лікаря, черга, ресторан: ігри, для яких не треба нічого.",
-    "fa": "اتاق انتظار، صف، رستورانت: بازی با هیچ چیز."
+    "fa": "اتاق انتظار، صف، رستورانت: بازی با هیچ چیز.",
+    "tr": "Bekleme odası, sıra, restoran: hiçbir şey gerektirmeyen oyunlar."
    },
    "items": [
     {
@@ -1004,7 +1075,8 @@
      "es": "La arañita: haz que tus dedos suban por su brazo hacia el cuello… ¡y cosquillas!",
      "ar": "النملة الصاعدة: اجعلوا أصابعكم تتسلّق ذراعه حتى رقبته… ودغدغوه!",
      "uk": "Повзе жучок: нехай ваші пальці «лізуть» по дитячій руці аж до шиї… і лоскіт!",
-     "fa": "حیوانک که بالا می‌شود: انگشتان خود را روی بازویش تا گردن بالا ببرید… و قتقتک بدهید، اگر خوشش می‌آید!"
+     "fa": "حیوانک که بالا می‌شود: انگشتان خود را روی بازویش تا گردن بالا ببرید… و قتقتک بدهید، اگر خوشش می‌آید!",
+     "tr": "Tırmanan böcek: parmaklarınızı kolundan boynuna doğru yürütün… ve gıdıklayın!"
     },
     {
      "ages": [
@@ -1018,7 +1090,8 @@
      "es": "El espejo: haz una mueca o un gesto lento; tiene que copiarlo exactamente. Luego cambiáis.",
      "ar": "المرآة: اصنعوا تعبير وجه أو حركة بطيئة، وعليه أن يقلّدها تمامًا. ثم تبادلوا.",
      "uk": "Дзеркало: скорчіть міну або зробіть повільний рух, а дитина має точно повторити. Потім поміняйтеся.",
-     "fa": "آیینه: روی خود را عجیب بسازید یا یک حرکت آهسته بکنید، او باید دقیق همان را بکند. بعد نوبت را عوض می‌کنیم."
+     "fa": "آیینه: روی خود را عجیب بسازید یا یک حرکت آهسته بکنید، او باید دقیق همان را بکند. بعد نوبت را عوض می‌کنیم.",
+     "tr": "Ayna: yavaş bir yüz ya da el hareketi yapın, aynen taklit etsin. Sonra yer değiştirin."
     },
     {
      "ages": [
@@ -1032,7 +1105,8 @@
      "es": "Piedra, papel o tijera versión animales: el que pierde hace el sonido de un animal.",
      "ar": "حجر ورقة مقص، نسخة الحيوانات: الخاسر يقلّد صوت حيوان.",
      "uk": "Камінь, ножиці, папір зі звірами: хто програв, видає голос тварини.",
-     "fa": "سنگ، کاغذ، قیچی، به شکل حیوان‌ها: کسی که باخت، صدای یک حیوان را می‌کشد."
+     "fa": "سنگ، کاغذ، قیچی، به شکل حیوان‌ها: کسی که باخت، صدای یک حیوان را می‌کشد.",
+     "tr": "Hayvanlı taş-kâğıt-makas: kaybeden bir hayvan sesi çıkarır."
     },
     {
      "ages": [
@@ -1046,7 +1120,8 @@
      "es": "El ahorcado en un tique, un trozo de papel o con el dedo en la mesa.",
      "ar": "لعبة تخمين الحروف على تذكرة أو قطعة ورق، أو بالإصبع على الطاولة.",
      "uk": "Шибениця на квитку чи клаптику паперу або пальцем на столі.",
-     "fa": "حرف به حرف: یک کلمه را در دل بگیرید و برای هر حرف یک خط بکشید، روی یک توته کاغذ یا با انگشت روی میز. او حرف‌ها را حدس می‌زند."
+     "fa": "حرف به حرف: یک کلمه را در دل بگیرید و برای هر حرف یک خط بکشید، روی یک توته کاغذ یا با انگشت روی میز. او حرف‌ها را حدس می‌زند.",
+     "tr": "Adam asmaca: bir fişin ya da kâğıt parçasının arkasında, ya da parmakla masada."
     },
     {
      "ages": [
@@ -1062,7 +1137,8 @@
      "es": "Cuéntame tu infancia: te hace preguntas sobre cuando tenías su edad y tú contestas de verdad.",
      "ar": "احكِ لي عندما كنت صغيرًا: يسألكم أسئلة عن طفولتكم، وتجيبونه بصدق.",
      "uk": "Розкажи, коли ти був малим чи була малою: дитина питає про ваше дитинство, а ви відповідаєте чесно.",
-     "fa": "قصه کن وقتی خُرد بودی: نوبت اوست که از کودکی شما سؤال کند، شما راستش را جواب می‌دهید."
+     "fa": "قصه کن وقتی خُرد بودی: نوبت اوست که از کودکی شما سؤال کند، شما راستش را جواب می‌دهید.",
+     "tr": "Bana küçüklüğünü anlat: size çocukluğunuzla ilgili sorular sorma sırası onda, siz de gerçekten yanıtlayın."
     },
     {
      "ages": [
@@ -1076,7 +1152,8 @@
      "es": "Dos verdades y una mentira: cada uno dice tres cosas sobre sí mismo y el otro adivina cuál es falsa.",
      "ar": "حقيقتان وكذبة: يقول كل واحد ثلاثة أشياء عن نفسه، ويحزر الآخر أيها غير صحيح.",
      "uk": "Дві правди й одна вигадка: кожен каже про себе три речі, а інший вгадує, яка з них неправда.",
-     "fa": "دو راست، یک دروغ: هر کس سه چیز دربارهٔ خود می‌گوید، دیگری حدس می‌زند کدام دروغ است."
+     "fa": "دو راست، یک دروغ: هر کس سه چیز دربارهٔ خود می‌گوید، دیگری حدس می‌زند کدام دروغ است.",
+     "tr": "İki doğru, bir yalan: herkes kendisi hakkında üç şey söyler, öteki hangisinin yanlış olduğunu bulur."
     },
     {
      "ages": [
@@ -1089,7 +1166,8 @@
      "es": "El bichito de la manga: tu mano se convierte en un animalito que se esconde en la manga y sale a saludar.",
      "ar": "حيوان الكمّ الصغير: تصبح يدكم حيوانًا صغيرًا يختبئ في كمّكم ويخرج ليقول مرحبًا.",
      "uk": "Звірятко в рукаві: ваша рука стає маленьким звірятком, яке ховається в рукаві й визирає привітатися.",
-     "fa": "حیوانک آستین: دست شما حیوان کوچکی می‌شود که در آستین پنهان است و بیرون می‌آید که سلام بگوید."
+     "fa": "حیوانک آستین: دست شما حیوان کوچکی می‌شود که در آستین پنهان است و بیرون می‌آید که سلام بگوید.",
+     "tr": "Koldaki küçük hayvan: eliniz, kolunuzun içine saklanıp merhaba demek için çıkan küçük bir hayvan olur."
     },
     {
      "ages": [
@@ -1102,7 +1180,8 @@
      "es": "¿Dónde está…?: «¿Dónde está la luz? ¿Dónde está la puerta?» Lo señala y tú lo celebras cada vez.",
      "ar": "أين…؟ «أين الضوء؟ أين الباب؟» يشير بإصبعه، وتصفّقون كل مرة.",
      "uk": "Де…?: «Де світло? Де двері?» Малюк показує пальцем, а ви щоразу плескаєте в долоні.",
-     "fa": "کجاست…؟: «چراغ کجاست؟ دروازه کجاست؟» او با انگشت نشان می‌دهد، شما هر بار چک‌چک می‌کنید."
+     "fa": "کجاست…؟: «چراغ کجاست؟ دروازه کجاست؟» او با انگشت نشان می‌دهد، شما هر بار چک‌چک می‌کنید.",
+     "tr": "Nerede…?: “Işık nerede? Kapı nerede?” O parmağıyla gösterir, siz her seferinde alkışlarsınız."
     },
     {
      "ages": [
@@ -1116,7 +1195,8 @@
      "es": "Su historia: elegid con disimulo a alguien cerca y inventad juntos su vida: adónde va, qué lleva en la bolsa.",
      "ar": "قصتهم: اختاروا خفية شخصًا حولكم واخترعوا حياته معًا: إلى أين يذهب، وماذا في حقيبته.",
      "uk": "Їхня історія: непомітно виберіть когось поблизу й разом вигадайте його життя: куди він іде, що в нього в сумці.",
-     "fa": "قصهٔ آنها: آهسته یک نفر را در اطراف انتخاب کنید و با هم برایش زندگی بسازید: کجا می‌رود، در بکسش چه است."
+     "fa": "قصهٔ آنها: آهسته یک نفر را در اطراف انتخاب کنید و با هم برایش زندگی بسازید: کجا می‌رود، در بکسش چه است.",
+     "tr": "Onların hikâyesi: çevrenizden birini belli etmeden seçin ve hayatını birlikte uydurun: nereye gidiyor, çantasında ne var?"
     }
    ]
   },
@@ -1131,7 +1211,8 @@
     "es": "Mientras cocinas",
     "ar": "أثناء الطبخ",
     "uk": "Коли готуємо",
-    "fa": "وقت پختن"
+    "fa": "وقت پختن",
+    "tr": "Yemek yaparken"
    },
    "hint": {
     "fr": "Il ne vous aide pas « vraiment »… et c'est très bien. Donnez-lui une vraie petite mission.",
@@ -1141,7 +1222,8 @@
     "es": "No va a «ayudar» de verdad… y no pasa nada. Dale una pequeña tarea de verdad.",
     "ar": "هو لا يساعدكم «حقًا»… وهذا جيد جدًا. أعطوه مهمة صغيرة حقيقية.",
     "uk": "Дитина не допомагає вам «по-справжньому»… і це чудово. Дайте їй маленьке справжнє завдання.",
-    "fa": "«واقعاً» کمک نمی‌کند… و بسیار خوب است. یک وظیفهٔ کوچک واقعی به او بدهید."
+    "fa": "«واقعاً» کمک نمی‌کند… و بسیار خوب است. یک وظیفهٔ کوچک واقعی به او بدهید.",
+    "tr": "“Gerçekten” yardım etmiyor… ve bu çok güzel. Ona gerçek, küçük bir görev verin."
    },
    "items": [
     {
@@ -1155,7 +1237,8 @@
      "es": "Dale una cacerola y una cuchara de madera: él toca el tambor y tú cantas.",
      "ar": "أعطوه قدرًا وملعقة خشبية: هو يعزف وأنتم تغنّون.",
      "uk": "Дайте малюкові каструлю й дерев’яну ложку: він грає, а ви співаєте.",
-     "fa": "یک دیگ و یک قاشق چوبی به او بدهید: او موسیقی می‌سازد، شما رویش آهنگ می‌خوانید."
+     "fa": "یک دیگ و یک قاشق چوبی به او بدهید: او موسیقی می‌سازد، شما رویش آهنگ می‌خوانید.",
+     "tr": "Ona bir tencere ve tahta kaşık verin: müziği o yapsın, siz üstüne şarkı söyleyin."
     },
     {
      "ages": [
@@ -1169,7 +1252,8 @@
      "es": "Catador oficial: prueba, pone una nota del 1 al 5 y dice si falta «un poco más de algo».",
      "ar": "المتذوّق الرسمي: يتذوّق، ويعطي علامة من 5، ويقول هل ينقص شيء.",
      "uk": "Головний дегустатор: дитина куштує, ставить оцінку від 1 до 5 і каже, чи не треба «чогось більше».",
-     "fa": "چشندهٔ رسمی: می‌چشد، از 5 نمره می‌دهد و می‌گوید «چه کم دارد»."
+     "fa": "چشندهٔ رسمی: می‌چشد، از 5 نمره می‌دهد و می‌گوید «چه کم دارد».",
+     "tr": "Resmî tadımcı: tadar, 5 üzerinden not verir ve “biraz daha şundan” gerekip gerekmediğini söyler."
     },
     {
      "ages": [
@@ -1183,7 +1267,8 @@
      "es": "Lavar verduras, trocear la lechuga, remover: una tarea de verdad, y dale las gracias en voz alta.",
      "ar": "غسل الخضار، تقطيع الخس باليد، الخلط: مهمة حقيقية، وقولوا له شكرًا بصوت عالٍ.",
      "uk": "Мити овочі, рвати салат, мішати: справжнє завдання, і подякуйте вголос.",
-     "fa": "شستن ترکاری، توته کردن سلاد با دست، گد کردن: یک وظیفهٔ واقعی، و بلند تشکر کنید."
+     "fa": "شستن ترکاری، توته کردن سلاد با دست، گد کردن: یک وظیفهٔ واقعی، و بلند تشکر کنید.",
+     "tr": "Sebze yıkamak, salata yapraklarını koparmak, karıştırmak: gerçek bir görev, siz de yüksek sesle teşekkür edin."
     },
     {
      "ages": [
@@ -1197,7 +1282,8 @@
      "es": "Jefe de cocina: lee la receta en voz alta y te da órdenes. Tú las sigues.",
      "ar": "طاهي اليوم: يقرأ الوصفة بصوت عالٍ ويعطيكم الأوامر. وأنتم تطيعون.",
      "uk": "Шеф-кухар дня: дитина читає рецепт уголос і дає вам накази. А ви слухаєтеся.",
-     "fa": "آشپز امروز: او دستور پخت را بلند می‌خواند و به شما امر می‌کند. شما اطاعت می‌کنید."
+     "fa": "آشپز امروز: او دستور پخت را بلند می‌خواند و به شما امر می‌کند. شما اطاعت می‌کنید.",
+     "tr": "Günün şefi: tarifi yüksek sesle okur ve size emirler verir. Siz de uyarsınız."
     },
     {
      "ages": [
@@ -1211,7 +1297,8 @@
      "es": "Una vez por semana elige y cocina un plato, y tú eres el pinche. Deja que decida, incluso el postre.",
      "ar": "يختار طبقًا ويطبخه مرة في الأسبوع، وأنتم مساعده. دعوه يقرّر كل شيء، حتى الحلوى.",
      "uk": "Раз на тиждень дитина вибирає й готує страву, а ви — помічник. Нехай вирішує сама, навіть щодо десерту.",
-     "fa": "هفته‌ای یک بار یک غذا را انتخاب می‌کند و می‌پزد، شما شاگردش هستید. بگذارید او فیصله کند، حتی دربارهٔ شیرینی."
+     "fa": "هفته‌ای یک بار یک غذا را انتخاب می‌کند و می‌پزد، شما شاگردش هستید. بگذارید او فیصله کند، حتی دربارهٔ شیرینی.",
+     "tr": "Haftada bir yemeği o seçer ve pişirir, siz yamağısınız. Kararı ona bırakın, tatlıya bile o karar versin."
     },
     {
      "ages": [
@@ -1224,7 +1311,8 @@
      "es": "El juego de los olores: deja que huela lo que cocinas (una hierba, un limón, canela) y di su nombre.",
      "ar": "لعبة الروائح: دعوه يشمّ ما تطبخون (عشبة، ليمونة، قرفة) وقولوا اسمه.",
      "uk": "Гра запахів: дайте дитині понюхати те, з чого готуєте (зелень, лимон, корицю), і назвіть це.",
-     "fa": "بازی بوها: چیزی را که می‌پزید بگذارید بو کند (سبزی خوشبو، لیمو، دارچین) و نامش را بگویید."
+     "fa": "بازی بوها: چیزی را که می‌پزید بگذارید بو کند (سبزی خوشبو، لیمو، دارچین) و نامش را بگویید.",
+     "tr": "Koku oyunu: pişirdiğiniz şeyleri koklatın (bir ot, limon, tarçın) ve adını söyleyin."
     },
     {
      "ages": [
@@ -1237,7 +1325,8 @@
      "es": "Visita a la cocina: antes de encender el fuego, llévalo en brazos y que toque un tomate frío, un paquete de pasta, una cuchara de madera. Nombra cada cosa.",
      "ar": "زيارة المطبخ: قبل إشعال النار، تجوّلوا به بين ذراعيكم ودعوه يلمس حبة طماطم باردة، وكيس معكرونة، وملعقة خشبية. سمّوا كل شيء.",
      "uk": "Екскурсія кухнею: перш ніж увімкнути плиту, поносіть малюка на руках і дайте торкнутися холодного помідора, пачки макаронів, дерев’яної ложки. Називайте кожну річ.",
-     "fa": "گشت آشپزخانه: پیش از روشن کردن آتش، او را در بغل بگردانید و بگذارید به بادنجان رومی سرد، پاکت مکرونی و قاشق چوبی دست بزند. نام هر چیز را بگویید."
+     "fa": "گشت آشپزخانه: پیش از روشن کردن آتش، او را در بغل بگردانید و بگذارید به بادنجان رومی سرد، پاکت مکرونی و قاشق چوبی دست بزند. نام هر چیز را بگویید.",
+     "tr": "Mutfak turu: ocağı yakmadan önce onu kucağınızda gezdirin, soğuk bir domatese, bir makarna paketine, tahta bir kaşığa dokundurun. Her birinin adını söyleyin."
     },
     {
      "ages": [
@@ -1251,7 +1340,8 @@
      "es": "La apuesta de la olla: mirad desde lejos cómo se calienta el agua y decid «¡Ahora!» cuando creáis que va a hervir. Quien vea la primera burbuja de verdad se lo anuncia a la familia.",
      "ar": "رهان القدر: انظروا من بعيد إلى الماء وهو يسخن وقولوا «الآن!» عندما تظنّون أنه سيغلي. أول من يرى فقاعة حقيقية يعلن الخبر للعائلة.",
      "uk": "Парі на каструлю: дивіться здалеку, як гріється вода, і скажіть «Зараз!», коли вам здається, що вона закипить. Хто перший побачить справжню бульбашку, оголошує новину всій родині.",
-     "fa": "شرط دیگ: از دور ببینید که آب گرم می‌شود و وقتی فکر می‌کنید جوش می‌آید بگویید «حالا!». کسی که اول یک حباب واقعی دید، به همه خبر می‌دهد."
+     "fa": "شرط دیگ: از دور ببینید که آب گرم می‌شود و وقتی فکر می‌کنید جوش می‌آید بگویید «حالا!». کسی که اول یک حباب واقعی دید، به همه خبر می‌دهد.",
+     "tr": "Tencere bahsi: suyun ısınmasını uzaktan izleyin ve kaynayacağını düşündüğünüz an “Şimdi!” deyin. İlk gerçek kabarcığı gören, haberi aileye duyurur."
     },
     {
      "ages": [
@@ -1265,7 +1355,8 @@
      "es": "La elección del chef: elige un ingrediente o una especia de la cena de hoy, y juntos le ponéis al plato un nombre grandioso.",
      "ar": "اختيار الطاهي: يقرّر أحد مكوّنات عشاء الليلة أو توابله، وتعطون الطبق اسمًا فخمًا.",
      "uk": "Вибір шефа: дитина вирішує, який буде один інгредієнт або спеція сьогоднішньої вечері, а ви даєте страві пишну назву.",
-     "fa": "انتخاب آشپز: او یک چیز یا یک مصالح غذای امشب را انتخاب می‌کند، و شما برای غذا یک نام بسیار بزرگ می‌مانید."
+     "fa": "انتخاب آشپز: او یک چیز یا یک مصالح غذای امشب را انتخاب می‌کند، و شما برای غذا یک نام بسیار بزرگ می‌مانید.",
+     "tr": "Şefin seçimi: bu akşamki yemeğin bir malzemesine ya da baharatına o karar verir, siz de yemeğe görkemli bir ad verirsiniz."
     },
     {
      "ages": [
@@ -1279,7 +1370,8 @@
      "es": "Cata a ciegas: con los ojos cerrados, adivina 5 ingredientes por el sabor o el olor (una especia, una hierba, un queso). Luego te toca a ti.",
      "ar": "تذوّق والعينان مغمضتان: يحزر 5 مكوّنات من طعمها أو رائحتها (بهار، عشبة، جبن). ثم يأتي دوركم.",
      "uk": "Дегустація наосліп: із заплющеними очима дитина вгадує 5 інгредієнтів на смак чи запах (спецію, зелень, сир). Потім ваша черга.",
-     "fa": "چشیدن با چشمان بسته: 5 چیز را از مزه یا بو حدس می‌زند (مصالح، سبزی خوشبو، پنیر). بعد نوبت شماست."
+     "fa": "چشیدن با چشمان بسته: 5 چیز را از مزه یا بو حدس می‌زند (مصالح، سبزی خوشبو، پنیر). بعد نوبت شماست.",
+     "tr": "Gözler kapalı tadım: gözleri kapalıyken 5 malzemeyi tadından ya da kokusundan bilir (bir baharat, bir ot, bir peynir). Sonra sıra sizde."
     }
    ]
   }
@@ -1293,7 +1385,8 @@
    "es": "Esta semana: tres veces 10 minutos en los que el niño decide el juego. Tú le sigues, sin corregir.",
    "ar": "هذا الأسبوع: ثلاث مرات، 10 دقائق يقرّر فيها الطفل اللعبة. وأنتم تتبعون، من دون تصحيح.",
    "uk": "Цього тижня: тричі по 10 хвилин, коли гру вибирає дитина. Ви йдете за нею й не виправляєте.",
-   "fa": "این هفته: سه بار 10 دقیقه که در آن طفل بازی را انتخاب می‌کند. شما همراهش می‌روید، بدون اصلاح کردن."
+   "fa": "این هفته: سه بار 10 دقیقه که در آن طفل بازی را انتخاب می‌کند. شما همراهش می‌روید، بدون اصلاح کردن.",
+   "tr": "Bu hafta: üç kez 10 dakika boyunca oyuna çocuk karar versin. Siz düzeltmeden uyun."
   },
   {
    "fr": "Cette semaine : un repas où chacun pose une question aux autres (vous en trouverez dans « À table »).",
@@ -1303,7 +1396,8 @@
    "es": "Esta semana: una comida en la que cada uno hace una pregunta a los demás (hay algunas en «A la hora de comer»).",
    "ar": "هذا الأسبوع: وجبة يسأل فيها كل واحد الآخرين سؤالًا (تجدون أسئلة في «على المائدة»).",
    "uk": "Цього тижня: один обід, під час якого кожен ставить запитання іншим (підказки є в «За столом»).",
-   "fa": "این هفته: یک وعده غذا که در آن هر کس از دیگران یک سؤال می‌پرسد (در «سر دسترخوان» چند سؤال هست)."
+   "fa": "این هفته: یک وعده غذا که در آن هر کس از دیگران یک سؤال می‌پرسد (در «سر دسترخوان» چند سؤال هست).",
+   "tr": "Bu hafta: herkesin birbirine bir soru sorduğu bir yemek (soruları “Sofrada” bölümünde bulursunuz)."
   },
   {
    "fr": "Cette semaine : un petit rituel du coucher, le même trois soirs de suite.",
@@ -1313,7 +1407,8 @@
    "es": "Esta semana: un pequeño ritual antes de dormir, el mismo tres noches seguidas.",
    "ar": "هذا الأسبوع: عادة صغيرة قبل النوم، نفسها ثلاث ليالٍ متتالية.",
    "uk": "Цього тижня: маленький вечірній ритуал, той самий три вечори поспіль.",
-   "fa": "این هفته: یک عادت کوچک برای وقت خواب، سه شب پشت سر هم همان."
+   "fa": "این هفته: یک عادت کوچک برای وقت خواب، سه شب پشت سر هم همان.",
+   "tr": "Bu hafta: üç akşam üst üste, uyumadan önce aynı küçük alışkanlık."
   },
   {
    "fr": "Cette semaine : dites une fois par jour à l'enfant une chose précise que vous avez aimée chez lui ou chez elle.",
@@ -1323,7 +1418,8 @@
    "es": "Esta semana: una vez al día, dile al niño una cosa concreta que te haya gustado de lo que ha hecho.",
    "ar": "هذا الأسبوع: قولوا للطفل مرة كل يوم شيئًا محدّدًا أحببتموه فيه.",
    "uk": "Цього тижня: раз на день скажіть дитині одну конкретну річ, яка вам у ній сподобалася.",
-   "fa": "این هفته: روزی یک بار یک چیز مشخص را که در طفل خوش شما آمد به او بگویید."
+   "fa": "این هفته: روزی یک بار یک چیز مشخص را که در طفل خوش شما آمد به او بگویید.",
+   "tr": "Bu hafta: her gün bir kez, çocuğa onda sevdiğiniz belirli bir şeyi söyleyin."
   },
   {
    "fr": "Cette semaine : un trajet (voiture, bus, à pied) sans téléphone, avec un jeu de « En voiture ou à pied ».",
@@ -1333,7 +1429,8 @@
    "es": "Esta semana: un trayecto (coche, autobús, andando) sin teléfonos, con un juego de «En el coche o andando».",
    "ar": "هذا الأسبوع: مشوار (سيارة، حافلة، سيرًا) من دون هاتف، مع لعبة من «في السيارة أو سيرًا».",
    "uk": "Цього тижня: одна дорога (машина, автобус, пішки) без телефона, з грою з розділу «У машині чи пішки».",
-   "fa": "این هفته: یک راه (موتر، بس، پیاده) بدون موبایل، با یک بازی از «در موتر یا پیاده»."
+   "fa": "این هفته: یک راه (موتر، بس، پیاده) بدون موبایل، با یک بازی از «در موتر یا پیاده».",
+   "tr": "Bu hafta: “Arabada ya da yürürken” bölümünden bir oyunla telefonsuz bir yolculuk (araba, otobüs, yürüyüş)."
   },
   {
    "fr": "Cette semaine : laissez l'enfant vous apprendre quelque chose (un jeu, un dessin, un mot…).",
@@ -1343,7 +1440,8 @@
    "es": "Esta semana: deja que el niño te enseñe algo (un juego, un dibujo, una palabra…).",
    "ar": "هذا الأسبوع: دعوا الطفل يعلّمكم شيئًا (لعبة، رسمًا، كلمة…).",
    "uk": "Цього тижня: нехай дитина вас чогось навчить (гри, малюнка, слова…).",
-   "fa": "این هفته: بگذارید طفل چیزی به شما یاد بدهد (بازی، رسم، یک کلمه…)."
+   "fa": "این هفته: بگذارید طفل چیزی به شما یاد بدهد (بازی، رسم، یک کلمه…).",
+   "tr": "Bu hafta: çocuk size bir şey öğretsin (bir oyun, bir resim, bir kelime…)."
   },
   {
    "fr": "Cette semaine : cuisinez une fois ensemble, même quelque chose de tout simple.",
@@ -1353,7 +1451,8 @@
    "es": "Esta semana: cocinad juntos una vez, aunque sea algo muy sencillo.",
    "ar": "هذا الأسبوع: اطبخوا معًا مرة واحدة، حتى لو كان شيئًا بسيطًا جدًا.",
    "uk": "Цього тижня: один раз приготуйте щось разом, навіть зовсім просте.",
-   "fa": "این هفته: یک بار با هم بپزید، حتی چیزی بسیار ساده."
+   "fa": "این هفته: یک بار با هم بپزید، حتی چیزی بسیار ساده.",
+   "tr": "Bu hafta: bir kez birlikte yemek yapın, çok basit bir şey bile olur."
   },
   {
    "fr": "Cette semaine : 10 minutes dehors ensemble, juste pour regarder (nuages, oiseaux, flaques, étoiles).",
@@ -1363,7 +1462,8 @@
    "es": "Esta semana: 10 minutos fuera juntos, solo mirando (nubes, pájaros, charcos, estrellas).",
    "ar": "هذا الأسبوع: 10 دقائق في الخارج معًا، للنظر فقط (غيوم، عصافير، برك ماء، نجوم).",
    "uk": "Цього тижня: 10 хвилин надворі разом, просто щоб дивитися (хмари, птахи, калюжі, зорі).",
-   "fa": "این هفته: 10 دقیقه با هم در بیرون، تنها برای دیدن (ابر، پرنده، آبِ باران روی زمین، ستاره)."
+   "fa": "این هفته: 10 دقیقه با هم در بیرون، تنها برای دیدن (ابر، پرنده، آبِ باران روی زمین، ستاره).",
+   "tr": "Bu hafta: dışarıda birlikte 10 dakika, yalnızca bakmak için (bulutlar, kuşlar, su birikintileri, yıldızlar)."
   },
   {
    "fr": "Cette semaine : un fou rire. Grimaces, blagues, chutes de clown : c'est son rire qui vous guide.",
@@ -1373,7 +1473,8 @@
    "es": "Esta semana: una buena carcajada juntos. Muecas, chistes, caídas de payaso: sigue lo que le hace reír.",
    "ar": "هذا الأسبوع: ضحكة كبيرة. وجوه مضحكة، نكات، سقطات مهرّج: ضحكته هي التي تقودكم.",
    "uk": "Цього тижня: насміятися досхочу. Міни, жарти, падіння клоуна: вас веде дитячий сміх.",
-   "fa": "این هفته: از ته دل خندیدن. روی خنده‌دار، فکاهی، افتادن مثل دلقک: خندهٔ طفل رهنمای شماست."
+   "fa": "این هفته: از ته دل خندیدن. روی خنده‌دار، فکاهی، افتادن مثل دلقک: خندهٔ طفل رهنمای شماست.",
+   "tr": "Bu hafta: bir kahkaha krizi. Komik suratlar, şakalar, palyaço düşüşleri: size onun kahkahası yol gösterir."
   },
   {
    "fr": "Cette semaine : notez trois moments partagés dans « Nos moments ». Petits ou grands, ils comptent tous.",
@@ -1383,7 +1484,8 @@
    "es": "Esta semana: apunta tres momentos compartidos en «Nuestros momentos». Grandes o pequeños, todos cuentan.",
    "ar": "هذا الأسبوع: سجّلوا ثلاث لحظات في «لحظاتنا». صغيرة كانت أم كبيرة، كلها لها قيمة.",
    "uk": "Цього тижня: запишіть три спільні миті в «Наші миті». Маленькі чи великі, важливі всі.",
-   "fa": "این هفته: سه لحظهٔ مشترک را در «لحظه‌های ما» بنویسید. کوچک یا بزرگ، همه ارزش دارد."
+   "fa": "این هفته: سه لحظهٔ مشترک را در «لحظه‌های ما» بنویسید. کوچک یا بزرگ، همه ارزش دارد.",
+   "tr": "Bu hafta: paylaştığınız üç anı “Anlarımız”a not edin. Küçük ya da büyük, hepsi değerli."
   }
  ]
 }
