@@ -9,7 +9,8 @@
     "ja": "くたくたです",
     "de": "Ich bin platt",
     "es": "Estoy sin fuerzas",
-    "ar": "نفدت طاقتي"
+    "ar": "نفدت طاقتي",
+    "uk": "Я без сил"
    },
    "hint": {
     "fr": "Des jeux où vous pouvez rester assis ou allongé. L'enfant bouge, vous, vous vous reposez.",
@@ -17,7 +18,8 @@
     "ja": "座ったまま、寝転んだままでできる遊び。動くのは子ども、大人は休めます。",
     "de": "Spiele, bei denen du sitzen oder liegen bleiben kannst. Dein Kind bewegt sich, du ruhst dich aus.",
     "es": "Juegos en los que no hace falta levantarse. El niño se mueve, tú descansas.",
-    "ar": "ألعاب يمكنكم فيها البقاء جالسين أو مستلقين. الطفل يتحرّك، وأنتم ترتاحون."
+    "ar": "ألعاب يمكنكم فيها البقاء جالسين أو مستلقين. الطفل يتحرّك، وأنتم ترتاحون.",
+    "uk": "Ігри, у яких можна сидіти або лежати. Дитина рухається, а ви відпочиваєте."
    },
    "items": [
     {
@@ -30,7 +32,8 @@
      "ja": "お山ごっこ：大人があおむけに寝転び、子どもが上に登ったり、足の下をくぐったり。大人は呼吸しているだけでOK。",
      "de": "Matratzenberg: Leg dich auf den Rücken und lass dein Kind über dich klettern, unter deinen Beinen durchkrabbeln, vielleicht sogar auf dir einschlafen. Du musst nur atmen.",
      "es": "La montaña: túmbate boca arriba y deja que el niño trepe por encima de ti, pase gateando bajo tus piernas, incluso que se quede dormido encima. Tú solo respiras.",
-     "ar": "السجادة الجبل: استلقوا على ظهركم، يتسلّق الطفل فوقكم، ويمرّ من تحتكم، وقد ينام عليكم أحيانًا. ليس عليكم إلا أن تتنفّسوا."
+     "ar": "السجادة الجبل: استلقوا على ظهركم، يتسلّق الطفل فوقكم، ويمرّ من تحتكم، وقد ينام عليكم أحيانًا. ليس عليكم إلا أن تتنفّسوا.",
+     "uk": "Килимок-гора: ляжте на спину, дитина лізе на вас, пролазить під вами, а часом і засинає зверху. Вам треба лише дихати."
     },
     {
      "ages": [
@@ -41,7 +44,8 @@
      "ja": "ブランケットいないいないばあ：寝転んだままブランケットで顔をかくして「ばあ！」。笑っているあいだ、何度でも。",
      "de": "Decken-Kuckuck: Im Liegen versteckst du dein Gesicht unter einer Decke, dann „Kuckuck!“. Wiederholen, solange es lacht.",
      "es": "Cucú con la manta: desde el sofá o el suelo, tápate la cara con una manta y luego «¡cucú!». Repite mientras se ría.",
-     "ar": "لعبة البطانية: وأنتم مستلقون، غطّوا وجهكم ببطانية، ثم «ها أنا!». أعيدوها ما دام يضحك."
+     "ar": "لعبة البطانية: وأنتم مستلقون، غطّوا وجهكم ببطانية، ثم «ها أنا!». أعيدوها ما دام يضحك.",
+     "uk": "Ку-ку під ковдрою: лежачи, сховайте обличчя під плед, а потім — «Ку-ку!». Повторюйте, поки дитина сміється."
     },
     {
      "ages": [
@@ -53,7 +57,8 @@
      "ja": "お天気マッサージ：背中に、お日さま（ぐるぐる）、雨（指でトントン）、風（スーッ）、かみなり（ポンポン）。次は交代。",
      "de": "Wetter-Massage: Mal das Wetter auf seinen Rücken: Sonne (Kreise), Regen (trommelnde Finger), Wind (lange Striche), Donner (sanftes Klopfen mit der flachen Hand). Dann wird getauscht.",
      "es": "Masaje del tiempo: dibuja el tiempo en su espalda: sol (círculos), lluvia (dedos que tamborilean), viento (pasadas largas), trueno (palmaditas). Luego cambiáis.",
-     "ar": "تدليك الطقس: ارسموا على ظهره الشمس (دوائر)، والمطر (نقر بالأصابع)، والريح (تمرير اليد)، والعاصفة (ربتات خفيفة). ثم تبادلوا."
+     "ar": "تدليك الطقس: ارسموا على ظهره الشمس (دوائر)، والمطر (نقر بالأصابع)، والريح (تمرير اليد)، والعاصفة (ربتات خفيفة). ثم تبادلوا.",
+     "uk": "Масаж-погода: малюйте на спині сонце (кола), дощ (пальцями, як на піаніно), вітер (ковзайте), грозу (легенько постукуйте). Потім поміняйтеся."
     },
     {
      "ages": [
@@ -67,7 +72,8 @@
      "ja": "レストランごっこ：大人はソファでくつろぐお客さん。子どもが注文をとって、料理をつくるふりをして運んできます。大人は味見して「ありがとう」と言うだけ。",
      "de": "Restaurant: Du bist der Gast und machst es dir auf dem Sofa bequem. Dein Kind nimmt die Bestellung auf, kocht zum Schein und bringt dir die Gerichte. Du musst nur probieren und Danke sagen.",
      "es": "El restaurante: tú eres el cliente, cómodamente en el sofá. Tu peque toma nota, cocina de mentira y te trae los platos. Tú solo pruebas y das las gracias.",
-     "ar": "المطعم: أنتم الزبون، جالسون براحة على الأريكة. يأخذ الطفل الطلب، ويطبخ في الخيال ويحضر لكم الأطباق. ليس عليكم إلا أن تتذوّقوا وتقولوا شكرًا."
+     "ar": "المطعم: أنتم الزبون، جالسون براحة على الأريكة. يأخذ الطفل الطلب، ويطبخ في الخيال ويحضر لكم الأطباق. ليس عليكم إلا أن تتذوّقوا وتقولوا شكرًا.",
+     "uk": "Ресторан: ви — відвідувач, що зручно вмостився на дивані. Дитина приймає замовлення, готує «ніби насправді» і приносить страви. Вам лише куштувати й дякувати."
     },
     {
      "ages": [
@@ -79,7 +85,8 @@
      "ja": "リモコンあそび：大人は寝転んだまま「カエルみたいにジャンプ」「巨人みたいに歩いて」「ストップ！」と声だけで動かします。",
      "de": "Fernbedienung: Im Liegen steuerst du dein Kind mit Worten: „Hüpf wie ein Frosch“, „Geh wie ein Riese“, „Stopp, einfrieren!“.",
      "es": "El mando a distancia: sin moverte del sofá, diriges al niño con palabras: «salta como una rana», «camina como un gigante», «¡estatua!».",
-     "ar": "قائد الأوركسترا: وأنتم مستلقون، «حرّكوا» الطفل بالكلمات: «اقفز مثل الضفدع»، «امشِ مثل العملاق»، «تمثال!»."
+     "ar": "قائد الأوركسترا: وأنتم مستلقون، «حرّكوا» الطفل بالكلمات: «اقفز مثل الضفدع»، «امشِ مثل العملاق»، «تمثال!».",
+     "uk": "Диригент: лежачи, керуйте дитиною словами: «стрибай, як жаба», «іди, як велетень», «замри!»."
     },
     {
      "ages": [
@@ -93,7 +100,8 @@
      "ja": "ふたりでお話づくり：大人が「むかしむかし、ネコがいて…」と始め、子どもが続きを。交代で。目を閉じてもOK。",
      "de": "Geschichte mit zwei Stimmen: Du fängst einen Satz an („Es war einmal eine Katze, die…“), dein Kind beendet ihn. Abwechselnd, gern mit geschlossenen Augen.",
      "es": "Cuento a dos voces: tú empiezas una frase («Había una vez un gato que…») y él la termina. Por turnos, con los ojos cerrados si queréis.",
-     "ar": "قصة بصوتين: تبدؤون جملة («كان يا ما كان قطة…»)، وهو يكملها. كلٌّ بدوره، وعيونكم مغمضة إن شئتم."
+     "ar": "قصة بصوتين: تبدؤون جملة («كان يا ما كان قطة…»)، وهو يكملها. كلٌّ بدوره، وعيونكم مغمضة إن شئتم.",
+     "uk": "Казка на два голоси: ви починаєте речення («Жив собі кіт, який…»), дитина закінчує. По черзі, можна й із заплющеними очима."
     },
     {
      "ages": [
@@ -105,7 +113,8 @@
      "ja": "背中おえかき：指で背中に物や文字をかいて、当ててもらいます。次は交代。",
      "de": "Rücken-Malen: Mal mit dem Finger einen Gegenstand oder einen Buchstaben auf seinen Rücken. Es rät, dann ist es dran.",
      "es": "Dibujos en la espalda: con el dedo, dibuja un objeto o una letra en su espalda. Lo adivina y luego le toca a él.",
-     "ar": "احزر ما أرسم: بطرف الإصبع، ارسموا على ظهره شيئًا أو حرفًا. يحزر، ثم يأتي دوره."
+     "ar": "احزر ما أرسم: بطرف الإصبع، ارسموا على ظهره شيئًا أو حرفًا. يحزر، ثم يأتي دوره.",
+     "uk": "Вгадай, що я малюю: кінчиком пальця намалюйте на спині дитини предмет або літеру. Вона вгадує, а потім її черга."
     },
     {
      "ages": [
@@ -119,7 +128,8 @@
      "ja": "だれでしょうゲーム：子どもが動物やキャラクターを思いうかべ、大人が「はい・いいえ」で答えられる質問をして当てます。",
      "de": "Wer bin ich?: Dein Kind denkt an ein Tier oder eine Figur, du stellst Ja-Nein-Fragen, bis du es errätst.",
      "es": "¿Quién soy?: piensa en un animal o un personaje y tú haces preguntas de sí o no hasta adivinarlo.",
-     "ar": "لعبة «من أنا؟»: يفكّر في حيوان أو شخصية، وتسألونه أسئلة يجيب عنها بنعم أو لا."
+     "ar": "لعبة «من أنا؟»: يفكّر في حيوان أو شخصية، وتسألونه أسئلة يجيب عنها بنعم أو لا.",
+     "uk": "Гра «Хто я?»: дитина загадує тварину чи персонажа, ви ставите запитання, а вона відповідає лише «так» або «ні»."
     },
     {
      "ages": [
@@ -131,7 +141,8 @@
      "ja": "好きな音楽を教えて：子どもが好きな曲を3つ聞かせて、理由を話してくれます。大人は寝転んで、口をはさまずに聞くだけ。",
      "de": "Zeig mir deine Musik: Dein Kind spielt dir 3 Lieder vor, die es liebt, und sagt, warum. Du hörst nur zu, im Liegen, ohne zu urteilen.",
      "es": "Enséñame tu música: te pone 3 canciones que le encantan y te cuenta por qué. Tú solo escuchas, sin moverte y sin juzgar.",
-     "ar": "أسمعني موسيقاك: يُسمعكم 3 أغانٍ يحبّها ويقول لكم لماذا. وأنتم تستمعون، مستلقين، من دون حكم."
+     "ar": "أسمعني موسيقاك: يُسمعكم 3 أغانٍ يحبّها ويقول لكم لماذا. وأنتم تستمعون، مستلقين، من دون حكم.",
+     "uk": "Покажи мені свою музику: дитина дає вам послухати 3 улюблені пісні й пояснює, чому вони їй подобаються. А ви лежите й слухаєте, не оцінюючи."
     },
     {
      "ages": [
@@ -142,7 +153,8 @@
      "ja": "先生になってもらう：子どもが得意なこと（ゲーム、ちょっとしたコツなど）を教えてもらいます。ティーンは先生役が大好き。",
      "de": "Frag den Experten: Bitte dein Kind, dir etwas beizubringen, das es gut kann (ein Spiel, einen Trick, eine Fähigkeit). Teenager lieben es, der Lehrer zu sein.",
      "es": "Pregunta al experto: pídele que te enseñe algo que se le da bien (un juego, un truco, una habilidad). A los adolescentes les encanta hacer de profe.",
-     "ar": "نصيحة الخبير: اطلبوا منه أن يعلّمكم شيئًا يتقنه (لعبة، تطبيق، حيلة). يحبّ المراهقون دور المعلّم."
+     "ar": "نصيحة الخبير: اطلبوا منه أن يعلّمكم شيئًا يتقنه (لعبة، تطبيق، حيلة). يحبّ المراهقون دور المعلّم.",
+     "uk": "Порада від знавця: попросіть навчити вас того, що дитина добре вміє (гра, застосунок, якась хитрість). Підлітки обожнюють бути вчителями."
     },
     {
      "ages": [
@@ -153,7 +165,8 @@
      "ja": "おなかたいこ：大人があおむけになり、子どもはおなかの上にすわる。大人が自分のおなかでリズムをたたき、子どもは自分のおなかでまねっこ。",
      "de": "Bauchtrommel: Leg dich hin, dein Kind sitzt auf deinem Bauch. Klopf einen kleinen Rhythmus auf deinen Bauch, es klopft ihn auf seinem nach.",
      "es": "Tambor de barriga: túmbate y que se siente en tu tripa. Da un ritmo suave en tu barriga y él lo repite en la suya.",
-     "ar": "البطن الطبلة: استلقوا، ويجلس على بطنكم. انقروا إيقاعًا قصيرًا على بطنكم، ويعيده على بطنه."
+     "ar": "البطن الطبلة: استلقوا، ويجلس على بطنكم. انقروا إيقاعًا قصيرًا على بطنكم، ويعيده على بطنه.",
+     "uk": "Живіт-барабан: ляжте, дитина сідає вам на живіт. Вистукайте на своєму животі короткий ритм, а вона повторить на своєму."
     },
     {
      "ages": [
@@ -166,7 +179,8 @@
      "ja": "となりに横になって、いっしょに呼吸。はじめは子どものペースで、それから少しゆっくりに。ふたりとも、ひと休みできます。",
      "de": "Legt euch nebeneinander und atmet zusammen: erst in seinem Tempo, dann etwas langsamer. So kommt ihr beide zur Ruhe.",
      "es": "Tumbaos uno al lado del otro y respirad juntos: primero a su ritmo, luego un poco más despacio. Así descansáis los dos.",
-     "ar": "استلقوا جنبًا إلى جنب وتنفّسوا معًا: على إيقاعه أولًا، ثم أبطأ قليلًا. فترتاحون أنتم وهو."
+     "ar": "استلقوا جنبًا إلى جنب وتنفّسوا معًا: على إيقاعه أولًا، ثم أبطأ قليلًا. فترتاحون أنتم وهو.",
+     "uk": "Ляжте поруч і дихайте разом: спершу в її темпі, потім трохи повільніше. Так заспокоюєтеся ви обоє."
     }
    ]
   },
@@ -179,7 +193,8 @@
     "ja": "車・おさんぽ中",
     "de": "Im Auto oder zu Fuß",
     "es": "En el coche o andando",
-    "ar": "في السيارة أو سيرًا"
+    "ar": "في السيارة أو سيرًا",
+    "uk": "У машині чи пішки"
    },
    "hint": {
     "fr": "Le trajet devient un moment à deux, sans rien à sortir du sac.",
@@ -187,7 +202,8 @@
     "ja": "移動時間がふたりの時間に。何も用意しなくてOK。",
     "de": "Der Weg wird zur gemeinsamen Zeit, ohne etwas aus der Tasche holen zu müssen.",
     "es": "El trayecto se convierte en tiempo juntos, sin sacar nada del bolso.",
-    "ar": "يصبح الطريق لحظة معًا، من دون إخراج شيء من الحقيبة."
+    "ar": "يصبح الطريق لحظة معًا، من دون إخراج شيء من الحقيبة.",
+    "uk": "Дорога стає спільною миттю, і нічого не треба діставати із сумки."
    },
    "items": [
     {
@@ -200,7 +216,8 @@
      "ja": "知っている童謡のメロディーで、子どもの名前を歌います。次は大人の名前、ペットやぬいぐるみの名前も。",
      "de": "Sing seinen Namen auf die Melodie eines Kinderlieds, das es kennt, dann deinen, dann den des Hundes oder seines Kuscheltiers.",
      "es": "Canta su nombre con la melodía de una canción infantil que conozca, luego el tuyo, luego el del perro o el de su peluche.",
-     "ar": "غنّوا اسمه على لحن أغنية يعرفها، ثم اسمكم، ثم اسم القطة أو الدمية."
+     "ar": "غنّوا اسمه على لحن أغنية يعرفها، ثم اسمكم، ثم اسم القطة أو الدمية.",
+     "uk": "Проспівайте ім’я дитини на мелодію знайомої їй пісеньки, потім своє, потім ім’я собаки чи улюбленої іграшки."
     },
     {
      "ages": [
@@ -212,7 +229,8 @@
      "ja": "「赤いもの、見つけた！」何を見たか当ててもらいます。次は子どもが出題。",
      "de": "Ich sehe was, was du nicht siehst, und das ist… rot! Es sucht. Dann darf es aussuchen.",
      "es": "Veo, veo… ¿qué ves? ¡Una cosita de color rojo! Lo busca. Luego elige él.",
-     "ar": "أرى، أرى… شيئًا أحمر! يبحث عمّا رأيتموه. ثم يأتي دوره ليجعلكم تحزرون."
+     "ar": "أرى، أرى… شيئًا أحمر! يبحث عمّا رأيتموه. ثم يأتي دوره ليجعلكم تحزرون.",
+     "uk": "Бачу, бачу… щось червоне! Дитина шукає, що ви побачили. А потім загадує сама."
     },
     {
      "ages": [
@@ -224,7 +242,8 @@
      "ja": "カテゴリーゲーム：動物（果物、国など）を順番に言っていき、出てこなくなったら終わり。",
      "de": "Kategorien-Spiel: Abwechselnd ein Tier (oder Obst, ein Land…) nennen, bis einem nichts mehr einfällt.",
      "es": "Categorías: por turnos, decid un animal (o una fruta, un país…) hasta que a alguien no se le ocurra nada.",
-     "ar": "لعبة الفئات: كلٌّ بدوره، اذكروا حيوانًا (أو فاكهة، أو بلدًا…) حتى لا يجد أحدكم جوابًا."
+     "ar": "لعبة الفئات: كلٌّ بدوره، اذكروا حيوانًا (أو فاكهة، أو بلدًا…) حتى لا يجد أحدكم جوابًا.",
+     "uk": "Гра в категорії: по черзі називайте тварин (або фрукти, країни…), доки хтось не запнеться."
     },
     {
      "ages": [
@@ -236,7 +255,8 @@
      "ja": "車窓ストーリー：ひとり一文ずつお話をつなげます。窓から見えたものを必ず入れるのがルール。",
      "de": "Reisegeschichte: Jeder fügt einer Geschichte einen Satz hinzu, mit etwas, das man aus dem Fenster sieht.",
      "es": "Cuento de viaje: cada uno añade una frase a una historia, con algo que se vea por la ventanilla.",
-     "ar": "قصة على الطريق: يضيف كل واحد جملة إلى القصة، وفيها شيء يراه من النافذة."
+     "ar": "قصة على الطريق: يضيف كل واحد جملة إلى القصة، وفيها شيء يراه من النافذة.",
+     "uk": "Казка в дорозі: кожен додає до казки одне речення і вставляє в нього щось побачене у вікні."
     },
     {
      "ages": [
@@ -250,7 +270,8 @@
      "ja": "どっちがいい？「空を飛べる？透明になれる？」「海で暮らす？森で暮らす？」それぞれ理由も話します。",
      "de": "Was wäre dir lieber? „Fliegen oder unsichtbar sein?“, „Unter dem Meer oder im Wald wohnen?“. Jeder erklärt, warum.",
      "es": "¿Qué prefieres? «¿Volar o ser invisible?», «¿Vivir bajo el mar o en el bosque?». Cada uno explica por qué.",
-     "ar": "هذا أم ذاك؟ «أن تطير أم أن تصبح خفيًا؟»، «أن تعيش في البحر أم في الغابة؟». يشرح كل واحد اختياره."
+     "ar": "هذا أم ذاك؟ «أن تطير أم أن تصبح خفيًا؟»، «أن تعيش في البحر أم في الغابة؟». يشرح كل واحد اختياره.",
+     "uk": "Краще це чи те? «Краще літати чи бути невидимим?», «Краще жити в морі чи в лісі?». Кожен пояснює свій вибір."
     },
     {
      "ages": [
@@ -262,7 +283,8 @@
      "ja": "ふたりのプレイリスト：交代で1曲ずつ選び、その曲にまつわる思い出を話します。",
      "de": "Gemeinsame Playlist: Abwechselnd ein Lied aussuchen und eine Erinnerung dazu erzählen.",
      "es": "Lista compartida: por turnos, elegid una canción y contad un recuerdo que vaya con ella.",
-     "ar": "قائمة أغانينا: يختار كل واحد بدوره أغنية ويحكي ذكرى مرتبطة بها."
+     "ar": "قائمة أغانينا: يختار كل واحد بدوره أغنية ويحكي ذكرى مرتبطة بها.",
+     "uk": "Плейлист на двох: по черзі вибирайте пісню й розповідайте спогад, який із нею пов’язаний."
     },
     {
      "ages": [
@@ -273,7 +295,8 @@
      "ja": "大人もスマホを置いて：「今週いちばん笑ったことは？」と聞いて、あとは待つだけ。沈黙のあとに話してくれることも多いです。",
      "de": "Auch für dich kein Bildschirm: Stell eine echte Frage („Worüber hast du diese Woche gelacht?“) und lass die Stille wirken; oft fängt es dann von selbst an zu erzählen.",
      "es": "Tampoco pantalla para ti: haz una pregunta de verdad («¿Qué te ha hecho reír esta semana?») y deja que el silencio haga su trabajo; muchas veces acaba hablando.",
-     "ar": "لا شاشة لكم أيضًا: اسألوا سؤالًا حقيقيًا («ما الذي أضحكك هذا الأسبوع؟») ودعوا الصمت يعمل: كثيرًا ما ينتهي الأمر بأن يتكلّم."
+     "ar": "لا شاشة لكم أيضًا: اسألوا سؤالًا حقيقيًا («ما الذي أضحكك هذا الأسبوع؟») ودعوا الصمت يعمل: كثيرًا ما ينتهي الأمر بأن يتكلّم.",
+     "uk": "Без екрана і для вас: поставте справжнє запитання («Що тебе розсмішило цього тижня?») і дайте тиші зробити своє: часто дитина зрештою заговорить."
     },
     {
      "ages": [
@@ -285,7 +308,8 @@
      "ja": "歩きながら：10歩ずつ動物になって歩きます（ペンギン、ゾウ、ネズミ）。次は子どもが選んで。",
      "de": "Zu Fuß: 10 Schritte wie Tiere gehen (Pinguin, Elefant, Maus), dann sucht dein Kind das nächste aus.",
      "es": "Andando: caminad como animales durante 10 pasos (pingüino, elefante, ratón) y luego que elija él el siguiente.",
-     "ar": "سيرًا: امشوا مثل الحيوانات 10 خطوات (بطريق، فيل، فأر)، ثم يختار هو."
+     "ar": "سيرًا: امشوا مثل الحيوانات 10 خطوات (بطريق، فيل، فأر)، ثم يختار هو.",
+     "uk": "Пішки: пройдіть 10 кроків, як тварини (пінгвін, слон, миша), а далі вибирає дитина."
     },
     {
      "ages": [
@@ -296,7 +320,8 @@
      "ja": "おさんぽ実況：歩きながら、ベビーカーで、見えるものを声に出す。「わんちゃん…大きな赤いバス…木！」。ひと呼吸おいて、子どもに指さしてもらう。",
      "de": "Erzähl den Spaziergang: Zu Fuß oder im Kinderwagen sagst du, was du siehst: „ein Hund … ein großer roter Bus … ein Baum!“. Mach eine Pause und lass es zeigen.",
      "es": "Cuenta el paseo: a pie o en el carrito, nombra lo que ves: «un perro… un autobús rojo grande… ¡un árbol!». Haz una pausa y deja que señale.",
-     "ar": "احكوا النزهة: سيرًا أو في عربة الطفل، سمّوا ما ترونه: «كلب… حافلة حمراء كبيرة… شجرة!». توقّفوا قليلًا ودعوه يشير بإصبعه."
+     "ar": "احكوا النزهة: سيرًا أو في عربة الطفل، سمّوا ما ترونه: «كلب… حافلة حمراء كبيرة… شجرة!». توقّفوا قليلًا ودعوه يشير بإصبعه.",
+     "uk": "Розповідайте прогулянку: пішки чи з візочком, називайте те, що бачите: «собака… великий червоний автобус… дерево!». Зробіть паузу, нехай дитина покаже пальцем."
     },
     {
      "ages": [
@@ -307,7 +332,8 @@
      "ja": "こだまあそび：「ブルル」「ポン」「ラララ」と音を出して待つ。子どもが声を出したら、それをまねする。これも立派な会話です。",
      "de": "Echo-Spiel: Mach ein Geräusch (brrr, plopp, la-la) und warte. Antwortet es mit einem Laut, mach seinen nach: ein richtiges Gespräch.",
      "es": "El juego del eco: haz un sonido (brrr, pop, la-la) y espera. Cuando responda con un sonido, imita el suyo: es una conversación de verdad.",
-     "ar": "لعبة الصدى: أصدروا صوتًا (بررر، بوب، لا لا) وانتظروا. عندما يجيب بصوت، أعيدوا صوته: إنها محادثة حقيقية."
+     "ar": "لعبة الصدى: أصدروا صوتًا (بررر، بوب، لا لا) وانتظروا. عندما يجيب بصوت، أعيدوا صوته: إنها محادثة حقيقية.",
+     "uk": "Гра в луну: видайте звук (бррр, поп, ля-ля) і зачекайте. Коли малюк відповість звуком, повторіть його: це справжня розмова."
     }
    ]
   },
@@ -320,7 +346,8 @@
     "ja": "おふろで",
     "de": "Beim Baden",
     "es": "A la hora del baño",
-    "ar": "في الحمّام"
+    "ar": "في الحمّام",
+    "uk": "У ванні"
    },
    "hint": {
     "fr": "Vous êtes là de toute façon : quelques minutes de jeu, et le bain devient un rendez-vous.",
@@ -328,7 +355,8 @@
     "ja": "どうせいっしょにいる時間。少し遊ぶだけで、おふろが楽しみな時間に。",
     "de": "Du bist sowieso dabei: Ein paar Minuten Spiel, und das Baden wird zu einer kleinen gemeinsamen Auszeit.",
     "es": "Ya estás ahí: unos minutos de juego y el baño se convierte en una pequeña cita.",
-    "ar": "أنتم هناك على كل حال: دقائق من اللعب، ويصبح الحمّام موعدًا جميلًا."
+    "ar": "أنتم هناك على كل حال: دقائق من اللعب، ويصبح الحمّام موعدًا جميلًا.",
+    "uk": "Ви й так тут: кілька хвилин гри — і купання стає побаченням."
    },
    "items": [
     {
@@ -340,7 +368,8 @@
      "ja": "手、足、おなかと、やさしくお湯をかけながら、体の名前を言ってあげます。",
      "de": "Gieß sanft Wasser über seine Hand, seinen Fuß, seinen Bauch und nenne dabei jeden Körperteil.",
      "es": "Echa agua suavemente sobre su mano, su pie, su barriga, nombrando cada parte del cuerpo.",
-     "ar": "اسكبوا الماء بلطف على يده وقدمه وبطنه، وأنتم تسمّون كل جزء من الجسم."
+     "ar": "اسكبوا الماء بلطف على يده وقدمه وبطنه، وأنتم تسمّون كل جزء من الجسم.",
+     "uk": "Потихеньку лийте воду дитині на долоню, на ніжку, на животик і називайте кожну частину тіла."
     },
     {
      "ages": [
@@ -352,7 +381,8 @@
      "ja": "しずむ？うく？おもちゃ（コルク、スプーン、アヒル）を入れる前に、どっちになるか予想します。",
      "de": "Schwimmt es oder geht es unter? Bevor ein Spielzeug ins Wasser kommt (Korken, Löffel, Ente), ratet gemeinsam, ob es untergeht.",
      "es": "¿Flota o se hunde? Antes de meter un juguete en el agua (corcho, cuchara, patito), adivinad juntos si se hundirá.",
-     "ar": "يغرق أم يطفو؟ قبل أن تتركوا شيئًا في الماء (غطاء، ملعقة، بطة)، اسألوا بعضكم هل سيغرق."
+     "ar": "يغرق أم يطفو؟ قبل أن تتركوا شيئًا في الماء (غطاء، ملعقة، بطة)، اسألوا بعضكم هل سيغرق.",
+     "uk": "Тоне чи плаває? Перш ніж кинути щось у воду (кришечку, ложку, качечку), подумайте разом, чи воно потоне."
     },
     {
      "ages": [
@@ -364,7 +394,8 @@
      "ja": "美容院ごっこ：シャンプーのあわでおもしろい髪型をつくって、鏡で見せます。",
      "de": "Friseursalon: Mit Shampooschaum verrückte Frisuren machen und sie im Spiegel zeigen.",
      "es": "Peluquería: con la espuma del champú haced peinados locos y enseñádselos en un espejo.",
-     "ar": "صالون الحلاقة: برغوة الشامبو، اصنعوا له تسريحات مجنونة وأروه إياها في المرآة."
+     "ar": "صالون الحلاقة: برغوة الشامبو، اصنعوا له تسريحات مجنونة وأروه إياها في المرآة.",
+     "uk": "Перукарня: з піни від шампуню робіть божевільні зачіски й показуйте їх дитині в дзеркалі."
     },
     {
      "ages": [
@@ -376,7 +407,8 @@
      "ja": "タイルにおえかき：ぬれた指やあわで、交代でお日さまや家、文字をかきます。",
      "de": "Fliesenbilder: Mit nassem Finger oder Schaum abwechselnd eine Sonne, ein Haus, einen Buchstaben auf die Fliesen malen.",
      "es": "Dibujos en los azulejos: con el dedo mojado o con espuma, por turnos, dibujad un sol, una casa, una letra.",
-     "ar": "رسوم على البلاط: بإصبع مبلّل أو بالرغوة، ارسموا بالدور شمسًا أو بيتًا أو حرفًا."
+     "ar": "رسوم على البلاط: بإصبع مبلّل أو بالرغوة، ارسموا بالدور شمسًا أو بيتًا أو حرفًا.",
+     "uk": "Малюнки на кахлях: мокрим пальцем або піною по черзі малюйте сонце, будинок, літеру."
     },
     {
      "ages": [
@@ -388,7 +420,8 @@
      "ja": "シャボン玉キャッチ：大人がシャボン玉をふき、水につく前につかまえたり、数えたり。",
      "de": "Seifenblasen fangen: Du pustest Blasen, dein Kind versucht sie zu fangen, bevor sie das Wasser berühren, oder zählt sie.",
      "es": "Atrapa burbujas: tú soplas pompas y él intenta atraparlas antes de que toquen el agua, o las cuenta.",
-     "ar": "لعبة الفقاعات: انفخوا فقاعات، وعليه أن يمسكها قبل أن تلمس الماء، أو أن يعدّها."
+     "ar": "لعبة الفقاعات: انفخوا فقاعات، وعليه أن يمسكها قبل أن تلمس الماء، أو أن يعدّها.",
+     "uk": "Гра з бульбашками: ви пускаєте бульбашки, а дитина ловить їх, перш ніж вони торкнуться води, або рахує."
     },
     {
      "ages": [
@@ -400,7 +433,8 @@
      "ja": "おもちゃのおしゃべり：おもちゃがおかしな声で今日のできごとを話します。大人が始めて、子どもが続けます。",
      "de": "Tierparty in der Wanne: Jedes Spielzeug erzählt mit lustiger Stimme von seinem Tag. Du fängst an, dein Kind macht weiter.",
      "es": "Fiesta de animales en la bañera: cada juguete cuenta su día con una voz graciosa. Tú empiezas, él sigue.",
-     "ar": "حمّام الحيوانات: تحكي كل لعبة عن يومها بصوت صغير. تبدؤون أنتم ويكمل هو."
+     "ar": "حمّام الحيوانات: تحكي كل لعبة عن يومها بصوت صغير. تبدؤون أنتم ويكمل هو.",
+     "uk": "Купання звірів: кожна іграшка тоненьким голосом розповідає про свій день. Ви починаєте, дитина продовжує."
     },
     {
      "ages": [
@@ -412,7 +446,8 @@
      "ja": "あわのおひげ：あわをあごにつけて、へんな顔。子どもにパチンとこわしてもらう。",
      "de": "Schaumbart: Mach dir Schaum ans Kinn, schneide eine lustige Grimasse und lass es ihn wegpusten.",
      "es": "Barba de espuma: ponte espuma en la barbilla, pon una cara graciosa y deja que la explote.",
-     "ar": "لحية الرغوة: ضعوا رغوة على ذقنكم، واصنعوا وجهًا مضحكًا، ودعوه يفرقعها."
+     "ar": "لحية الرغوة: ضعوا رغوة على ذقنكم، واصنعوا وجهًا مضحكًا، ودعوه يفرقعها.",
+     "uk": "Борода з піни: нанесіть піну собі на підборіддя, скорчіть смішну міну, і нехай дитина її «лускає»."
     }
    ]
   },
@@ -425,7 +460,8 @@
     "ja": "ごはんの時間",
     "de": "Beim Essen",
     "es": "A la hora de comer",
-    "ar": "على المائدة"
+    "ar": "على المائدة",
+    "uk": "За столом"
    },
    "hint": {
     "fr": "Une seule question par repas suffit. Répondez aussi : il a envie de vous connaître.",
@@ -433,7 +469,8 @@
     "ja": "1回のごはんに質問ひとつで十分。大人も答えましょう。子どもも大人のことを知りたいのです。",
     "de": "Eine Frage pro Mahlzeit reicht. Antworte auch selbst: Kinder wollen dich auch kennenlernen.",
     "es": "Con una pregunta por comida basta. Contesta tú también: ellos también quieren conocerte.",
-    "ar": "سؤال واحد في كل وجبة يكفي. أجيبوا أنتم أيضًا: إنه يرغب في أن يعرفكم."
+    "ar": "سؤال واحد في كل وجبة يكفي. أجيبوا أنتم أيضًا: إنه يرغب في أن يعرفكم.",
+    "uk": "Одного запитання за обід досить. Відповідайте й ви: дитині цікаво вас пізнавати."
    },
    "items": [
     {
@@ -446,7 +483,8 @@
      "ja": "おいしい？まずい？食べるたびに大げさな顔をして見せると、子どもがまねします。",
      "de": "Lecker oder bäh? Jedes Essen mit einem übertriebenen „Mmmh“- oder „Bäh“-Gesicht probieren. Dein Kind macht es nach.",
      "es": "¿Rico o puaj? Probad cada alimento poniendo una cara exagerada de «¡mmm!» o de «¡puaj!». Él te imita.",
-     "ar": "لذيذ أم لا؟ تذوّقوا كل طعام مع تعبير وجه مبالغ فيه: «لذيذ» أو «لا أحبّه». وهو يقلّدكم."
+     "ar": "لذيذ أم لا؟ تذوّقوا كل طعام مع تعبير وجه مبالغ فيه: «لذيذ» أو «لا أحبّه». وهو يقلّدكم.",
+     "uk": "Ням чи фе? Куштуйте кожну страву й корчіть перебільшену міну «ням» або «фе». Дитина повторює за вами."
     },
     {
      "ages": [
@@ -457,7 +495,8 @@
      "ja": "お皿の上に何色がある？緑、赤、黄色をいっしょに探します。",
      "de": "Welche Farben sind auf deinem Teller? Sucht zusammen etwas Grünes, Rotes, Gelbes.",
      "es": "¿Qué colores hay en tu plato? Buscad juntos algo verde, rojo, amarillo.",
-     "ar": "ما الألوان في صحنك؟ ابحثوا معًا عن شيء أخضر، وأحمر، وأصفر."
+     "ar": "ما الألوان في صحنك؟ ابحثوا معًا عن شيء أخضر، وأحمر، وأصفر.",
+     "uk": "Який колір у твоїй тарілці? Шукайте разом щось зелене, червоне, жовте."
     },
     {
      "ages": [
@@ -471,7 +510,8 @@
      "ja": "今日いちばん笑ったことは？",
      "de": "Worüber hast du heute gelacht?",
      "es": "¿Qué te ha hecho reír hoy?",
-     "ar": "ما الذي أضحكك اليوم؟"
+     "ar": "ما الذي أضحكك اليوم؟",
+     "uk": "Що тебе сьогодні розсмішило?"
     },
     {
      "ages": [
@@ -485,7 +525,8 @@
      "ja": "今日のいちばんよかったことと、いまいちだったことは？大人もふたつ話します。",
      "de": "Der schönste und der nicht so schöne Moment deines Tages? Du erzählst auch beides.",
      "es": "¿El mejor momento y el no tan bueno de tu día? Tú también cuentas los dos.",
-     "ar": "ما أجمل لحظة في يومك، وما أصعبها؟ (احكوا أنتم أيضًا عن اللحظتين.)"
+     "ar": "ما أجمل لحظة في يومك، وما أصعبها؟ (احكوا أنتم أيضًا عن اللحظتين.)",
+     "uk": "Яка мить сьогодні була найкраща, а яка — не дуже? (Розкажіть про обидві й ви.)"
     },
     {
      "ages": [
@@ -498,7 +539,8 @@
      "ja": "1日だけ超能力が使えたら、何にする？",
      "de": "Wenn du einen Tag lang eine Superkraft hättest, welche wäre es?",
      "es": "Si tuvieras un superpoder durante un día, ¿cuál sería?",
-     "ar": "لو كانت لديك قوة خارقة ليوم واحد، فما هي؟"
+     "ar": "لو كانت لديك قوة خارقة ليوم واحد، فما هي؟",
+     "uk": "Якби ти мав чи мала суперсилу на один день, то яку?"
     },
     {
      "ages": [
@@ -512,7 +554,8 @@
      "ja": "今日知ったことで、大人が知らなそうなことは？",
      "de": "Was hast du heute gelernt, das ich vielleicht nicht weiß?",
      "es": "¿Qué has aprendido hoy que yo quizá no sepa?",
-     "ar": "ماذا تعلّمت اليوم وربما لا أعرفه أنا؟"
+     "ar": "ماذا تعلّمت اليوم وربما لا أعرفه أنا؟",
+     "uk": "Чого ти сьогодні навчився чи навчилася, чого я, може, не знаю?"
     },
     {
      "ages": [
@@ -524,7 +567,8 @@
      "ja": "明日みんなで旅行に行けるなら、どこに行きたい？どうして？",
      "de": "Wenn wir morgen alle verreisen würden, wohin würdest du fahren und warum?",
      "es": "Si mañana nos fuéramos todos de viaje, ¿adónde irías y por qué?",
-     "ar": "لو سافرنا كلنا غدًا، فإلى أين تذهب ولماذا؟"
+     "ar": "لو سافرنا كلنا غدًا، فإلى أين تذهب ولماذا؟",
+     "uk": "Якби ми завтра всі поїхали в подорож, куди б ти хотів чи хотіла і чому?"
     },
     {
      "ages": [
@@ -538,7 +582,8 @@
      "ja": "今日やさしくしてくれたのはだれ？きみはだれにやさしくした？",
      "de": "Wer war heute nett zu dir? Und zu wem warst du nett?",
      "es": "¿Quién ha sido amable contigo hoy? ¿Y con quién has sido amable tú?",
-     "ar": "من كان لطيفًا معك اليوم؟ وأنت، مع من كنت لطيفًا؟"
+     "ar": "من كان لطيفًا معك اليوم؟ وأنت، مع من كنت لطيفًا؟",
+     "uk": "Хто був сьогодні добрий до тебе? А до кого — ти?"
     },
     {
      "ages": [
@@ -550,7 +595,8 @@
      "ja": "最近ちょっと気になっていることはある？（すぐに解決しようとせず、聞くだけでOK）",
      "de": "Was stresst dich im Moment ein bisschen? (Einfach zuhören, du musst es nicht gleich lösen.)",
      "es": "¿Qué te agobia un poco últimamente? (Solo escucha, no hace falta solucionarlo enseguida.)",
-     "ar": "ما الذي يقلقك قليلًا هذه الأيام؟ (أصغوا، من دون محاولة حلّ كل شيء فورًا.)"
+     "ar": "ما الذي يقلقك قليلًا هذه الأيام؟ (أصغوا، من دون محاولة حلّ كل شيء فورًا.)",
+     "uk": "Що тебе зараз трохи хвилює? (Слухайте й не намагайтеся одразу все вирішити.)"
     },
     {
      "ages": [
@@ -562,7 +608,8 @@
      "ja": "家のルールをひとつ変えられるなら、どれ？本気で話し合ってみましょう。",
      "de": "Wenn du eine Regel zu Hause ändern könntest, welche wäre es? Sprecht ernsthaft darüber.",
      "es": "Si pudieras cambiar una norma de casa, ¿cuál sería? Habladlo en serio.",
-     "ar": "لو استطعت أن تغيّر قاعدة في البيت، فما هي؟ (وتناقشوا فيها حقًا.)"
+     "ar": "لو استطعت أن تغيّر قاعدة في البيت، فما هي؟ (وتناقشوا فيها حقًا.)",
+     "uk": "Якби можна було змінити одне правило вдома, то яке? (І обговоріть це по-справжньому.)"
     },
     {
      "ages": [
@@ -573,7 +620,8 @@
      "ja": "自分のことで、もっとわかってほしいことはある？",
      "de": "Was soll ich an deinem Leben besser verstehen?",
      "es": "¿Qué te gustaría que entendiera mejor de tu vida?",
-     "ar": "ما الذي تودّ أن أفهمه أكثر عن حياتك؟"
+     "ar": "ما الذي تودّ أن أفهمه أكثر عن حياتك؟",
+     "uk": "Що б ти хотів чи хотіла, щоб я краще розумів чи розуміла у твоєму житті?"
     },
     {
      "ages": [
@@ -584,7 +632,8 @@
      "ja": "最近、自分でがんばったなと思うことは？",
      "de": "Was hast du in letzter Zeit gemacht, worauf du stolz bist?",
      "es": "¿Qué has hecho últimamente de lo que te sientas orgulloso?",
-     "ar": "ما الشيء الذي فعلته مؤخرًا وتفخر به؟"
+     "ar": "ما الشيء الذي فعلته مؤخرًا وتفخر به؟",
+     "uk": "Чим із того, що ти нещодавно зробив чи зробила, ти пишаєшся?"
     },
     {
      "ages": [
@@ -595,7 +644,8 @@
      "ja": "味のことば：ひと口ごとに言葉をそえる。「カリカリ」「つめたい」「やわらかい」。食べながら言葉をおぼえます。",
      "de": "Geschmackswörter: Gib jedem Bissen ein Wort: „knusprig“, „kalt“, „ganz weich“. So lernt es die Wörter beim Essen.",
      "es": "Palabras de sabor: ponle una palabra a cada bocado: «crujiente», «frío», «blandito». Aprende las palabras mientras come.",
-     "ar": "كلمات الطعم: أعطوا كلمة لكل لقمة: «مقرمش»، «بارد»، «ناعم جدًا». يتعلّم الكلمات وهو يأكل."
+     "ar": "كلمات الطعم: أعطوا كلمة لكل لقمة: «مقرمش»، «بارد»، «ناعم جدًا». يتعلّم الكلمات وهو يأكل.",
+     "uk": "Слова смаку: дайте слово кожному шматочку: «хрумкий», «холодний», «ніжний». Так дитина вчить слова за їжею."
     },
     {
      "ages": [
@@ -606,7 +656,8 @@
      "ja": "いないいないパクッ：食べものをひと切れコップの下にかくして、「あった！」。次は子どもがかくす番。",
      "de": "Wo ist es hin?: Versteck ein Stück Essen unter einem Becher und heb ihn hoch: „Da ist es!“. Dann versteckt es dein Kind.",
      "es": "¿Dónde está?: esconde un trocito de comida bajo un vaso y levántalo: «¡Aquí está!». Luego lo esconde él.",
-     "ar": "أين اللقمة؟ خبّئوا قطعة تحت كوب، ثم ارفعوه: «ها هي!». ثم يأتي دوره ليخبّئها."
+     "ar": "أين اللقمة؟ خبّئوا قطعة تحت كوب، ثم ارفعوه: «ها هي!». ثم يأتي دوره ليخبّئها.",
+     "uk": "Ку-ку, шматочок: сховайте шматочок їжі під чашку, а потім підніміть: «Ось він!». Тепер ховає дитина."
     },
     {
      "ages": [
@@ -619,7 +670,8 @@
      "ja": "レストランごっこ：子どもが「お飲み物は？」と注文をとり、お水を運びます。大人は、とても気どったお客さんか、とても注文の多いお客さんに。",
      "de": "Im Restaurant: Dein Kind nimmt die Bestellung auf („Und zu trinken?“) und serviert das Wasser. Du bist der sehr feine Gast, oder der sehr schwierige.",
      "es": "En el restaurante: tu peque toma nota («¿Y para beber?») y sirve el agua. Tú eres un cliente muy elegante, o muy quisquilloso.",
-     "ar": "في المطعم: يأخذ الطفل الطلبات («وماذا تشربون؟») ويقدّم الماء. وأنتم الزبون الأنيق جدًا، أو الصعب جدًا."
+     "ar": "في المطعم: يأخذ الطفل الطلبات («وماذا تشربون؟») ويقدّم الماء. وأنتم الزبون الأنيق جدًا، أو الصعب جدًا.",
+     "uk": "У ресторані: дитина приймає замовлення («А що питимете?») і наливає воду. Ви — дуже вишуканий або дуже вередливий гість."
     },
     {
      "ages": [
@@ -633,7 +685,8 @@
      "ja": "ありがとうの一周：ひとりずつ、テーブルのだれかに「ありがとう」かほめ言葉をひとつ。大人から始めましょう。",
      "de": "Danke-Runde: Jeder sagt jemandem am Tisch ein Danke oder ein Kompliment. Du fängst an.",
      "es": "Ronda de gracias: cada uno dice un gracias o un cumplido a alguien de la mesa. Empieza tú.",
-     "ar": "دورة الشكر: يقول كل واحد كلمة شكر أو كلمة جميلة لشخص على المائدة. ابدؤوا أنتم."
+     "ar": "دورة الشكر: يقول كل واحد كلمة شكر أو كلمة جميلة لشخص على المائدة. ابدؤوا أنتم.",
+     "uk": "Коло подяк: кожен каже комусь за столом «дякую» або щось приємне. Починайте ви."
     },
     {
      "ages": [
@@ -646,7 +699,8 @@
      "ja": "トップ3：行ってみたい場所3つ、好きな料理3つ、飼ってみたい動物3つ。みんなで言い合って、くらべましょう。",
      "de": "Top 3: deine 3 Traumorte, 3 Lieblingsgerichte, 3 Wunschtiere. Jeder nennt seine, dann vergleicht ihr.",
      "es": "Top 3: tus 3 lugares soñados, 3 platos favoritos, 3 animales ideales. Cada uno dice los suyos y comparáis.",
-     "ar": "أفضل 3: ثلاثة أماكن تحلم بها، ثلاثة أطباق تفضّلها، ثلاثة حيوانات تحبّها. يقول كل واحد اختياراته ونقارن."
+     "ar": "أفضل 3: ثلاثة أماكن تحلم بها، ثلاثة أطباق تفضّلها، ثلاثة حيوانات تحبّها. يقول كل واحد اختياراته ونقارن.",
+     "uk": "Топ-3: твої 3 місця мрії, 3 улюблені страви, 3 ідеальні тварини. Кожен називає свої, і порівнюємо."
     },
     {
      "ages": [
@@ -659,7 +713,8 @@
      "ja": "もしも…？「もしもくつがしゃべれたら？」と始めて、ひとりずつお話に一文ずつ足していきます。",
      "de": "Was wäre, wenn …? Fang an mit „Was wäre, wenn Schuhe sprechen könnten?“, dann fügt jeder einen Satz zur Geschichte hinzu.",
      "es": "¿Y si…? Empieza con «¿Y si los zapatos pudieran hablar?» y cada uno añade una frase a la historia.",
-     "ar": "ماذا لو…؟ ابدؤوا بـ «ماذا لو كانت الأحذية تتكلّم؟»، ثم يضيف كل واحد جملة إلى القصة."
+     "ar": "ماذا لو…؟ ابدؤوا بـ «ماذا لو كانت الأحذية تتكلّم؟»، ثم يضيف كل واحد جملة إلى القصة.",
+     "uk": "А якби…? Почніть: «А якби черевики вміли говорити?», і нехай кожен додає до історії речення."
     },
     {
      "ages": [
@@ -671,7 +726,8 @@
      "ja": "なぞのデザート：ヒントを3つ（「つめたくて、ピンクで…」）。見る前に当ててもらいます。",
      "de": "Geheimnisvoller Nachtisch: Gib drei Hinweise („Er ist kalt, er ist rosa …“), und das Kind rät, bevor es ihn sieht.",
      "es": "Postre misterioso: da tres pistas («está frío, es rosa…») y lo adivina antes de verlo.",
-     "ar": "الحلوى الغامضة: أعطوا ثلاثة تلميحات («باردة، وردية…»)، فيحزر قبل أن يراها."
+     "ar": "الحلوى الغامضة: أعطوا ثلاثة تلميحات («باردة، وردية…»)، فيحزر قبل أن يراها.",
+     "uk": "Таємничий десерт: дайте три підказки («холодний, рожевий…»), і дитина вгадує, перш ніж побачить."
     }
    ]
   },
@@ -684,7 +740,8 @@
     "ja": "ねる前に",
     "de": "Vor dem Schlafengehen",
     "es": "Antes de dormir",
-    "ar": "عند النوم"
+    "ar": "عند النوم",
+    "uk": "Перед сном"
    },
    "hint": {
     "fr": "5 minutes, toujours le même petit rituel : c'est ce dont ils se souviennent.",
@@ -692,7 +749,8 @@
     "ja": "5分だけ、毎晩同じ小さな習慣を。それが心に残ります。",
     "de": "5 Minuten, immer dasselbe kleine Ritual: Daran erinnern sich Kinder.",
     "es": "5 minutos, siempre el mismo pequeño ritual: eso es lo que recuerdan.",
-    "ar": "5 دقائق، والعادة الصغيرة نفسها دائمًا: هذا ما يتذكّرونه."
+    "ar": "5 دقائق، والعادة الصغيرة نفسها دائمًا: هذا ما يتذكّرونه.",
+    "uk": "5 хвилин, завжди той самий маленький ритуал: саме його вони пам’ятатимуть."
    },
    "items": [
     {
@@ -704,7 +762,8 @@
      "ja": "おやすみのごあいさつ：「電気さん、おやすみ。くまさん、おやすみ。窓さん、おやすみ」と、だんだん小さな声で。",
      "de": "Gute Nacht an alles: „Gute Nacht, Lampe, gute Nacht, Teddy, gute Nacht, Fenster…“, immer leiser flüsternd.",
      "es": "Buenas noches a todo: «Buenas noches, lámpara, buenas noches, osito, buenas noches, ventana…», susurrando cada vez más bajito.",
-     "ar": "تصبح على خير لكل شيء: «تصبح على خير أيها المصباح، تصبحين على خير أيتها الدمية، أيتها النافذة…» بهمس يخفت أكثر فأكثر."
+     "ar": "تصبح على خير لكل شيء: «تصبح على خير أيها المصباح، تصبحين على خير أيتها الدمية، أيتها النافذة…» بهمس يخفت أكثر فأكثر.",
+     "uk": "Добраніч усьому: «Добраніч, лампо, добраніч, ведмедику, добраніч, вікно…» — дедалі тихіше, пошепки."
     },
     {
      "ages": [
@@ -716,7 +775,8 @@
      "ja": "3つのキス：おでこに「いい夢」、ほっぺに「勇気」、手に「明日のぶん」。",
      "de": "Drei Küsse: einen auf die Stirn für schöne Träume, einen auf die Wange für Mut, einen auf die Hand für morgen.",
      "es": "Tres besos: uno en la frente para los sueños bonitos, uno en la mejilla para el valor, uno en la mano para mañana.",
-     "ar": "القبلات الثلاث: واحدة على الجبين للأحلام الجميلة، وواحدة على الخد للشجاعة، وواحدة على اليد للغد."
+     "ar": "القبلات الثلاث: واحدة على الجبين للأحلام الجميلة، وواحدة على الخد للشجاعة، وواحدة على اليد للغد.",
+     "uk": "Три поцілунки: у чоло — для гарних снів, у щічку — для сміливості, у долоньку — на завтра."
     },
     {
      "ages": [
@@ -730,7 +790,8 @@
      "ja": "3つのありがとう：今日よかった小さなことを、それぞれ3つずつ言います。",
      "de": "Drei Mal Danke: Jeder nennt drei schöne Kleinigkeiten aus seinem Tag.",
      "es": "Tres gracias: cada uno dice tres cosas bonitas de su día.",
-     "ar": "ثلاث كلمات شكر: يذكر كل واحد ثلاثة أشياء صغيرة جميلة من يومه."
+     "ar": "ثلاث كلمات شكر: يذكر كل واحد ثلاثة أشياء صغيرة جميلة من يومه.",
+     "uk": "Три «дякую»: кожен називає три маленькі приємні речі свого дня."
     },
     {
      "ages": [
@@ -742,7 +803,8 @@
      "ja": "主人公はきみ：子どもがぬいぐるみや学校を助ける3分間のお話をつくって聞かせます。",
      "de": "Eine Geschichte mit deinem Kind als Held: Erfinde eine 3-Minuten-Geschichte, in der es seinen Teddy oder seine Schule rettet.",
      "es": "Un cuento en el que él es el héroe: inventa una historia de 3 minutos en la que salva a su peluche o a su cole.",
-     "ar": "قصة هو بطلها: اخترعوا قصة من 3 دقائق ينقذ فيها دميته أو مدرسته."
+     "ar": "قصة هو بطلها: اخترعوا قصة من 3 دقائق ينقذ فيها دميته أو مدرسته.",
+     "uk": "Казка, де герой — дитина: придумайте історію на 3 хвилини, у якій вона рятує свою іграшку чи школу."
     },
     {
      "ages": [
@@ -754,7 +816,8 @@
      "ja": "風船の呼吸：おなかにぬいぐるみをのせて、ゆっくり息をしながら上下させます。",
      "de": "Ballon-Atmung: Leg ein Kuscheltier auf seinen Bauch, es lässt es durch langsames Atmen steigen und sinken.",
      "es": "Respiración del globo: pon un peluche sobre su barriga; lo hace subir y bajar respirando despacio.",
-     "ar": "تنفّس البالون: ضعوا دمية على بطنه، فيرفعها وينزلها وهو يتنفّس ببطء."
+     "ar": "تنفّس البالون: ضعوا دمية على بطنه، فيرفعها وينزلها وهو يتنفّس ببطء.",
+     "uk": "Дихання повітряної кулі: покладіть іграшку дитині на живіт, і нехай вона піднімає й опускає її повільним диханням."
     },
     {
      "ages": [
@@ -766,7 +829,8 @@
      "ja": "今日の思い出：「今日のひとこまを箱にしまっておけるなら、どの場面？」",
      "de": "Erinnerung des Tages: „Wenn du ein Bild von heute in eine Schachtel legen könntest, welches wäre es?“",
      "es": "El recuerdo del día: «Si pudieras guardar una imagen de hoy en una caja, ¿cuál sería?»",
-     "ar": "ذكرى اليوم: «لو احتفظت بصورة واحدة من يومك في علبة، فما هي؟»"
+     "ar": "ذكرى اليوم: «لو احتفظت بصورة واحدة من يومك في علبة، فما هي؟»",
+     "uk": "Спогад дня: «Якби треба було зберегти в коробочці лише одну картинку сьогоднішнього дня, то яку?»"
     },
     {
      "ages": [
@@ -778,7 +842,8 @@
      "ja": "背中メッセージ：指で背中に「だいすき」「がんばったね」と書いて、当ててもらいます。",
      "de": "Rücken-Nachricht: Schreib mit dem Finger ein Wort auf seinen Rücken („hab dich lieb“, „gut gemacht“). Es rät.",
      "es": "Mensaje en la espalda: escribe una palabra con el dedo en su espalda («te quiero», «bien hecho»). Lo adivina.",
-     "ar": "رسالة على الظهر: اكتبوا كلمة بإصبعكم على ظهره («أحبّك»، «أحسنت»). وهو يحزر."
+     "ar": "رسالة على الظهر: اكتبوا كلمة بإصبعكم على ظهره («أحبّك»، «أحسنت»). وهو يحزر.",
+     "uk": "Лист на спині: напишіть пальцем на спині слово («люблю», «молодець»). Дитина вгадує."
     },
     {
      "ages": [
@@ -790,7 +855,8 @@
      "ja": "何も聞かずに、5分だけベッドのはしに座ります。電気を消すころに、いちばん話してくれる子も多いです。",
      "de": "Setz dich 5 Minuten auf die Bettkante, ohne etwas zu fragen. Viele Kinder erzählen am meisten genau dann, wenn das Licht ausgeht.",
      "es": "Siéntate 5 minutos en el borde de la cama sin preguntar nada. Muchos niños hablan más justo cuando se apaga la luz.",
-     "ar": "اجلسوا 5 دقائق على طرف السرير، من دون أن تسألوا شيئًا. كثير من الأطفال يتكلّمون أكثر عندما ينطفئ الضوء."
+     "ar": "اجلسوا 5 دقائق على طرف السرير، من دون أن تسألوا شيئًا. كثير من الأطفال يتكلّمون أكثر عندما ينطفئ الضوء.",
+     "uk": "Посидьте 5 хвилин на краю ліжка й нічого не питайте. Багато дітей говорять найбільше саме тоді, коли гасне світло."
     },
     {
      "ages": [
@@ -801,7 +867,8 @@
      "ja": "ハミングの子守歌：ほっぺをくっつけて、毎晩同じメロディーをハミング。声のふるえが伝わります。",
      "de": "Gesummtes Schlaflied: Wange an Wange summst du jeden Abend dieselbe Melodie, damit es deine Stimme spürt.",
      "es": "Nana tarareada: mejilla con mejilla, tararea cada noche la misma melodía para que sienta vibrar tu voz.",
-     "ar": "التهويدة الهامسة: خدًّا إلى خد، دندنوا دائمًا اللحن نفسه ليشعر باهتزاز صوتكم."
+     "ar": "التهويدة الهامسة: خدًّا إلى خد، دندنوا دائمًا اللحن نفسه ليشعر باهتزاز صوتكم.",
+     "uk": "Колискова без слів: щока до щоки, наспівуйте завжди ту саму мелодію, щоб дитина відчувала тремтіння вашого голосу."
     },
     {
      "ages": [
@@ -813,7 +880,8 @@
      "ja": "明日はどう？：明日たのしみなこと（または不安なこと）を聞いて、大人にできる小さな手助けをひとつ伝えます。",
      "de": "Und morgen?: Frag, worauf es sich morgen freut (oder wovor es Angst hat), und biete eine kleine Hilfe an.",
      "es": "¿Y mañana?: pregúntale qué le hace ilusión (o qué le preocupa) de mañana, y ofrécele una pequeña ayuda.",
-     "ar": "وغدًا؟ اسألوه عمّا ينتظره (أو يخشاه) غدًا، واقترحوا شيئًا صغيرًا يساعده."
+     "ar": "وغدًا؟ اسألوه عمّا ينتظره (أو يخشاه) غدًا، واقترحوا شيئًا صغيرًا يساعده.",
+     "uk": "А завтра?: запитайте, чого дитина чекає завтра (або чого боїться), і запропонуйте щось маленьке на допомогу."
     },
     {
      "ages": [
@@ -826,7 +894,8 @@
      "ja": "いっしょに呼吸：となりに横になって、子どもの呼吸に自分の呼吸を合わせます。それから少しずつ、ゆっくり深くしていきましょう。気づかないうちに、子どももついてくることが多いです。",
      "de": "Zusammen atmen: Leg dich neben dein Kind, pass deinen Atem seinem an und mach ihn dann langsam ruhiger und tiefer. Oft folgt es, ohne es zu merken.",
      "es": "Respirar juntos: tumbado a su lado, acompasa tu respiración a la suya y luego hazla poco a poco más lenta y profunda. A menudo te sigue sin darse cuenta.",
-     "ar": "نتنفّس معًا: وأنتم مستلقون بقربه، اتبعوا إيقاع تنفّسه، ثم أبطئوا شيئًا فشيئًا وتنفّسوا بعمق أكبر. كثيرًا ما يتبعكم من دون أن ينتبه."
+     "ar": "نتنفّس معًا: وأنتم مستلقون بقربه، اتبعوا إيقاع تنفّسه، ثم أبطئوا شيئًا فشيئًا وتنفّسوا بعمق أكبر. كثيرًا ما يتبعكم من دون أن ينتبه.",
+     "uk": "Дихати разом: лежачи поруч, підлаштуйте своє дихання під дитяче, а потім потроху сповільнюйте його й дихайте глибше. Часто дитина йде за вами, сама того не помічаючи."
     }
    ]
   },
@@ -839,7 +908,8 @@
     "ja": "待ち時間に",
     "de": "Beim Warten",
     "es": "Mientras esperáis",
-    "ar": "أثناء الانتظار"
+    "ar": "أثناء الانتظار",
+    "uk": "Поки чекаємо"
    },
    "hint": {
     "fr": "Salle d'attente, file, restaurant : des jeux avec rien du tout.",
@@ -847,7 +917,8 @@
     "ja": "病院の待合室、行列、レストランで。道具なしでできる遊び。",
     "de": "Wartezimmer, Schlange, Restaurant: Spiele mit gar nichts.",
     "es": "Sala de espera, cola, restaurante: juegos sin nada de nada.",
-    "ar": "قاعة انتظار، طابور، مطعم: ألعاب لا تحتاج إلى أي شيء."
+    "ar": "قاعة انتظار، طابور، مطعم: ألعاب لا تحتاج إلى أي شيء.",
+    "uk": "Кабінет лікаря, черга, ресторан: ігри, для яких не треба нічого."
    },
    "items": [
     {
@@ -860,7 +931,8 @@
      "ja": "いっぽんばしこちょこちょ：指で腕をのぼっていって、首のところでこちょこちょ！",
      "de": "Krabbelkäfer: Lass deine Finger seinen Arm hinauf zum Hals laufen… und kitzeln!",
      "es": "La arañita: haz que tus dedos suban por su brazo hacia el cuello… ¡y cosquillas!",
-     "ar": "النملة الصاعدة: اجعلوا أصابعكم تتسلّق ذراعه حتى رقبته… ودغدغوه!"
+     "ar": "النملة الصاعدة: اجعلوا أصابعكم تتسلّق ذراعه حتى رقبته… ودغدغوه!",
+     "uk": "Повзе жучок: нехай ваші пальці «лізуть» по дитячій руці аж до шиї… і лоскіт!"
     },
     {
      "ages": [
@@ -872,7 +944,8 @@
      "ja": "かがみあそび：大人が変な顔やゆっくりした動きをして、子どもがそっくりまねします。次は交代。",
      "de": "Spiegel: Mach eine Grimasse oder eine langsame Bewegung, dein Kind muss sie genau nachmachen. Dann wird getauscht.",
      "es": "El espejo: haz una mueca o un gesto lento; tiene que copiarlo exactamente. Luego cambiáis.",
-     "ar": "المرآة: اصنعوا تعبير وجه أو حركة بطيئة، وعليه أن يقلّدها تمامًا. ثم تبادلوا."
+     "ar": "المرآة: اصنعوا تعبير وجه أو حركة بطيئة، وعليه أن يقلّدها تمامًا. ثم تبادلوا.",
+     "uk": "Дзеркало: скорчіть міну або зробіть повільний рух, а дитина має точно повторити. Потім поміняйтеся."
     },
     {
      "ages": [
@@ -884,7 +957,8 @@
      "ja": "動物じゃんけん：負けた人が動物の鳴きまねをします。",
      "de": "Schere, Stein, Papier in der Tier-Version: Wer verliert, macht ein Tiergeräusch.",
      "es": "Piedra, papel o tijera versión animales: el que pierde hace el sonido de un animal.",
-     "ar": "حجر ورقة مقص، نسخة الحيوانات: الخاسر يقلّد صوت حيوان."
+     "ar": "حجر ورقة مقص، نسخة الحيوانات: الخاسر يقلّد صوت حيوان.",
+     "uk": "Камінь, ножиці, папір зі звірами: хто програв, видає голос тварини."
     },
     {
      "ages": [
@@ -896,7 +970,8 @@
      "ja": "ことば当てゲーム：言葉の文字数だけ線を引いて、1文字ずつ当てていきます。レシートの裏や紙のはしで。テーブルに指でかいてもOK。",
      "de": "Galgenmännchen auf einem Kassenzettel, einem Stück Papier oder mit dem Finger auf dem Tisch.",
      "es": "El ahorcado en un tique, un trozo de papel o con el dedo en la mesa.",
-     "ar": "لعبة تخمين الحروف على تذكرة أو قطعة ورق، أو بالإصبع على الطاولة."
+     "ar": "لعبة تخمين الحروف على تذكرة أو قطعة ورق، أو بالإصبع على الطاولة.",
+     "uk": "Шибениця на квитку чи клаптику паперу або пальцем на столі."
     },
     {
      "ages": [
@@ -910,7 +985,8 @@
      "ja": "子どものころの話：子どもが大人の子ども時代について質問し、大人は本当のことを答えます。",
      "de": "Erzähl mir, wie du klein warst: Dein Kind stellt Fragen zu deiner Kindheit, du antwortest ehrlich.",
      "es": "Cuéntame tu infancia: te hace preguntas sobre cuando tenías su edad y tú contestas de verdad.",
-     "ar": "احكِ لي عندما كنت صغيرًا: يسألكم أسئلة عن طفولتكم، وتجيبونه بصدق."
+     "ar": "احكِ لي عندما كنت صغيرًا: يسألكم أسئلة عن طفولتكم، وتجيبونه بصدق.",
+     "uk": "Розкажи, коли ти був малим чи була малою: дитина питає про ваше дитинство, а ви відповідаєте чесно."
     },
     {
      "ages": [
@@ -922,7 +998,8 @@
      "ja": "ふたつの本当とひとつのうそ：自分について3つ言い、どれがうそか当ててもらいます。",
      "de": "Zwei Wahrheiten und eine Lüge: Jeder sagt drei Dinge über sich, der andere rät, welches falsch ist.",
      "es": "Dos verdades y una mentira: cada uno dice tres cosas sobre sí mismo y el otro adivina cuál es falsa.",
-     "ar": "حقيقتان وكذبة: يقول كل واحد ثلاثة أشياء عن نفسه، ويحزر الآخر أيها غير صحيح."
+     "ar": "حقيقتان وكذبة: يقول كل واحد ثلاثة أشياء عن نفسه، ويحزر الآخر أيها غير صحيح.",
+     "uk": "Дві правди й одна вигадка: кожен каже про себе три речі, а інший вгадує, яка з них неправда."
     },
     {
      "ages": [
@@ -933,7 +1010,8 @@
      "ja": "そでの中の小さな動物：手が小さな動物になって、そでの中にかくれては「こんにちは」と顔を出す。",
      "de": "Ärmeltierchen: Deine Hand wird ein kleines Tier, das sich im Ärmel versteckt und herauskommt, um Hallo zu sagen.",
      "es": "El bichito de la manga: tu mano se convierte en un animalito que se esconde en la manga y sale a saludar.",
-     "ar": "حيوان الكمّ الصغير: تصبح يدكم حيوانًا صغيرًا يختبئ في كمّكم ويخرج ليقول مرحبًا."
+     "ar": "حيوان الكمّ الصغير: تصبح يدكم حيوانًا صغيرًا يختبئ في كمّكم ويخرج ليقول مرحبًا.",
+     "uk": "Звірятко в рукаві: ваша рука стає маленьким звірятком, яке ховається в рукаві й визирає привітатися."
     },
     {
      "ages": [
@@ -944,7 +1022,8 @@
      "ja": "どこかな？：「電気はどこ？ドアはどこ？」子どもが指さしたら、そのたびに拍手。",
      "de": "Wo ist …?: „Wo ist das Licht? Wo ist die Tür?“ Es zeigt darauf, du jubelst jedes Mal.",
      "es": "¿Dónde está…?: «¿Dónde está la luz? ¿Dónde está la puerta?» Lo señala y tú lo celebras cada vez.",
-     "ar": "أين…؟ «أين الضوء؟ أين الباب؟» يشير بإصبعه، وتصفّقون كل مرة."
+     "ar": "أين…؟ «أين الضوء؟ أين الباب؟» يشير بإصبعه، وتصفّقون كل مرة.",
+     "uk": "Де…?: «Де світло? Де двері?» Малюк показує пальцем, а ви щоразу плескаєте в долоні."
     },
     {
      "ages": [
@@ -956,7 +1035,8 @@
      "ja": "あの人の物語：まわりのだれかをこっそりえらび、その人の人生をいっしょに想像する。どこへ行くの？かばんの中身は？",
      "de": "Erfundene Leben: Sucht euch unauffällig jemanden in der Nähe aus und erfindet zusammen sein Leben: wohin die Person geht, was in ihrer Tasche ist.",
      "es": "Su historia: elegid con disimulo a alguien cerca y inventad juntos su vida: adónde va, qué lleva en la bolsa.",
-     "ar": "قصتهم: اختاروا خفية شخصًا حولكم واخترعوا حياته معًا: إلى أين يذهب، وماذا في حقيبته."
+     "ar": "قصتهم: اختاروا خفية شخصًا حولكم واخترعوا حياته معًا: إلى أين يذهب، وماذا في حقيبته.",
+     "uk": "Їхня історія: непомітно виберіть когось поблизу й разом вигадайте його життя: куди він іде, що в нього в сумці."
     }
    ]
   },
@@ -969,7 +1049,8 @@
     "ja": "料理しながら",
     "de": "Beim Kochen",
     "es": "Mientras cocinas",
-    "ar": "أثناء الطبخ"
+    "ar": "أثناء الطبخ",
+    "uk": "Коли готуємо"
    },
    "hint": {
     "fr": "Il ne vous aide pas « vraiment »… et c'est très bien. Donnez-lui une vraie petite mission.",
@@ -977,7 +1058,8 @@
     "ja": "本当に役立つかは気にしなくてOK。小さな本物の仕事をまかせましょう。",
     "de": "Es wird nicht wirklich „helfen“… und das ist in Ordnung. Gib ihm eine echte kleine Aufgabe.",
     "es": "No va a «ayudar» de verdad… y no pasa nada. Dale una pequeña tarea de verdad.",
-    "ar": "هو لا يساعدكم «حقًا»… وهذا جيد جدًا. أعطوه مهمة صغيرة حقيقية."
+    "ar": "هو لا يساعدكم «حقًا»… وهذا جيد جدًا. أعطوه مهمة صغيرة حقيقية.",
+    "uk": "Дитина не допомагає вам «по-справжньому»… і це чудово. Дайте їй маленьке справжнє завдання."
    },
    "items": [
     {
@@ -989,7 +1071,8 @@
      "ja": "おなべと木のスプーンをわたして、子どもは太鼓、大人は歌でセッション。",
      "de": "Gib ihm einen Topf und einen Holzlöffel: Es trommelt, du singst dazu.",
      "es": "Dale una cacerola y una cuchara de madera: él toca el tambor y tú cantas.",
-     "ar": "أعطوه قدرًا وملعقة خشبية: هو يعزف وأنتم تغنّون."
+     "ar": "أعطوه قدرًا وملعقة خشبية: هو يعزف وأنتم تغنّون.",
+     "uk": "Дайте малюкові каструлю й дерев’яну ложку: він грає, а ви співаєте."
     },
     {
      "ages": [
@@ -1001,7 +1084,8 @@
      "ja": "味見係：味見をして5点満点で採点、「もっと〇〇がいる？」とアドバイス。",
      "de": "Offizieller Vorkoster: Es probiert, vergibt 1 bis 5 Sterne und sagt, ob noch „mehr von etwas“ fehlt.",
      "es": "Catador oficial: prueba, pone una nota del 1 al 5 y dice si falta «un poco más de algo».",
-     "ar": "المتذوّق الرسمي: يتذوّق، ويعطي علامة من 5، ويقول هل ينقص شيء."
+     "ar": "المتذوّق الرسمي: يتذوّق، ويعطي علامة من 5، ويقول هل ينقص شيء.",
+     "uk": "Головний дегустатор: дитина куштує, ставить оцінку від 1 до 5 і каже, чи не треба «чогось більше»."
     },
     {
      "ages": [
@@ -1013,7 +1097,8 @@
      "ja": "野菜を洗う、レタスをちぎる、まぜる。本物の仕事をまかせて、声に出して「ありがとう」。",
      "de": "Gemüse waschen, Salat zupfen, umrühren: eine echte Aufgabe, und sag laut Danke.",
      "es": "Lavar verduras, trocear la lechuga, remover: una tarea de verdad, y dale las gracias en voz alta.",
-     "ar": "غسل الخضار، تقطيع الخس باليد، الخلط: مهمة حقيقية، وقولوا له شكرًا بصوت عالٍ."
+     "ar": "غسل الخضار، تقطيع الخس باليد، الخلط: مهمة حقيقية، وقولوا له شكرًا بصوت عالٍ.",
+     "uk": "Мити овочі, рвати салат, мішати: справжнє завдання, і подякуйте вголос."
     },
     {
      "ages": [
@@ -1025,7 +1110,8 @@
      "ja": "今日のシェフ：子どもがレシピを読み上げて指示を出し、大人はそれに従います。",
      "de": "Chefkoch: Es liest das Rezept laut vor und gibt dir Anweisungen. Du führst sie aus.",
      "es": "Jefe de cocina: lee la receta en voz alta y te da órdenes. Tú las sigues.",
-     "ar": "طاهي اليوم: يقرأ الوصفة بصوت عالٍ ويعطيكم الأوامر. وأنتم تطيعون."
+     "ar": "طاهي اليوم: يقرأ الوصفة بصوت عالٍ ويعطيكم الأوامر. وأنتم تطيعون.",
+     "uk": "Шеф-кухар дня: дитина читає рецепт уголос і дає вам накази. А ви слухаєтеся."
     },
     {
      "ages": [
@@ -1037,7 +1123,8 @@
      "ja": "週に一度、子どもがメニューを決めて料理、大人はアシスタント。デザートも子どもにおまかせ。",
      "de": "Einmal pro Woche wählt und kocht dein Kind ein Gericht, und du bist Küchenhilfe. Lass es entscheiden, sogar beim Nachtisch.",
      "es": "Una vez por semana elige y cocina un plato, y tú eres el pinche. Deja que decida, incluso el postre.",
-     "ar": "يختار طبقًا ويطبخه مرة في الأسبوع، وأنتم مساعده. دعوه يقرّر كل شيء، حتى الحلوى."
+     "ar": "يختار طبقًا ويطبخه مرة في الأسبوع، وأنتم مساعده. دعوه يقرّر كل شيء، حتى الحلوى.",
+     "uk": "Раз на тиждень дитина вибирає й готує страву, а ви — помічник. Нехай вирішує сама, навіть щодо десерту."
     },
     {
      "ages": [
@@ -1048,7 +1135,8 @@
      "ja": "においあそび：料理に使うもの（ハーブ、レモン、シナモン）のにおいをかがせて、名前を言う。",
      "de": "Riechspiel: Lass es an dem riechen, was du kochst (ein Kraut, eine Zitrone, Zimt), und sag den Namen.",
      "es": "El juego de los olores: deja que huela lo que cocinas (una hierba, un limón, canela) y di su nombre.",
-     "ar": "لعبة الروائح: دعوه يشمّ ما تطبخون (عشبة، ليمونة، قرفة) وقولوا اسمه."
+     "ar": "لعبة الروائح: دعوه يشمّ ما تطبخون (عشبة، ليمونة، قرفة) وقولوا اسمه.",
+     "uk": "Гра запахів: дайте дитині понюхати те, з чого готуєте (зелень, лимон, корицю), і назвіть це."
     },
     {
      "ages": [
@@ -1059,7 +1147,8 @@
      "ja": "キッチンツアー：火をつける前に、だっこしてまわり、つめたいトマト、パスタの袋、木のスプーンをさわらせる。ひとつずつ名前を言う。",
      "de": "Küchenrundgang: Bevor du den Herd anmachst, trag es herum und lass es eine kalte Tomate, eine Nudelpackung, einen Holzlöffel anfassen. Nenn jedes Ding.",
      "es": "Visita a la cocina: antes de encender el fuego, llévalo en brazos y que toque un tomate frío, un paquete de pasta, una cuchara de madera. Nombra cada cosa.",
-     "ar": "زيارة المطبخ: قبل إشعال النار، تجوّلوا به بين ذراعيكم ودعوه يلمس حبة طماطم باردة، وكيس معكرونة، وملعقة خشبية. سمّوا كل شيء."
+     "ar": "زيارة المطبخ: قبل إشعال النار، تجوّلوا به بين ذراعيكم ودعوه يلمس حبة طماطم باردة، وكيس معكرونة، وملعقة خشبية. سمّوا كل شيء.",
+     "uk": "Екскурсія кухнею: перш ніж увімкнути плиту, поносіть малюка на руках і дайте торкнутися холодного помідора, пачки макаронів, дерев’яної ложки. Називайте кожну річ."
     },
     {
      "ages": [
@@ -1071,7 +1160,8 @@
      "ja": "おなべの予想ゲーム：少しはなれておゆをながめ、わくと思ったら「いま！」。本物のあわを見つけた人が、家族に発表します。",
      "de": "Die Topfwette: Schaut dem Wasser mit Abstand beim Heißwerden zu und ruft „Jetzt!“, wenn ihr glaubt, dass es gleich kocht. Wer die erste echte Blase sieht, verkündet es der Familie.",
      "es": "La apuesta de la olla: mirad desde lejos cómo se calienta el agua y decid «¡Ahora!» cuando creáis que va a hervir. Quien vea la primera burbuja de verdad se lo anuncia a la familia.",
-     "ar": "رهان القدر: انظروا من بعيد إلى الماء وهو يسخن وقولوا «الآن!» عندما تظنّون أنه سيغلي. أول من يرى فقاعة حقيقية يعلن الخبر للعائلة."
+     "ar": "رهان القدر: انظروا من بعيد إلى الماء وهو يسخن وقولوا «الآن!» عندما تظنّون أنه سيغلي. أول من يرى فقاعة حقيقية يعلن الخبر للعائلة.",
+     "uk": "Парі на каструлю: дивіться здалеку, як гріється вода, і скажіть «Зараз!», коли вам здається, що вона закипить. Хто перший побачить справжню бульбашку, оголошує новину всій родині."
     },
     {
      "ages": [
@@ -1083,7 +1173,8 @@
      "ja": "シェフのおまかせ：今夜の夕食の材料かスパイスをひとつ子どもが決めて、いっしょに料理にかっこいい名前をつける。",
      "de": "Wahl des Chefs: Es bestimmt eine Zutat oder ein Gewürz fürs heutige Abendessen, und ihr gebt dem Gericht einen großartigen Namen.",
      "es": "La elección del chef: elige un ingrediente o una especia de la cena de hoy, y juntos le ponéis al plato un nombre grandioso.",
-     "ar": "اختيار الطاهي: يقرّر أحد مكوّنات عشاء الليلة أو توابله، وتعطون الطبق اسمًا فخمًا."
+     "ar": "اختيار الطاهي: يقرّر أحد مكوّنات عشاء الليلة أو توابله، وتعطون الطبق اسمًا فخمًا.",
+     "uk": "Вибір шефа: дитина вирішує, який буде один інгредієнт або спеція сьогоднішньої вечері, а ви даєте страві пишну назву."
     },
     {
      "ages": [
@@ -1095,7 +1186,8 @@
      "ja": "目かくし試食：目を閉じて、味かにおいで材料を5つ当てる（スパイス、ハーブ、チーズ）。次は大人の番。",
      "de": "Blindverkostung: Mit geschlossenen Augen errät es 5 Zutaten am Geschmack oder Geruch (ein Gewürz, ein Kraut, ein Käse). Dann bist du dran.",
      "es": "Cata a ciegas: con los ojos cerrados, adivina 5 ingredientes por el sabor o el olor (una especia, una hierba, un queso). Luego te toca a ti.",
-     "ar": "تذوّق والعينان مغمضتان: يحزر 5 مكوّنات من طعمها أو رائحتها (بهار، عشبة، جبن). ثم يأتي دوركم."
+     "ar": "تذوّق والعينان مغمضتان: يحزر 5 مكوّنات من طعمها أو رائحتها (بهار، عشبة، جبن). ثم يأتي دوركم.",
+     "uk": "Дегустація наосліп: із заплющеними очима дитина вгадує 5 інгредієнтів на смак чи запах (спецію, зелень, сир). Потім ваша черга."
     }
    ]
   }
@@ -1107,7 +1199,8 @@
    "ja": "子どもが遊びを決める10分間を3回。大人はついていくだけ、口出しなし。",
    "de": "Diese Woche: dreimal 10 Minuten, in denen dein Kind das Spiel bestimmt. Du machst mit, ohne zu korrigieren.",
    "es": "Esta semana: tres veces 10 minutos en los que el niño decide el juego. Tú le sigues, sin corregir.",
-   "ar": "هذا الأسبوع: ثلاث مرات، 10 دقائق يقرّر فيها الطفل اللعبة. وأنتم تتبعون، من دون تصحيح."
+   "ar": "هذا الأسبوع: ثلاث مرات، 10 دقائق يقرّر فيها الطفل اللعبة. وأنتم تتبعون، من دون تصحيح.",
+   "uk": "Цього тижня: тричі по 10 хвилин, коли гру вибирає дитина. Ви йдете за нею й не виправляєте."
   },
   {
    "fr": "Cette semaine : un repas où chacun pose une question aux autres (vous en trouverez dans « À table »).",
@@ -1115,7 +1208,8 @@
    "ja": "食事のとき、ひとりひとつずつ質問をしよう（「ごはんの時間」にヒントがあります）。",
    "de": "Diese Woche: eine Mahlzeit, bei der jeder den anderen eine Frage stellt (Ideen unter „Beim Essen“).",
    "es": "Esta semana: una comida en la que cada uno hace una pregunta a los demás (hay algunas en «A la hora de comer»).",
-   "ar": "هذا الأسبوع: وجبة يسأل فيها كل واحد الآخرين سؤالًا (تجدون أسئلة في «على المائدة»)."
+   "ar": "هذا الأسبوع: وجبة يسأل فيها كل واحد الآخرين سؤالًا (تجدون أسئلة في «على المائدة»).",
+   "uk": "Цього тижня: один обід, під час якого кожен ставить запитання іншим (підказки є в «За столом»)."
   },
   {
    "fr": "Cette semaine : un petit rituel du coucher, le même trois soirs de suite.",
@@ -1123,7 +1217,8 @@
    "ja": "寝る前の小さな習慣を、3晩続けて同じものを。",
    "de": "Diese Woche: ein kleines Ritual vor dem Schlafen, dreimal hintereinander dasselbe.",
    "es": "Esta semana: un pequeño ritual antes de dormir, el mismo tres noches seguidas.",
-   "ar": "هذا الأسبوع: عادة صغيرة قبل النوم، نفسها ثلاث ليالٍ متتالية."
+   "ar": "هذا الأسبوع: عادة صغيرة قبل النوم، نفسها ثلاث ليالٍ متتالية.",
+   "uk": "Цього тижня: маленький вечірній ритуал, той самий три вечори поспіль."
   },
   {
    "fr": "Cette semaine : dites une fois par jour à l'enfant une chose précise que vous avez aimée chez lui ou chez elle.",
@@ -1131,7 +1226,8 @@
    "ja": "1日1回、子どもの「よかったところ」を具体的に伝えよう。",
    "de": "Diese Woche: Sag deinem Kind einmal am Tag eine konkrete Sache, die dir an ihm gefallen hat.",
    "es": "Esta semana: una vez al día, dile al niño una cosa concreta que te haya gustado de lo que ha hecho.",
-   "ar": "هذا الأسبوع: قولوا للطفل مرة كل يوم شيئًا محدّدًا أحببتموه فيه."
+   "ar": "هذا الأسبوع: قولوا للطفل مرة كل يوم شيئًا محدّدًا أحببتموه فيه.",
+   "uk": "Цього тижня: раз на день скажіть дитині одну конкретну річ, яка вам у ній сподобалася."
   },
   {
    "fr": "Cette semaine : un trajet (voiture, bus, à pied) sans téléphone, avec un jeu de « En voiture ou à pied ».",
@@ -1139,7 +1235,8 @@
    "ja": "移動のとき1回はスマホなしで、「車・おさんぽ中」の遊びをしよう。",
    "de": "Diese Woche: eine Fahrt (Auto, Bus, zu Fuß) ohne Handys, mit einem Spiel aus „Im Auto oder zu Fuß“.",
    "es": "Esta semana: un trayecto (coche, autobús, andando) sin teléfonos, con un juego de «En el coche o andando».",
-   "ar": "هذا الأسبوع: مشوار (سيارة، حافلة، سيرًا) من دون هاتف، مع لعبة من «في السيارة أو سيرًا»."
+   "ar": "هذا الأسبوع: مشوار (سيارة، حافلة، سيرًا) من دون هاتف، مع لعبة من «في السيارة أو سيرًا».",
+   "uk": "Цього тижня: одна дорога (машина, автобус, пішки) без телефона, з грою з розділу «У машині чи пішки»."
   },
   {
    "fr": "Cette semaine : laissez l'enfant vous apprendre quelque chose (un jeu, un dessin, un mot…).",
@@ -1147,7 +1244,8 @@
    "ja": "子どもに何かを教えてもらおう（遊び、絵、言葉など）。",
    "de": "Diese Woche: Lass dir von deinem Kind etwas beibringen (ein Spiel, eine Zeichnung, ein Wort…).",
    "es": "Esta semana: deja que el niño te enseñe algo (un juego, un dibujo, una palabra…).",
-   "ar": "هذا الأسبوع: دعوا الطفل يعلّمكم شيئًا (لعبة، رسمًا، كلمة…)."
+   "ar": "هذا الأسبوع: دعوا الطفل يعلّمكم شيئًا (لعبة، رسمًا، كلمة…).",
+   "uk": "Цього тижня: нехай дитина вас чогось навчить (гри, малюнка, слова…)."
   },
   {
    "fr": "Cette semaine : cuisinez une fois ensemble, même quelque chose de tout simple.",
@@ -1155,7 +1253,8 @@
    "ja": "簡単なものでいいので、1回いっしょに料理しよう。",
    "de": "Diese Woche: einmal zusammen kochen, auch etwas ganz Einfaches.",
    "es": "Esta semana: cocinad juntos una vez, aunque sea algo muy sencillo.",
-   "ar": "هذا الأسبوع: اطبخوا معًا مرة واحدة، حتى لو كان شيئًا بسيطًا جدًا."
+   "ar": "هذا الأسبوع: اطبخوا معًا مرة واحدة، حتى لو كان شيئًا بسيطًا جدًا.",
+   "uk": "Цього тижня: один раз приготуйте щось разом, навіть зовсім просте."
   },
   {
    "fr": "Cette semaine : 10 minutes dehors ensemble, juste pour regarder (nuages, oiseaux, flaques, étoiles).",
@@ -1163,7 +1262,8 @@
    "ja": "外で10分、いっしょに眺めるだけ（雲、鳥、水たまり、星）。",
    "de": "Diese Woche: 10 Minuten zusammen draußen, nur schauen (Wolken, Vögel, Pfützen, Sterne).",
    "es": "Esta semana: 10 minutos fuera juntos, solo mirando (nubes, pájaros, charcos, estrellas).",
-   "ar": "هذا الأسبوع: 10 دقائق في الخارج معًا، للنظر فقط (غيوم، عصافير، برك ماء، نجوم)."
+   "ar": "هذا الأسبوع: 10 دقائق في الخارج معًا، للنظر فقط (غيوم، عصافير، برك ماء، نجوم).",
+   "uk": "Цього тижня: 10 хвилин надворі разом, просто щоб дивитися (хмари, птахи, калюжі, зорі)."
   },
   {
    "fr": "Cette semaine : un fou rire. Grimaces, blagues, chutes de clown : c'est son rire qui vous guide.",
@@ -1171,7 +1271,8 @@
    "ja": "いっしょに大笑いしよう。変顔、ダジャレ、わざと転ぶまね。子どもが笑ったことを、もう一度。",
    "de": "Diese Woche: einmal zusammen richtig lachen. Grimassen, Witze, Clownstürze: Folg dem, was dein Kind zum Lachen bringt.",
    "es": "Esta semana: una buena carcajada juntos. Muecas, chistes, caídas de payaso: sigue lo que le hace reír.",
-   "ar": "هذا الأسبوع: ضحكة كبيرة. وجوه مضحكة، نكات، سقطات مهرّج: ضحكته هي التي تقودكم."
+   "ar": "هذا الأسبوع: ضحكة كبيرة. وجوه مضحكة، نكات، سقطات مهرّج: ضحكته هي التي تقودكم.",
+   "uk": "Цього тижня: насміятися досхочу. Міни, жарти, падіння клоуна: вас веде дитячий сміх."
   },
   {
    "fr": "Cette semaine : notez trois moments partagés dans « Nos moments ». Petits ou grands, ils comptent tous.",
@@ -1179,7 +1280,8 @@
    "ja": "「わたしたちの思い出」に、いっしょに過ごした時間を3つ記録しよう。小さなことでも大切です。",
    "de": "Diese Woche: drei gemeinsame Momente in „Unsere Momente“ notieren. Groß oder klein, sie zählen alle.",
    "es": "Esta semana: apunta tres momentos compartidos en «Nuestros momentos». Grandes o pequeños, todos cuentan.",
-   "ar": "هذا الأسبوع: سجّلوا ثلاث لحظات في «لحظاتنا». صغيرة كانت أم كبيرة، كلها لها قيمة."
+   "ar": "هذا الأسبوع: سجّلوا ثلاث لحظات في «لحظاتنا». صغيرة كانت أم كبيرة، كلها لها قيمة.",
+   "uk": "Цього тижня: запишіть три спільні миті в «Наші миті». Маленькі чи великі, важливі всі."
   }
  ]
 }
