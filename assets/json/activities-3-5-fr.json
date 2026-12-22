@@ -4209,6 +4209,316 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "h0001",
+      "title": "Raté de peu !",
+      "description": "L'enfant s'enfuit, vous êtes tout près de l'attraper… et vous le ratez de la façon la plus ridicule possible.",
+      "instructions": [
+        "1. L'enfant se sauve, vous courez après lui en annonçant : « Cette fois, je te tiens ! »",
+        "2. Juste avant de l'attraper, ratez-le : vos bras se referment au-dessus de sa tête, ou vous vous écroulez par terre",
+        "3. Étonnez-vous très fort : « Mais… il était là ! Comment tu fais ? »",
+        "4. Recommencez tant qu'il rit, avec une nouvelle façon de rater"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Dégagez l'espace, loin des escaliers et des coins de meubles.",
+      "parentTips": "C'est l'enfant le plus rapide et le plus malin, et c'est tout l'intérêt du jeu. Pas de chatouilles et pas de vraie capture, sauf s'il les demande.",
+      "variations": [
+        "Vous l'attrapez, mais vos bras sont « tout mous » et il s'échappe",
+        "Vous le cherchez partout alors qu'il est juste derrière vous"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0002",
+      "title": "La bataille d'oreillers que vous perdez",
+      "description": "Une bataille d'oreillers où l'enfant est le plus fort. Vous résistez un peu, puis vous vous effondrez en faisant beaucoup de bruit.",
+      "instructions": [
+        "1. Prenez chacun un oreiller souple et fixez deux règles : pas la tête, et on arrête dès que quelqu'un dit stop",
+        "2. Vantez-vous : « Personne ne m'a jamais battu à ce jeu ! »",
+        "3. À chaque coup reçu, chancelez, tournoyez, écroulez-vous",
+        "4. Relevez-vous en demandant la revanche… et perdez encore"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Des oreillers souples, sans fermeture qui griffe"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Enlevez les lunettes et éloignez lampes et objets fragiles. On ne vise pas la tête.",
+      "parentTips": "Laissez l'enfant mener et gagner, et suivez son rire. S'il tape trop fort, dites simplement « plus doucement » et reprenez.",
+      "variations": [
+        "À plusieurs enfants : tous contre l'adulte",
+        "Avec des chaussettes roulées en boules de neige"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0003",
+      "title": "Fais-moi tomber du lit !",
+      "description": "Vous êtes « impossible à déloger » du lit. L'enfant pousse, vous résistez un peu… et vous roulez par terre, vaincu.",
+      "instructions": [
+        "1. Installez-vous au bord d'un lit bas et annoncez : « Personne ne peut me faire tomber d'ici ! »",
+        "2. L'enfant pousse. Résistez juste assez pour que ce soit drôle",
+        "3. Laissez-vous glisser par terre avec un grand cri",
+        "4. Remontez en jurant que c'était de la chance, et recommencez"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Un lit bas ou un canapé",
+        "Des coussins par terre"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Posez des coussins au sol et laissez-vous glisser, sans vraie chute. L'enfant reste au milieu du lit.",
+      "parentTips": "C'est l'enfant le chef : il décide quand on recommence. Ce petit renversement, où le grand devient le plus faible, fait beaucoup rire et fait du bien.",
+      "variations": [
+        "Avec plusieurs enfants : ils s'allient pour vous pousser",
+        "Vous serrez un coussin « très précieux » qu'il doit vous prendre"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0004",
+      "title": "La bataille de chaussettes",
+      "description": "Assis par terre, chacun essaie d'enlever les chaussettes de l'autre en gardant les siennes. Vous êtes très mauvais perdant.",
+      "instructions": [
+        "1. Asseyez-vous par terre, chacun avec deux chaussettes aux pieds",
+        "2. Au signal, essayez d'attraper les chaussettes de l'autre. On reste assis ou à genoux",
+        "3. Quand vous en perdez une, faites tout un drame : « Pas ma chaussette préférée ! »",
+        "4. Le premier qui a les deux chaussettes de l'autre gagne"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Une paire de chaussettes chacun"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "On joue sur un tapis, sans coups de pied. On tire la chaussette, pas les orteils.",
+      "parentTips": "Avec un petit, perdez en exagérant. Avec un plus grand, jouez pour de vrai : il le demandera vite.",
+      "variations": [
+        "En équipe : tous les enfants contre les adultes",
+        "Chaussettes mal enfilées, avec le bout qui dépasse, pour les plus petits"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0010",
+      "title": "Le chat perché",
+      "description": "Le chat court après les autres, mais il ne peut rien contre celui qui est perché.",
+      "instructions": [
+        "1. Repérez ensemble les perchoirs autorisés : une marche, une souche, un banc bas",
+        "2. Le chat court et essaie de toucher quelqu'un",
+        "3. Dès que vos deux pieds ne touchent plus le sol, vous êtes à l'abri",
+        "4. On ne reste pas perché plus de cinq secondes, et le chat recule de trois pas",
+        "5. Celui qui est touché au sol devient le chat"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Choisissez des perchoirs bas et stables, jamais plus haut que les genoux de l'enfant.",
+      "parentTips": "Avec les plus petits, c'est vous le chat, un chat très lent qui rate souvent.",
+      "variations": [
+        "Chat couleur : on est à l'abri quand on touche la couleur annoncée",
+        "À l'intérieur : des coussins servent de perchoirs"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0014",
+      "title": "Les chaises musicales où personne n'est éliminé",
+      "description": "On enlève une chaise à chaque tour, mais jamais un enfant : à la fin, tout le monde doit tenir sur la dernière.",
+      "instructions": [
+        "1. Mettez les chaises en cercle, dossiers vers l'intérieur : une par enfant",
+        "2. Lancez la musique : tout le monde tourne autour des chaises",
+        "3. Quand elle s'arrête, tout le monde s'assoit, à plusieurs sur une chaise s'il le faut",
+        "4. Enlevez une chaise et recommencez",
+        "5. Combien de chaises pouvez-vous enlever en gardant tout le monde assis ?"
+      ],
+      "ageGroup": "3-5",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Une chaise solide par enfant",
+        "De la musique"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Des chaises stables, pas de chaises pliantes. On ne pousse pas.",
+      "parentTips": "Pas d'éliminé, donc pas de larmes au bord de la piste. Pour les plus petits, arrêtez-vous à la moitié des chaises.",
+      "variations": [
+        "Version classique : une chaise de moins que d'enfants, et celui qui reste debout devient le DJ",
+        "Avec des coussins au sol à la place des chaises"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

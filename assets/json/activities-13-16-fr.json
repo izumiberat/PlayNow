@@ -1919,6 +1919,314 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "h0005",
+      "title": "Cache-cache délivrance",
+      "description": "Un cache-cache où il faut revenir toucher la base avant de se faire attraper… et où l'on peut encore sauver les autres.",
+      "instructions": [
+        "1. Choisissez une base (un arbre, un mur) et les limites du terrain. Celui qui cherche compte jusqu'à 20 contre la base, les autres se cachent",
+        "2. Il part à la recherche des autres. Quand il en touche un, celui-ci est prisonnier et attend à la base",
+        "3. Si vous touchez la base avant lui, vous êtes sauvé : c'est une zone sûre",
+        "4. Un joueur sauvé peut ressortir pour délivrer les prisonniers : il doit revenir toucher la base et crier « Délivrés ! » sans être attrapé",
+        "5. La manche finit quand tout le monde est prisonnier ou sauvé. Le premier attrapé compte ensuite"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Jouez loin de la route, avec des limites claires et un signal pour que tout le monde revienne.",
+      "parentTips": "Les grands adorent quand c'est vous qui cherchez. Et le chercheur ne doit pas monter la garde devant la base : il reste au moins à dix pas.",
+      "variations": [
+        "Sans course : il suffit de voir quelqu'un et de courir taper la base en criant son nom",
+        "À la tombée du jour, avec une lampe de poche : on est pris quand le faisceau nous touche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0006",
+      "title": "La gamelle",
+      "description": "Un cache-cache où un bon coup de pied dans la gamelle libère tous les prisonniers.",
+      "instructions": [
+        "1. Tracez un cercle et posez la « gamelle » au milieu. Un joueur tape dedans : le gardien va la chercher et la remet en place pendant que les autres se cachent",
+        "2. Le gardien cherche. Quand il voit quelqu'un, il court poser le pied sur la gamelle et dit son prénom et sa cachette : le voilà prisonnier, près du cercle",
+        "3. Un joueur encore libre peut surgir et shooter dans la gamelle en criant « Gamelle ! » : tous les prisonniers sont libérés",
+        "4. Le gardien gagne quand tout le monde est pris. Le premier attrapé garde la gamelle ensuite"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "Une bouteille en plastique avec un fond d'eau, ou un ballon",
+        "Une craie ou un bâton pour le cercle"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Prenez une bouteille en plastique ou un ballon plutôt qu'une boîte de conserve, qui coupe. Loin de la route et des vitres.",
+      "parentTips": "Fixez une durée, dix minutes par exemple : si le gardien n'a pas pris tout le monde, les cachés gagnent.",
+      "variations": [
+        "Deux gardiens quand vous êtes plus de huit",
+        "Échangez vos vestes derrière un arbre : si le gardien se trompe de prénom, ça ne compte pas"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0007",
+      "title": "Gendarmes et voleurs",
+      "description": "Deux équipes, une prison, et des évasions jusqu'à la dernière minute.",
+      "instructions": [
+        "1. Faites deux équipes et choisissez une prison (un arbre, un banc) et les limites du terrain",
+        "2. Les voleurs ont 30 secondes pour filer. Les gendarmes partent ensuite à leur poursuite",
+        "3. Un voleur touché va en prison et ne bouge plus",
+        "4. Un voleur libre peut délivrer les prisonniers en leur tapant dans la main sans se faire toucher",
+        "5. Les gendarmes gagnent s'ils attrapent tout le monde avant la fin du temps. Puis on échange les rôles"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Loin de la route, avec des limites claires. On touche, on ne pousse pas.",
+      "parentTips": "Mettez-vous du côté des moins nombreux. Dix minutes par manche suffisent largement.",
+      "variations": [
+        "Les prisonniers forment une chaîne qui s'allonge : toucher le premier les libère tous",
+        "Les voleurs ont un trésor à rapporter à leur camp"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0008",
+      "title": "Les sardines",
+      "description": "Le cache-cache à l'envers : une seule personne se cache, et tous ceux qui la trouvent se serrent avec elle.",
+      "instructions": [
+        "1. Une personne se cache pendant que tous les autres comptent jusqu'à 30",
+        "2. Chacun part la chercher de son côté, sans parler",
+        "3. Si vous la trouvez, ne dites rien : attendez que personne ne regarde et cachez-vous avec elle",
+        "4. Serrez-vous comme des sardines, sans rire, jusqu'à ce que le dernier vous trouve. Le premier arrivé se cache au tour suivant"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "3+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Interdisez les cachettes qui se ferment (coffre, congélateur, machine à laver), la hauteur et la rue.",
+      "parentTips": "Quand c'est votre tour, choisissez un endroit un peu trop petit : le fou rire fait partie du jeu.",
+      "variations": [
+        "Dans la maison, lumières éteintes, pour les plus grands",
+        "En équipes de deux avec les plus petits"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0012",
+      "title": "Un exercice, un panier",
+      "description": "Certains enfants réfléchissent mieux en bougeant. Un exercice, une série de tirs, et on passe au suivant.",
+      "instructions": [
+        "1. Découpez les devoirs en petits morceaux : un exercice, trois lignes, cinq mots",
+        "2. L'enfant fait un morceau, puis file tirer jusqu'à marquer un panier",
+        "3. Dès que le panier est marqué, on passe au morceau suivant",
+        "4. Au dernier morceau, le tir de la victoire : c'est vous qui défendez"
+      ],
+      "ageGroup": "13-16",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "Les devoirs du jour",
+        "Un ballon et un panier, ou des chaussettes roulées et une corbeille"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Le panier n'est pas une récompense, c'est une pause pour le corps. Laissez l'ado choisir la taille des morceaux et le rythme.",
+      "variations": [
+        "Sans panier : dix sauts, un aller-retour dans le couloir ou un tir au but",
+        "Pour réciter : une réponse à chaque passe de ballon"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0016",
+      "title": "Le clin d'œil mystère",
+      "description": "L'un de vous endort les autres d'un simple clin d'œil. Saurez-vous le démasquer avant de piquer du nez ?",
+      "instructions": [
+        "1. Préparez un papier par joueur et marquez-en un seul d'une croix. Chacun tire le sien sans le montrer",
+        "2. Celui qui a la croix est l'endormeur. Asseyez-vous en cercle, regardez-vous et discutez normalement",
+        "3. L'endormeur fait des clins d'œil discrets. Si vous en recevez un, comptez jusqu'à cinq et endormez-vous en ronflant",
+        "4. Si vous pensez savoir qui c'est, dites « J'accuse ! ». Vous avez raison ? C'est gagné. Vous vous trompez ? Vous vous endormez aussi",
+        "5. L'endormeur gagne s'il ne reste que deux joueurs éveillés"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Des petits papiers et un stylo"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Les plus belles siestes sont les plus théâtrales : montrez l'exemple.",
+      "variations": [
+        "Debout, en circulant dans la pièce et en se serrant la main",
+        "Avec un détective : lui seul peut accuser, et il a trois essais"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

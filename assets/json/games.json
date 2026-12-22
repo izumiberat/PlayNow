@@ -752,6 +752,964 @@
     "de": "Zählt mit geschlossenen Augen gemeinsam bis zwanzig, ohne euch abzusprechen: Jede Zahl sagt nur einer. Sprechen zwei gleichzeitig, geht es bei eins wieder los.",
     "es": "Contad juntos hasta veinte con los ojos cerrados y sin poneros de acuerdo: cada número lo dice una sola persona. Si dos hablan a la vez, se vuelve a empezar."
    }
+  },
+  {
+   "id": "memory-cards",
+   "kind": "cards",
+   "icon": "🧠",
+   "title": "Memory",
+   "t": {
+    "fr": "Le memory",
+    "ja": "神経衰弱（しんけいすいじゃく）",
+    "de": "Memory mit Karten",
+    "es": "Parejas (memoria)"
+   },
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "from": 4,
+   "players": [
+    2,
+    4
+   ],
+   "min": [
+    5,
+    15
+   ],
+   "about": {
+    "fr": "Retrouver les paires cachées. Les enfants y battent souvent les adultes, pour de vrai.",
+    "en": "Find the hidden pairs. Children often beat adults at this, fair and square.",
+    "ja": "ふせたカードから同じ数字のペアをさがします。子どもが本当に大人に勝てる遊びです。",
+    "de": "Versteckte Paare finden. Kinder schlagen Erwachsene hier oft, und zwar ganz ehrlich.",
+    "es": "Encontrar las parejas escondidas. Los niños suelen ganar a los adultos, y de verdad."
+   },
+   "rules": {
+    "fr": [
+     "Étalez les cartes face cachée",
+     "À votre tour, retournez deux cartes",
+     "Même valeur ? Gardez-les et rejouez",
+     "Sinon, laissez à tout le monde le temps de les voir, puis retournez-les au même endroit",
+     "Quand il n'y a plus de cartes, celui qui a le plus de paires gagne"
+    ],
+    "en": [
+     "Spread the cards out face down",
+     "On your turn, turn over two cards",
+     "Same value? Keep them and go again",
+     "If not, give everyone time to look, then turn them back in the same place",
+     "When all the cards are gone, the player with the most pairs wins"
+    ],
+    "ja": [
+     "カードを全部ふせて広げる",
+     "自分の番に2枚めくる",
+     "同じ数字ならもらって、もう1回",
+     "ちがったら、みんなが見てから、同じ場所にふせてもどす",
+     "カードがなくなったら、ペアの多い人の勝ち"
+    ],
+    "de": [
+     "Breitet die Karten verdeckt aus",
+     "Wer dran ist, deckt zwei Karten auf",
+     "Gleicher Wert? Behalten und noch einmal",
+     "Wenn nicht: Alle dürfen kurz schauen, dann werden sie an derselben Stelle wieder umgedreht",
+     "Sind alle Karten weg, gewinnt, wer die meisten Paare hat"
+    ],
+    "es": [
+     "Extended las cartas boca abajo",
+     "En tu turno, da la vuelta a dos cartas",
+     "¿Mismo valor? Te las quedas y juegas otra vez",
+     "Si no, deja que todos las vean y ponlas boca abajo en el mismo sitio",
+     "Cuando se acaban las cartas, gana quien tiene más parejas"
+    ]
+   },
+   "start": {
+    "fr": "Commencez avec 6 à 8 paires seulement, bien alignées.",
+    "en": "Start with just 6 to 8 pairs, in neat rows.",
+    "ja": "はじめは6〜8組だけを、きれいにならべて。",
+    "de": "Beginnt mit nur 6 bis 8 Paaren, ordentlich in Reihen.",
+    "es": "Empezad con solo 6 u 8 parejas, bien alineadas."
+   }
+  },
+  {
+   "id": "old-maid",
+   "kind": "cards",
+   "icon": "🃏",
+   "title": "Old Maid",
+   "t": {
+    "fr": "Le pouilleux",
+    "ja": "ばばぬき",
+    "de": "Schwarzer Peter",
+    "es": "La mona"
+   },
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "from": 5,
+   "players": [
+    2,
+    6
+   ],
+   "min": [
+    10,
+    15
+   ],
+   "about": {
+    "fr": "On forme des paires en piochant chez le voisin. Personne ne veut garder la dernière carte.",
+    "en": "Make pairs by drawing from your neighbour. Nobody wants to be left with the last card.",
+    "ja": "となりの人からカードを引いてペアを作ります。最後にジョーカーを持っていたら負け。",
+    "de": "Man zieht beim Nachbarn und bildet Paare. Niemand will am Ende auf der letzten Karte sitzen bleiben.",
+    "es": "Se roban cartas al vecino para formar parejas. Nadie quiere quedarse con la última."
+   },
+   "rules": {
+    "fr": [
+     "Enlevez le valet de trèfle, puis distribuez toutes les cartes",
+     "Chacun pose ses paires (même valeur et même couleur, rouge ou noire). Le valet de pique, lui, n'a plus de paire : c'est le pouilleux",
+     "À tour de rôle, tirez une carte dans le jeu du voisin, sans la voir",
+     "Si elle forme une paire, posez-la",
+     "Celui qui reste avec le valet de pique a perdu"
+    ],
+    "en": [
+     "Remove one queen, then deal out all the cards",
+     "Everyone puts down their pairs (same value). One queen is now without a partner: she's the Old Maid",
+     "In turn, draw a card from your neighbour's hand without seeing it",
+     "If it makes a pair, put it down",
+     "Whoever is left with the odd queen loses"
+    ],
+    "ja": [
+     "ジョーカーを1枚入れて、カードを全部くばる",
+     "同じ数字のペアは、はじめに場にすてる",
+     "順番に、となりの人の手札から見ないで1枚引く",
+     "ペアができたらすてる",
+     "最後にジョーカーを持っていた人の負け"
+    ],
+    "de": [
+     "Nehmt den Kreuz-Buben heraus und verteilt alle Karten",
+     "Alle legen ihre Paare ab (gleicher Wert und gleiche Farbe, rot oder schwarz). Der Pik-Bube hat keinen Partner mehr: Er ist der Schwarze Peter",
+     "Reihum zieht jeder verdeckt eine Karte beim Nachbarn",
+     "Ergibt sie ein Paar, wird es abgelegt",
+     "Wer am Ende den Schwarzen Peter hat, verliert"
+    ],
+    "es": [
+     "Quitad una reina y repartid todas las cartas",
+     "Cada uno deja sus parejas en la mesa (mismo valor). Una reina se queda sin pareja: es la mona",
+     "Por turnos, roba una carta al vecino sin verla",
+     "Si forma pareja, déjala en la mesa",
+     "Pierde quien se queda con la mona"
+    ]
+   },
+   "start": {
+    "fr": "Pour les petites mains, un livre ouvert debout sert de porte-cartes.",
+    "en": "For small hands, a book standing open makes a good card holder.",
+    "ja": "手が小さい子は、立てて開いた本のかげにカードを置くと楽です。",
+    "de": "Für kleine Hände: Ein aufgestelltes, offenes Buch ist ein guter Kartenhalter.",
+    "es": "Para manos pequeñas, un libro abierto de pie sirve de soporte para las cartas."
+   }
+  },
+  {
+   "id": "go-fish",
+   "kind": "cards",
+   "icon": "🎣",
+   "title": "Go Fish",
+   "t": {
+    "fr": "La pêche",
+    "ja": "ゴーフィッシュ",
+    "de": "Go Fish (wie Quartett)",
+    "es": "A pescar"
+   },
+   "ages": [
+    "3-5",
+    "6-8"
+   ],
+   "from": 5,
+   "players": [
+    2,
+    5
+   ],
+   "min": [
+    10,
+    15
+   ],
+   "about": {
+    "fr": "On demande des cartes aux autres pour réunir les quatre mêmes. Il faut écouter et se souvenir.",
+    "en": "Ask the others for cards to collect all four of a kind. Listening and remembering is the secret.",
+    "ja": "ほかの人に「○はある？」と聞いて、同じ数字を4枚集めます。よく聞いて、おぼえておくのがコツ。",
+    "de": "Man fragt die anderen nach Karten, um alle vier gleichen zu sammeln. Zuhören und Merken hilft.",
+    "es": "Pides cartas a los demás para reunir las cuatro iguales. Hay que escuchar y recordar."
+   },
+   "rules": {
+    "fr": [
+     "Distribuez 7 cartes chacun à deux ou trois, 5 à partir de quatre. Le reste est la pioche",
+     "À votre tour, demandez à un joueur une valeur que vous avez déjà : « Tu as des 6 ? »",
+     "S'il en a, il vous les donne toutes et vous rejouez",
+     "Sinon il dit « Pioche ! » : vous prenez une carte et c'est au suivant",
+     "Quatre cartes pareilles : posez la famille devant vous. Celui qui a le plus de familles gagne"
+    ],
+    "en": [
+     "Deal 7 cards each for two or three players, 5 each for four or more. The rest is the pond",
+     "On your turn, ask one player for a value you already hold: \"Do you have any sixes?\"",
+     "If they do, they give you all of them and you go again",
+     "If not, they say \"Go fish!\": take a card, and it's the next player's turn",
+     "Four of a kind: put the set in front of you. Most sets wins"
+    ],
+    "ja": [
+     "2〜3人なら7枚ずつ、4人以上なら5枚ずつくばり、残りは山にする",
+     "自分の番に、自分が持っている数字を1人に聞く。「6はある？」",
+     "持っていたら全部もらえて、もう1回聞ける",
+     "なければ相手は「ゴーフィッシュ！」と言う。山から1枚引いて、次の人の番",
+     "同じ数字が4枚そろったら前に出す。いちばん多く集めた人の勝ち"
+    ],
+    "de": [
+     "Bei zwei oder drei Spielern je 7 Karten austeilen, ab vier je 5. Der Rest ist der Stapel",
+     "Wer dran ist, fragt jemanden nach einem Wert, den er selbst hat: „Hast du Sechsen?“",
+     "Wenn ja, bekommt er alle und fragt weiter",
+     "Wenn nein, heißt es „Go Fish!“: Er zieht eine Karte, und der Nächste ist dran",
+     "Vier Gleiche werden abgelegt. Wer die meisten Vierer hat, gewinnt"
+    ],
+    "es": [
+     "Repartid 7 cartas a cada uno si sois dos o tres, 5 si sois cuatro o más. El resto es el mazo",
+     "En tu turno, pide a alguien un valor que ya tengas: «¿Tienes seises?»",
+     "Si tiene, te los da todos y sigues tú",
+     "Si no, dice «¡A pescar!»: robas una carta y le toca al siguiente",
+     "Con cuatro iguales, pon el grupo en la mesa. Gana quien reúne más grupos"
+    ]
+   },
+   "start": {
+    "fr": "Avec un petit, réunissez des paires plutôt que des familles de quatre.",
+    "en": "With a little one, collect pairs instead of sets of four.",
+    "ja": "小さい子とは、4枚ではなく2枚のペアを集めるルールで。",
+    "de": "Mit Kleinen Paare statt Vierer sammeln.",
+    "es": "Con un peque, reunid parejas en vez de grupos de cuatro."
+   }
+  },
+  {
+   "id": "crazy-eights",
+   "kind": "cards",
+   "icon": "🎱",
+   "title": "Crazy Eights",
+   "t": {
+    "fr": "Le huit américain",
+    "ja": "クレイジーエイト",
+    "de": "Mau-Mau",
+    "es": "El ocho loco"
+   },
+   "ages": [
+    "6-8",
+    "9-12"
+   ],
+   "from": 6,
+   "players": [
+    2,
+    5
+   ],
+   "min": [
+    10,
+    15
+   ],
+   "about": {
+    "fr": "Le grand-père du Uno, avec un simple jeu de cartes.",
+    "en": "The grandfather of UNO, with an ordinary pack of cards.",
+    "ja": "ウノの元になったといわれる遊び。ふつうのトランプでできます。",
+    "de": "Der Klassiker, der dem Uno-Spiel sehr ähnlich ist, mit ganz normalen Karten.",
+    "es": "El abuelo del UNO, con una baraja normal."
+   },
+   "rules": {
+    "fr": [
+     "Distribuez 7 cartes à deux, 5 à partir de trois. Retournez la première carte de la pioche",
+     "Posez une carte de la même couleur (pique, cœur…) ou de la même valeur",
+     "Le 8 se pose sur tout, et vous choisissez la couleur suivante",
+     "Si vous ne pouvez pas jouer, piochez une carte",
+     "Le premier qui n'a plus de cartes gagne"
+    ],
+    "en": [
+     "Deal 7 cards each for two players, 5 for three or more. Turn over the top card of the pile",
+     "Play a card of the same suit or the same value",
+     "An 8 goes on anything, and you choose the next suit",
+     "If you can't play, draw a card",
+     "The first to run out of cards wins"
+    ],
+    "ja": [
+     "2人なら7枚ずつ、3人以上なら5枚ずつくばる。山のいちばん上をめくる",
+     "同じマークか、同じ数字のカードを出す",
+     "8はいつでも出せて、次のマークを決められる",
+     "出せないときは、山から1枚引く",
+     "先に手札がなくなった人の勝ち"
+    ],
+    "de": [
+     "Teilt je 5 Karten aus und dreht die oberste Karte des Stapels um",
+     "Legt eine Karte mit gleicher Farbe (Pik, Herz …) oder gleichem Wert",
+     "Ein Bube passt immer, und du wünschst dir eine Farbe. Bei 7 zieht der Nächste zwei Karten, bei 8 setzt er aus",
+     "Wer nicht kann, zieht eine Karte",
+     "Bei der letzten Karte „Mau“ sagen. Wer zuerst keine Karten mehr hat, gewinnt"
+    ],
+    "es": [
+     "Repartid 7 cartas si sois dos, 5 si sois tres o más. Dad la vuelta a la primera carta del mazo",
+     "Juega una carta del mismo palo o del mismo valor",
+     "El 8 va sobre cualquier carta y permite elegir el palo siguiente",
+     "Si no puedes jugar, roba una carta",
+     "Gana quien se queda antes sin cartas"
+    ]
+   },
+   "start": {
+    "fr": "Jouez la première manche cartes visibles, en vous aidant.",
+    "en": "Play the first round with cards face up, helping each other.",
+    "ja": "1回目は手札を見せ合って、教え合いながら。",
+    "de": "Die erste Runde offen spielen und einander helfen.",
+    "es": "Jugad la primera ronda con las cartas a la vista, ayudándoos."
+   }
+  },
+  {
+   "id": "speed",
+   "kind": "cards",
+   "icon": "⚡",
+   "title": "Speed",
+   "t": {
+    "ja": "スピード"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 7,
+   "players": [
+    2,
+    2
+   ],
+   "min": [
+    5,
+    10
+   ],
+   "about": {
+    "fr": "Un duel sans tour de jeu : on joue tous les deux en même temps, le plus vite possible. Très populaire au Japon.",
+    "en": "A duel with no turns: you both play at once, as fast as you can. Hugely popular in Japan.",
+    "ja": "順番なし。2人同時に、できるだけ速くカードを出していく対決です。",
+    "de": "Ein Duell ohne Reihenfolge: Beide spielen gleichzeitig, so schnell sie können. In Japan sehr beliebt.",
+    "es": "Un duelo sin turnos: jugáis los dos a la vez, lo más rápido posible. Muy popular en Japón."
+   },
+   "rules": {
+    "fr": [
+     "L'un prend les cartes rouges, l'autre les noires, chacun en pile face cachée",
+     "Étalez vos 4 premières cartes devant vous, face visible",
+     "Ensemble, dites « Speed ! » et retournez chacun une carte au centre : cela fait deux tas",
+     "Posez vite, sur l'un ou l'autre tas, une carte juste au-dessus ou juste au-dessous : sur un 7, un 6 ou un 8. L'as va sur le roi et sur le 2",
+     "Complétez toujours vos 4 cartes avec votre pile",
+     "Tout le monde est bloqué ? Retournez chacun une nouvelle carte au centre. Le premier qui n'a plus de cartes gagne"
+    ],
+    "en": [
+     "One takes the red cards, the other the black ones, each in a face-down pile",
+     "Lay your first 4 cards face up in front of you",
+     "Together, say \"Speed!\" and each turn a card over in the middle: that makes two piles",
+     "Quickly play, on either pile, a card one higher or one lower: on a 7, a 6 or an 8. An ace goes on a king or a 2",
+     "Keep refilling your 4 cards from your pile",
+     "Both stuck? Each turn over a new card in the middle. The first to run out of cards wins"
+    ],
+    "ja": [
+     "1人が赤、もう1人が黒のカードを持ち、ふせて山にする",
+     "山から4枚を、自分の前に表向きにならべる",
+     "「スピード！」のかけ声で、2人同時に山から1枚ずつ、まん中に出す",
+     "まん中の2つのカードのどちらかに、1つ大きいか1つ小さい数字を、すばやく重ねる。7なら6か8。Aは2にもKにもつながる",
+     "場のカードがへったら、山から足して4枚にする",
+     "2人とも出せなくなったら、また「スピード！」で1枚ずつ出す。先にカードがなくなった人の勝ち"
+    ],
+    "de": [
+     "Einer nimmt die roten, der andere die schwarzen Karten, jeweils als verdeckten Stapel",
+     "Legt eure ersten 4 Karten offen vor euch hin",
+     "Ruft zusammen „Speed!“ und deckt jeder eine Karte in der Mitte auf: Das sind zwei Ablagestapel",
+     "Legt so schnell wie möglich eine Karte an, die um eins höher oder niedriger ist: auf eine 7 eine 6 oder 8. Das Ass passt auf König und 2",
+     "Füllt eure 4 Karten immer wieder vom Stapel auf",
+     "Geht nichts mehr, deckt jeder eine neue Karte in der Mitte auf. Wer zuerst keine Karten mehr hat, gewinnt"
+    ],
+    "es": [
+     "Uno toma las cartas rojas y el otro las negras, cada uno en un montón boca abajo",
+     "Poned vuestras 4 primeras cartas boca arriba delante de vosotros",
+     "Decid a la vez «¡Speed!» y dad la vuelta a una carta cada uno en el centro: son dos montones",
+     "Rápido: pon en cualquiera de los dos una carta justo mayor o justo menor. Sobre un 7, un 6 o un 8. El as va con el rey y con el 2",
+     "Ve reponiendo tus 4 cartas con tu montón",
+     "¿Bloqueados los dos? Cada uno saca otra carta al centro. Gana quien se queda antes sin cartas"
+    ]
+   },
+   "start": {
+    "fr": "Contre un plus jeune, jouez avec une seule main et trois cartes devant vous au lieu de quatre.",
+    "en": "Against a younger player, use one hand and only three cards in front of you instead of four.",
+    "ja": "小さい子が相手のときは、大人は片手だけ、場のカードも3枚だけにします。",
+    "de": "Gegen Jüngere: nur mit einer Hand spielen und mit drei statt vier offenen Karten.",
+    "es": "Contra alguien más pequeño, juega con una sola mano y tres cartas en vez de cuatro."
+   }
+  },
+  {
+   "id": "sevens",
+   "kind": "cards",
+   "icon": "7️⃣",
+   "title": "Sevens",
+   "t": {
+    "fr": "Le jeu des sept",
+    "ja": "七ならべ（しちならべ）",
+    "de": "Sieben legen",
+    "es": "El juego de los sietes"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 7,
+   "players": [
+    3,
+    6
+   ],
+   "min": [
+    15,
+    20
+   ],
+   "about": {
+    "fr": "On construit quatre longues lignes à partir des 7. Un peu de patience, et le plaisir de bloquer les autres.",
+    "en": "Build four long rows outwards from the sevens. A little patience, and the joy of blocking the others.",
+    "ja": "7から左右にカードをつなげていきます。わざと止めて、ほかの人をこまらせるのが楽しいところ。",
+    "de": "Von den Siebenen aus entstehen vier lange Reihen. Etwas Geduld und die Freude, andere zu blockieren.",
+    "es": "Se construyen cuatro filas a partir de los sietes. Un poco de paciencia y el placer de bloquear a los demás."
+   },
+   "rules": {
+    "fr": [
+     "Distribuez toutes les cartes. Chacun pose ses 7, l'un sous l'autre au centre",
+     "Celui qui avait le 7 de carreau commence",
+     "À votre tour, posez une carte qui prolonge une ligne de la même couleur : 6 ou 8 d'abord, puis 5 ou 9, et ainsi de suite",
+     "Si vous ne pouvez pas ou ne voulez pas jouer, passez. Vous n'avez droit qu'à trois passes",
+     "Au quatrième blocage, posez toutes vos cartes à leur place sur la table : vous êtes éliminé",
+     "Le premier qui n'a plus de cartes gagne"
+    ],
+    "en": [
+     "Deal out all the cards. Everyone puts their sevens in the middle, one below the other",
+     "Whoever had the seven of diamonds starts",
+     "On your turn, play a card that extends a row in the same suit: first 6 or 8, then 5 or 9, and so on",
+     "If you can't or don't want to play, pass. You only get three passes",
+     "If you would need a fourth, put all your cards in their places on the table: you're out",
+     "The first to run out of cards wins"
+    ],
+    "ja": [
+     "カードを全部くばり、7を持っている人は全部、まん中にたてにならべる",
+     "ダイヤの7を出した人から始める",
+     "自分の番に、同じマークでつながるカードを1枚出す。はじめは6か8、その次は5か9…",
+     "出せないとき、出したくないときはパス。パスは3回まで",
+     "4回目のパスになる人は、手札を全部、場の正しい場所に置いてぬける",
+     "先に手札がなくなった人の勝ち"
+    ],
+    "de": [
+     "Verteilt alle Karten. Alle legen ihre Siebenen untereinander in die Mitte",
+     "Wer die Karo-Sieben hatte, beginnt",
+     "Legt reihum eine Karte an, die eine Reihe in derselben Farbe verlängert: zuerst 6 oder 8, dann 5 oder 9 und so weiter",
+     "Wer nicht legen kann oder will, passt. Erlaubt ist das dreimal",
+     "Beim vierten Mal legt ihr alle eure Karten an ihren Platz und scheidet aus",
+     "Wer zuerst keine Karten mehr hat, gewinnt"
+    ],
+    "es": [
+     "Repartid todas las cartas. Cada uno pone sus sietes en el centro, uno debajo de otro",
+     "Empieza quien tenía el siete de diamantes",
+     "En tu turno, pon una carta que alargue una fila del mismo palo: primero el 6 o el 8, luego el 5 o el 9, y así",
+     "Si no puedes o no quieres jugar, pasas. Solo se puede pasar tres veces",
+     "Si te hiciera falta una cuarta, coloca todas tus cartas en su sitio: quedas eliminado",
+     "Gana quien se queda antes sin cartas"
+    ]
+   },
+   "start": {
+    "fr": "Avec les plus jeunes, passez autant de fois que vous voulez.",
+    "en": "With younger players, allow as many passes as you like.",
+    "ja": "小さい子とは、パスを何回でもOKに。",
+    "de": "Mit Jüngeren darf beliebig oft gepasst werden.",
+    "es": "Con los más pequeños, se puede pasar todas las veces que haga falta."
+   }
+  },
+  {
+   "id": "bataille-corse",
+   "kind": "cards",
+   "icon": "👋",
+   "title": "Egyptian Ratscrew",
+   "t": {
+    "fr": "La bataille corse",
+    "ja": "エジプシャン・ラットスクリュー",
+    "de": "Egyptian Ratscrew (Schlagspiel)",
+    "es": "La batalla corsa"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 8,
+   "players": [
+    2,
+    6
+   ],
+   "min": [
+    10,
+    20
+   ],
+   "about": {
+    "fr": "On retourne des cartes, on guette les doublons, et la main la plus rapide emporte le tas.",
+    "en": "Flip cards, watch for doubles, and the quickest hand takes the pile.",
+    "ja": "カードをめくっていき、同じ数字が続いたら、いちばん速くたたいた人が山をもらえます。",
+    "de": "Karten aufdecken, auf Doppelte lauern, und die schnellste Hand bekommt den Stapel.",
+    "es": "Se van sacando cartas, se vigilan las parejas y la mano más rápida se lleva el montón."
+   },
+   "rules": {
+    "fr": [
+     "Distribuez toutes les cartes, en pile face cachée. À tour de rôle, retournez-en une au centre",
+     "Deux cartes de même valeur de suite, ou séparées par une seule carte ? Tapez sur le tas : le plus rapide l'emporte",
+     "Une figure est un défi : le joueur suivant doit poser 1 carte pour un valet, 2 pour une dame, 3 pour un roi, 4 pour un as",
+     "S'il tombe lui-même sur une figure ou un as, le défi passe au suivant. Sinon, celui qui a posé la figure prend le tas",
+     "Tapé pour rien ? Glissez une de vos cartes sous le tas",
+     "Celui qui a toutes les cartes gagne"
+    ],
+    "en": [
+     "Deal out all the cards in face-down piles. Take turns flipping one into the middle",
+     "Two cards of the same value in a row, or with just one card between them? Slap the pile: the fastest takes it",
+     "A picture card is a challenge: the next player must play 1 card for a jack, 2 for a queen, 3 for a king, 4 for an ace",
+     "If they turn up a picture card or an ace themselves, the challenge moves on. If not, whoever played the picture card takes the pile",
+     "Slapped for nothing? Slide one of your cards under the pile",
+     "Whoever has all the cards wins"
+    ],
+    "ja": [
+     "カードを全部くばり、ふせて持つ。順番に1枚ずつ、まん中にめくって出す",
+     "同じ数字が2枚続いたとき、または1枚はさんで同じ数字のとき、山をたたく。いちばん速い人が全部もらう",
+     "絵札とAは「挑戦」。次の人は、Jなら1枚、Qなら2枚、Kなら3枚、Aなら4枚出す",
+     "その中に絵札かAが出たら、挑戦は次の人へ。出なければ、挑戦した人が山をもらう",
+     "まちがえてたたいたら、自分のカードを1枚、山の下に入れる",
+     "カードを全部集めた人の勝ち"
+    ],
+    "de": [
+     "Verteilt alle Karten als verdeckte Stapel. Reihum deckt jeder eine in der Mitte auf",
+     "Zwei gleiche Werte hintereinander oder mit nur einer Karte dazwischen? Auf den Stapel schlagen: Der Schnellste bekommt ihn",
+     "Eine Bildkarte ist eine Herausforderung: Der Nächste muss beim Buben 1 Karte legen, bei der Dame 2, beim König 3, beim Ass 4",
+     "Kommt dabei wieder ein Bild oder Ass, geht die Herausforderung weiter. Sonst bekommt den Stapel, wer die Bildkarte gelegt hat",
+     "Umsonst geschlagen? Schieb eine deiner Karten unter den Stapel",
+     "Wer alle Karten hat, gewinnt"
+    ],
+    "es": [
+     "Repartid todas las cartas en montones boca abajo. Por turnos, cada uno saca una al centro",
+     "¿Dos cartas del mismo valor seguidas, o con una sola en medio? Da una palmada en el montón: el más rápido se lo lleva",
+     "Una figura es un reto: el siguiente debe poner 1 carta si es una jota, 2 si es una reina, 3 si es un rey y 4 si es un as",
+     "Si le sale otra figura o un as, el reto pasa al siguiente. Si no, se lleva el montón quien puso la figura",
+     "¿Palmada en falso? Mete una de tus cartas debajo del montón",
+     "Gana quien consigue todas las cartas"
+    ]
+   },
+   "start": {
+    "fr": "Enlevez les bagues, et commencez par les doublons seulement.",
+    "en": "Take off your rings, and begin with doubles only.",
+    "ja": "指輪ははずして。はじめは「2枚続いたら」のルールだけで。",
+    "de": "Ringe abnehmen und zuerst nur mit den Doppelten spielen.",
+    "es": "Quitaos los anillos y empezad solo con las parejas seguidas."
+   }
+  },
+  {
+   "id": "cheat",
+   "kind": "cards",
+   "icon": "🤥",
+   "title": "Cheat (BS)",
+   "t": {
+    "fr": "Le menteur",
+    "ja": "ダウト",
+    "de": "Lügen",
+    "es": "El mentiroso"
+   },
+   "ages": [
+    "6-8",
+    "9-12",
+    "13-16"
+   ],
+   "from": 8,
+   "players": [
+    3,
+    6
+   ],
+   "min": [
+    15,
+    20
+   ],
+   "about": {
+    "fr": "On pose ses cartes face cachée en annonçant leur valeur. C'est peut-être vrai.",
+    "en": "Play your cards face down and say what they are. It might even be true.",
+    "ja": "数字を言いながらカードをふせて出します。本当かもしれないし、うそかもしれません。",
+    "de": "Man legt Karten verdeckt ab und sagt, was es ist. Vielleicht stimmt es sogar.",
+    "es": "Pones tus cartas boca abajo y dices cuáles son. A lo mejor hasta es verdad."
+   },
+   "rules": {
+    "fr": [
+     "Distribuez toutes les cartes",
+     "Le premier pose de 1 à 4 cartes face cachée et annonce des as, le suivant des 2, puis des 3, et ainsi de suite jusqu'au roi, puis on recommence",
+     "Vous n'avez pas la bonne valeur ? Mentez avec aplomb",
+     "Quelqu'un doute ? Il dit « Menteur ! » et on retourne les cartes qui viennent d'être posées",
+     "C'était un mensonge : le menteur prend tout le tas. C'était vrai : c'est l'accusateur qui le prend",
+     "Le premier qui n'a plus de cartes gagne, si sa dernière annonce tient bon"
+    ],
+    "en": [
+     "Deal out all the cards",
+     "The first player puts down 1 to 4 cards face down and calls them aces, the next one twos, then threes, and so on up to kings, then start again",
+     "Don't have the right value? Lie with a straight face",
+     "Anyone suspicious? They say \"Cheat!\" (or \"BS!\") and the cards just played are turned over",
+     "It was a lie: the liar picks up the whole pile. It was true: the accuser does",
+     "The first to run out of cards wins, if their last call holds up"
+    ],
+    "ja": [
+     "カードを全部くばる",
+     "最初の人は「1」、次の人は「2」、その次は「3」…と順番に言いながら、1〜4枚をふせて出す。Kまで行ったら1にもどる",
+     "その数字を持っていなくても、しれっと別のカードを出す",
+     "あやしいと思ったら「ダウト！」。今出したカードをめくってたしかめる",
+     "うそだったら、出した人が場のカードを全部もらう。本当だったら、「ダウト」と言った人がもらう",
+     "先に手札がなくなった人の勝ち。最後の1枚もダウトされなければ成功"
+    ],
+    "de": [
+     "Verteilt alle Karten",
+     "Der Erste legt 1 bis 4 Karten verdeckt ab und sagt „Asse“, der Nächste „Zweien“, dann „Dreien“ und so weiter bis zum König, danach von vorn",
+     "Du hast den richtigen Wert nicht? Dann schwindle, ohne mit der Wimper zu zucken",
+     "Wer zweifelt, ruft „Gelogen!“, und die zuletzt gelegten Karten werden aufgedeckt",
+     "War es gelogen, nimmt der Schwindler den ganzen Stapel. War es wahr, nimmt ihn der Zweifler",
+     "Wer zuerst keine Karten mehr hat, gewinnt, wenn die letzte Ansage standhält"
+    ],
+    "es": [
+     "Repartid todas las cartas",
+     "El primero pone de 1 a 4 cartas boca abajo y dice «ases», el siguiente «doses», luego «treses», y así hasta los reyes; después se vuelve a empezar",
+     "¿No tienes ese valor? Miente sin pestañear",
+     "¿Alguien duda? Dice «¡Mentiroso!» y se da la vuelta a las cartas recién puestas",
+     "Si era mentira, el mentiroso se lleva todo el montón. Si era verdad, se lo lleva quien acusó",
+     "Gana quien se queda antes sin cartas, si su última jugada se sostiene"
+    ]
+   },
+   "start": {
+    "fr": "Dites-le avant de commencer : ici, mentir fait partie du jeu. Et laissez-vous prendre de temps en temps.",
+    "en": "Say it before you start: here, lying is part of the game. And let yourself get caught now and then.",
+    "ja": "始める前に「この遊びの中だけは、うそをついてもいい」と伝えましょう。大人もときどき見やぶられて。",
+    "de": "Sagt es vorher: Hier gehört Schwindeln zum Spiel. Und lass dich ab und zu erwischen.",
+    "es": "Decidlo antes de empezar: aquí mentir es parte del juego. Y déjate pillar de vez en cuando."
+   }
+  },
+  {
+   "id": "kems",
+   "kind": "cards",
+   "icon": "🤫",
+   "title": "Kemps",
+   "t": {
+    "fr": "Le kem's",
+    "ja": "ケンプス（ひみつの合図）",
+    "de": "Kemps (Geheimzeichen)",
+    "es": "Kems (la señal secreta)"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 9,
+   "players": [
+    4,
+    8
+   ],
+   "min": [
+    15,
+    30
+   ],
+   "about": {
+    "fr": "Par équipes de deux, avec un signe secret. Réunissez quatre cartes pareilles et faites-le comprendre à votre partenaire sans vous faire repérer.",
+    "en": "In teams of two, with a secret signal. Collect four of a kind and let your partner know without being spotted.",
+    "ja": "2人1組で、ひみつの合図を決めます。同じ数字を4枚集めたら、相手チームに気づかれないように味方へ合図を送ります。",
+    "de": "In Zweierteams mit einem Geheimzeichen. Sammle vier Gleiche und gib es deinem Partner zu verstehen, ohne aufzufallen.",
+    "es": "En equipos de dos, con una señal secreta. Reúne cuatro iguales y avisa a tu pareja sin que os descubran."
+   },
+   "rules": {
+    "fr": [
+     "Chaque équipe choisit son signe en secret : se gratter le nez, cligner des yeux… Les partenaires s'assoient face à face",
+     "Distribuez 4 cartes à chacun et retournez-en 4 au centre",
+     "Tous en même temps, échangez autant de cartes que vous voulez avec le centre, sans jamais en avoir plus de 4",
+     "Quand plus personne n'en veut, écartez les 4 cartes du centre et retournez-en 4 nouvelles",
+     "Quatre cartes pareilles ? Faites votre signe. Si votre partenaire le voit, il crie « Kem's ! » : 1 point pour vous",
+     "Vous repérez le signe des autres ? Criez « Contre-kem's ! ». C'est juste : 1 point pour vous. C'est faux : 1 point pour eux",
+     "La première équipe à 5 points gagne"
+    ],
+    "en": [
+     "Each team secretly chooses its signal: scratching your nose, blinking twice… Partners sit opposite each other",
+     "Deal 4 cards each and turn 4 face up in the middle",
+     "Everyone at once, swap as many cards as you like with the middle, but never hold more than 4",
+     "When nobody wants them any more, set the 4 middle cards aside and turn up 4 new ones",
+     "Four of a kind? Give your signal. If your partner sees it, they shout \"Kemps!\": 1 point for you",
+     "Spotted the other team's signal? Shout \"Stop Kemps!\" If you're right, 1 point for you. If you're wrong, 1 point for them",
+     "The first team to 5 points wins"
+    ],
+    "ja": [
+     "チームごとに、ひみつの合図を決める（鼻をかく、2回まばたきするなど）。味方どうしは向かい合ってすわる",
+     "4枚ずつくばり、まん中に4枚を表向きに出す",
+     "全員いっせいに、まん中のカードと好きなだけ交換する。手札はいつも4枚まで",
+     "だれもほしがらなくなったら、まん中の4枚をすてて、新しく4枚出す",
+     "同じ数字が4枚そろったら合図を送る。味方が気づいて「ケンプス！」と言えば1点",
+     "相手チームの合図に気づいたら「ストップ！」。当たれば1点、はずれたら相手に1点",
+     "先に5点取ったチームの勝ち"
+    ],
+    "de": [
+     "Jedes Team denkt sich ein Geheimzeichen aus: an der Nase kratzen, zweimal blinzeln … Partner sitzen sich gegenüber",
+     "Teilt je 4 Karten aus und legt 4 offen in die Mitte",
+     "Alle gleichzeitig: Tauscht beliebig viele Karten mit der Mitte, aber nie mehr als 4 auf der Hand haben",
+     "Will niemand mehr tauschen, kommen die 4 Karten weg und 4 neue in die Mitte",
+     "Vier Gleiche? Gib dein Zeichen. Sieht es dein Partner, ruft er „Kemps!“: 1 Punkt für euch",
+     "Ihr entdeckt das Zeichen der anderen? Ruft „Stopp Kemps!“. Stimmt es, bekommt ihr 1 Punkt. Wenn nicht, bekommen sie ihn",
+     "Das erste Team mit 5 Punkten gewinnt"
+    ],
+    "es": [
+     "Cada equipo elige en secreto su señal: rascarse la nariz, parpadear dos veces… Las parejas se sientan frente a frente",
+     "Repartid 4 cartas a cada uno y poned 4 boca arriba en el centro",
+     "Todos a la vez, cambiad las cartas que queráis con las del centro, sin tener nunca más de 4",
+     "Cuando ya nadie quiera ninguna, retirad las 4 del centro y poned otras 4",
+     "¿Cuatro iguales? Haz tu señal. Si tu pareja la ve, grita «¡Kems!»: 1 punto para vosotros",
+     "¿Descubrís la señal de los otros? Gritad «¡Contrakems!». Si acertáis, 1 punto para vosotros. Si no, 1 punto para ellos",
+     "Gana el primer equipo que llega a 5 puntos"
+    ]
+   },
+   "start": {
+    "fr": "Faites aussi de faux signes pour semer le doute. C'est là que les fous rires commencent.",
+    "en": "Throw in some fake signals to confuse the others. That's where the giggles start.",
+    "ja": "にせの合図もまぜてみましょう。そこから笑いが止まらなくなります。",
+    "de": "Streut auch falsche Zeichen ein. Dann fängt das Gekicher erst richtig an.",
+    "es": "Haced también señales falsas para despistar. Ahí es donde empiezan las risas."
+   }
+  },
+  {
+   "id": "daifugo",
+   "kind": "cards",
+   "icon": "👑",
+   "title": "Daifugō",
+   "t": {
+    "fr": "Daifugō (le grand millionnaire)",
+    "en": "Daifugō (the Japanese President)",
+    "ja": "大富豪（だいふごう）",
+    "de": "Daifugō (der Großmillionär)",
+    "es": "Daifugō (el gran millonario)"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 9,
+   "players": [
+    3,
+    6
+   ],
+   "min": [
+    20,
+    40
+   ],
+   "about": {
+    "fr": "Le cousin japonais du Président. On se débarrasse de ses cartes en posant toujours plus fort… jusqu'à ce qu'une révolution renverse tout.",
+    "en": "The Japanese cousin of President. Get rid of your cards by always playing something stronger… until a revolution turns everything upside down.",
+    "ja": "前の人より強いカードを出して、手札をなくしていきます。「革命」で強さがひっくり返るのがだいごみです。",
+    "de": "Der japanische Verwandte von „Präsident“. Man wird seine Karten los, indem man immer höher legt … bis eine Revolution alles umdreht.",
+    "es": "El primo japonés del Presidente. Te deshaces de tus cartas jugando siempre algo más fuerte… hasta que una revolución lo cambia todo."
+   },
+   "rules": {
+    "fr": [
+     "Distribuez toutes les cartes, avec un ou deux jokers. Du plus faible au plus fort : 3, 4, 5… roi, as, 2, puis le joker",
+     "Celui qui a le 3 de carreau commence (dans certaines familles, le 3 de cœur)",
+     "Posez une carte, plusieurs cartes de même valeur, ou une suite d'au moins 3 cartes de la même couleur (pique, cœur…)",
+     "Le suivant pose le même genre de combinaison, avec autant de cartes, mais plus forte. Sinon, il passe",
+     "Quand tout le monde a passé, on enlève le tas et le dernier qui a posé relance ce qu'il veut",
+     "Quatre cartes pareilles : révolution ! L'ordre s'inverse : le 3 devient le plus fort et le 2 le plus faible. Le joker, lui, reste le plus fort et remplace n'importe quelle carte",
+     "Le premier sans cartes est le grand millionnaire. À la manche suivante, le dernier lui donne ses 2 meilleures cartes et reçoit en échange 2 cartes quelconques"
+    ],
+    "en": [
+     "Deal out all the cards, with one or two jokers. From weakest to strongest: 3, 4, 5… king, ace, 2, then the joker",
+     "Whoever has the 3 of diamonds starts (in some families, the 3 of hearts)",
+     "Play one card, several cards of the same value, or a run of at least 3 cards in the same suit",
+     "The next player must play the same kind of combination, with the same number of cards, but stronger. If not, they pass",
+     "When everyone has passed, clear the pile, and whoever played last leads anything they like",
+     "Four of a kind: revolution! The order flips: 3 becomes the strongest and 2 the weakest. The joker stays on top and can stand in for any card",
+     "The first to run out of cards is the grand millionaire. Next round, the last player gives them their 2 best cards and gets any 2 in return"
+    ],
+    "ja": [
+     "ジョーカーを1〜2枚入れて、全部くばる。弱い順に3、4、5…K、A、2、いちばん強いのがジョーカー",
+     "ダイヤの3を持っている人から始める（ハートの3から始める家もあります）",
+     "1枚、同じ数字を何枚か、または同じマークの続き番号を3枚以上（階段）で出す",
+     "次の人は、同じ出し方、同じ枚数で、より強いカードを出す。出せなければパス",
+     "全員がパスしたら場を流し、最後に出した人が好きなカードから始める",
+     "同じ数字を4枚出すと「革命」！強さが逆になり、3がいちばん強く、2がいちばん弱くなる。ジョーカーは強いままで、どのカードのかわりにもなる",
+     "最初に手札がなくなった人が大富豪。次の回は、最下位の大貧民がいちばん強い2枚を大富豪にわたし、好きな2枚を返してもらう"
+    ],
+    "de": [
+     "Verteilt alle Karten mit einem oder zwei Jokern. Von schwach nach stark: 3, 4, 5 … König, Ass, 2, dann der Joker",
+     "Wer die Karo-3 hat, beginnt (in manchen Familien die Herz-3)",
+     "Legt eine Karte, mehrere Karten mit gleichem Wert oder eine Folge von mindestens 3 Karten derselben Farbe",
+     "Der Nächste legt dieselbe Art von Kombination mit gleich vielen Karten, aber höher. Sonst passt er",
+     "Haben alle gepasst, kommt der Stapel weg, und wer zuletzt gelegt hat, spielt frei neu aus",
+     "Vier Gleiche: Revolution! Die Reihenfolge kehrt sich um: Die 3 ist die stärkste, die 2 die schwächste Karte. Der Joker bleibt ganz oben und ersetzt jede Karte",
+     "Wer zuerst keine Karten mehr hat, ist der Großmillionär. In der nächsten Runde gibt ihm der Letzte seine 2 besten Karten und bekommt 2 beliebige zurück"
+    ],
+    "es": [
+     "Repartid todas las cartas, con uno o dos comodines. De más débil a más fuerte: 3, 4, 5… rey, as, 2 y, por último, el comodín",
+     "Empieza quien tiene el 3 de diamantes (en algunas familias, el 3 de corazones)",
+     "Juega una carta, varias del mismo valor o una escalera de al menos 3 cartas del mismo palo",
+     "El siguiente debe poner el mismo tipo de combinación, con el mismo número de cartas, pero más fuerte. Si no, pasa",
+     "Cuando todos han pasado, se retira el montón y quien jugó el último sale con lo que quiera",
+     "Cuatro iguales: ¡revolución! El orden se invierte: el 3 pasa a ser la más fuerte y el 2 la más débil. El comodín sigue siendo el más fuerte y sustituye a cualquier carta",
+     "Quien se queda antes sin cartas es el gran millonario. En la ronda siguiente, el último le da sus 2 mejores cartas y recibe 2 cualesquiera"
+    ]
+   },
+   "start": {
+    "fr": "Pour la première partie, oubliez les suites et l'échange de cartes. Ajoutez-les une fois la révolution bien comprise.",
+    "en": "For the first game, leave out the runs and the card exchange. Add them once everyone has got the hang of the revolution.",
+    "ja": "はじめは階段とカード交換なしで。革命に慣れてから足しましょう。",
+    "de": "Lasst beim ersten Mal die Folgen und den Kartentausch weg. Nehmt sie dazu, wenn die Revolution sitzt.",
+    "es": "En la primera partida, olvidad las escaleras y el intercambio. Añadidlos cuando la revolución esté clara."
+   }
+  },
+  {
+   "id": "rummy",
+   "kind": "cards",
+   "icon": "🔢",
+   "title": "Rummy",
+   "t": {
+    "fr": "Le rami",
+    "ja": "ラミー",
+    "de": "Rommé (einfach)",
+    "es": "El rummy"
+   },
+   "ages": [
+    "9-12",
+    "13-16"
+   ],
+   "from": 9,
+   "players": [
+    2,
+    4
+   ],
+   "min": [
+    15,
+    30
+   ],
+   "about": {
+    "fr": "Piocher, défausser, et former peu à peu des groupes et des suites. Idéal pour discuter en jouant.",
+    "en": "Draw, discard, and slowly build sets and runs. Ideal for chatting while you play.",
+    "ja": "引いてすてて、少しずつ組を作っていきます。おしゃべりしながら遊ぶのにぴったり。",
+    "de": "Ziehen, abwerfen und nach und nach Gruppen und Folgen bilden. Ideal, um nebenbei zu plaudern.",
+    "es": "Robar, descartar y formar poco a poco grupos y escaleras. Ideal para charlar mientras se juega."
+   },
+   "rules": {
+    "fr": [
+     "Distribuez 10 cartes à deux, 7 à trois ou quatre. Retournez une carte à côté de la pioche",
+     "À votre tour, prenez la carte retournée ou piochez",
+     "Posez si vous le pouvez un groupe (3 ou 4 cartes de même valeur) ou une suite (au moins 3 cartes qui se suivent, de la même couleur)",
+     "Vous pouvez aussi compléter les combinaisons déjà posées",
+     "Terminez en jetant une carte. Le premier qui n'a plus de cartes gagne"
+    ],
+    "en": [
+     "Deal 10 cards each for two players, 7 for three or four. Turn one card over beside the pile",
+     "On your turn, take the face-up card or draw from the pile",
+     "If you can, lay down a set (3 or 4 cards of the same value) or a run (at least 3 in order, same suit)",
+     "You can also add to combinations already on the table",
+     "Finish by discarding one card. The first to run out of cards wins"
+    ],
+    "ja": [
+     "2人なら10枚、3〜4人なら7枚ずつくばる。山の横に1枚めくっておく",
+     "自分の番に、めくってあるカードか山から1枚取る",
+     "できたら組を場に出す。同じ数字を3〜4枚、または同じマークの続き番号を3枚以上",
+     "場に出ている組に、カードを足してもよい",
+     "最後に1枚すてる。先に手札がなくなった人の勝ち"
+    ],
+    "de": [
+     "Teilt zu zweit je 10 Karten aus, zu dritt oder viert je 7. Deckt neben dem Stapel eine Karte auf",
+     "Nimm die offene Karte oder zieh vom Stapel",
+     "Leg wenn möglich eine Gruppe (3 oder 4 gleiche Werte) oder eine Folge (mindestens 3 Karten hintereinander in einer Farbe) aus",
+     "Du darfst auch an ausliegende Kombinationen anlegen",
+     "Zum Schluss eine Karte abwerfen. Wer zuerst keine Karten mehr hat, gewinnt"
+    ],
+    "es": [
+     "Repartid 10 cartas a cada uno si sois dos, 7 si sois tres o cuatro. Dad la vuelta a una junto al mazo",
+     "En tu turno, toma la carta descubierta o roba del mazo",
+     "Si puedes, baja un grupo (3 o 4 cartas del mismo valor) o una escalera (al menos 3 seguidas del mismo palo)",
+     "También puedes añadir cartas a lo que ya está en la mesa",
+     "Termina descartando una carta. Gana quien se queda antes sin cartas"
+    ]
+   },
+   "start": {
+    "fr": "Ajoutez deux jokers : ils remplacent n'importe quelle carte et débloquent les parties.",
+    "en": "Add two jokers: they stand in for any card and get stuck games moving.",
+    "ja": "ジョーカーを2枚入れると、どのカードのかわりにもなって進みやすくなります。",
+    "de": "Nehmt zwei Joker dazu: Sie ersetzen jede Karte und bringen Schwung hinein.",
+    "es": "Añadid dos comodines: sustituyen a cualquier carta y desbloquean la partida."
+   }
+  },
+  {
+   "id": "hearts",
+   "kind": "cards",
+   "icon": "💔",
+   "title": "Hearts",
+   "t": {
+    "fr": "La dame de pique",
+    "ja": "ハーツ",
+    "de": "Hearts (Herz vermeiden)",
+    "es": "Corazones"
+   },
+   "ages": [
+    "13-16"
+   ],
+   "from": 12,
+   "players": [
+    4,
+    4
+   ],
+   "min": [
+    30,
+    45
+   ],
+   "about": {
+    "fr": "Un jeu de levées à l'envers : il faut éviter les cœurs, et surtout la dame de pique.",
+    "en": "A trick-taking game in reverse: avoid the hearts, and above all the queen of spades.",
+    "ja": "ハートと、とくにスペードのQを取らないようにする、さかさまのトリックゲームです。",
+    "de": "Ein Stichspiel andersherum: Herzen vermeiden und vor allem die Pik-Dame.",
+    "es": "Un juego de bazas al revés: hay que evitar los corazones y, sobre todo, la reina de picas."
+   },
+   "rules": {
+    "fr": [
+     "Distribuez 13 cartes chacun. Passez 3 cartes à votre voisin de gauche",
+     "Celui qui a le 2 de trèfle le pose. Chacun joue une carte de la couleur demandée s'il en a, sinon ce qu'il veut",
+     "La plus forte carte de la couleur demandée remporte le pli et commence le suivant",
+     "On ne peut pas commencer un pli à cœur avant qu'un cœur ait été défaussé",
+     "Chaque cœur ramassé coûte 1 point, la dame de pique 13. Quand quelqu'un atteint 50 points, le plus petit score gagne",
+     "Exploit : celui qui ramasse tous les cœurs et la dame de pique donne 26 points à chacun des autres"
+    ],
+    "en": [
+     "Deal 13 cards each. Pass 3 cards to the player on your left",
+     "Whoever has the 2 of clubs plays it. Everyone plays a card of the suit led if they can, otherwise anything",
+     "The highest card of the suit led wins the trick and leads the next one",
+     "Nobody can lead a heart until one has been discarded",
+     "Each heart you take costs 1 point, the queen of spades 13. When someone reaches 50, the lowest score wins",
+     "The big feat: take every heart and the queen of spades, and everyone else gets 26 points"
+    ],
+    "ja": [
+     "13枚ずつくばり、3枚を左の人にわたす",
+     "クラブの2を持っている人が、それを出して始める。最初に出たマークを持っていれば、必ずそのマークを出す。なければ何でもよい",
+     "最初に出たマークでいちばん強い人が4枚を取り、次を始める",
+     "だれかがハートをすてるまで、ハートから始めることはできない",
+     "ハート1枚が1点、スペードのQは13点。だれかが50点になったら終わりで、点の少ない人の勝ち",
+     "大技：ハート全部とスペードのQを取ると、ほかの3人に26点ずつ入る"
+    ],
+    "de": [
+     "Teilt je 13 Karten aus. Gebt 3 Karten an den linken Nachbarn weiter",
+     "Wer die Kreuz-2 hat, spielt sie aus. Alle bedienen die Farbe, wenn sie können, sonst ist jede Karte erlaubt",
+     "Die höchste Karte der ausgespielten Farbe gewinnt den Stich und spielt neu aus",
+     "Herz darf erst ausgespielt werden, wenn schon eins abgeworfen wurde",
+     "Jedes Herz kostet 1 Punkt, die Pik-Dame 13. Erreicht jemand 50, gewinnt die niedrigste Punktzahl",
+     "Das Kunststück: Wer alle Herzen und die Pik-Dame nimmt, gibt jedem anderen 26 Punkte"
+    ],
+    "es": [
+     "Repartid 13 cartas a cada uno. Pasad 3 al jugador de la izquierda",
+     "Quien tiene el 2 de tréboles sale con él. Hay que seguir el palo si se puede; si no, vale cualquier carta",
+     "Gana la baza la carta más alta del palo de salida, y quien la gana sale en la siguiente",
+     "No se puede salir con corazones hasta que alguien haya descartado uno",
+     "Cada corazón cuesta 1 punto y la reina de picas, 13. Cuando alguien llega a 50, gana la puntuación más baja",
+     "La gran hazaña: quien se lleva todos los corazones y la reina de picas da 26 puntos a cada uno de los demás"
+    ]
+   },
+   "start": {
+    "fr": "Jouez la première manche cartes sur table pour bien voir comment se gagne un pli.",
+    "en": "Play the first round with cards on the table, to see how a trick is won.",
+    "ja": "1回目は手札を見せながら、だれが取るのかをたしかめましょう。",
+    "de": "Spielt die erste Runde offen, um zu sehen, wie man einen Stich gewinnt.",
+    "es": "Jugad la primera ronda con las cartas a la vista para entender cómo se gana una baza."
+   }
   }
  ]
 }

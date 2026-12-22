@@ -747,6 +747,125 @@
     "Längere Runde: mit vier oder fünf Punkten beginnen",
     "Andersherum: Wer die letzte Linie zieht, verliert"
    ]
+  },
+  {
+   "id": "h0005",
+   "title": "Verstecken mit Freischlagen",
+   "description": "Verstecken, bei dem man das Mal erreichen muss, bevor man gefangen wird … und bei dem man die anderen noch retten kann.",
+   "instructions": [
+    "1. Wählt ein Mal (einen Baum, eine Wand) und die Grenzen des Spielfelds. Wer sucht, zählt am Mal bis 20, die anderen verstecken sich",
+    "2. Dann geht die Suche los. Wer berührt wird, ist gefangen und wartet am Mal",
+    "3. Wer das Mal vorher berührt, ist frei: Dort ist man sicher",
+    "4. Wer frei ist, darf noch einmal hinaus und die Gefangenen erlösen: Er muss ungefangen zum Mal zurück und „Alle frei!“ rufen",
+    "5. Die Runde endet, wenn alle gefangen oder frei sind. Wer zuerst gefangen wurde, sucht als Nächster"
+   ],
+   "materials": [],
+   "safetyNotes": "Weit weg von der Straße spielen, mit klaren Grenzen und einem Signal, bei dem alle zurückkommen.",
+   "parentTips": "Größere Kinder lieben es, wenn du suchst. Das Mal darf nicht bewacht werden: Wer sucht, bleibt mindestens zehn Schritte entfernt.",
+   "variations": [
+    "Ohne Fangen: jemanden entdecken, zum Mal rennen und seinen Namen rufen",
+    "In der Dämmerung mit Taschenlampe: Wer vom Lichtstrahl getroffen wird, ist gefangen"
+   ]
+  },
+  {
+   "id": "h0006",
+   "title": "Dosenkicken",
+   "description": "Verstecken, bei dem ein guter Tritt alle Gefangenen befreit.",
+   "instructions": [
+    "1. Zeichnet einen Kreis und stellt die „Dose“ in die Mitte. Einer kickt sie weg: Der Wächter holt sie zurück, während sich die anderen verstecken",
+    "2. Der Wächter sucht. Sieht er jemanden, rennt er zurück, stellt den Fuß auf die Dose und ruft Namen und Versteck: Wer genannt wird, ist gefangen und wartet am Kreis",
+    "3. Wer noch frei ist, kann losrennen und die Dose wegkicken: Dann sind alle Gefangenen wieder frei",
+    "4. Der Wächter gewinnt, wenn alle gefangen sind. Wer zuerst gefangen wurde, ist der nächste Wächter"
+   ],
+   "materials": [
+    "Eine Plastikflasche mit etwas Wasser oder ein Ball",
+    "Kreide oder ein Stock für den Kreis"
+   ],
+   "safetyNotes": "Lieber eine Plastikflasche oder einen Ball nehmen als eine Blechdose, an der man sich schneiden kann. Weg von Straße und Fenstern.",
+   "parentTips": "Legt eine Zeit fest, etwa zehn Minuten: Sind dann nicht alle gefangen, gewinnen die Versteckten.",
+   "variations": [
+    "Zwei Wächter, wenn ihr mehr als acht seid",
+    "Hinter einem Baum die Jacken tauschen: Ruft der Wächter den falschen Namen, gilt es nicht"
+   ]
+  },
+  {
+   "id": "h0007",
+   "title": "Räuber und Gendarm",
+   "description": "Zwei Teams, ein Gefängnis und Ausbrüche bis zur letzten Minute.",
+   "instructions": [
+    "1. Bildet zwei Teams und legt ein Gefängnis (einen Baum, eine Bank) und die Grenzen fest",
+    "2. Die Räuber haben 30 Sekunden Vorsprung. Dann nehmen die Gendarmen die Verfolgung auf",
+    "3. Wer berührt wird, kommt ins Gefängnis und bleibt dort",
+    "4. Ein freier Räuber kann die Gefangenen abklatschen und so befreien, solange er selbst nicht berührt wird",
+    "5. Die Gendarmen gewinnen, wenn sie vor Ablauf der Zeit alle haben. Danach werden die Rollen getauscht"
+   ],
+   "materials": [],
+   "safetyNotes": "Weg von der Straße und mit klaren Grenzen. Berühren, nicht schubsen.",
+   "parentTips": "Schließ dich dem kleineren Team an. Zehn Minuten pro Runde reichen völlig.",
+   "variations": [
+    "Die Gefangenen bilden eine immer längere Kette: Wer den Ersten berührt, befreit alle",
+    "Die Räuber müssen einen Schatz in ihr Lager bringen"
+   ]
+  },
+  {
+   "id": "h0008",
+   "title": "Sardinen",
+   "description": "Verstecken andersherum: Nur einer versteckt sich, und wer ihn findet, quetscht sich dazu.",
+   "instructions": [
+    "1. Einer versteckt sich, während alle anderen bis 30 zählen",
+    "2. Alle suchen getrennt und ohne zu reden",
+    "3. Wer das Versteck findet, sagt nichts, wartet, bis niemand schaut, und versteckt sich dazu",
+    "4. Dicht an dicht wie Sardinen, ohne zu lachen, bis der Letzte euch findet. Wer zuerst da war, versteckt sich als Nächster"
+   ],
+   "materials": [],
+   "safetyNotes": "Verstecke, die zufallen können (Truhe, Gefrierschrank, Waschmaschine), Höhen und die Straße sind tabu.",
+   "parentTips": "Wenn du dran bist, such dir ein etwas zu kleines Versteck: Das Kichern gehört dazu.",
+   "variations": [
+    "Im Haus bei ausgeschaltetem Licht, für Größere",
+    "Mit Kleineren zu zweit suchen"
+   ]
+  },
+  {
+   "id": "h0012",
+   "title": "Eine Aufgabe, ein Korb",
+   "description": "Manche Kinder denken besser, wenn sie sich bewegen. Eine Aufgabe, ein paar Würfe, und weiter zur nächsten.",
+   "instructions": [
+    "1. Teilt die Hausaufgaben in kleine Stücke: eine Aufgabe, drei Zeilen, fünf Wörter",
+    "2. Das Kind erledigt ein Stück und wirft dann, bis ein Korb gelingt",
+    "3. Sobald der Ball drin ist, kommt das nächste Stück",
+    "4. Nach dem letzten Stück der Siegeswurf: Diesmal verteidigst du"
+   ],
+   "materials": [
+    "Die Hausaufgaben von heute",
+    "Ball und Korb, oder zusammengerollte Socken und ein Papierkorb"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Der Korb ist keine Belohnung, sondern eine Pause für den Körper. Lass deinen Teenager Größe der Stücke und Tempo selbst bestimmen.",
+   "variations": [
+    "Ohne Korb: zehn Sprünge, einmal den Flur hin und zurück oder ein Torschuss",
+    "Zum Auswendiglernen: bei jedem Pass eine Antwort"
+   ]
+  },
+  {
+   "id": "h0016",
+   "title": "Das geheime Zwinkern",
+   "description": "Einer von euch schickt die anderen mit einem Zwinkern schlafen. Entlarvt ihr ihn, bevor ihr selbst einnickt?",
+   "instructions": [
+    "1. Bereitet pro Person einen Zettel vor und macht nur auf einen ein Kreuz. Jeder zieht einen, ohne ihn zu zeigen",
+    "2. Wer das Kreuz hat, ist der Zwinkerer. Setzt euch in den Kreis, schaut euch an und plaudert ganz normal",
+    "3. Der Zwinkerer zwinkert heimlich. Wer angezwinkert wird, zählt bis fünf und schläft dann schnarchend ein",
+    "4. Wer glaubt, es zu wissen, sagt: „Ich klage an!“ Stimmt es, ist das Spiel gewonnen. Wenn nicht, schläft auch er ein",
+    "5. Der Zwinkerer gewinnt, wenn nur noch zwei wach sind"
+   ],
+   "materials": [
+    "Kleine Zettel und ein Stift"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Je theatralischer das Einschlafen, desto besser: Mach es vor.",
+   "variations": [
+    "Im Stehen: durchs Zimmer gehen und sich die Hand geben",
+    "Mit Detektiv: Nur er darf anklagen und hat drei Versuche"
+   ]
   }
  ]
 }

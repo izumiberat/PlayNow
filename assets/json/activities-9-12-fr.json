@@ -4348,6 +4348,619 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "h0002",
+      "title": "La bataille d'oreillers que vous perdez",
+      "description": "Une bataille d'oreillers où l'enfant est le plus fort. Vous résistez un peu, puis vous vous effondrez en faisant beaucoup de bruit.",
+      "instructions": [
+        "1. Prenez chacun un oreiller souple et fixez deux règles : pas la tête, et on arrête dès que quelqu'un dit stop",
+        "2. Vantez-vous : « Personne ne m'a jamais battu à ce jeu ! »",
+        "3. À chaque coup reçu, chancelez, tournoyez, écroulez-vous",
+        "4. Relevez-vous en demandant la revanche… et perdez encore"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Des oreillers souples, sans fermeture qui griffe"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Enlevez les lunettes et éloignez lampes et objets fragiles. On ne vise pas la tête.",
+      "parentTips": "Laissez l'enfant mener et gagner, et suivez son rire. S'il tape trop fort, dites simplement « plus doucement » et reprenez.",
+      "variations": [
+        "À plusieurs enfants : tous contre l'adulte",
+        "Avec des chaussettes roulées en boules de neige"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0004",
+      "title": "La bataille de chaussettes",
+      "description": "Assis par terre, chacun essaie d'enlever les chaussettes de l'autre en gardant les siennes. Vous êtes très mauvais perdant.",
+      "instructions": [
+        "1. Asseyez-vous par terre, chacun avec deux chaussettes aux pieds",
+        "2. Au signal, essayez d'attraper les chaussettes de l'autre. On reste assis ou à genoux",
+        "3. Quand vous en perdez une, faites tout un drame : « Pas ma chaussette préférée ! »",
+        "4. Le premier qui a les deux chaussettes de l'autre gagne"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Une paire de chaussettes chacun"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "On joue sur un tapis, sans coups de pied. On tire la chaussette, pas les orteils.",
+      "parentTips": "Avec un petit, perdez en exagérant. Avec un plus grand, jouez pour de vrai : il le demandera vite.",
+      "variations": [
+        "En équipe : tous les enfants contre les adultes",
+        "Chaussettes mal enfilées, avec le bout qui dépasse, pour les plus petits"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0005",
+      "title": "Cache-cache délivrance",
+      "description": "Un cache-cache où il faut revenir toucher la base avant de se faire attraper… et où l'on peut encore sauver les autres.",
+      "instructions": [
+        "1. Choisissez une base (un arbre, un mur) et les limites du terrain. Celui qui cherche compte jusqu'à 20 contre la base, les autres se cachent",
+        "2. Il part à la recherche des autres. Quand il en touche un, celui-ci est prisonnier et attend à la base",
+        "3. Si vous touchez la base avant lui, vous êtes sauvé : c'est une zone sûre",
+        "4. Un joueur sauvé peut ressortir pour délivrer les prisonniers : il doit revenir toucher la base et crier « Délivrés ! » sans être attrapé",
+        "5. La manche finit quand tout le monde est prisonnier ou sauvé. Le premier attrapé compte ensuite"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Jouez loin de la route, avec des limites claires et un signal pour que tout le monde revienne.",
+      "parentTips": "Les grands adorent quand c'est vous qui cherchez. Et le chercheur ne doit pas monter la garde devant la base : il reste au moins à dix pas.",
+      "variations": [
+        "Sans course : il suffit de voir quelqu'un et de courir taper la base en criant son nom",
+        "À la tombée du jour, avec une lampe de poche : on est pris quand le faisceau nous touche"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0006",
+      "title": "La gamelle",
+      "description": "Un cache-cache où un bon coup de pied dans la gamelle libère tous les prisonniers.",
+      "instructions": [
+        "1. Tracez un cercle et posez la « gamelle » au milieu. Un joueur tape dedans : le gardien va la chercher et la remet en place pendant que les autres se cachent",
+        "2. Le gardien cherche. Quand il voit quelqu'un, il court poser le pied sur la gamelle et dit son prénom et sa cachette : le voilà prisonnier, près du cercle",
+        "3. Un joueur encore libre peut surgir et shooter dans la gamelle en criant « Gamelle ! » : tous les prisonniers sont libérés",
+        "4. Le gardien gagne quand tout le monde est pris. Le premier attrapé garde la gamelle ensuite"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [
+        "Une bouteille en plastique avec un fond d'eau, ou un ballon",
+        "Une craie ou un bâton pour le cercle"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Prenez une bouteille en plastique ou un ballon plutôt qu'une boîte de conserve, qui coupe. Loin de la route et des vitres.",
+      "parentTips": "Fixez une durée, dix minutes par exemple : si le gardien n'a pas pris tout le monde, les cachés gagnent.",
+      "variations": [
+        "Deux gardiens quand vous êtes plus de huit",
+        "Échangez vos vestes derrière un arbre : si le gardien se trompe de prénom, ça ne compte pas"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0007",
+      "title": "Gendarmes et voleurs",
+      "description": "Deux équipes, une prison, et des évasions jusqu'à la dernière minute.",
+      "instructions": [
+        "1. Faites deux équipes et choisissez une prison (un arbre, un banc) et les limites du terrain",
+        "2. Les voleurs ont 30 secondes pour filer. Les gendarmes partent ensuite à leur poursuite",
+        "3. Un voleur touché va en prison et ne bouge plus",
+        "4. Un voleur libre peut délivrer les prisonniers en leur tapant dans la main sans se faire toucher",
+        "5. Les gendarmes gagnent s'ils attrapent tout le monde avant la fin du temps. Puis on échange les rôles"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Loin de la route, avec des limites claires. On touche, on ne pousse pas.",
+      "parentTips": "Mettez-vous du côté des moins nombreux. Dix minutes par manche suffisent largement.",
+      "variations": [
+        "Les prisonniers forment une chaîne qui s'allonge : toucher le premier les libère tous",
+        "Les voleurs ont un trésor à rapporter à leur camp"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0008",
+      "title": "Les sardines",
+      "description": "Le cache-cache à l'envers : une seule personne se cache, et tous ceux qui la trouvent se serrent avec elle.",
+      "instructions": [
+        "1. Une personne se cache pendant que tous les autres comptent jusqu'à 30",
+        "2. Chacun part la chercher de son côté, sans parler",
+        "3. Si vous la trouvez, ne dites rien : attendez que personne ne regarde et cachez-vous avec elle",
+        "4. Serrez-vous comme des sardines, sans rire, jusqu'à ce que le dernier vous trouve. Le premier arrivé se cache au tour suivant"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "3+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Interdisez les cachettes qui se ferment (coffre, congélateur, machine à laver), la hauteur et la rue.",
+      "parentTips": "Quand c'est votre tour, choisissez un endroit un peu trop petit : le fou rire fait partie du jeu.",
+      "variations": [
+        "Dans la maison, lumières éteintes, pour les plus grands",
+        "En équipes de deux avec les plus petits"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0009",
+      "title": "Le chat glacé",
+      "description": "Quand le chat vous touche, vous voilà gelé sur place… jusqu'à ce qu'un ami vienne vous dégeler.",
+      "instructions": [
+        "1. Désignez un chat (ou deux si vous êtes plus de huit) et les limites du terrain",
+        "2. Quand le chat touche quelqu'un, celui-ci se fige, jambes écartées",
+        "3. Pour le dégeler, un autre joueur passe entre ses jambes à quatre pattes",
+        "4. Le chat gagne si tout le monde est gelé en même temps. Changez de chat toutes les trois minutes"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Jouez sur l'herbe, sans pousser.",
+      "parentTips": "Si le chat s'épuise, devenez deuxième chat. Et avec votre taille, vous dégeler sera un vrai spectacle.",
+      "variations": [
+        "Plus simple : on dégèle d'une tape dans la main",
+        "On se fige dans la pose de son animal préféré"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0011",
+      "title": "La chaîne",
+      "description": "Le chat attrape un joueur, lui donne la main, et la chaîne s'allonge… jusqu'à attraper tout le monde.",
+      "instructions": [
+        "1. Délimitez un terrain pas trop grand et désignez un chat",
+        "2. Dès qu'il touche quelqu'un, ils se donnent la main et courent ensemble",
+        "3. Seuls les deux bouts de la chaîne peuvent attraper. Si elle se casse, elle doit se reformer avant de continuer",
+        "4. Le dernier joueur libre commence la partie suivante"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Sur l'herbe. On n'essaie pas de casser la chaîne en force.",
+      "parentTips": "Accrochez-vous au bout de la chaîne : avec vos grands bras, plus personne ne passe.",
+      "variations": [
+        "À quatre, la chaîne se coupe en deux paires qui chassent chacune de leur côté",
+        "En marchant très vite, sans courir, dans un petit espace"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0012",
+      "title": "Un exercice, un panier",
+      "description": "Certains enfants réfléchissent mieux en bougeant. Un exercice, une série de tirs, et on passe au suivant.",
+      "instructions": [
+        "1. Découpez les devoirs en petits morceaux : un exercice, trois lignes, cinq mots",
+        "2. L'enfant fait un morceau, puis file tirer jusqu'à marquer un panier",
+        "3. Dès que le panier est marqué, on passe au morceau suivant",
+        "4. Au dernier morceau, le tir de la victoire : c'est vous qui défendez"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "Les devoirs du jour",
+        "Un ballon et un panier, ou des chaussettes roulées et une corbeille"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Le panier n'est pas une récompense, c'est une pause pour le corps. Si l'enfant travaille mieux debout ou allongé par terre, laissez-le faire.",
+      "variations": [
+        "Sans panier : dix sauts, un aller-retour dans le couloir ou un tir au but",
+        "Pour réciter : une réponse à chaque passe de ballon"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0013",
+      "title": "La dictée qui court",
+      "description": "Les mots sont affichés à l'autre bout de la maison. On court les lire, on les retient, on revient les écrire.",
+      "instructions": [
+        "1. Écrivez les mots ou les phrases à apprendre sur une feuille et collez-la dans une autre pièce",
+        "2. L'enfant court la lire et mémorise ce qu'il peut",
+        "3. Il revient à sa table et écrit de mémoire",
+        "4. Il repart autant de fois qu'il faut, puis vérifie tout seul avec la feuille"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "Les mots ou la leçon à apprendre",
+        "Deux feuilles, un stylo et du ruban adhésif"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Dégagez le passage, et pas de chaussettes sur un sol glissant.",
+      "parentTips": "Échangez aussi les rôles : vous courez, vous écrivez, et l'enfant corrige vos fautes. Glissez-en quelques-unes.",
+      "variations": [
+        "Tables de multiplication : les questions sont ici, les réponses là-bas",
+        "À deux : l'un court et dicte, l'autre écrit"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0016",
+      "title": "Le clin d'œil mystère",
+      "description": "L'un de vous endort les autres d'un simple clin d'œil. Saurez-vous le démasquer avant de piquer du nez ?",
+      "instructions": [
+        "1. Préparez un papier par joueur et marquez-en un seul d'une croix. Chacun tire le sien sans le montrer",
+        "2. Celui qui a la croix est l'endormeur. Asseyez-vous en cercle, regardez-vous et discutez normalement",
+        "3. L'endormeur fait des clins d'œil discrets. Si vous en recevez un, comptez jusqu'à cinq et endormez-vous en ronflant",
+        "4. Si vous pensez savoir qui c'est, dites « J'accuse ! ». Vous avez raison ? C'est gagné. Vous vous trompez ? Vous vous endormez aussi",
+        "5. L'endormeur gagne s'il ne reste que deux joueurs éveillés"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Des petits papiers et un stylo"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "5+",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Les plus belles siestes sont les plus théâtrales : montrez l'exemple.",
+      "variations": [
+        "Debout, en circulant dans la pièce et en se serrant la main",
+        "Avec un détective : lui seul peut accuser, et il a trois essais"
+      ],
+      "source": "traditional",
+      "tags": [
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0017",
+      "title": "La course des momies",
+      "description": "Par équipes, on enroule un joueur de papier toilette. La plus belle momie, ou la plus rapide, gagne.",
+      "instructions": [
+        "1. Faites des équipes de deux à quatre et donnez un rouleau à chacune",
+        "2. Choisissez une momie par équipe. Elle reste debout, bras le long du corps",
+        "3. Au signal, les autres l'enroulent des chevilles aux épaules, sans jamais couvrir le visage ni le cou",
+        "4. Premier rouleau vide : l'équipe crie « Momie ! »",
+        "5. À trois, toutes les momies se libèrent d'un coup"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Un rouleau de papier toilette par équipe"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "4+",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Jamais autour du visage ni du cou. La momie ne marche pas tant qu'elle est enroulée.",
+      "parentTips": "Prenez la photo avant l'explosion finale. Le papier sert ensuite de boules de neige, puis tout le monde ramasse.",
+      "variations": [
+        "Avec des feuilles de journal et du ruban de papier : un défilé de costumes",
+        "L'adulte est la momie, et tout le monde l'enroule"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

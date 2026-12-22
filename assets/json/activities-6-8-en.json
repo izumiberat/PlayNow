@@ -4799,6 +4799,774 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "h0001",
+      "title": "So Close!",
+      "description": "The child runs away, you're just about to catch them… and you miss in the silliest way you can.",
+      "instructions": [
+        "1. The child runs off and you chase them, announcing: \"This time I've got you!\"",
+        "2. Just before you catch them, miss: your arms close above their head, or you collapse on the floor",
+        "3. Be amazed: \"But… you were right there! How do you do it?\"",
+        "4. Keep going as long as they're laughing, with a new way to miss each time"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Clear some space, away from stairs and furniture corners.",
+      "parentTips": "The child is the faster and cleverer one, and that's the whole point. No tickling and no real catching unless they ask for it.",
+      "variations": [
+        "You do catch them, but your arms have gone floppy and they escape",
+        "You look for them everywhere while they're right behind you"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0002",
+      "title": "The Pillow Fight You Lose",
+      "description": "A pillow fight where the child is the strongest. You put up a bit of a fight, then collapse with a lot of noise.",
+      "instructions": [
+        "1. Take a soft pillow each and agree on two rules: not the head, and everyone stops when someone says stop",
+        "2. Boast: \"Nobody has ever beaten me at this!\"",
+        "3. Each time you're hit, wobble, spin round and collapse",
+        "4. Get up, demand a rematch… and lose again"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Soft pillows, with no scratchy zips"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Take off glasses and move lamps and breakables away. No aiming at the head.",
+      "parentTips": "Let the child lead and win, and follow their laughter. If they hit too hard, just say \"more gently\" and carry on.",
+      "variations": [
+        "With several children: everyone against the adult",
+        "With rolled-up socks as snowballs"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0003",
+      "title": "Push Me Off the Bed!",
+      "description": "You claim nobody can move you off the bed. The child pushes, you resist a little… and you roll onto the floor, defeated.",
+      "instructions": [
+        "1. Sit on the edge of a low bed and announce: \"Nobody can push me off here!\"",
+        "2. The child pushes. Resist just enough to make it funny",
+        "3. Let yourself slide to the floor with a big cry",
+        "4. Climb back up, insist it was pure luck, and start again"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "A low bed or a sofa",
+        "Cushions on the floor"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Put cushions on the floor and slide down rather than really falling. The child stays in the middle of the bed.",
+      "parentTips": "The child is the boss and decides when to go again. This little reversal, where the big one becomes the weak one, gets lots of laughs and does them good.",
+      "variations": [
+        "With several children: they team up to push you",
+        "You hug a \"very precious\" cushion they have to win from you"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0004",
+      "title": "The Sock Fight",
+      "description": "Sitting on the floor, each of you tries to pull off the other's socks while keeping your own. You are a terrible loser.",
+      "instructions": [
+        "1. Sit on the floor, each wearing two socks",
+        "2. On the signal, try to grab the other's socks. Stay sitting or on your knees",
+        "3. When you lose one, make a huge drama of it: \"Not my favourite sock!\"",
+        "4. The first to win both of the other's socks wins"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "A pair of socks each"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "playdate"
+      ],
+      "skills": [
+        "motor",
+        "emotional"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Play on a rug, with no kicking. Pull the sock, not the toes.",
+      "parentTips": "With a little one, lose dramatically. With an older one, play for real: they'll soon ask you to.",
+      "variations": [
+        "In teams: all the children against the adults",
+        "For the youngest, socks half off with the toe flapping"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0005",
+      "title": "Hide and Seek with a Safe Base",
+      "description": "Hide and seek where you have to get back to base before you're caught… and where you can still go out to save the others.",
+      "instructions": [
+        "1. Choose a base (a tree, a wall) and the limits of the playing area. The seeker counts to 20 at the base while the others hide",
+        "2. The seeker goes looking. Anyone they touch is a prisoner and waits at the base",
+        "3. Touch the base before you're caught and you're home: it's a safe zone",
+        "4. A player who is safe can go back out to free the prisoners: they must get back to the base and shout \"All free!\" without being caught",
+        "5. The round ends when everyone is caught or home. The first one caught seeks next"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Play well away from the road, with clear limits and a signal that brings everyone back.",
+      "parentTips": "Older kids love it when you're the seeker. No guarding the base: the seeker stays at least ten paces away.",
+      "variations": [
+        "No tagging: spot someone, then race to touch the base and shout their name",
+        "At dusk with a torch: you're caught when the beam lands on you"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0007",
+      "title": "Cops and Robbers",
+      "description": "Two teams, one jail, and escapes right up to the last minute.",
+      "instructions": [
+        "1. Make two teams and choose a jail (a tree, a bench) and the limits of the playing area",
+        "2. The robbers get 30 seconds to run. Then the cops give chase",
+        "3. A robber who is touched goes to jail and stays there",
+        "4. A free robber can release the prisoners with a hand tap, as long as they aren't touched themselves",
+        "5. The cops win if they catch everyone before time is up. Then swap roles"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Away from the road, with clear limits. Touch, don't push.",
+      "parentTips": "Join the smaller team. Ten minutes a round is plenty.",
+      "variations": [
+        "The prisoners make a chain that gets longer: touching the first one frees them all",
+        "The robbers have a treasure to bring back to their camp"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0008",
+      "title": "Sardines",
+      "description": "Hide and seek in reverse: only one person hides, and everyone who finds them squeezes in too.",
+      "instructions": [
+        "1. One person hides while everyone else counts to 30",
+        "2. Everyone goes looking separately, without talking",
+        "3. If you find them, say nothing: wait until nobody's looking and hide with them",
+        "4. Squash up like sardines, without laughing, until the last player finds you. The first to arrive hides next"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "3+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "playdate",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Rule out hiding places that shut (chests, freezers, washing machines), heights and the street.",
+      "parentTips": "When it's your turn, choose somewhere slightly too small: the giggles are part of the game.",
+      "variations": [
+        "Indoors with the lights off, for older ones",
+        "In pairs with younger children"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0009",
+      "title": "Stuck in the Mud",
+      "description": "When you're tagged, you're stuck on the spot… until a friend comes to set you free.",
+      "instructions": [
+        "1. Choose a chaser (or two if there are more than eight of you) and the limits of the playing area",
+        "2. Anyone who is tagged freezes with their legs apart",
+        "3. To free them, another player crawls between their legs",
+        "4. The chaser wins if everyone is stuck at the same time. Change chaser every three minutes"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "4+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Play on grass, with no pushing.",
+      "parentTips": "If the chaser is getting tired, become a second one. And at your size, setting you free will be quite a sight.",
+      "variations": [
+        "Easier: free someone with a hand tap",
+        "Freeze in the pose of your favourite animal"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0010",
+      "title": "Off-Ground Tag",
+      "description": "The chaser can catch anyone… except those whose feet are off the ground.",
+      "instructions": [
+        "1. Agree on the safe spots together: a step, a tree stump, a low bench",
+        "2. The chaser runs and tries to touch someone",
+        "3. As soon as both your feet are off the ground, you're safe",
+        "4. Nobody stays up for more than five seconds, and the chaser takes three steps back",
+        "5. Whoever is touched on the ground is the next chaser"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "playdate",
+        "park",
+        "family",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Choose low, steady spots, never higher than the child's knees.",
+      "parentTips": "With little ones, be the chaser yourself: a very slow one who often misses.",
+      "variations": [
+        "Colour tag: you're safe when you touch the colour that was called",
+        "Indoors: use cushions as safe spots"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0011",
+      "title": "Chain Tag",
+      "description": "The chaser catches a player, takes their hand, and the chain gets longer… until everyone is caught.",
+      "instructions": [
+        "1. Mark out an area that isn't too big and choose a chaser",
+        "2. As soon as they touch someone, the two hold hands and run together",
+        "3. Only the two ends of the chain can catch. If it breaks, it must join up again before carrying on",
+        "4. The last free player starts the next game"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "playdate",
+        "park",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Play on grass. No breaking the chain by force.",
+      "parentTips": "Join the end of the chain: with your long arms, nobody gets past.",
+      "variations": [
+        "At four, the chain splits into two pairs that hunt separately",
+        "Walking very fast instead of running, in a small space"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0012",
+      "title": "One Exercise, One Basket",
+      "description": "Some children think better when they move. One exercise, a few shots, and on to the next.",
+      "instructions": [
+        "1. Cut the homework into small pieces: one exercise, three lines, five words",
+        "2. The child does one piece, then runs off to shoot until they score",
+        "3. As soon as the ball goes in, it's on to the next piece",
+        "4. After the last piece, the winning shot: this time you're defending"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "any",
+      "materials": [
+        "Today's homework",
+        "A ball and a hoop, or rolled-up socks and a waste-paper basket"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "The basket isn't a reward, it's a break for the body. If the child works better standing up or lying on the floor, let them.",
+      "variations": [
+        "No hoop: ten jumps, a run down the corridor or a shot at goal",
+        "For learning by heart: one answer with every pass of the ball"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0013",
+      "title": "The Running Dictation",
+      "description": "The words are stuck up at the other end of the house. Run and read them, remember them, come back and write them down.",
+      "instructions": [
+        "1. Write the words or sentences to learn on a sheet and stick it up in another room",
+        "2. The child runs to read it and memorises as much as they can",
+        "3. They come back to their table and write from memory",
+        "4. They go back as many times as they need, then check their own work against the sheet"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [
+        "The words or lesson to learn",
+        "Two sheets of paper, a pen and sticky tape"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Clear the way, and no socks on a slippery floor.",
+      "parentTips": "Swap roles too: you run, you write, and the child corrects your mistakes. Slip a few in.",
+      "variations": [
+        "Times tables: questions here, answers over there",
+        "With two: one runs and dictates, the other writes"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0014",
+      "title": "Musical Chairs, Nobody Out",
+      "description": "You take away a chair each round, but never a child: by the end, everyone has to fit on the last ones.",
+      "instructions": [
+        "1. Put the chairs in a circle, backs inwards: one for each child",
+        "2. Start the music: everyone walks round the chairs",
+        "3. When it stops, everyone sits down, sharing chairs if they need to",
+        "4. Take a chair away and start again",
+        "5. How many chairs can you take away with everyone still sitting?"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "One sturdy chair per child",
+        "Music"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "5+",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Use steady chairs, not folding ones. No pushing.",
+      "parentTips": "Nobody is out, so there are no tears at the edge of the room. With little ones, stop at half the chairs.",
+      "variations": [
+        "Classic version: one chair fewer than children, and whoever is left standing becomes the DJ",
+        "With cushions on the floor instead of chairs"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0015",
+      "title": "Treasure Hunt with Clues",
+      "description": "Each clue leads to the next, and the last one to the treasure. Half an hour to prepare, a lasting memory.",
+      "instructions": [
+        "1. Beforehand: choose 6 hiding places and write a little clue for each (\"I'm cold and I keep the milk\")",
+        "2. Hide each clue in the place before it, and the treasure in the last one",
+        "3. Give the first clue to the whole team",
+        "4. Take turns reading a clue, then everyone looks together",
+        "5. Share the treasure"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "any",
+      "materials": [
+        "6 slips of paper and a pen",
+        "A treasure to share: a snack, marbles, stickers"
+      ],
+      "prep": "quick",
+      "parentEnergy": "medium",
+      "kidEnergy": "high",
+      "kidCount": "2-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "cognitive",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "No clues up high, near water or by the road. Check for allergies before choosing a snack.",
+      "parentTips": "Try a clue out on an adult: if they hesitate, it's too hard. Keep a spare hint in your pocket.",
+      "variations": [
+        "More than 6 children: two teams, two colours of clues, one treasure",
+        "For those who can't read yet: drawings or photos of the hiding places"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0017",
+      "title": "The Mummy Race",
+      "description": "In teams, wrap one player in toilet paper. The finest mummy, or the fastest, wins.",
+      "instructions": [
+        "1. Make teams of two to four and give each one a roll",
+        "2. Choose one mummy per team. They stand still, arms by their sides",
+        "3. On the signal, the others wrap them from ankles to shoulders, never covering the face or neck",
+        "4. First empty roll: the team shouts \"Mummy!\"",
+        "5. On three, all the mummies burst free"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "One roll of toilet paper per team"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "4+",
+      "supervision": "active",
+      "messLevel": "low",
+      "noiseLevel": "loud",
+      "situations": [
+        "rainy-day",
+        "playdate",
+        "birthday-party"
+      ],
+      "skills": [
+        "motor",
+        "social"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Never around the face or neck. The mummy doesn't walk while wrapped up.",
+      "parentTips": "Take the photo before the big burst. The paper then makes good snowballs, and everyone helps to pick it up.",
+      "variations": [
+        "With newspaper and paper tape: a costume parade",
+        "The adult is the mummy, and everyone wraps them"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

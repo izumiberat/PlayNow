@@ -747,6 +747,125 @@
     "Partida más larga: empezar con cuatro o cinco puntos",
     "Al revés: quien traza la última línea pierde"
    ]
+  },
+  {
+   "id": "h0005",
+   "title": "El escondite con casa",
+   "description": "Un escondite en el que hay que volver a tocar casa antes de que te pillen… y en el que todavía puedes salvar a los demás.",
+   "instructions": [
+    "1. Elegid la casa (un árbol, una pared) y los límites. Quien la liga cuenta hasta 20 en la casa y los demás se esconden",
+    "2. Sale a buscar. A quien toca, queda prisionero y espera en la casa",
+    "3. Si tocas la casa antes de que te pille, estás a salvo: es zona segura",
+    "4. Quien está a salvo puede volver a salir para liberar a los prisioneros: tiene que volver a tocar la casa sin que lo pillen y gritar «¡Por mí y por todos mis compañeros!»",
+    "5. La ronda termina cuando todos están pillados o a salvo. El primero que fue pillado la liga después"
+   ],
+   "materials": [],
+   "safetyNotes": "Jugad lejos de la carretera, con límites claros y una señal para que todos vuelvan.",
+   "parentTips": "A los mayores les encanta que la ligues tú. No vale quedarse vigilando la casa: hay que estar al menos a diez pasos.",
+   "variations": [
+    "Sin pillar: basta con ver a alguien, correr a tocar la casa y gritar su nombre",
+    "Al anochecer y con linterna: te pillan cuando te da la luz"
+   ]
+  },
+  {
+   "id": "h0006",
+   "title": "El bote bote",
+   "description": "Un escondite en el que una buena patada libera a todos los prisioneros.",
+   "instructions": [
+    "1. Dibujad un círculo y poned el «bote» en el centro. Uno le da una patada: el guardián va a buscarlo y lo coloca mientras los demás se esconden",
+    "2. El guardián busca. Cuando ve a alguien, corre a pisar el bote y dice su nombre y dónde está: queda prisionero junto al círculo",
+    "3. Quien siga libre puede salir corriendo y darle una patada al bote: ¡todos los prisioneros quedan libres!",
+    "4. El guardián gana cuando los ha pillado a todos. El primero en caer es el siguiente guardián"
+   ],
+   "materials": [
+    "Una botella de plástico con un poco de agua, o un balón",
+    "Una tiza o un palo para el círculo"
+   ],
+   "safetyNotes": "Mejor una botella de plástico o un balón que una lata, que puede cortar. Lejos de la carretera y de los cristales.",
+   "parentTips": "Poned un límite, por ejemplo diez minutos: si el guardián no los ha pillado a todos, ganan los escondidos.",
+   "variations": [
+    "Dos guardianes si sois más de ocho",
+    "Cambiad las chaquetas detrás de un árbol: si el guardián se equivoca de nombre, no vale"
+   ]
+  },
+  {
+   "id": "h0007",
+   "title": "Policías y ladrones",
+   "description": "Dos equipos, una cárcel y fugas hasta el último minuto.",
+   "instructions": [
+    "1. Haced dos equipos y elegid una cárcel (un árbol, un banco) y los límites",
+    "2. Los ladrones tienen 30 segundos para escapar. Luego salen los policías a perseguirlos",
+    "3. El ladrón al que tocan va a la cárcel y se queda allí",
+    "4. Un ladrón libre puede liberar a los presos chocándoles la mano, siempre que no lo toquen a él",
+    "5. Ganan los policías si los pillan a todos antes de que acabe el tiempo. Después se cambian los papeles"
+   ],
+   "materials": [],
+   "safetyNotes": "Lejos de la carretera y con límites claros. Se toca, no se empuja.",
+   "parentTips": "Ponte en el equipo con menos gente. Diez minutos por ronda son más que suficientes.",
+   "variations": [
+    "Los presos forman una cadena cada vez más larga: tocar al primero los libera a todos",
+    "Los ladrones tienen que llevar un tesoro a su guarida"
+   ]
+  },
+  {
+   "id": "h0008",
+   "title": "Las sardinas",
+   "description": "El escondite al revés: solo se esconde uno, y quien lo encuentra se aprieta con él.",
+   "instructions": [
+    "1. Uno se esconde mientras todos los demás cuentan hasta 30",
+    "2. Cada uno busca por su lado, sin hablar",
+    "3. Si lo encuentras, no digas nada: espera a que nadie mire y escóndete con él",
+    "4. Apretados como sardinas y sin reírse, hasta que os encuentre el último. El primero que llegó se esconde después"
+   ],
+   "materials": [],
+   "safetyNotes": "Prohibidos los escondites que se cierran (baúles, congeladores, lavadoras), las alturas y la calle.",
+   "parentTips": "Cuando te toque, elige un sitio un poco pequeño: aguantar la risa es parte del juego.",
+   "variations": [
+    "En casa y con las luces apagadas, para los mayores",
+    "Por parejas con los más pequeños"
+   ]
+  },
+  {
+   "id": "h0012",
+   "title": "Un ejercicio, una canasta",
+   "description": "Algunos niños piensan mejor en movimiento. Un ejercicio, unos tiros y a por el siguiente.",
+   "instructions": [
+    "1. Dividid los deberes en trocitos: un ejercicio, tres líneas, cinco palabras",
+    "2. El niño hace un trocito y sale a tirar hasta meter una canasta",
+    "3. En cuanto entra, a por el trocito siguiente",
+    "4. Después del último, el tiro de la victoria: esta vez defiendes tú"
+   ],
+   "materials": [
+    "Los deberes del día",
+    "Un balón y una canasta, o calcetines enrollados y una papelera"
+   ],
+   "safetyNotes": "",
+   "parentTips": "La canasta no es un premio, es un descanso para el cuerpo. Deja que tu adolescente elija el tamaño de los trozos y el ritmo.",
+   "variations": [
+    "Sin canasta: diez saltos, una carrera por el pasillo o un tiro a puerta",
+    "Para memorizar: una respuesta con cada pase"
+   ]
+  },
+  {
+   "id": "h0016",
+   "title": "El guiño misterioso",
+   "description": "Uno de vosotros duerme a los demás con un guiño. ¿Sabréis quién es antes de quedaros fritos?",
+   "instructions": [
+    "1. Preparad un papelito por jugador y marcad solo uno con una cruz. Cada uno saca el suyo sin enseñarlo",
+    "2. Quien tiene la cruz es el del guiño. Sentaos en círculo, miraos y charlad con normalidad",
+    "3. El del guiño va guiñando el ojo con disimulo. Si te lo guiña, cuenta hasta cinco y duérmete roncando",
+    "4. Si crees que sabes quién es, di «¡Acuso!». Si aciertas, ganas. Si te equivocas, también te duermes",
+    "5. Gana el del guiño si solo quedan dos despiertos"
+   ],
+   "materials": [
+    "Papelitos y un bolígrafo"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Cuanto más teatral sea la siesta, mejor: da tú ejemplo.",
+   "variations": [
+    "De pie, paseando por la habitación y dándose la mano",
+    "Con un detective: solo él puede acusar y tiene tres intentos"
+   ]
   }
  ]
 }
