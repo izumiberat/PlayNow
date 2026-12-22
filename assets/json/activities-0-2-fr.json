@@ -3722,6 +3722,107 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "d0005",
+      "title": "Le change qui papote",
+      "description": "Posez une image près du matelas à langer et parlez-en pendant le change. Un moment de routine devient une petite conversation.",
+      "instructions": [
+        "1. Avant de commencer, placez une image, un livre cartonné ou une photo de famille là où bébé peut la voir",
+        "2. Montrez-la et nommez une chose : « Regarde, un canard ! »",
+        "3. Faites une pause et laissez bébé répondre : un regard, un son, un coup de pied",
+        "4. Répondez-lui, comme s'il vous avait parlé",
+        "5. Pas besoin d'apprendre quoi que ce soit : une image et quelques mots suffisent"
+      ],
+      "ageGroup": "0-2",
+      "duration": 5,
+      "location": "indoor",
+      "materials": [
+        "une image, un livre cartonné ou une photo de famille"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "diaper-change",
+        "normal"
+      ],
+      "skills": [
+        "language"
+      ],
+      "specialNeeds": [
+        "sensory-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Gardez une main sur bébé ou tout près, et ne laissez pas l'image vous distraire du change.",
+      "parentTips": "Gardez la même image quelques jours, puis changez : bébé aime la reconnaître.",
+      "variations": [
+        "Parler de ses mains ou de ses chaussettes s'il n'y a pas d'image",
+        "Chanter une phrase sur l'image"
+      ],
+      "source": "traditional",
+      "tags": [
+        "calm",
+        "language"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
+    },
+    {
+      "id": "d0006",
+      "title": "Rouler jusqu'au jouet",
+      "description": "Posez un jouet préféré juste à côté et laissez bébé rouler pour l'attraper. Une vraie raison de bouger, et un grand sourire à l'arrivée.",
+      "instructions": [
+        "1. Allongez bébé sur un tapis d'éveil",
+        "2. Montrez-lui un jouet qu'il aime, puis posez-le juste hors de portée, sur le côté",
+        "3. Encouragez-le de la voix : « Il est où, l'ours ? Tu vas le chercher ? »",
+        "4. Laissez-le essayer ; s'il se décourage, aidez un peu avec une main sur la hanche",
+        "5. Fêtez son arrivée et laissez-le jouer avec"
+      ],
+      "ageGroup": "0-2",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "un jouet qu'il aime",
+        "un tapis d'éveil ou une couverture"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Toujours au sol, sur une surface dégagée et douce, en restant juste à côté.",
+      "parentTips": "Assez près pour que ce soit possible : le but est de donner envie de bouger, pas de compliquer.",
+      "variations": [
+        "La fois suivante, posez le jouet de l'autre côté",
+        "Un tissu qui crépite, s'il l'attire plus qu'un jouet"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-21T00:00:00Z"
     }
   ]
 }
