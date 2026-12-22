@@ -225,6 +225,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
 [dir=rtl] .infr ol.steps li{padding:12px 12px 12px 52px}[dir=rtl] .infr ol.steps li::before{left:12px;right:auto}
 [dir=rtl] .recap .x{right:auto;left:4px}[dir=rtl] .gpcard .x{right:auto;left:6px}
 [dir=rtl] :is(.card,.planbtn,details.stuck summary) :is(h3,p,b,small),[dir=rtl] details.stuck summary span{text-align:right}
+[dir=rtl] .infr,[dir=rtl] details.stuck .infr :is(h3,p){text-align:left}
 .frbtn{width:100%;margin:10px 0 2px}
 </style>
 <!-- Anonymous visit count (GoatCounter: no cookies, no personal data). Not loaded inside the Android app, which Google Play already counts. -->
@@ -709,7 +710,7 @@ function loadUi(){var l=S.lang,e=EXTRA[l];if(!e)return Promise.resolve();
   if(!e.ui)e.ui=fetch('../assets/json/ui-'+l+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(u){mergeUi(T[l],u);e.ok=true;if(S.lang===l){applyLang();sync();}},function(){e.ui=null;});
   return e.ui;}
 // Text in the chosen language, or in French for the languages above when it is not translated yet
-function loc(o){return o?(o[S.lang]||(EXTRA[S.lang]&&o.fr)):undefined;}
+function loc(o){return o?(asFr?o.fr:o[S.lang]||(EXTRA[S.lang]&&o.fr)):undefined;}
 function dateLang(){return S.lang==='ja'?'ja-JP':S.lang==='ar'?'ar-u-nu-latn':S.lang;}
 // The website and the idea form are not translated into the EXTRA languages: open them in French
 function siteLang(){return EXTRA[S.lang]?'fr':S.lang;}
@@ -776,7 +777,8 @@ if(S.first)S.ages=[];;
 function songLang(l){return ['fr','en','ja','de','es'].indexOf(l)>=0?l:'all';}
 S.sl=songLang(S.lang);
 var songs=null,songList=[],cache={},byAge={},current=null,favK=null,mode=null,seen={},cycle=false,relaxed=false,plan=null;
-function L(){return T[S.lang];}
+var asFr=false;// true while a sheet is being drawn in French for a reader of an EXTRA language
+function L(){return asFr?T.fr:T[S.lang];}
 function multi(){return S.ages.length>1;}
 function akey(){return S.ages.join('+');}
 function ageLbl(k){return String(k).split('+').map(function(a){return L().ages[a];}).join(' + ');}
@@ -993,8 +995,11 @@ function sec(b,t,n){b.appendChild(el('h3',null,t));b.appendChild(n);}
 function addHist(a){var h=getList('play.hist'),k=fkey(a),i=h.indexOf(k);if(i>=0)h.splice(i,1);h.unshift(k);store('play.hist',JSON.stringify(h.slice(0,20)));}
 // Box for an idea shown in French, and the button that switches between the chosen language and French
 function frBox(b){var w=el('div','infr');w.lang='fr';w.dir='ltr';b.appendChild(w);return w;}
-function frBtn(b,fr,go){var t=el('button','btn frbtn '+(fr?'btn-g':'btn-p'),fr?L().inOwn:'Français');t.type='button';t.id='s-fr';t.lang=fr?S.lang:'fr';
-  t.addEventListener('click',function(){go();$('s-fr').focus();});b.appendChild(t);}
+function frBtn(b,fr,go){var t=el('button','btn frbtn '+(fr?'btn-g':'btn-p'),fr?T[S.lang].inOwn:'Français');t.type='button';t.id='s-fr';t.lang=fr?S.lang:'fr';
+  t.addEventListener('click',function(){go();var n=$('s-fr');if(t.id&&n)n.focus();});b.appendChild(t);return t;}
+// Songs, books, games: draw a sheet in the chosen language, or in French (inFr) for a reader of an EXTRA language
+function drawIn(inFr,draw){asFr=!!inFr;try{draw(inFr?frBox($('s-body')):$('s-body'));}finally{asFr=false;}}
+function frSheet(b,o,go){if(EXTRA[S.lang]&&o[S.lang]){var fr=asFr;frBtn(b,fr,function(){var h=$('s-next').hidden;go(!fr);$('s-next').hidden=h;});}}
 // inFr: show the French text of an idea (languages in EXTRA only)
 function open(a,inFr){
   var ex=EXTRA[S.lang],fr=!!(ex&&a.fr&&(inFr||!a.own));
@@ -1143,19 +1148,21 @@ function renderSongs(){
     $('song-other').textContent=l.otherAges;$('song-other').hidden=songList.length===inLang.length;
   }).catch(function(){box.innerHTML='';box.appendChild(el('p','muted',L().error));});
 }
-function openSong(x){
-  current=null;mode='song';var l=L(),b=$('s-body');b.innerHTML='';
+function openSong(x,inFr){
+  current=null;mode='song';$('s-body').innerHTML='';
+  drawIn(inFr,function(b){var l=L();
   var h=el('h2',null,FLAG[x.lang]+' '+x.title);h.id='s-title';h.lang=x.lang;b.appendChild(h);if(x.artist)b.appendChild(el('p','muted',x.artist));
   var tg=el('div','tags');x.ages.forEach(function(a){tg.appendChild(el('span','tag',l.ages[a]));});b.appendChild(tg);
+  frSheet(b,x.gestures,function(f){openSong(x,f);});
   if(x.protected)sec(b,l.lyrics,el('p','note','© '+l.prot));
   else{var ly=el('p','lyrics'+(x.lang==='ja'?' ja':''),x.lyrics);ly.lang=x.lang;sec(b,l.lyrics,ly);
   if(x.romaji&&S.lang!=='ja')sec(b,l.romaji,el('p','romaji',x.romaji));
   // German and Spanish: no lyric translation yet, so show the English one for French and Japanese songs.
-  var tr=x.tr&&(loc(x.tr)||((S.lang==='de'||S.lang==='es')&&x.tr.en));if(x.lang!==S.lang&&!(EXTRA[S.lang]&&x.lang==='fr')&&tr)sec(b,l.meaning,el('p','tr',tr));}
+  var tr=x.tr&&(loc(x.tr)||((S.lang==='de'||S.lang==='es')&&x.tr.en));if(x.lang!==(asFr?'fr':S.lang)&&tr)sec(b,l.meaning,el('p','tr',tr));}
   sec(b,l.gestures,el('p','box tip',loc(x.gestures)));
   sec(b,l.about,el('p',null,loc(x.about)));
-  var a=el('a','listen',l.listen);a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(x.listen);a.target='_blank';a.rel='noopener';b.appendChild(a);
-  $('s-fav').hidden=true;$('s-next').hidden=songList.length<2;$('s-next').textContent=l.nextSong;
+  var a=el('a','listen',l.listen);a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(x.listen);a.target='_blank';a.rel='noopener';b.appendChild(a);});
+  $('s-fav').hidden=true;$('s-next').hidden=songList.length<2;$('s-next').textContent=L().nextSong;
   showSheet();
   openSong.last=x;
 }
@@ -1193,9 +1200,11 @@ function renderStuck(){var box=$('stuck-list');
       var t=ba?(loc(ba)||ba.en):(loc(x.tx)||x.tx.en),d=el('details','card stuck'),sm=el('summary');
       var e=el('span','e',x.e);e.setAttribute('aria-hidden','true');sm.appendChild(e);
       var h=el('span');h.appendChild(el('b',null,t.t));h.appendChild(el('small',null,t.w));sm.appendChild(h);d.appendChild(sm);
-      d.appendChild(el('h3',null,l.sSay));d.appendChild(el('p','box tip',t.say));
-      d.appendChild(el('h3',null,l.sNo));d.appendChild(el('p','muted',t.no));
-      d.appendChild(el('h3',null,l.sWhy));d.appendChild(el('p',null,t.why));
+      var src=ba||x.tx,body=el('div');d.appendChild(body);
+      (function fill(fr,foc){var y=fr?src.fr:t,ly=fr?T.fr:l,o;body.innerHTML='';o=fr?frBox(body):body;
+        if(fr)o.appendChild(el('p',null,y.t+' : '+y.w));
+        sec(o,ly.sSay,el('p','box tip',y.say));sec(o,ly.sNo,el('p','muted',y.no));sec(o,ly.sWhy,el('p',null,y.why));
+        if(EXTRA[S.lang]&&src[S.lang]){var fb=frBtn(body,fr,function(){fill(!fr,true);});fb.id='';if(foc)fb.focus();}})(false);
       function goTo(q){getAge(q[0]).then(function(li){var a=li.filter(function(y){return String(y.f.id)===q[1];})[0];if(a){mode=null;open(a);}});}
       // "more": several ideas for this moment (homework on the move), instead of the single game button
       var mr=x.more?moreIdeas(x):[];
@@ -1245,18 +1254,20 @@ function renderBooks(){
     $('book-other').textContent=l.bkOther;$('book-other').hidden=forAge.length===ofKind.length;
   }).catch(function(){box.innerHTML='';box.appendChild(el('p','muted',L().error));});
 }
-function openBook(x){
-  current=null;favK='b:'+x.id;mode='book';var l=L(),b=$('s-body');b.innerHTML='';
+function openBook(x,inFr){
+  current=null;favK='b:'+x.id;mode='book';$('s-body').innerHTML='';
+  drawIn(inFr,function(b){var l=L();
   var h=el('h2',null,KIND_E[x.kind]+' '+bookTitle(x));h.id='s-title';b.appendChild(h);
   var sub=(bookTitle(x)!==x.title?x.title+' · ':'')+x.by;b.appendChild(el('p','muted',sub));
   var tg=el('div','tags');tg.appendChild(el('span','tag',bookFrom(x)));x.ages.forEach(function(a){tg.appendChild(el('span','tag',l.ages[a]));});tg.appendChild(PNHearts.badge(favK,l.heartBy,'tag'));b.appendChild(tg);
+  frSheet(b,x.about,function(f){openBook(x,f);});
   sec(b,x.kind==='book'?l.bkAboutBook:x.kind==='film'?l.bkAboutFilm:l.bkAboutShow,el('p',null,tx(x.about)));
   if(x.kind!=='book')b.appendChild(el('p','note',x.kind==='film'?l.bkWatchFilm:l.bkWatch));
   sec(b,x.kind==='book'?l.bkAfterBook:l.bkAfter,el('p','box tip',tx(x.after)));
   if(x.also)b.appendChild(el('p','muted',x.also==='book'?l.bkAlsoBookLong:l.bkAlsoShowLong));
   var isDone=booksDone().indexOf(x.id)>=0,db=el('button','btn btn-g',isDone?l.bkUndone:(x.kind==='book'?l.bkDoneBook:l.bkDoneShow));db.type='button';db.style.marginTop='14px';
-  db.addEventListener('click',function(){var now=toggleDone(x.id);toast(now?l.bkDoneOk:l.bkUndoneOk);if(now)closeSheet();else{db.textContent=x.kind==='book'?l.bkDoneBook:l.bkDoneShow;}renderBooks();});b.appendChild(db);
-  $('s-fav').hidden=false;syncFav();$('s-next').hidden=bookList.length<2;$('s-next').textContent=l.bkNext;
+  db.addEventListener('click',function(){var now=toggleDone(x.id);toast(now?l.bkDoneOk:l.bkUndoneOk);if(now)closeSheet();else{db.textContent=x.kind==='book'?l.bkDoneBook:l.bkDoneShow;}renderBooks();});b.appendChild(db);});
+  $('s-fav').hidden=false;syncFav();$('s-next').hidden=bookList.length<2;$('s-next').textContent=L().bkNext;
   showSheet();
   openBook.last=x;
 }
@@ -1309,16 +1320,18 @@ function renderGames(){
     $('game-other').textContent=l.gmOther;$('game-other').hidden=gameList.length===fit.length;
   }).catch(function(){box.innerHTML='';box.appendChild(el('p','muted',L().error));});
 }
-function openGame(x){
-  current=null;favK='g:'+x.id;mode='game';var l=L(),b=$('s-body');b.innerHTML='';
+function openGame(x,inFr){
+  current=null;favK='g:'+x.id;mode='game';$('s-body').innerHTML='';
+  drawIn(inFr,function(b){var l=L();
   var h=el('h2',null,(x.icon||'🎲')+' '+bookTitle(x));h.id='s-title';b.appendChild(h);
-  b.appendChild(el('p','muted',(bookTitle(x)!==x.title&&S.lang!=='fr'?x.title+' · ':'')+(x.by||l.gmTrad)));
+  b.appendChild(el('p','muted',(EXTRA[S.lang]&&!asFr?((x.t&&x.t.fr)||x.title)+' · ':bookTitle(x)!==x.title&&S.lang!=='fr'&&!asFr?x.title+' · ':'')+(x.by||l.gmTrad)));
   var tg=el('div','tags');[bookFrom(x),gamePlayers(x),gameTime(x),x.coop?l.gmCoop:''].filter(Boolean).forEach(function(t){tg.appendChild(el('span','tag',t));});tg.appendChild(PNHearts.badge(favK,l.heartBy,'tag'));b.appendChild(tg);
+  frSheet(b,x.about,function(f){openGame(x,f);});
   sec(b,l.gmAbout,el('p',null,tx(x.about)));
   if(x.rules){var ro=listNode('ol',tx(x.rules));ro.className='steps';sec(b,l.gmRules,ro);}
   sec(b,l.gmStart,el('p','box tip',tx(x.start)));
-  if(x.nobox)sec(b,l.gmNobox,el('p','box tip',tx(x.nobox)));
-  $('s-fav').hidden=false;syncFav();$('s-next').hidden=gameList.length<2;$('s-next').textContent=l.gmNext;
+  if(x.nobox)sec(b,l.gmNobox,el('p','box tip',tx(x.nobox)));});
+  $('s-fav').hidden=false;syncFav();$('s-next').hidden=gameList.length<2;$('s-next').textContent=L().gmNext;
   showSheet();
   openGame.last=x;
 }

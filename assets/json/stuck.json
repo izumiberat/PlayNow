@@ -47,6 +47,13 @@
      "say": "«Vemos este hasta el final y luego jugamos al dado que se mueve. ¿Quieres tirar tú primero?»",
      "no": "«¡Apágalo ya o se acabó la tele toda la semana!»",
      "why": "Un final anunciado y algo chulo justo después hacen que parar sea menos brusco. Puede que se decepcione igual: es normal, y se pasa."
+    },
+    "ar": {
+     "t": "إطفاء الشاشة",
+     "w": "انتهت الحلقة والطفل يعترض.",
+     "say": "«نشاهد حتى نهاية هذه الحلقة، وبعدها نلعب بنرد الحركات. هل تريد أن ترمي النرد أولًا؟»",
+     "no": "«أطفئها فورًا، وإلا فلا شاشة طوال الأسبوع!»",
+     "why": "نهاية معلنة مسبقًا، وشيء ممتع بعدها مباشرة، يجعلان التوقّف أقل قسوة. وقد تبقى خيبة الأمل: هذا طبيعي، وسيمرّ."
     }
    }
   },
@@ -95,6 +102,13 @@
      "say": "«¿Metemos todos los coches en la caja antes de que acabe la canción? Yo meto los rojos y tú los azules.»",
      "no": "«¡Recoge tu cuarto!»",
      "why": "«Recoge tu cuarto» es vago y enorme. Una tarea pequeña y concreta, hecha juntos, se puede hacer. Los niños copian lo que haces."
+    },
+    "ar": {
+     "t": "ترتيب الألعاب",
+     "w": "الألعاب تملأ غرفة الجلوس ولا أحد يريد الترتيب.",
+     "say": "«ما رأيك أن نضع كل السيارات في الصندوق قبل نهاية الأغنية؟ أنا آخذ الحمراء، وأنت الزرقاء.»",
+     "no": "«رتّب غرفتك!»",
+     "why": "«رتّب غرفتك» طلب غامض وكبير جدًا. أما مهمة صغيرة محدّدة نقوم بها معًا فهي ممكنة. والأطفال يقلّدون ما تفعلونه."
     }
    }
   },
@@ -143,6 +157,13 @@
      "say": "«¿El jersey rojo o el verde? ¿Te lo pones solo o con mis manos de robot?»",
      "no": "«¡Date prisa, que vamos a llegar tarde otra vez!»",
      "why": "Una pequeña elección entre dos opciones le da algo de control, y colabora con más ganas. Un juego convierte la tarea en un momento juntos."
+    },
+    "ar": {
+     "t": "ارتداء الملابس صباحًا",
+     "w": "في الصباح يضيع الوقت، والطفل يركض في كل مكان بدل أن يلبس.",
+     "say": "«الكنزة الحمراء أم الخضراء؟ وهل تلبسها وحدك أم بيديّ، يدي الروبوت؟»",
+     "no": "«أسرع، سنتأخر مرة أخرى!»",
+     "why": "اختيار صغير بين أمرين يعطي الطفل قليلًا من التحكّم، فيتعاون بسهولة أكبر. واللعب يحوّل الواجب إلى لحظة لاثنين."
     }
    }
   },
@@ -193,6 +214,13 @@
      "say": "«Estoy buscando migas de la merienda escondidas en tus dientes… ¡Oh, veo una ahí! ¿Y luego me lavas tú los míos?»",
      "no": "«¡Si no te lavas los dientes, te saldrán caries!»",
      "why": "Una historia o un ritmo hacen el momento más ligero que una amenaza. Dejar que luego te «lave» los dientes le da un papel."
+    },
+    "ar": {
+     "t": "تنظيف الأسنان",
+     "w": "يرفض الطفل فرشاة الأسنان أو يهرب.",
+     "say": "«أبحث عن فتات الكعك المختبئ بين أسنانك… أوه، أرى واحدة هناك! وأنت، هل تنظّف أسناني؟»",
+     "no": "«إذا لم تنظّف أسنانك، ستتسوّس!»",
+     "why": "قصة صغيرة أو إيقاع يجعلان اللحظة أخفّ من التهديد. وأن «ينظّف» الطفل أسنانكم بعد ذلك يعطيه دورًا."
     }
    },
    "byAge": {
@@ -231,6 +259,13 @@
       "say": "Canta una cancioncita mientras cepillas y deja que sujete su propio cepillo mientras usas el tuyo: «¡Te toca a ti, me toca a mí!»",
       "no": "Sujetarlo con fuerza para obligarle, en silencio.",
       "why": "A esta edad, explorar el cepillo forma parte del aprendizaje. Una rutina corta, siempre igual y con canción, hace que el momento sea previsible y menos inquietante."
+     },
+     "ar": {
+      "t": "تنظيف الأسنان",
+      "w": "يغلق الرضيع شفتيه أو يدير رأسه ما إن تقترب الفرشاة.",
+      "say": "غنّوا أغنية صغيرة أثناء التنظيف، ودعوه يمسك فرشاته بينما تنظّفون بفرشاة أخرى: «دورك، دوري!»",
+      "no": "أن نمسكه بقوة ونجبره بصمت.",
+      "why": "في هذا العمر، استكشاف الفرشاة جزء من التعلّم. عادة قصيرة، هي نفسها دائمًا، مع أغنية، تجعل اللحظة متوقّعة وأقل إقلاقًا."
      }
     }
    }
@@ -285,6 +320,13 @@
      "say": "«Un cuento, un abrazo y luz apagada. Esta noche eliges tú el cuento.»",
      "no": "«¡Si te levantas otra vez, mañana no hay cuento!»",
      "why": "La misma secuencia cada noche da seguridad, y una elección dentro del límite (qué cuento) le da su parte. Unos minutos de calma juntos ayudan a bajar el ritmo."
+    },
+    "ar": {
+     "t": "الذهاب إلى النوم",
+     "w": "يطول وقت النوم، مع «مرة أخرى» لا تنتهي.",
+     "say": "«قصة، ثم عناق، ثم نطفئ الضوء. الليلة، أنت من يختار القصة.»",
+     "no": "«إذا قمت مرة أخرى، فلا قصة غدًا!»",
+     "why": "الترتيب نفسه كل ليلة يطمئن الطفل، والاختيار داخل الحدود (أي قصة) يعطيه نصيبه. وبضع دقائق من الهدوء معًا تساعد على التباطؤ."
     }
    },
    "byAge": {
@@ -323,6 +365,13 @@
       "say": "Mantén los mismos pasos cada noche (baño, pijama, canción, abrazo) y dile bajito: «Es hora de dormir. Estoy aquí al lado.»",
       "no": "Cambiar de rutina cada noche para encontrar «el truco que funciona».",
       "why": "A los más pequeños les tranquiliza lo que se repite. Una voz tranquila y una rutina corta, siempre igual, anuncian el sueño mejor que cualquier truco."
+     },
+     "ar": {
+      "t": "الذهاب إلى النوم",
+      "w": "يبكي الرضيع ما إن تخرجوا من الغرفة.",
+      "say": "حافظوا على الخطوات نفسها كل مساء (حمّام، ملابس النوم، أغنية، عناق) وقولوا بهدوء: «حان وقت النوم. أنا هنا، قريب جدًا.»",
+      "no": "تغيير العادة كل ليلة بحثًا عن «الحيلة المناسبة».",
+      "why": "يطمئن الصغار جدًا بما يتكرّر. صوت هادئ وعادة قصيرة، هي نفسها دائمًا، يعلنان النوم أفضل من أي حيلة."
      }
     },
     "9-12": {
@@ -360,6 +409,13 @@
       "say": "«¿Acordamos una hora para apagar la luz? Antes puedes leer o escuchar música en la cama.»",
       "no": "«¡A la cama ya, y no quiero oírte más!»",
       "why": "Hacia los 10–12 años necesitan más autonomía: una hora decidida juntos, con un rato tranquilo sin pantallas antes, se respeta mejor. Todavía necesitan de 9 a 12 horas de sueño."
+     },
+     "ar": {
+      "t": "الذهاب إلى النوم",
+      "w": "يتأخّر وقت النوم، ويبقى الضوء أو الشاشة حتى وقت متأخر.",
+      "say": "«ما رأيك أن نتفق على وقت لإطفاء الضوء؟ قبله، يمكنك أن تقرأ أو تسمع الموسيقى في سريرك.»",
+      "no": "«إلى السرير فورًا، ولا أريد أن أسمع صوتك!»",
+      "why": "بين 10 و12 سنة تقريبًا، يحتاج الأطفال إلى استقلالية أكبر: وقت نقرّره معًا، مع فترة هادئة بلا شاشة قبله، يُحترم أكثر. وما زالوا يحتاجون إلى 9 حتى 12 ساعة من النوم."
      }
     }
    }
@@ -412,6 +468,13 @@
      "say": "«Los dos queréis este camión. Mmm… ¿Tenéis alguna idea para que funcione para los dos?»",
      "no": "«¿Quién ha empezado?»",
      "why": "Describir lo que ves, sin buscar culpables, ayuda a los niños a buscar una solución ellos mismos. Aprenden probando, aunque haya ruido."
+    },
+    "ar": {
+     "t": "طفلان يتشاجران",
+     "w": "يريد طفلان اللعبة نفسها ويرتفع التوتر.",
+     "say": "«أنتما الاثنان تريدان هذه الشاحنة. همم… هل عندكما فكرة تناسبكما معًا؟»",
+     "no": "«من بدأ؟»",
+     "why": "عندما تصفون ما ترونه من دون البحث عن مذنب، تساعدون الأطفال على إيجاد حل بأنفسهم. وهم يتعلّمون بالمحاولة، حتى لو كان ذلك صاخبًا."
     }
    },
    "byAge": {
@@ -450,6 +513,13 @@
       "say": "«Os oigo a los dos. Tenéis 5 minutos para encontrar una solución que os valga a los dos. Si no, decido yo.»",
       "no": "«¡Ya está bien, apañaos!» o señalar enseguida a un culpable.",
       "why": "Dejar que busquen la solución, con un marco claro, les enseña a negociar. El adulto solo interviene de verdad si hay golpes o palabras hirientes."
+     },
+     "ar": {
+      "t": "طفلان يتشاجران",
+      "w": "على جهاز الألعاب، أو قطعة الكعك الأخيرة، أو المقعد الأمامي، أو «هذا ليس عدلًا».",
+      "say": "«أنا أسمعكما أنتما الاثنين. لديكما 5 دقائق لإيجاد حل يناسبكما معًا. وإلا فأنا أقرّر.»",
+      "no": "«مللت، دبّرا أمركما!» أو تحديد مذنب فورًا.",
+      "why": "أن يبحثا عن الحل بنفسيهما، ضمن حدود واضحة، يعلّمهما التفاوض. ولا يتدخّل الكبير حقًا إلا عند الضرب أو الكلمات الجارحة."
      }
     }
    }
@@ -504,6 +574,13 @@
      "say": "«Esta noche estamos todos cansados. ¿Hacemos una carrera a cámara lenta hasta el baño?»",
      "no": "«¡Deja de llorar por nada!»",
      "why": "Decir en voz alta que todos están cansados, tú también, baja la tensión. Un juego muy lento y sin preparación ayuda a pasar el bache sin pelea."
+    },
+    "ar": {
+     "t": "آخر النهار، والجميع مُتعَب",
+     "w": "بين الخامسة والسابعة مساءً: يزداد البكاء، وأنتم أيضًا متعبون.",
+     "say": "«كلنا متعبون هذا المساء. ما رأيك في سباق بالحركة البطيئة حتى الحمّام؟»",
+     "no": "«توقّف عن البكاء بلا سبب!»",
+     "why": "أن تقولوا بصوت عالٍ إن الجميع متعب، وأنتم معهم، يخفّف الضغط. ولعبة بطيئة جدًا وبلا أدوات تساعد على تجاوز اللحظة من دون خلاف."
     }
    },
    "byAge": {
@@ -542,6 +619,13 @@
       "say": "Abrázalo contra ti, baja la luz y el ruido, y tararea. Puedes susurrar: «Estamos cansados los dos.»",
       "no": "Sumar juguetes y ruidos para distraerlo.",
       "why": "Al final del día, los bebés suelen estar desbordados por todo lo que han vivido. Menos estímulos y el calor de un adulto tranquilo los calman antes."
+     },
+     "ar": {
+      "t": "آخر النهار، والجميع مُتعَب",
+      "w": "بين الخامسة والسابعة مساءً: يبكي الرضيع ويتشبّث بكم، وأنتم منهكون.",
+      "say": "ضمّوه إليكم، وخفّفوا الضوء والضجيج، ودندنوا. يمكنكم أن تقولوا بصوت خافت: «نحن متعبان، أنا وأنت.»",
+      "no": "تكثير الألعاب والأصوات لإلهائه.",
+      "why": "في آخر النهار، كثيرًا ما يكون الرضّع مثقلين بكل ما عاشوه. مؤثّرات أقل ودفء شخص هادئ يهدّئانهم أسرع."
      }
     },
     "9-12": {
@@ -579,6 +663,13 @@
       "say": "«Esta noche no me quedan fuerzas. Hagamos algo sencillo juntos: 10 minutos de juego y luego cada uno a su rincón tranquilo.»",
       "no": "Encadenar comentarios sobre los deberes y el orden nada más llegar.",
       "why": "Reconocer tu propio cansancio es un buen ejemplo. Un pequeño momento de conexión antes de las obligaciones hace más fácil el resto de la tarde."
+     },
+     "ar": {
+      "t": "آخر النهار، والجميع مُتعَب",
+      "w": "بين الخامسة والسابعة مساءً: الجميع سريع الغضب، وأنتم أيضًا متعبون.",
+      "say": "«أنا متعب جدًا هذا المساء. لنفعل شيئًا بسيطًا معًا: 10 دقائق من اللعب، ثم لكل واحد ركنه الهادئ.»",
+      "no": "توالي الملاحظات عن الواجبات والترتيب منذ لحظة العودة.",
+      "why": "أن نقول إننا متعبون يعطي القدوة. ولحظة تقارب صغيرة قبل الواجبات تجعل بقية المساء أسهل."
      }
     }
    }
@@ -627,6 +718,13 @@
      "say": "«Querías el vaso azul. Es difícil. Me quedo aquí.» Luego pocas palabras: quédate cerca, con calma, y deja que salgan las lágrimas.",
      "no": "«No es nada, para ya, solo es un vaso.»",
      "why": "A menudo la tontería es solo la última gota: el niño deja salir una tensión acumulada. Quedarte cerca, con calma y cariño, sin intentar parar el llanto, le ayuda a llegar hasta el final. Puedes mantener el límite (el vaso sigue siendo el verde) y a la vez acoger la emoción. Si pega, detén su mano con suavidad: «No te dejo pegar.» Después suele estar más relajado."
+    },
+    "ar": {
+     "t": "غضب كبير وبكاء شديد",
+     "w": "لسبب صغير (الكوب الخطأ)، يبكي أو يصرخ ولا شيء يهدّئه.",
+     "say": "«كنت تريد الكوب الأزرق. هذا صعب. أنا باقٍ هنا.» ثم كلمات قليلة: ابقوا قربه بهدوء، ودعوا الدموع تنزل.",
+     "no": "«لا شيء، توقّف، إنه مجرّد كوب.»",
+     "why": "كثيرًا ما يكون السبب الصغير هو القطرة الأخيرة فقط: يُخرج الطفل توتّرًا تراكم في داخله. البقاء قربه، بهدوء ودفء، من دون محاولة إيقاف البكاء، يساعده على الوصول إلى آخره. يمكنكم أن تحافظوا على الحد (يبقى الكوب أخضر) وأنتم تتقبّلون الشعور. إذا ضرب، أوقفوا يده بلطف: «لا أدعك تضرب.» وبعد ذلك، كثيرًا ما يصبح أكثر ارتياحًا."
     }
    }
   },
@@ -676,6 +774,13 @@
      "say": "Hazte el más débil: «¡Oh no, tú no! ¿No me irás a atrapar, verdad?» Déjale ganar, falla a propósito, cáete de forma cómica. Sigue mientras se ría.",
      "no": "«Ya basta, vete a tu cuarto.»",
      "why": "Reír juntos hace que bajen las pequeñas frustraciones y reconstruye el vínculo, a menudo más rápido que un reproche. Cuando haces de perdedor, se siente fuerte y luego necesita oponerse menos. Nada de cosquillas: guía su risa, no tus dedos."
+    },
+    "ar": {
+     "t": "يفعل كل شيء بالمقلوب",
+     "w": "يتباطأ، ويستفزّ قليلًا، ويقول لا لكل شيء: كثيرًا ما يكون ذلك بحثًا عن القرب منكم.",
+     "say": "خذوا دور الأضعف: «أوه لا، ليس أنت! لن تمسك بي، أليس كذلك؟» دعوه يفوز، وأخطئوا عمدًا، واسقطوا بشكل مضحك. وأعيدوا ما دام يضحك.",
+     "no": "«يكفي الآن، اذهب إلى غرفتك.»",
+     "why": "الضحك معًا يخفّف الإحباطات الصغيرة ويعيد القرب، وكثيرًا ما يكون أسرع من ملاحظة. عندما تلعبون دور الخاسر، يشعر بأنه قوي، فتقلّ حاجته إلى المعارضة. ومن دون دغدغة: ضحكه هو الذي يقود، لا أصابعكم."
     }
    }
   },
@@ -729,6 +834,13 @@
      "say": "«Te he echado de menos.» Luego 5 minutos solo para él antes de lo demás: un abrazo, sentaros juntos, escucharle si quiere hablar.",
      "no": "«¿Te has portado bien?» o «Venga, rápido, que tenemos mucho que hacer.»",
      "why": "Ha aguantado todo el día, y contigo se siente lo bastante seguro para soltarlo. Las lágrimas de la tarde suelen ser una señal de confianza. Unos minutos de conexión al reencontraros llenan su depósito, y el resto de la tarde suele ir mejor."
+    },
+    "ar": {
+     "t": "لقاء المساء",
+     "w": "تأخذونه من الحضانة أو المدرسة، وعندها ينفجر كل شيء.",
+     "say": "«اشتقت إليك.» ثم 5 دقائق له وحده قبل كل شيء آخر: عناق، أو جلوس معًا، أو إصغاء إليه إذا رغب في الكلام.",
+     "no": "«هل كنت مؤدّبًا؟» أو «هيا بسرعة، لدينا أشياء كثيرة.»",
+     "why": "لقد تماسك طوال النهار، ومعكم أنتم يشعر بأمان يكفي ليرتخي. بكاء المساء كثيرًا ما يكون علامة ثقة. وبضع دقائق من القرب عند العودة تملأ قلبه، وكثيرًا ما تمرّ بقية المساء بشكل أفضل."
     }
    }
   },
@@ -778,6 +890,13 @@
      "say": "Acércate, tócale el hombro y conviértelo en un juego o una elección: «¿Te pones los zapatos saltando como un canguro o andando como un robot?»",
      "no": "«¡¿Cuántas veces te lo tengo que decir?!»",
      "why": "A esta edad al cerebro le cuesta pasar de una actividad a otra cuando se lo mandan, sobre todo de lejos. Primero el contacto, luego un juego o una elección entre dos opciones que te parezcan bien: le da un poco de poder y ganas de cooperar."
+    },
+    "ar": {
+     "t": "لا يسمع الكلام",
+     "w": "قلتم ذلك ثلاث مرات، ولا شيء يتحرّك.",
+     "say": "اقتربوا منه، والمسوا كتفه، ثم اجعلوا الأمر لعبة أو اختيارًا: «هل تلبس حذاءك وأنت تقفز كالكنغر أم وأنت تمشي كالروبوت؟»",
+     "no": "«كم مرة يجب أن أقول لك؟!»",
+     "why": "في هذا العمر، يصعب على الدماغ أن ينتقل من نشاط إلى آخر عند الطلب، وخاصة من بعيد. لمسة، ثم لعبة أو اختيار بين أمرين يناسبانكم، تعطيه قليلًا من التحكّم والرغبة في التعاون."
     }
    }
   },
@@ -825,6 +944,13 @@
      "say": "Mira de verdad y luego describe lo que ves: «Has usado mucho azul. ¿Y quién es este?» O di lo que sientes: «Este sol me hace sonreír.»",
      "no": "«¡Bravo, precioso, eres todo un artista!» (cada vez)",
      "why": "Un «qué bonito» automático le dice poco. Describir demuestra que has mirado de verdad y le invita a contar más. Aprende a valorar su trabajo por sí mismo, sin depender de los elogios. También sirve para una torre, un salto o los deberes."
+    },
+    "ar": {
+     "t": "يُريني رسمه",
+     "w": "«انظر!» وتجيبون «جميل!» من دون أن تنظروا حقًا.",
+     "say": "انظروا حقًا، ثم صفوا ما ترونه: «وضعت كثيرًا من الأزرق. وهنا، من هذا؟» أو قولوا ما تشعرون به: «هذه الشمس تجعلني أبتسم.»",
+     "no": "«أحسنت، رائع، أنت فنان حقيقي!» (في كل مرة)",
+     "why": "كلمة «جميل» التلقائية لا تقول له الكثير. أما الوصف فيُظهر أنكم نظرتم حقًا، ويدعوه إلى أن يحكي. وهكذا يتعلّم أن يقيّم عمله بنفسه، من دون الاعتماد على المديح. وهذا ينجح أيضًا مع برج أو قفزة أو واجب مدرسي."
     }
    }
   },
@@ -875,6 +1001,13 @@
      "say": "«Dos toboganes más y nos vamos a casa. ¿Cuentas conmigo? ¡Y de vuelta, tú vas delante guiando!»",
      "no": "«¡Nos vamos YA!»",
      "why": "Avisar un poco antes y contar juntos hace que el final sea previsible. Darle un papel en el camino de vuelta (ir delante) convierte la salida en un juego."
+    },
+    "ar": {
+     "t": "مغادرة الحديقة",
+     "w": "حان وقت الذهاب والطفل لا يريد.",
+     "say": "«زحليقتان بعد، ثم نعود. هل تعدّ معي؟ وفي طريق العودة، أنت قائد القافلة!»",
+     "no": "«نذهب الآن!»",
+     "why": "التنبيه قبل قليل والعدّ معًا يجعلان النهاية متوقّعة. وإعطاؤه دورًا في طريق العودة (قائد القافلة) يحوّل الذهاب إلى لعبة."
     }
    },
    "byAge": {
@@ -913,6 +1046,13 @@
       "say": "Avisa con un gesto: «Un tobogán más y decimos adiós al tobogán.» Luego decid adiós con la mano juntos.",
       "no": "Llevártelo sin avisar en mitad del juego.",
       "why": "Un pequeño ritual de despedida ayuda a los más pequeños a pasar de una cosa a otra. Puede llorar igual: mantén la calma, se pasa rápido."
+     },
+     "ar": {
+      "t": "مغادرة الحديقة",
+      "w": "يجب أن نذهب، فيتصلّب جسمه أو يبكي.",
+      "say": "نبّهوه مع حركة: «زحليقة واحدة بعد، ثم نودّع الزحليقة.» ثم لوّحوا معًا «إلى اللقاء» باليد.",
+      "no": "حمله من دون تنبيه في وسط اللعب.",
+      "why": "عادة وداع صغيرة تساعد الصغار جدًا على الانتقال من شيء إلى آخر. وقد يأتي البكاء رغم ذلك: ابقوا هادئين، فهو يمرّ بسرعة."
      }
     }
    }
@@ -963,6 +1103,13 @@
      "say": "«¿Por dónde vas? Cenamos en 10 minutos: busca un momento para guardar.» Y otro día, con calma: «¿Acordamos juntos las normas de pantallas?»",
      "no": "«¡Suelta ese móvil, estás enganchado!» mientras se lo quitas de las manos.",
      "why": "Una partida en línea no siempre se puede pausar: avisar con tiempo respeta lo que está haciendo. Las normas acordadas juntos y con calma (nada de móviles en la mesa, cargadores fuera de los dormitorios por la noche, para todos, adultos incluidos) funcionan mucho mejor que las que se imponen en pleno enfado."
+    },
+    "ar": {
+     "t": "ترك الهاتف أو جهاز الألعاب",
+     "w": "العشاء جاهز، واللعبة أو الفيديو «ينتهي بعد دقيقتين» منذ عشرين دقيقة.",
+     "say": "«أين وصلت؟ نأكل بعد 10 دقائق: جد لحظة لتحفظ لعبتك.» وفي يوم آخر، بهدوء: «ما رأيك أن نتفق معًا على قواعد الشاشات؟»",
+     "no": "«اترك هذا الهاتف، أنت مدمن!» مع انتزاعه من يديه.",
+     "why": "لا يمكن دائمًا إيقاف لعبة على الإنترنت مؤقتًا: التنبيه مسبقًا يحترم ما يفعله. والقواعد التي نقرّرها معًا بهدوء (لا هاتف على المائدة، والشواحن خارج غرف النوم ليلًا، للجميع، وللكبار أيضًا) تصمد أفضل بكثير من التي توضع في لحظة غضب."
     }
    }
   },
@@ -1011,6 +1158,13 @@
      "say": "«Antes del sábado a mediodía: el suelo despejado y la ropa sucia en el cesto. Tú eliges cuándo.» Y si hace falta: «¿Quieres música? Te ayudo diez minutos.»",
      "no": "«¡Qué desastre, nunca ordenas nada!»",
      "why": "Una petición concreta, con un mínimo claro y libertad para elegir cuándo, da autonomía sin renunciar a lo importante. Describir lo que ves en lugar de poner etiquetas («desordenado», «vago») evita que se cierre. Su habitación también es su espacio: un poco de desorden se puede aceptar."
+    },
+    "ar": {
+     "t": "ترتيب غرفته",
+     "w": "لم نعد نرى الأرض، و«سأرتّب لاحقًا» مستمرة منذ أسبوع.",
+     "say": "«حتى ظهر السبت: الأرض خالية والملابس المتّسخة في السلة. أنت تختار متى.» وإذا لزم الأمر: «هل تريد موسيقى؟ أساعدك عشر دقائق.»",
+     "no": "«ما هذه الفوضى، أنت لا ترتّب شيئًا أبدًا!»",
+     "why": "طلب محدّد، فيه حدّ أدنى واضح واختيار للوقت، يترك له استقلالية من دون التخلّي عن الأساسي. ووصف ما نراه، بدل إلصاق صفة به («فوضوي»، «كسول»)، يجنّبه أن ينغلق. وغرفته هي أيضًا مساحته: يمكن أن نقبل قليلًا من الفوضى."
     }
    }
   },
@@ -1060,6 +1214,13 @@
      "say": "«¿Prefieres que vuelva en 10 minutos o te pones tu propio despertador?» Y por la noche: «¿Qué te ayudaría a levantarte más fácilmente?»",
      "no": "«¡Arriba! ¡Es la tercera vez que te lo digo!»",
      "why": "En la adolescencia, el reloj del sueño se retrasa de verdad: no es solo pereza. Dejarle su propio despertador y buscar soluciones juntos (pantallas apagadas antes, la mochila preparada la noche anterior) funciona mejor que repetirlo cada mañana."
+    },
+    "ar": {
+     "t": "الاستيقاظ صباحًا",
+     "w": "ثالث مرور على الغرفة، ولا شيء بعد.",
+     "say": "«هل تفضّل أن أعود بعد 10 دقائق، أم تضبط منبّهك بنفسك؟» وفي المساء: «ما الذي يساعدك على الاستيقاظ بسهولة أكبر؟»",
+     "no": "«انهض! قلت لك ثلاث مرات!»",
+     "why": "في المراهقة، تتأخّر ساعة النوم حقًا نحو المساء: ليس الأمر كسلًا فقط. أن تعهدوا إليه بمنبّهه، وتبحثوا معًا عن حلول (إطفاء الشاشات أبكر، تجهيز الحقيبة في الليلة السابقة)، أفضل من التكرار كل صباح."
     }
    }
   },
@@ -1111,6 +1272,13 @@
      "say": "«¿Qué es lo que te bloquea? Miramos juntos solo el primer ejercicio y luego sigues tú solo.»",
      "no": "«Si hubieras empezado antes, no estarías así.»",
      "why": "Empezar por un trocito muy pequeño suele desbloquear el resto. Ser el entrenador y no el vigilante, y preguntar qué cuesta antes de proponer una solución, le ayuda a ser autónomo. Una pausa de 10 minutos moviéndose vale más que una hora de tensión cara a cara."
+    },
+    "ar": {
+     "t": "الواجبات المتعثّرة",
+     "w": "الدفتر مفتوح منذ ساعة، ولا شيء يتقدّم.",
+     "say": "«ما الذي يوقفك؟ ننظر معًا إلى التمرين الأول فقط، ثم تتابع وحدك.»",
+     "no": "«لو بدأت أبكر، لما وصلت إلى هنا.»",
+     "why": "البدء بجزء صغير جدًا كثيرًا ما يفتح الطريق للباقي. أن تكونوا المدرّب لا المراقب، وتسألوا ما الصعب قبل اقتراح حل، يساعده على الاستقلالية. واستراحة من 10 دقائق فيها حركة أفضل من ساعة متوترة وجهًا لوجه."
     }
    },
    "more": {
@@ -1176,6 +1344,13 @@
       "say": "«Hacemos juntos solo la primera línea y luego me enseñas la siguiente.»",
       "no": "«¡Siéntate y no te muevas hasta que termines!»",
       "why": "A esta edad, estar mucho rato sentado ya es un gran esfuerzo, y más después del cole. Los trocitos muy pequeños, con movimiento entre medias, suelen ayudar más que insistir. Y si está agotado, es mejor parar y comentárselo al profesor o profesora."
+     },
+     "ar": {
+      "t": "الواجبات المتعثّرة",
+      "w": "الدفتر مفتوح، وكل سطر معركة.",
+      "say": "«نكتب السطر الأول فقط معًا، ثم تُريني الباقي.»",
+      "no": "«اجلس، ولا تتحرّك حتى تنتهي!»",
+      "why": "في هذا العمر، الجلوس طويلًا يحتاج وحده إلى جهد كبير، وخاصة بعد يوم مدرسي. أجزاء صغيرة جدًا، بينها حركة، كثيرًا ما تساعد أكثر من الإلحاح. وإذا غلب التعب، فمن الأفضل التوقّف وإخبار المعلّم أو المعلّمة."
      }
     }
    }
@@ -1226,6 +1401,13 @@
      "say": "«Voy a por pan, ¿me acompañas?» Y luego, caminando, sin insistir: «Estoy aquí si algún día te apetece hablarlo.»",
      "no": "«¿Por qué nunca me cuentas nada?»",
      "why": "Muchos adolescentes hablan más fácilmente uno al lado del otro (en el coche, caminando, cocinando) que cara a cara. Un rato sin presión, sin preguntas en ráfaga, mantiene la puerta abierta. Replegarse un poco forma parte de crecer."
+    },
+    "ar": {
+     "t": "عندما ينغلق المراهق",
+     "w": "«بخير.» «لا شيء.» ويُغلق باب الغرفة.",
+     "say": "«أنا ذاهب لأشتري الخبز، هل ترافقني؟» ثم أثناء المشي، من دون إلحاح: «أنا هنا إذا رغبت يومًا في الكلام.»",
+     "no": "«لماذا لا تحكي لي شيئًا أبدًا؟»",
+     "why": "كثير من المراهقين يتكلّمون بسهولة أكبر جنبًا إلى جنب (في السيارة، أو أثناء المشي أو الطبخ) لا وجهًا لوجه. لحظة عادية، من دون أسئلة متلاحقة، تُبقي الباب مفتوحًا. والانطواء قليلًا جزء من النمو."
     }
    }
   },
@@ -1275,6 +1457,13 @@
      "say": "Cuando te hayas calmado: «Siento haber gritado. Me ha podido el cansancio, no es culpa tuya. ¿Empezamos de nuevo?»",
      "no": "«¿Ves lo que me haces hacer?»",
      "why": "Todos los adultos gritan alguna vez. Lo que cuenta es reparar: al pedir perdón, le muestras que el vínculo sigue ahí y le enseñas a reparar también. No hace falta justificarse mucho. Y sé tan amable contigo como con él."
+    },
+    "ar": {
+     "t": "لقد صرخت",
+     "w": "خرج الصوت أعلى مما ينبغي، وأنتم تلومون أنفسكم.",
+     "say": "بعد أن تهدؤوا: «أنا آسف لأنني صرخت. كنت متعبًا جدًا، وليس هذا ذنبك. هل نبدأ من جديد؟»",
+     "no": "«أترى ماذا تجعلني أفعل؟»",
+     "why": "كل كبير يصرخ يومًا ما. المهم هو أن نصلح: عندما تعتذرون، تُظهرون له أن الرابط بينكما قوي، وتعلّمونه أن يصلح بدوره. لا حاجة إلى تبرير طويل. وكونوا لطفاء مع أنفسكم كما أنتم معه."
     }
    }
   }
