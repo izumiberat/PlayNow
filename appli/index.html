@@ -697,14 +697,14 @@ var TEST={
   pretend:function(f){return has(f.tags,'pretend-play');},
   learning:function(f){return has(f.skills,'cognitive')||has(f.skills,'academic');},
   family:function(f){return f.kidCount!=='1'&&(f.supervision==='minimal'||f.supervision==='active');},
-  alone:function(f){return f.supervision==='independent'||f.supervision==='minimal';},
+  alone:function(f){return /^1/.test(f.kidCount)&&(f.supervision==='independent'||f.supervision==='minimal');},
   challenge:function(f){return Number(f.difficulty)>=3;},
   friends:function(f){return f.kidCount!=='1'&&(f.supervision==='independent'||f.supervision==='minimal');},
   surprise:function(){return true;},
   // Time buttons on the home screen
   t5:function(f){return Number(f.duration)<=10&&f.prep!=='long';},
   t15:function(f){var d=Number(f.duration);return d>10&&d<=20;},
-  t30:function(f){return Number(f.duration)>=20;}
+  t30:function(f){var d=Number(f.duration);return d>20||(d===20&&(f.ageGroup==='0-2'||f.ageGroup==='3-5'));}// 20 min belongs to the 15 min button; under 6, few ideas last longer
 };
 var PLAN={
   morning:{n:4,ok:function(){return true;},down:true},
@@ -762,7 +762,13 @@ function getAge(age){
 }
 // A game can sit under several ages (same id): keep it once, in the wording of the youngest chosen age
 function once(l){var s={};return l.filter(function(a){var k=a.f.id;if(s[k])return false;s[k]=1;return true;});}
-function list(){var r=[];AGES.forEach(function(a){if(S.ages.indexOf(a)>=0)r=r.concat(byAge[a]||[]);});return once(r);}
+// What may be suggested at random: ideas that need more players than there are here (one adult + the ages chosen)
+// and homework games stay out, unless the button asks for them. Search, favourites, birthday and « Quand ça coince » still show everything.
+var HOMEWORK=['h0012','h0013','h0018','h0019','h0020','h0021','h0022','h0023'];
+function everyday(f,k,several){var m=/^(\d+)(\+?)$/.exec(String(f.kidCount)),need=m&&(m[2]||+m[1]>2)?+m[1]:1;
+  if(need>(several?3:2)&&k!=='family'&&k!=='friends')return false;
+  return k==='learning'||HOMEWORK.indexOf(f.id)<0;}
+function list(k){var r=[];AGES.forEach(function(a){if(S.ages.indexOf(a)>=0)r=r.concat(byAge[a]||[]);});return once(r).filter(function(a){return everyday(a.f,k,multi());});}
 // Same rule as the site's "Great for grandparents" filter: calm, little mess, not tiring for the adult
 function gpHome(f){return f.parentEnergy==='low'&&f.kidEnergy!=='high'&&(f.messLevel==='none'||f.messLevel==='low');}
 function energyOk(f){
@@ -856,7 +862,7 @@ function hourFit(f){
 }
 function bestFit(arr){var best=-9,top=[];arr.forEach(function(a){var s=hourFit(a.f);if(s>best){best=s;top=[a];}else if(s===best)top.push(a);});return top.length?top:arr;}
 function idea(k){
-  var all=list();if(!all.length){whenReady(function(){idea(k);});return;}mode=k;
+  var all=list(k);if(!all.length){whenReady(function(){idea(k);});return;}mode=k;
   var pool=all.filter(function(a){return TEST[k](a.f)&&energyOk(a.f);});
   if(multi()){var g=pool.filter(function(a){return a.f.kidCount!=='1';});if(g.length)pool=g;}
   if(multi()&&S.ages.indexOf('0-2')>=0){var sf=pool.filter(function(a){return !/scissor|knife|cutter|needle|blade/i.test((a.f.materials||[]).join(' '));});if(sf.length)pool=sf;}

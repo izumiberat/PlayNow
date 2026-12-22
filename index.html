@@ -666,7 +666,7 @@ function has(arr,v){ return (arr||[]).indexOf(v)>=0; }
 var CAT_TEST = {
   t5:function(f){ return Number(f.duration)<=10; },
   t15:function(f){ var d=Number(f.duration); return d>10 && d<=20; },
-  t30:function(f){ return Number(f.duration)>=20; },
+  t30:function(f){ var d=Number(f.duration); return d>20 || (d===20 && (f.ageGroup==='0-2'||f.ageGroup==='3-5')); }, // 20 min belongs to the 15 min button; under 6, few ideas last longer
   bonding:function(f){return has(f.tags,'bonding')||(f.ageGroup==='0-2'&&(f.supervision==='active'||f.supervision==='constant')&&(has(f.skills,'social')||has(f.skills,'emotional')));},
   sensory:function(f){ return has(f.tags,'sensory'); },
   calm:function(f){ return f.noiseLevel==='quiet' && f.kidEnergy==='low'; },
@@ -675,7 +675,7 @@ var CAT_TEST = {
   pretend:function(f){ return has(f.tags,'pretend-play'); },
   learning:function(f){ return has(f.skills,'cognitive')||has(f.skills,'academic'); },
   family:function(f){ return f.kidCount!=='1' && (f.supervision==='minimal'||f.supervision==='active'); },
-  alone:function(f){ return f.supervision==='independent'||f.supervision==='minimal'; },
+  alone:function(f){ return /^1/.test(f.kidCount) && (f.supervision==='independent'||f.supervision==='minimal'); },
   challenge:function(f){ return Number(f.difficulty)>=3; },
   friends:function(f){ return f.kidCount!=='1' && (f.supervision==='independent'||f.supervision==='minimal'); },
   surprise:function(){ return true; }
@@ -796,8 +796,16 @@ function renderQuick(){
   });
 }
 document.querySelectorAll('[data-qtime]').forEach(function(b){ b.addEventListener('click', function(){ quickIdea(b.getAttribute('data-qtime')); }); });
+// What may be suggested at random: ideas that need more players than there are here (one adult + the ages chosen)
+// and homework games stay out, unless the button asks for them. Search, favourites, birthday and « Quand ça coince » still show everything.
+var HOMEWORK=['h0012','h0013','h0018','h0019','h0020','h0021','h0022','h0023'];
+function everyday(f,k,several){var m=/^(\d+)(\+?)$/.exec(String(f.kidCount)),need=m&&(m[2]||+m[1]>2)?+m[1]:1;
+  if(need>(several?3:2)&&k!=='family'&&k!=='friends')return false;
+  return k==='learning'||HOMEWORK.indexOf(f.id)<0;}
+function everydayList(k){ var l = list.filter(function(a){ return everyday(a.f, k, multi()); }); return l.length ? l : list; }
 function quickIdea(k){
   mode = k;
+  var list = everydayList(k);
   var pool = list.filter(function(a){ return CAT_TEST[k](a.f) && energyOk(a.f); });
   if (multi()){ var g = pool.filter(function(a){ return a.f.kidCount!=='1'; }); if (g.length) pool = g; }
   if (!pool.length) pool = list.filter(function(a){ return energyOk(a.f); });
