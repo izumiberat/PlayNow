@@ -1,66 +1,14 @@
 {
   "activities": [
     {
-      "id": "9000",
-      "title": "Alphabet Ball Challenge",
-      "description": "Toss a ball while spelling challenging words! Advance to multi-syllable terms or themed categories.",
-      "instructions": [
-        "1. Stand in a circle with players",
-        "2. Choose a category (e.g., animals, science terms)",
-        "3. Toss ball while each player says next letter in sequence",
-        "4. Player must say correct letter before catching",
-        "5. If mistake or drop, restart word from beginning"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "outdoor",
-      "materials": [
-        "soft foam ball"
-      ],
-      "prep": "quick",
-      "parentEnergy": "medium",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "normal",
-        "playdate"
-      ],
-      "skills": [
-        "academic",
-        "motor",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Ensure clear space to prevent collisions",
-      "parentTips": "Start with familiar words before advancing difficulty. Use category themes kids enjoy",
-      "variations": [
-        "Maths version: Toss while solving multiplication tables",
-        "Vocabulary challenge: Define word after spelling"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "9001",
-      "title": "Advanced Charades",
-      "description": "Act out book characters, historical events, or emotions without speaking!",
+      "title": "Family Stories Charades",
+      "description": "Charades made only from your family's own stories",
       "instructions": [
-        "1. Write concepts on slips of paper",
-        "2. Divide into teams",
-        "3. Player acts out concept silently for 1 minute",
-        "4. Team guesses correctly to score",
-        "5. Rotate actors each round"
+        "1. Each writes five scenes only your family would know: the burnt birthday cake, Grandpa asleep on the sofa",
+        "2. Fold the slips and mix them",
+        "3. Act one out without a word; the others guess",
+        "4. Once it's found, tell the story again: everyone remembers it differently"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -92,7 +40,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Include pop culture references kids know. Allow whisper hints if frustration builds",
+      "parentTips": "Include a few where you look ridiculous. No points needed: the stories take over.",
       "variations": [
         "Sound-effects version (no words)",
         "Reverse charades: Team acts for one guesser"
@@ -103,60 +51,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "9002",
-      "title": "Epic Story Chain",
-      "description": "Co-create intricate stories! Each person adds one sentence with plot twists.",
-      "instructions": [
-        "1. Sit in circle with players",
-        "2. Start with opening sentence (e.g., 'The spaceship door hissed open...')",
-        "3. Each player adds one sentence to continue story",
-        "4. Incorporate required elements (mystery box, talking animal)",
-        "5. Record story to replay later"
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "any",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "car-ride",
-        "waiting-room",
-        "bedtime",
-        "video-call"
-      ],
-      "skills": [
-        "creative",
-        "cognitive",
-        "social"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Use story dice for inspiration. Embrace silly twists to maintain engagement",
-      "variations": [
-        "Genre-specific: Only horror/sci-fi elements",
-        "One-word version for quick rounds"
-      ],
-      "source": "traditional",
-      "tags": [
-        "storytelling"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9003",
@@ -213,13 +108,12 @@
     {
       "id": "9004",
       "title": "Spy Code Masters",
-      "description": "Invent secret codes with symbols and rules, then send each other secret messages!",
+      "description": "Invent a code together, then leave each other messages all week",
       "instructions": [
-        "1. Create alphabet-to-symbol key",
-        "2. Add a rule to make it harder (shift letters along, write backwards)",
-        "3. Write coded messages",
-        "4. Exchange with partner to decrypt",
-        "5. Award points for unbroken codes"
+        "1. Invent a symbol for each letter, together, and make two copies of the key",
+        "2. Each writes a short message in code",
+        "3. Swap and decode, with the key in hand",
+        "4. This week, hide messages for each other: in a lunch box, a shoe, under a pillow"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -252,7 +146,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Provide historical code examples. Use grid paper for complex ciphers",
+      "parentTips": "A coded \"I'm proud of you\" is easier to receive at this age than one said out loud.",
       "variations": [
         "Invisible ink with lemon juice",
         "Picture codes with hand-drawn emoji"
@@ -261,7 +155,7 @@
       "tags": [],
       "difficulty": 4,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9005",
@@ -371,22 +265,18 @@
     },
     {
       "id": "9008",
-      "title": "Emotion Charades",
-      "description": "Act out nuanced feelings using only facial expressions! Guess subtle differences.",
+      "title": "Say It with Your Face",
+      "description": "Feelings played with the face alone, and the stories behind them",
       "instructions": [
-        "1. Write emotion cards (frustration, anticipation)",
-        "2. Players draw card without showing",
-        "3. Act out emotion using only facial expressions",
-        "4. Guessers identify specific emotion",
-        "5. Discuss physical cues between rounds"
+        "1. Think of a subtle feeling: relieved, embarrassed, impatient, touched",
+        "2. Show it with your face only; the other person guesses",
+        "3. Not found? Give a clue: \"I felt it at your school show\"",
+        "4. Swap, then each picks the feeling that sums up their day"
       ],
       "ageGroup": "9-12",
       "duration": 15,
       "location": "any",
-      "materials": [
-        "index cards",
-        "pens"
-      ],
+      "materials": [],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -408,7 +298,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Include positive and challenging emotions. Model examples first",
+      "parentTips": "Never push for an answer about their day. Share yours, and leave a silence.",
       "variations": [
         "Body-only version (no face)",
         "Combine two emotions (excited+nervous)"
@@ -417,7 +307,7 @@
       "tags": [],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9009",
@@ -474,13 +364,12 @@
     {
       "id": "9010",
       "title": "Chalk Metropolis 2.0",
-      "description": "Design futuristic cities with transit systems! Add problems to solve collaboratively.",
+      "description": "Draw the town you'd both love to live in",
       "instructions": [
-        "1. Map city layout with roads",
-        "2. Add eco-features (solar farms, parks)",
-        "3. Create public transit routes",
-        "4. Introduce city problems (traffic, pollution)",
-        "5. Brainstorm solutions together"
+        "1. Start with your two houses: how far apart, and what's between them?",
+        "2. Add what you'd really want: a night swimming pool, a school that starts at ten",
+        "3. Each invents a problem for the other to solve: \"The river is flooding!\"",
+        "4. Visit it together, walking through the streets"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -509,7 +398,7 @@
       "repeatability": "few",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "Use washable chalk. Avoid newly sealed surfaces",
-      "parentTips": "Take photos before rain. Assign specific city zones",
+      "parentTips": "Listen to what your child puts in this town: it tells you what they're missing, and what they dream of.",
       "variations": [
         "Miniature version with paper and markers",
         "3D version using cardboard boxes"
@@ -520,18 +409,17 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9011",
       "title": "Cup Structure Challenge",
-      "description": "Build earthquake-proof towers! Test stability with table shakes.",
+      "description": "One tower for both of you, against an earthquake",
       "instructions": [
-        "1. Provide 30 plastic cups",
-        "2. Build tallest stable tower in 10 mins",
-        "3. Test with 'earthquake' (gentle table shake)",
-        "4. Modify design for stability",
-        "5. Award points for height + survival"
+        "1. Build one tower together, with all the cups you have",
+        "2. Agree on where the weak spot is, then strengthen it",
+        "3. Shake the table gently, both holding your breath",
+        "4. It fell? Each suggests one change, and you try again"
       ],
       "ageGroup": "9-12",
       "duration": 15,
@@ -561,7 +449,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Discuss triangle stability principles. Use timers for focus",
+      "parentTips": "Try their idea first, even if you think it won't work. Sometimes you'll be surprised.",
       "variations": [
         "Bridge between two chairs",
         "Speed challenge: Most cups in 3 minutes"
@@ -572,57 +460,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "9012",
-      "title": "Precision Toss Tournament",
-      "description": "Score points with tactical throws! Create moving targets or bonus challenges.",
-      "instructions": [
-        "1. Set up point zones (hoops, buckets)",
-        "2. Assign different point values",
-        "3. Take turns tossing bean bags",
-        "4. Keep cumulative score",
-        "5. Add challenges: Blind toss, opposite hand"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "outdoor",
-      "materials": [
-        "hula hoops",
-        "bean bags"
-      ],
-      "prep": "quick",
-      "parentEnergy": "low",
-      "kidEnergy": "medium",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "moderate",
-      "situations": [
-        "normal",
-        "playdate"
-      ],
-      "skills": [
-        "motor"
-      ],
-      "specialNeeds": [],
-      "cost": "low",
-      "repeatability": "many",
-      "seasonality": "spring,summer,fall",
-      "safetyNotes": "Ensure clear throwing lanes",
-      "parentTips": "Vary distances for age abilities. Use socks as bean bags if needed",
-      "variations": [
-        "Moving target (slowly swing hoop)",
-        "Obstacle course version"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9013",
@@ -678,13 +516,12 @@
     {
       "id": "9014",
       "title": "Pattern Hunters",
-      "description": "Photograph spirals and patterns in nature (the Fibonacci sequence) and talk about the maths behind them!",
+      "description": "Photograph hidden patterns, then guess each other's",
       "instructions": [
-        "1. Review Fibonacci examples (pine cones, flowers)",
-        "2. Explore outdoor area with camera",
-        "3. Photograph 5 natural patterns",
-        "4. Identify pattern types at home",
-        "5. Create nature pattern collage"
+        "1. Go out with one phone or a notebook, and look for spirals, stripes and stars",
+        "2. Each takes three very close-up pictures, without showing",
+        "3. Swap: \"What is it? Where was it?\"",
+        "4. Go back to the best one and look at it together"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -715,7 +552,7 @@
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "Stay on safe paths during exploration",
-      "parentTips": "Download or look at a few pictures of natural spirals beforehand. Focus on observation, not collection",
+      "parentTips": "A pine cone, a snail, a cut cabbage: spirals are everywhere once you start looking.",
       "variations": [
         "Sketching instead of photography",
         "Human-made pattern hunt (architecture)"
@@ -726,18 +563,17 @@
       ],
       "difficulty": 4,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9015",
       "title": "Solar Timekeepers",
-      "description": "Build accurate sundials! Track shadow movements hourly.",
+      "description": "A day-long rendezvous: two minutes together every hour",
       "instructions": [
-        "1. Stick pencil upright in paper plate",
-        "2. Place in sunny spot at 9 am",
-        "3. Mark shadow tip and time",
-        "4. Repeat hourly until 3 pm",
-        "5. Test accuracy next day"
+        "1. On a sunny morning at home, stand a pencil upright in a paper plate, outside or at a window",
+        "2. Mark the tip of the shadow and write down the time",
+        "3. Set an alarm every hour: stop everything and go and look together",
+        "4. Before looking, both point to where the shadow will be"
       ],
       "ageGroup": "9-12",
       "duration": 60,
@@ -769,7 +605,7 @@
       "repeatability": "once",
       "seasonality": "summer",
       "safetyNotes": "Sun protection during observations",
-      "parentTips": "Compare with a clock. Discuss Earth's rotation",
+      "parentTips": "For a day at home. The little appointment every hour matters more than the sundial.",
       "variations": [
         "Human sundial using body shadow",
         "Seasonal comparison charts"
@@ -780,7 +616,7 @@
       ],
       "difficulty": 4,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9018",
@@ -836,22 +672,18 @@
     },
     {
       "id": "9019",
-      "title": "Cloud Classification",
-      "description": "Identify and document cloud types! Predict weather changes.",
+      "title": "Cloud Forecasters",
+      "description": "Lie down, look up, and forecast the weather together",
       "instructions": [
-        "1. Find a simple cloud guide (download, book or printout)",
-        "2. Sketch/photograph clouds hourly",
-        "3. Record types and coverage",
-        "4. Note weather changes",
-        "5. Predict next day's weather"
+        "1. Lie down side by side and look for a minute without talking",
+        "2. Each says what they see: animals, faces, islands",
+        "3. Now be the forecasters: \"Those grey ones, is that rain for tonight?\"",
+        "4. Each makes a prediction, and check together tomorrow"
       ],
       "ageGroup": "9-12",
       "duration": 15,
       "location": "any",
-      "materials": [
-        "notebook",
-        "pencil"
-      ],
+      "materials": [],
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -874,8 +706,8 @@
       "cost": "free",
       "repeatability": "many",
       "seasonality": "any",
-      "safetyNotes": "Sun protection during observation",
-      "parentTips": "A weather or cloud app can be fun too. Keep the journal going for weeks to spot patterns",
+      "safetyNotes": "Never look directly at the sun",
+      "parentTips": "Lying side by side without looking at each other is when many children start to talk.",
       "variations": [
         "Cloud imagination stories",
         "Atmospheric conditions log"
@@ -886,61 +718,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "9020",
-      "title": "Algorithm Dance Party",
-      "description": "Code dance moves with directional cards! Execute sequences to music.",
-      "instructions": [
-        "1. Assign moves to direction cards (↑=jump)",
-        "2. Create 8-step sequence",
-        "3. Perform sequence to music",
-        "4. Debug mistakes",
-        "5. Compete: Most complex error-free routine"
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "indoor",
-      "materials": [
-        "arrow cards",
-        "music player"
-      ],
-      "prep": "quick",
-      "parentEnergy": "high",
-      "kidEnergy": "high",
-      "kidCount": "2-4",
-      "supervision": "active",
-      "messLevel": "none",
-      "noiseLevel": "loud",
-      "situations": [
-        "rainy-day",
-        "playdate"
-      ],
-      "skills": [
-        "cognitive",
-        "motor"
-      ],
-      "specialNeeds": [
-        "adhd-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Clear space for movement",
-      "parentTips": "Start with slow tempo. Draw the sequence as a row of arrows first",
-      "variations": [
-        "Loop cards for repeating sequences",
-        "Conditional cards (IF spin THEN clap)"
-      ],
-      "source": "original",
-      "tags": [
-        "movement",
-        "music"
-      ],
-      "difficulty": 4,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9021",
@@ -1151,14 +929,13 @@
     },
     {
       "id": "9025",
-      "title": "Rapid Prototype Challenge",
-      "description": "Build a working machine in 10 minutes, test it, then improve it!",
+      "title": "The Swapped Machine",
+      "description": "Start a machine, swap, and improve each other's",
       "instructions": [
-        "1. Set challenge (e.g., 'lift', 'catapult')",
-        "2. Start 10-minute build timer",
-        "3. Test prototype functionality",
-        "4. Identify one improvement",
-        "5. Rebuild in 5 minutes"
+        "1. Choose a mission together: lift an egg cup, launch a paper ball",
+        "2. Each builds for five minutes, then swap machines",
+        "3. Improve the other's machine without taking it apart",
+        "4. Test both, and take a bow for the biggest flop"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -1188,7 +965,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Photograph iterations. Focus on learning from failures",
+      "parentTips": "Say what you like about your child's idea before you touch it. They'll do the same with yours.",
       "variations": [
         "Limited piece challenge (20 bricks max)",
         "Collaborative team builds"
@@ -1199,18 +976,17 @@
       ],
       "difficulty": 4,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9026",
-      "title": "Nature Symmetry Art",
-      "description": "Make symmetrical patterns from leaves and stones, and photograph them before they blow away!",
+      "title": "Leaf Mirror",
+      "description": "One lays a leaf, the other mirrors it",
       "instructions": [
-        "1. Collect natural objects (leaves, stones)",
-        "2. Create centre line with stick/string",
-        "3. Place identical items on both sides",
-        "4. Expand pattern outward",
-        "5. Photograph before dismantling"
+        "1. Gather leaves, stones and twigs together, and lay a stick as the centre line",
+        "2. Sit on either side, face to face",
+        "3. One puts something down; the other puts its twin on their side",
+        "4. Take turns leading, in silence if you can"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -1240,7 +1016,7 @@
       "repeatability": "many",
       "seasonality": "spring,summer,fall",
       "safetyNotes": "Avoid toxic plants. Wash hands afterwards",
-      "parentTips": "Talk about mirror symmetry and circular symmetry. Use grid for precision",
+      "parentTips": "The silence soon becomes peaceful. Take a photo together before the wind joins in.",
       "variations": [
         "Fractal patterns",
         "Temporary art gallery walk"
@@ -1252,7 +1028,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9027",
@@ -1356,66 +1132,14 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "sos9001",
-      "title": "Silent Shape Challenge",
-      "description": "Non-verbal communication game using geometric shapes",
-      "instructions": [
-        "1. Sit facing each other, each hiding your sheet of paper",
-        "2. Each draws a simple shape on paper",
-        "3. Take turns getting the other to guess your shape using ONLY gestures: draw it in the air, make it with your arms",
-        "4. The other draws what they think they saw. Show both sheets and compare"
-      ],
-      "ageGroup": "9-12",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "paper",
-        "pencil"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "2-4",
-      "supervision": "minimal",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "waiting-room",
-        "travel"
-      ],
-      "skills": [
-        "cognitive",
-        "social"
-      ],
-      "specialNeeds": [
-        "quiet-child-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Take care with sharp pencil points",
-      "parentTips": "Model exaggerated gestures first",
-      "variations": [
-        "Use 3D objects",
-        "Add time pressure"
-      ],
-      "source": "original",
-      "tags": [
-        "quiet-time"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9002",
-      "title": "Memory Palace Walk",
-      "description": "Mental visualization and recall game",
+      "title": "My Childhood Bedroom",
+      "description": "Visit the bedroom you had as a child, with your eyes closed",
       "instructions": [
-        "1. Lie down comfortably with eyes closed",
-        "2. Describe a familiar room in your house",
-        "3. Child visualizes walking through it",
-        "4. Challenge them to recall specific details"
+        "1. Lie down side by side and close your eyes",
+        "2. \"Come in, this is my room when I was your age.\" Describe the door, the bed, the smell",
+        "3. Your child asks questions: \"What's under the bed? Who's in the next room?\"",
+        "4. Then your child shows you round a place they love"
       ],
       "ageGroup": "9-12",
       "duration": 10,
@@ -1443,10 +1167,10 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Start with 5 objects, gradually increase complexity",
+      "parentTips": "Children love knowing you were once small. A little sadness or mischief in the story is welcome.",
       "variations": [
-        "Use imaginary locations",
-        "Add storytelling elements"
+        "Visit a grandparent's kitchen",
+        "Visit your old school, on the way to the playground"
       ],
       "source": "traditional",
       "tags": [
@@ -1454,7 +1178,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos9003",
@@ -1609,58 +1333,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos9006",
-      "title": "Calm Observation Challenge",
-      "description": "Look really closely at one object and spot details nobody had noticed",
-      "instructions": [
-        "1. Set timer for 5 minutes",
-        "2. Choose room object to observe",
-        "3. Write/share unnoticed details",
-        "4. Discuss discoveries"
-      ],
-      "ageGroup": "9-12",
-      "duration": 10,
-      "location": "indoor",
-      "materials": [
-        "paper",
-        "pen"
-      ],
-      "prep": "none",
-      "parentEnergy": "low",
-      "kidEnergy": "low",
-      "kidCount": "1-4",
-      "supervision": "independent",
-      "messLevel": "none",
-      "noiseLevel": "quiet",
-      "situations": [
-        "normal",
-        "waiting-room"
-      ],
-      "skills": [
-        "emotional",
-        "cognitive"
-      ],
-      "specialNeeds": [
-        "sensory-friendly"
-      ],
-      "cost": "free",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Start with textured objects",
-      "variations": [
-        "Outdoor observations",
-        "Memory recall version"
-      ],
-      "source": "montessori",
-      "tags": [
-        "quiet-time"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9008",
       "title": "Breathing Colour Exercise",
       "description": "Breathe slowly while imagining colours",
@@ -1711,21 +1383,18 @@
     },
     {
       "id": "sos9010",
-      "title": "Gratitude Scavenger Hunt",
-      "description": "Find objects that stand for things you're grateful for",
+      "title": "The Thank-You Object",
+      "description": "Find an object that says thank you, and let the other guess why",
       "instructions": [
-        "1. Create 5-item gratitude list",
-        "2. Find physical representations",
-        "3. Share findings in 5 minutes",
-        "4. Discuss why chosen"
+        "1. Each looks around the home for one object linked to something good",
+        "2. Come back and put them side by side, without explaining",
+        "3. Guess: \"Your keys... because we got home before the rain?\"",
+        "4. Tell the real story, then go and find another"
       ],
       "ageGroup": "9-12",
       "duration": 10,
       "location": "indoor",
-      "materials": [
-        "paper",
-        "pen"
-      ],
+      "materials": [],
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
@@ -1748,7 +1417,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Show how an object can stand for something bigger (a key for 'our home')",
+      "parentTips": "Your object can be about them: the mug they made, a drawing on the fridge.",
       "variations": [
         "Photo documentation",
         "Theme-based hunts"
@@ -1760,7 +1429,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos9011",
@@ -1919,11 +1588,12 @@
     {
       "id": "bday9002",
       "title": "DIY Obstacle Course",
-      "description": "Kids collaborate to build and then run a timed obstacle course using common household items.",
+      "description": "The kids design the course, and the adults have to do it",
       "instructions": [
-        "1. Gather materials: pillows, chairs, blankets, tape, boxes.",
-        "2. As a group, design a course (e.g., crawl under chairs, hop between pillows, balance a book on your head).",
-        "3. Time each runner. The fastest time wins!"
+        "1. Hand over cushions, chairs, blankets and tape: the kids design, together",
+        "2. Check together that it's stable and clear of sharp corners",
+        "3. The kids show how it's done, cheered on by everyone",
+        "4. Then the adults go, with the kids shouting the instructions"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -1960,7 +1630,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Ensure the course is stable and away from sharp corners. Use rugs or mats for slippery floors.",
-      "parentTips": "This activity is great because the kids do most of the planning. Define a 'building zone' to contain the mess.",
+      "parentTips": "Let them plan without you: a good fifteen minutes' peace, before you become the star of the show.",
       "variations": [
         "Assign specific challenges to each leg of the course (e.g., sing a song, say the alphabet backwards).",
         "Do it blindfolded with a partner giving verbal directions."
@@ -1972,17 +1642,17 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "bday9004",
       "title": "Newspaper Tower Challenge",
-      "description": "A classic engineering challenge where teams compete to build the tallest, free-standing tower using only newspaper and tape.",
+      "description": "Everyone on one team, against gravity",
       "instructions": [
-        "1. Divide into teams. Give each team a stack of newspaper and a roll of tape.",
-        "2. Set a time limit (e.g., 15 minutes).",
-        "3. Teams must build the tallest possible tower that stands on its own.",
-        "4. Measure each tower at the end. The tallest wins!"
+        "1. Look at the pile of newspaper and guess together: how high could we go?",
+        "2. Roll, fold and tape: everyone builds the same tower",
+        "3. When it leans, stop and listen to everyone's idea",
+        "4. Sign the top sheet, and measure it against the tallest person in the room"
       ],
       "ageGroup": "9-12",
       "duration": 20,
@@ -2014,7 +1684,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Watch for kids tripping on scattered newspaper.",
-      "parentTips": "Talk about engineering principles first: wide bases are stable, triangles are strong. Let them figure out the rest.",
+      "parentTips": "Hold the tower and let the kids decide. An extra pair of hands is the best role for an adult.",
       "variations": [
         "Add a challenge like the tower must hold a small soft toy.",
         "Limit the amount of tape allowed."
@@ -2026,7 +1696,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "bday9005",

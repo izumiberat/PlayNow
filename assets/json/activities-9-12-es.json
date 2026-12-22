@@ -1,62 +1,23 @@
 {
  "activities": [
   {
-   "id": "9000",
-   "title": "Pelota del deletreo",
-   "description": "¡Lanzad una pelota mientras deletreáis palabras difíciles! Luego, palabras largas o por temas.",
-   "instructions": [
-    "1. Poneos en círculo",
-    "2. Elegid un tema (p. ej. animales, palabras de ciencias)",
-    "3. Lanzad la pelota y cada uno dice la letra siguiente",
-    "4. Hay que decir la letra correcta antes de atrapar",
-    "5. Si alguien falla o se cae la pelota, la palabra empieza de nuevo"
-   ],
-   "materials": [
-    "pelota blanda de espuma"
-   ],
-   "safetyNotes": "Dejad espacio suficiente para no chocar",
-   "parentTips": "Empezad con palabras conocidas y subid la dificultad. Elegid temas que les gusten",
-   "variations": [
-    "Versión mates: lanzar mientras se resuelven tablas de multiplicar",
-    "Reto de vocabulario: explicar la palabra después de deletrearla"
-   ]
-  },
-  {
    "id": "9001",
-   "title": "Mímica avanzada",
-   "description": "¡Representad personajes de libros, hechos históricos o emociones sin hablar!",
+   "title": "Mímica en familia",
+   "description": "Mímica sacada de vuestras propias historias familiares",
    "instructions": [
-    "1. Escribid conceptos en papelitos",
-    "2. Haced equipos",
-    "3. Un jugador representa el concepto en silencio durante 1 minuto",
-    "4. Si el equipo acierta, punto",
-    "5. Cambiad de actor en cada ronda"
+    "1. Cada uno escribe cinco escenas que solo conoce vuestra familia: el pastel quemado, el abuelo dormido en el sofá",
+    "2. Doblad los papeles y mezcladlos",
+    "3. Representad una sin palabras; los demás adivinan",
+    "4. Cuando la acierten, contad la historia: cada uno la recuerda de otra manera"
    ],
    "materials": [
     "papel",
     "bolígrafos"
    ],
-   "parentTips": "Incluid personajes y temas que conozcan. Si llega la frustración, se permiten pistas susurradas",
+   "parentTips": "Incluye alguna en la que hiciste el ridículo. No hacen falta puntos: las historias toman el mando.",
    "variations": [
     "Versión con efectos de sonido (sin palabras)",
     "Al revés: el equipo actúa para una sola persona que adivina"
-   ]
-  },
-  {
-   "id": "9002",
-   "title": "Cadena de historias épicas",
-   "description": "¡Inventad juntos historias enrevesadas! Cada uno añade una frase con un giro.",
-   "instructions": [
-    "1. Sentaos en círculo",
-    "2. Empezad con una primera frase (p. ej. «La puerta de la nave se abrió con un silbido...»)",
-    "3. Cada jugador añade una frase",
-    "4. Incluid elementos obligatorios (caja misteriosa, animal que habla)",
-    "5. Grabad la historia para escucharla después"
-   ],
-   "parentTips": "Los dados de cuentos dan ideas. Los giros disparatados mantienen a todos enganchados",
-   "variations": [
-    "Un solo género: terror o ciencia ficción",
-    "Versión de una palabra por persona para rondas rápidas"
    ]
   },
   {
@@ -83,19 +44,18 @@
   {
    "id": "9004",
    "title": "Maestros de los códigos secretos",
-   "description": "¡Inventad códigos indescifrables con símbolos y reglas de cifrado! Enviaos mensajes secretos.",
+   "description": "Inventad un código juntos y dejaos mensajes toda la semana",
    "instructions": [
-    "1. Haced una clave: letra → símbolo",
-    "2. Inventad reglas (desplazar letras, escribir al revés)",
-    "3. Escribid mensajes cifrados",
-    "4. Intercambiadlos y descifradlos",
-    "5. Puntos por los códigos que nadie descifra"
+    "1. Inventad juntos un símbolo para cada letra y haced dos copias de la clave",
+    "2. Cada uno escribe un mensaje corto en clave",
+    "3. Intercambiadlos y descifradlos con la clave delante",
+    "4. Esta semana, escondeos mensajes: en la mochila, en un zapato, bajo la almohada"
    ],
    "materials": [
     "papel",
     "lápices"
    ],
-   "parentTips": "Enséñales ejemplos de códigos famosos de la historia. El papel cuadriculado ayuda con los códigos complejos",
+   "parentTips": "A esta edad, un «eres genial, me encanta cómo eres» en clave se recibe mejor que en voz alta.",
    "variations": [
     "Tinta invisible con zumo de limón",
     "Versión con códigos de emojis"
@@ -149,20 +109,16 @@
   },
   {
    "id": "9008",
-   "title": "Mímica de emociones",
-   "description": "¡Representad emociones sutiles solo con la cara! Adivinad las pequeñas diferencias.",
+   "title": "Todo en la cara",
+   "description": "Emociones solo con la cara, y las historias que hay detrás",
    "instructions": [
-    "1. Escribid tarjetas de emociones (frustración, ilusión)",
-    "2. Cada jugador saca una tarjeta sin enseñarla",
-    "3. Representa la emoción solo con la cara",
-    "4. Los demás adivinan la emoción exacta",
-    "5. Entre rondas, hablad de las señales del cuerpo"
+    "1. Piensa en una emoción sutil: alivio, vergüenza, impaciencia, ternura",
+    "2. Muéstrala solo con la cara; el otro adivina",
+    "3. ¿No sale? Da una pista: «Lo sentí en tu función del cole»",
+    "4. Cambiad, y luego cada uno elige la emoción que resume su día"
    ],
-   "materials": [
-    "fichas",
-    "bolígrafos"
-   ],
-   "parentTips": "Incluid emociones agradables y difíciles. Haz tú los primeros ejemplos",
+   "materials": [],
+   "parentTips": "No insistas en saber cómo le ha ido el día. Cuenta el tuyo y deja un silencio.",
    "variations": [
     "Versión solo con el cuerpo (sin cara)",
     "Combinar dos emociones (emocionado + nervioso)"
@@ -194,19 +150,18 @@
   {
    "id": "9010",
    "title": "Metrópolis de tiza 2.0",
-   "description": "¡Diseñad ciudades del futuro con transporte público! Y resolved juntos problemas de la ciudad.",
+   "description": "Dibujar la ciudad en la que os gustaría vivir a los dos",
    "instructions": [
-    "1. Dibujad el plano de la ciudad con calles",
-    "2. Añadid ideas ecológicas (placas solares, parques)",
-    "3. Trazad líneas de autobús y tren",
-    "4. Añadid problemas (atascos, contaminación)",
-    "5. Buscad soluciones juntos"
+    "1. Empezad por vuestras dos casas: ¿a qué distancia están y qué hay entre ellas?",
+    "2. Añadid lo que de verdad os gustaría: una piscina nocturna, un cole que empiece a las diez",
+    "3. Cada uno inventa un problema para que el otro lo resuelva: «¡El río se desborda!»",
+    "4. Visitadla juntos, paseando por sus calles"
    ],
    "materials": [
     "tizas de colores"
    ],
    "safetyNotes": "Usad tiza lavable. Evitad superficies recién tratadas",
-   "parentTips": "Haced fotos antes de que llueva. Dad un barrio a cada uno",
+   "parentTips": "Fíjate en lo que pone en esa ciudad: cuenta lo que echa de menos y lo que sueña.",
    "variations": [
     "Versión mini con papel y rotuladores",
     "Versión 3D con cajas de cartón"
@@ -215,43 +170,20 @@
   {
    "id": "9011",
    "title": "Torres de vasos",
-   "description": "¡Construid torres antiterremotos! Probadlas moviendo la mesa.",
+   "description": "Una sola torre, entre los dos, contra un terremoto",
    "instructions": [
-    "1. Usad 30 vasos de plástico",
-    "2. Construid en 10 min la torre estable más alta",
-    "3. Prueba de «terremoto» (mover suavemente la mesa)",
-    "4. Mejorad el diseño",
-    "5. Puntos por altura + resistencia"
+    "1. Construid juntos una sola torre con todos los vasos que tengáis",
+    "2. Poneos de acuerdo en cuál es su punto débil y reforzadlo",
+    "3. Sacudid la mesa con suavidad, conteniendo la respiración",
+    "4. ¿Se ha caído? Cada uno propone un cambio y volvéis a probar"
    ],
    "materials": [
     "vasos de plástico"
    ],
-   "parentTips": "Hablad de por qué los triángulos son tan estables. Un temporizador ayuda a concentrarse",
+   "parentTips": "Probad primero su idea, aunque no te convenza. A veces hay sorpresas.",
    "variations": [
     "Puente entre dos sillas",
     "Reto de velocidad: más vasos en 3 minutos"
-   ]
-  },
-  {
-   "id": "9012",
-   "title": "Torneo de puntería",
-   "description": "¡Puntos con lanzamientos bien pensados! Con dianas móviles o retos extra.",
-   "instructions": [
-    "1. Preparad zonas de puntos (aros, cubos)",
-    "2. Dad un valor distinto a cada zona",
-    "3. Lanzad saquitos por turnos",
-    "4. Sumad los puntos",
-    "5. Retos extra: lanzar a ciegas, con la otra mano"
-   ],
-   "materials": [
-    "aros",
-    "saquitos de semillas"
-   ],
-   "safetyNotes": "Los pasillos de lanzamiento deben estar despejados",
-   "parentTips": "Ajusta las distancias según la edad. Si hace falta, calcetines enrollados como saquitos",
-   "variations": [
-    "Diana móvil (balancear despacio un aro)",
-    "Versión circuito de obstáculos"
    ]
   },
   {
@@ -279,19 +211,18 @@
   {
    "id": "9014",
    "title": "Cazadores de patrones",
-   "description": "¡Fotografiad la sucesión de Fibonacci en la naturaleza! Hablad de patrones matemáticos.",
+   "description": "Fotografiar dibujos escondidos y adivinar los del otro",
    "instructions": [
-    "1. Mirad ejemplos de Fibonacci (piñas, flores)",
-    "2. Explorad el exterior con una cámara",
-    "3. Fotografiad 5 patrones naturales",
-    "4. En casa, identificad el tipo de patrón",
-    "5. Haced un collage de patrones de la naturaleza"
+    "1. Salid con un móvil o un cuaderno y buscad espirales, rayas y estrellas",
+    "2. Cada uno hace tres fotos muy de cerca, sin enseñarlas",
+    "3. Intercambiad: «¿Qué es? ¿Dónde estaba?»",
+    "4. Volved a ver juntos la más bonita"
    ],
    "materials": [
     "cámara o móvil"
    ],
    "safetyNotes": "Quedaos en caminos seguros",
-   "parentTips": "Descarga antes alguna guía de patrones. Observar, no recoger",
+   "parentTips": "Una piña, un caracol, una col cortada: cuando empiezas a buscar, hay espirales por todas partes.",
    "variations": [
     "Dibujar en vez de fotografiar",
     "Buscar patrones hechos por el ser humano (edificios)"
@@ -300,13 +231,12 @@
   {
    "id": "9015",
    "title": "Relojes de sol",
-   "description": "¡Construid un reloj de sol preciso! Seguid la sombra hora a hora.",
+   "description": "Una cita que dura todo el día: dos minutos juntos cada hora",
    "instructions": [
-    "1. Clavad un lápiz en vertical en un plato de cartón",
-    "2. Ponedlo en un sitio soleado a las 9 h",
-    "3. Marcad la punta de la sombra y la hora",
-    "4. Repetid cada hora hasta las 15 h",
-    "5. Comprobad la precisión al día siguiente"
+    "1. Una mañana de sol en casa, clavad un lápiz bien recto en un plato de cartón, fuera o junto a una ventana",
+    "2. Marcad la punta de la sombra y apuntad la hora",
+    "3. Poned una alarma cada hora: parad todo e id a mirar juntos",
+    "4. Antes de mirar, señalad los dos dónde estará la sombra"
    ],
    "materials": [
     "plato de cartón",
@@ -314,7 +244,7 @@
     "plastilina"
    ],
    "safetyNotes": "Protegeos del sol mientras observáis",
-   "parentTips": "Comparad con un reloj. Hablad de la rotación de la Tierra",
+   "parentTips": "Para un día en casa. Esa pequeña cita de cada hora importa más que el reloj de sol.",
    "variations": [
     "Reloj de sol humano con vuestra sombra",
     "Comparar según las estaciones"
@@ -346,46 +276,20 @@
   },
   {
    "id": "9019",
-   "title": "Clasificar nubes",
-   "description": "¡Identificad y anotad tipos de nubes! Predecid el tiempo.",
+   "title": "Meteorólogos de nubes",
+   "description": "Tumbarse, mirar arriba y hacer juntos la previsión del tiempo",
    "instructions": [
-    "1. Descargad una guía para identificar nubes",
-    "2. Dibujad o fotografiad las nubes cada hora",
-    "3. Anotad el tipo y cuánto cubren el cielo",
-    "4. Apuntad los cambios de tiempo",
-    "5. Predecid el tiempo de mañana"
+    "1. Tumbaos uno al lado del otro y mirad un minuto sin hablar",
+    "2. Cada uno dice lo que ve: animales, caras, islas",
+    "3. Ahora sois los meteorólogos: «Esas grises, ¿traen lluvia para esta noche?»",
+    "4. Cada uno hace su previsión y mañana lo comprobáis juntos"
    ],
-   "materials": [
-    "cuaderno",
-    "lápiz"
-   ],
-   "safetyNotes": "Protegeos del sol mientras observáis",
-   "parentTips": "Las apps del tiempo pueden ayudar. Llevad el diario durante mucho tiempo",
+   "materials": [],
+   "safetyNotes": "No miréis nunca directamente al sol",
+   "parentTips": "Tumbados sin miraros, codo con codo: ahí es cuando muchos niños empiezan a hablar.",
    "variations": [
     "Historias imaginarias de nubes",
     "Diario de condiciones del cielo"
-   ]
-  },
-  {
-   "id": "9020",
-   "title": "Fiesta de baile algorítmico",
-   "description": "¡Programad pasos de baile con tarjetas de flechas! Bailad la secuencia con música.",
-   "instructions": [
-    "1. Asignad un movimiento a cada flecha (↑ = saltar)",
-    "2. Cread una secuencia de 8 pasos",
-    "3. Bailadla con música",
-    "4. Encontrad y corregid los errores",
-    "5. Competición: la coreografía más difícil sin fallos"
-   ],
-   "materials": [
-    "tarjetas de flechas",
-    "música"
-   ],
-   "safetyNotes": "Despejad espacio para moverse",
-   "parentTips": "Empezad a ritmo lento. Aprovechad para explicar ideas sencillas de programación",
-   "variations": [
-    "Tarjetas de bucle para repetir secuencias",
-    "Tarjetas de condición (SI giro, ENTONCES palmada)"
    ]
   },
   {
@@ -472,19 +376,18 @@
   },
   {
    "id": "9025",
-   "title": "Reto de prototipo rápido",
-   "description": "¡Construid máquinas que funcionen en 10 minutos! Probad y mejorad.",
+   "title": "La máquina intercambiada",
+   "description": "Empezar una máquina, intercambiarla y mejorar la del otro",
    "instructions": [
-    "1. Elegid el reto (p. ej. «ascensor», «catapulta»)",
-    "2. Temporizador: 10 minutos para construir",
-    "3. Probad si el prototipo funciona",
-    "4. Encontrad una mejora",
-    "5. Reconstruid en 5 minutos"
+    "1. Elegid juntos una misión: levantar una huevera, lanzar una bola de papel",
+    "2. Cada uno construye durante cinco minutos y luego os cambiáis las máquinas",
+    "3. Mejorad la del otro sin desmontarla",
+    "4. Probad las dos y haced una reverencia por el mayor fracaso"
    ],
    "materials": [
     "piezas de construcción"
    ],
-   "parentTips": "Fotografiad cada versión. Lo importante es aprender de los fallos",
+   "parentTips": "Di qué te gusta de su idea antes de tocarla. Hará lo mismo con la tuya.",
    "variations": [
     "Con pocas piezas (máximo 20)",
     "Construir en equipo"
@@ -492,20 +395,19 @@
   },
   {
    "id": "9026",
-   "title": "Arte simétrico con la naturaleza",
-   "description": "¡Cread patrones simétricos detallados! Fotografiad este arte efímero.",
+   "title": "El espejo de hojas",
+   "description": "Uno pone una hoja y el otro hace de espejo",
    "instructions": [
-    "1. Recoged elementos naturales (hojas, piedras)",
-    "2. Marcad una línea central con un palo o una cuerda",
-    "3. Poned elementos iguales a ambos lados",
-    "4. Ampliad el patrón hacia fuera",
-    "5. Fotografiadlo antes de deshacerlo"
+    "1. Buscad juntos hojas, piedras y ramitas, y poned un palo en el centro",
+    "2. Sentaos a cada lado, frente a frente",
+    "3. Uno coloca algo; el otro coloca su gemelo en su lado",
+    "4. Guiad por turnos, en silencio si podéis"
    ],
    "materials": [
     "elementos naturales"
    ],
    "safetyNotes": "Evitad plantas tóxicas. Lavaos las manos después",
-   "parentTips": "Hablad de simetría de espejo y simetría radial. Una cuadrícula ayuda a ser precisos",
+   "parentTips": "El silencio pronto se vuelve agradable. Haced una foto juntos antes de que el viento se apunte.",
    "variations": [
     "Patrones fractales",
     "Pequeña galería al aire libre para visitar"
@@ -549,40 +451,19 @@
    ]
   },
   {
-   "id": "sos9001",
-   "title": "Formas en silencio",
-   "description": "Juego de comunicación sin palabras con formas geométricas",
-   "instructions": [
-    "1. Sentaos frente a frente, cada uno escondiendo su hoja",
-    "2. Cada uno dibuja una forma sencilla en un papel",
-    "3. Por turnos, haced adivinar vuestra forma SOLO con gestos: dibujadla en el aire, formadla con los brazos",
-    "4. El otro dibuja lo que cree haber visto. Enseñad las dos hojas y comparad"
-   ],
-   "materials": [
-    "papel",
-    "lápiz"
-   ],
-   "safetyNotes": "Cuidado con el uso de los lápices",
-   "parentTips": "Haz tú primero gestos exagerados",
-   "variations": [
-    "Con objetos en 3D",
-    "Con tiempo límite"
-   ]
-  },
-  {
    "id": "sos9002",
-   "title": "Paseo por el palacio de la memoria",
-   "description": "Juego de imaginar y recordar",
+   "title": "Mi cuarto de cuando era peque",
+   "description": "Visitar con los ojos cerrados tu cuarto de cuando eras peque",
    "instructions": [
-    "1. Tumbaos cómodos con los ojos cerrados",
-    "2. Describe una habitación conocida de casa",
-    "3. Tu peque se imagina que la recorre",
-    "4. Rétale a recordar detalles concretos"
+    "1. Tumbaos uno al lado del otro y cerrad los ojos",
+    "2. «Pasa, este es mi cuarto cuando tenía tu edad». Describe la puerta, la cama, el olor",
+    "3. Te hace preguntas: «¿Qué hay debajo de la cama? ¿Quién duerme al lado?»",
+    "4. Después te enseña un lugar que le encanta"
    ],
-   "parentTips": "Empezad con 5 objetos y aumentad poco a poco",
+   "parentTips": "A los niños les encanta saber que tú también fuiste peque. Una travesura o un poco de tristeza en la historia son bienvenidas.",
    "variations": [
-    "Usar lugares imaginarios",
-    "Añadir una historia"
+    "Visitar la cocina de los abuelos",
+    "Visitar tu antiguo cole, hasta el patio"
    ]
   },
   {
@@ -643,26 +524,6 @@
    ]
   },
   {
-   "id": "sos9006",
-   "title": "Observación tranquila",
-   "description": "Práctica de atención plena",
-   "instructions": [
-    "1. Pon un temporizador de 5 minutos",
-    "2. Elegid un objeto de la habitación",
-    "3. Escribid o contad detalles en los que nunca os habíais fijado",
-    "4. Hablad de lo que habéis descubierto"
-   ],
-   "materials": [
-    "papel",
-    "bolígrafo"
-   ],
-   "parentTips": "Empezad con objetos con textura",
-   "variations": [
-    "Observar al aire libre",
-    "Versión de memoria"
-   ]
-  },
-  {
    "id": "sos9008",
    "title": "Respiración de colores",
    "description": "Relajación guiada",
@@ -682,19 +543,16 @@
   },
   {
    "id": "sos9010",
-   "title": "Búsqueda de la gratitud",
-   "description": "Actividad de agradecimiento consciente",
+   "title": "El objeto de las gracias",
+   "description": "Encontrar un objeto que diga gracias y que el otro adivine por qué",
    "instructions": [
-    "1. Escribid una lista de 5 cosas que agradecéis",
-    "2. Encontrad un objeto que represente cada una",
-    "3. Enseñad lo encontrado en 5 minutos",
-    "4. Contad por qué lo habéis elegido"
+    "1. Cada uno busca por casa un objeto relacionado con algo bueno",
+    "2. Volved y ponedlos uno al lado del otro, sin explicar nada",
+    "3. Adivinad: «Tus llaves… ¿porque llegamos antes de que lloviera?»",
+    "4. Contad la historia de verdad y salid a buscar otro"
    ],
-   "materials": [
-    "papel",
-    "bolígrafo"
-   ],
-   "parentTips": "Da ejemplos abstractos (p. ej. «el hogar que nos sostiene»)",
+   "materials": [],
+   "parentTips": "Tu objeto puede hablar de tu peque: la taza que te hizo, un dibujo de la nevera.",
    "variations": [
     "Documentarlo con fotos",
     "Búsquedas con tema"
@@ -760,11 +618,12 @@
   {
    "id": "bday9002",
    "title": "Circuito de obstáculos casero",
-   "description": "Los niños construyen juntos un circuito con cosas de casa y lo recorren contra reloj.",
+   "description": "Los niños diseñan el circuito y los adultos tienen que hacerlo",
    "instructions": [
-    "1. Reunid material: cojines, sillas, mantas, cinta, cajas.",
-    "2. Diseñad juntos el circuito (pasar a gatas bajo sillas, saltar de cojín en cojín, llevar un libro en la cabeza).",
-    "3. Cronometrad a cada corredor. ¡Gana el mejor tiempo!"
+    "1. Dadles cojines, sillas, mantas y cinta: que lo diseñen juntos",
+    "2. Comprobad con ellos que todo es estable y está lejos de esquinas",
+    "3. Los niños enseñan cómo se hace, animados por todos",
+    "4. Luego les toca a los adultos, con los niños gritando las instrucciones"
    ],
    "materials": [
     "cojines",
@@ -774,7 +633,7 @@
     "cajas de cartón"
    ],
    "safetyNotes": "El circuito debe ser estable y lejos de esquinas afiladas. En suelos lisos, usad alfombras o colchonetas.",
-   "parentTips": "Genial porque casi todo lo planean ellos. Marcad una «zona de obras» para contener el desorden.",
+   "parentTips": "Deja que lo preparen sin ti: un buen cuarto de hora de paz antes de ser la estrella del espectáculo.",
    "variations": [
     "Un reto por tramo (cantar una canción, decir el abecedario al revés).",
     "Con los ojos vendados y un compañero que guía con la voz."
@@ -783,12 +642,12 @@
   {
    "id": "bday9004",
    "title": "Reto de la torre de periódico",
-   "description": "Un clásico de ingeniería: ¿qué equipo construye la torre más alta que se sostenga sola, solo con periódico y cinta?",
+   "description": "Todos en el mismo equipo, contra la gravedad",
    "instructions": [
-    "1. Haced equipos. Cada uno recibe un montón de periódicos y un rollo de cinta.",
-    "2. Fijad un tiempo (p. ej. 15 minutos).",
-    "3. Cada equipo construye la torre más alta que se sostenga sola.",
-    "4. Al final, se mide cada torre. ¡Gana la más alta!"
+    "1. Mirad el montón de periódicos y adivinad juntos: ¿hasta dónde llegaremos?",
+    "2. Enrollad, doblad y pegad: todos construís la misma torre",
+    "3. Cuando se incline, parad y escuchad la idea de cada uno",
+    "4. Firmad la hoja de arriba y comparad la torre con la persona más alta de la sala"
    ],
    "materials": [
     "periódicos o revistas viejas",
@@ -796,7 +655,7 @@
     "cinta métrica"
    ],
    "safetyNotes": "Cuidado con tropezar con los periódicos del suelo.",
-   "parentTips": "Explica antes un par de principios: las bases anchas son estables, los triángulos son fuertes. Lo demás lo descubren ellos.",
+   "parentTips": "Sujeta la torre y deja que decidan los niños. Un par de manos extra es el mejor papel para un adulto.",
    "variations": [
     "La torre debe aguantar un peluche pequeño.",
     "Limitad la cantidad de cinta."

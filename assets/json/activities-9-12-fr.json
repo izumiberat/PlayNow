@@ -1,66 +1,14 @@
 {
   "activities": [
     {
-      "id": "9000",
-      "title": "Ballon alphabet, version difficile",
-      "description": "Lancez-vous un ballon en épelant des mots difficiles ! Passez aux mots longs ou choisissez un thème.",
-      "instructions": [
-        "1. Mettez-vous en cercle avec les autres joueurs",
-        "2. Choisissez une catégorie (par exemple : animaux, mots de sciences)",
-        "3. Lancez le ballon ; chaque joueur dit la lettre suivante à tour de rôle",
-        "4. On dit sa lettre en attrapant le ballon",
-        "5. En cas d'erreur ou si le ballon tombe, recommencez le mot depuis le début"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "en extérieur",
-      "materials": [
-        "balle en mousse souple"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "moyenne",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "normal",
-        "playdate"
-      ],
-      "skills": [
-        "académique",
-        "moteur",
-        "social"
-      ],
-      "specialNeeds": [],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "Assurez-vous qu'il y a assez de place pour éviter les collisions",
-      "parentTips": "Commencez avec des mots familiers avant d'augmenter la difficulté. Utilisez des thèmes qui plaisent aux enfants",
-      "variations": [
-        "Version maths : lancez le ballon en récitant les tables de multiplication",
-        "Défi vocabulaire : donnez la définition du mot après l'avoir épelé"
-      ],
-      "source": "traditional",
-      "tags": [
-        "movement"
-      ],
-      "difficulty": 3,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
       "id": "9001",
-      "title": "Mime avancé",
-      "description": "Faites deviner des personnages de livres, des moments d'histoire ou des émotions… sans parler !",
+      "title": "Mimes de famille",
+      "description": "Des mimes tirés de vos propres histoires de famille",
       "instructions": [
-        "1. Écrivez des idées à mimer sur des bouts de papier",
-        "2. Formez des équipes",
-        "3. Le joueur mime en silence pendant 1 minute",
-        "4. Si son équipe trouve, elle marque un point",
-        "5. Changez de mime à chaque tour"
+        "1. Chacun écrit cinq scènes que seule votre famille connaît : le gâteau brûlé, papi endormi sur le canapé",
+        "2. Pliez les papiers et mélangez-les",
+        "3. Mimez-en une sans un mot ; les autres devinent",
+        "4. Une fois trouvée, racontez l'histoire : chacun en a un souvenir différent"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -92,7 +40,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Ajoutez des personnages de films ou de BD qu'ils connaissent. Autorisez un indice chuchoté si ça bloque",
+      "parentTips": "Glissez-en quelques-unes où vous êtes ridicule. Pas besoin de points : les histoires prennent le dessus.",
       "variations": [
         "Version bruitages (pas de mots)",
         "À l'envers : toute l'équipe mime, un seul joueur devine"
@@ -103,60 +51,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "9002",
-      "title": "Histoire à rebondissements",
-      "description": "Créez une histoire ensemble ! Chacun ajoute une phrase avec des rebondissements.",
-      "instructions": [
-        "1. Asseyez-vous en cercle",
-        "2. Commencez par une phrase d'ouverture (par exemple : « La porte du vaisseau spatial s'ouvrit dans un sifflement… »)",
-        "3. Chaque joueur ajoute une phrase pour continuer l'histoire",
-        "4. Imposez des éléments à placer (une boîte mystérieuse, un animal qui parle)",
-        "5. Notez l'histoire pour la relire plus tard"
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "any",
-      "materials": [],
-      "prep": "none",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "trajet en voiture",
-        "salle d'attente",
-        "au coucher",
-        "video-call"
-      ],
-      "skills": [
-        "créatif",
-        "cognitif",
-        "social"
-      ],
-      "specialNeeds": [
-        "adapté aux enfants calmes"
-      ],
-      "cost": "gratuit",
-      "repeatability": "many",
-      "seasonality": "any",
-      "safetyNotes": "",
-      "parentTips": "Des dés à histoires peuvent donner des idées. Accueillez les rebondissements farfelus : c'est ce qui les accroche",
-      "variations": [
-        "Un seul genre : histoire qui fait (un peu) peur ou science-fiction",
-        "Un seul mot chacun, pour des tours rapides"
-      ],
-      "source": "traditional",
-      "tags": [
-        "histoire"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9003",
@@ -213,13 +108,12 @@
     {
       "id": "9004",
       "title": "Maîtres du code secret",
-      "description": "Inventez des codes secrets avec des symboles et des règles ! Envoyez-vous des messages.",
+      "description": "Inventez un code à deux, puis laissez-vous des messages toute la semaine",
       "instructions": [
-        "1. Créez une clé qui associe un symbole à chaque lettre",
-        "2. Inventez des règles (décaler l'alphabet, écrire à l'envers)",
-        "3. Écrivez des messages codés",
-        "4. Échangez-les et essayez de les déchiffrer",
-        "5. Un point pour chaque code que l'autre n'a pas réussi à casser"
+        "1. Inventez ensemble un symbole par lettre, et recopiez la clé en deux exemplaires",
+        "2. Chacun écrit un court message codé",
+        "3. Échangez et décodez, la clé sous les yeux",
+        "4. Cette semaine, cachez-vous des messages : dans un sac, une chaussure, sous l'oreiller"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -252,7 +146,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Racontez le code de César ou le morse. Le papier quadrillé aide pour les codes compliqués",
+      "parentTips": "À cet âge, un « tu m'épates » en code se reçoit plus facilement qu'à voix haute.",
       "variations": [
         "Encre invisible avec du jus de citron",
         "Code en petits dessins"
@@ -261,7 +155,7 @@
       "tags": [],
       "difficulty": 4,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9005",
@@ -371,22 +265,18 @@
     },
     {
       "id": "9008",
-      "title": "Charades des émotions",
-      "description": "Mimez des émotions subtiles rien qu'avec le visage ! Saurez-vous faire la différence ?",
+      "title": "Tout dans le visage",
+      "description": "Des émotions jouées avec le visage seul, et les histoires derrière",
       "instructions": [
-        "1. Préparez des cartes d'émotions (agacé, impatient, gêné)",
-        "2. Les joueurs piochent une carte sans la montrer",
-        "3. Mimez l'émotion en n'utilisant que les expressions du visage",
-        "4. Les autres doivent trouver l'émotion exacte",
-        "5. Entre les tours, parlez de ce qui vous a mis sur la piste"
+        "1. Pensez à une émotion fine : soulagé, gêné, impatient, touché",
+        "2. Montrez-la avec le visage seulement ; l'autre devine",
+        "3. Pas trouvé ? Donnez un indice : « Je l'ai ressentie à ton spectacle »",
+        "4. Échangez, puis chacun choisit l'émotion qui résume sa journée"
       ],
       "ageGroup": "9-12",
       "duration": 15,
       "location": "any",
-      "materials": [
-        "fiches cartonnées",
-        "stylos"
-      ],
+      "materials": [],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -408,7 +298,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "",
-      "parentTips": "Mélangez émotions agréables et plus difficiles. Montrez l'exemple d'abord",
+      "parentTips": "N'insistez jamais pour savoir comment s'est passée sa journée. Racontez la vôtre, et laissez un silence.",
       "variations": [
         "Version sans le visage (seulement le corps)",
         "Combinez deux émotions (excité + nerveux)"
@@ -417,7 +307,7 @@
       "tags": [],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9009",
@@ -474,13 +364,12 @@
     {
       "id": "9010",
       "title": "Ville du futur à la craie",
-      "description": "Dessinez à la craie la ville du futur et ses transports ! Puis inventez des problèmes à résoudre ensemble.",
+      "description": "Dessiner la ville où vous aimeriez vivre tous les deux",
       "instructions": [
-        "1. Dessinez le plan de la ville avec ses routes",
-        "2. Ajoutez des éléments écologiques (panneaux solaires, parcs, potagers)",
-        "3. Tracez des lignes de bus et de tram",
-        "4. Ajoutez des problèmes (embouteillages, pollution)",
-        "5. Réfléchissez ensemble à des solutions"
+        "1. Commencez par vos deux maisons : à quelle distance, et qu'y a-t-il entre les deux ?",
+        "2. Ajoutez ce dont vous avez vraiment envie : une piscine de nuit, un collège qui commence à dix heures",
+        "3. Chacun invente un problème que l'autre doit résoudre : « La rivière déborde ! »",
+        "4. Visitez-la ensemble, en marchant dans les rues"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -509,7 +398,7 @@
       "repeatability": "quelques",
       "seasonality": "printemps,été,automne",
       "safetyNotes": "Utilisez de la craie lavable. Évitez les surfaces neuves ou traitées",
-      "parentTips": "Prenez des photos avant la pluie. Chacun s'occupe d'un quartier de la ville",
+      "parentTips": "Écoutez ce que l'enfant met dans cette ville : cela dit ce qui lui manque, et ce dont il rêve.",
       "variations": [
         "Version miniature sur papier avec des feutres",
         "Version 3D avec des boîtes en carton"
@@ -520,18 +409,17 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9011",
       "title": "Tours en gobelets antisismiques",
-      "description": "Construisez des tours qui résistent aux tremblements de terre ! Testez-les en secouant la table.",
+      "description": "Une seule tour, à deux, contre un tremblement de terre",
       "instructions": [
-        "1. Prévoyez 30 gobelets",
-        "2. Construisez en 10 min la tour la plus haute qui tienne debout",
-        "3. Testez avec un « tremblement de terre » (secouez doucement la table)",
-        "4. Améliorez la tour pour qu'elle tienne mieux",
-        "5. Attribuez des points pour la hauteur et la résistance"
+        "1. Construisez une seule tour ensemble, avec tous vos gobelets",
+        "2. Mettez-vous d'accord sur son point faible, puis renforcez-le",
+        "3. Secouez doucement la table, en retenant votre souffle",
+        "4. Elle est tombée ? Chacun propose un changement, et on recommence"
       ],
       "ageGroup": "9-12",
       "duration": 15,
@@ -561,7 +449,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Montrez que les formes en triangle sont plus solides. Un minuteur aide à rester concentré",
+      "parentTips": "Essayez d'abord l'idée de l'enfant, même si vous n'y croyez pas. Il y a parfois des surprises.",
       "variations": [
         "Construisez un pont entre deux chaises",
         "Défi vitesse : le plus de gobelets empilés en 3 minutes"
@@ -572,57 +460,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "9012",
-      "title": "Lancer de précision",
-      "description": "Visez juste pour marquer des points ! Ajoutez des cibles qui bougent ou des défis bonus.",
-      "instructions": [
-        "1. Installez des cibles (cerceaux, seaux)",
-        "2. Donnez une valeur en points à chacune",
-        "3. Lancez les petits sacs à tour de rôle",
-        "4. Notez le score cumulé",
-        "5. Ajoutez des défis : lancer les yeux fermés, avec l'autre main"
-      ],
-      "ageGroup": "9-12",
-      "duration": 15,
-      "location": "en extérieur",
-      "materials": [
-        "cerceaux",
-        "petits sacs de riz"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "faible",
-      "kidEnergy": "moyenne",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "modéré",
-      "situations": [
-        "normal",
-        "playdate"
-      ],
-      "skills": [
-        "moteur"
-      ],
-      "specialNeeds": [],
-      "cost": "faible",
-      "repeatability": "nombreuses",
-      "seasonality": "printemps,été,automne",
-      "safetyNotes": "Assurez-vous que les zones de lancer sont dégagées",
-      "parentTips": "Variez les distances selon les âges. Des chaussettes roulées font très bien l'affaire",
-      "variations": [
-        "Cible mouvante (quelqu'un balance doucement un cerceau)",
-        "Version parcours d'obstacles"
-      ],
-      "source": "traditionnel",
-      "tags": [
-        "mouvement"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9013",
@@ -678,13 +516,12 @@
     {
       "id": "9014",
       "title": "Chasseurs de motifs",
-      "description": "Photographiez des spirales et des motifs mathématiques dans la nature (suite de Fibonacci) !",
+      "description": "Photographier des motifs cachés, puis deviner ceux de l'autre",
       "instructions": [
-        "1. Regardez d'abord une pomme de pin ou un tournesol : comptez les spirales",
-        "2. Partez explorer dehors avec un appareil photo ou un carnet",
-        "3. Dessinez ou photographiez 5 motifs naturels",
-        "4. À la maison, classez vos motifs (spirales, symétries, répétitions)",
-        "5. Créez un collage de motifs naturels"
+        "1. Sortez avec un téléphone ou un carnet, et cherchez des spirales, des rayures, des étoiles",
+        "2. Chacun prend trois photos de très près, sans les montrer",
+        "3. Échangez : « C'est quoi ? C'était où ? »",
+        "4. Retournez voir la plus belle ensemble"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -715,7 +552,7 @@
       "repeatability": "nombreuses",
       "seasonality": "printemps,été,automne",
       "safetyNotes": "Restez sur des chemins sûrs pendant l'exploration",
-      "parentTips": "Téléchargez quelques exemples à l'avance, ou prenez un livre sur la nature. L'important, c'est d'observer, pas de ramasser",
+      "parentTips": "Une pomme de pin, un escargot, un chou coupé : les spirales sont partout, une fois qu'on les cherche.",
       "variations": [
         "Dessiner au lieu de photographier",
         "Chasse aux motifs dans les bâtiments"
@@ -726,18 +563,17 @@
       ],
       "difficulty": 4,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9015",
       "title": "Cadran solaire",
-      "description": "Fabriquez un cadran solaire et suivez l'ombre heure par heure !",
+      "description": "Un rendez-vous toute la journée : deux minutes ensemble chaque heure",
       "instructions": [
-        "1. Plantez un crayon à la verticale dans une assiette en carton",
-        "2. Posez-le au soleil à 9 h",
-        "3. Marquez l'extrémité de l'ombre et l'heure",
-        "4. Répétez toutes les heures jusqu'à 15 h",
-        "5. Le lendemain, vérifiez s'il donne la bonne heure"
+        "1. Un matin de soleil à la maison, plantez un crayon bien droit dans une assiette en carton, dehors ou à une fenêtre",
+        "2. Marquez le bout de l'ombre et notez l'heure",
+        "3. Réglez une alarme chaque heure : arrêtez tout et allez voir ensemble",
+        "4. Avant de regarder, montrez chacun où sera l'ombre"
       ],
       "ageGroup": "9-12",
       "duration": 60,
@@ -769,7 +605,7 @@
       "repeatability": "une fois",
       "seasonality": "été",
       "safetyNotes": "Pensez à la crème solaire et au chapeau",
-      "parentTips": "Comparez avec une montre. Parlez de la Terre qui tourne",
+      "parentTips": "Pour une journée à la maison. Ce petit rendez-vous chaque heure compte plus que le cadran.",
       "variations": [
         "Cadran solaire humain avec votre propre ombre",
         "Comparer d'une saison à l'autre"
@@ -780,7 +616,7 @@
       ],
       "difficulty": 4,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9018",
@@ -836,22 +672,18 @@
     },
     {
       "id": "9019",
-      "title": "Observer les nuages",
-      "description": "Apprenez à reconnaître les nuages et à prévoir la météo !",
+      "title": "Météorologues des nuages",
+      "description": "S'allonger, lever les yeux, et faire la météo ensemble",
       "instructions": [
-        "1. Trouvez un petit guide des nuages (à télécharger, livre ou fiche)",
-        "2. Dessinez ou photographiez les nuages toutes les heures",
-        "3. Notez les sortes de nuages et s'il y en a beaucoup",
-        "4. Observez comment le temps change",
-        "5. Prédisez la météo du lendemain"
+        "1. Allongez-vous côte à côte et regardez une minute sans parler",
+        "2. Chacun dit ce qu'il voit : des animaux, des visages, des îles",
+        "3. Puis jouez les météorologues : « Ces gris-là, c'est de la pluie pour ce soir ? »",
+        "4. Chacun fait sa prévision, et vous vérifiez ensemble demain"
       ],
       "ageGroup": "9-12",
       "duration": 15,
       "location": "any",
-      "materials": [
-        "carnet",
-        "crayon"
-      ],
+      "materials": [],
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -875,7 +707,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "Ne regardez jamais le soleil en face",
-      "parentTips": "Une appli météo peut aussi amuser. Comparez avec le dicton « ciel pommelé, femme fardée, ne sont pas de longue durée ». Tenez un carnet sur plusieurs semaines",
+      "parentTips": "Allongés côte à côte, sans se regarder : c'est souvent là que les enfants se mettent à parler.",
       "variations": [
         "Inventer des histoires avec les formes des nuages",
         "Carnet météo"
@@ -886,61 +718,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
-    },
-    {
-      "id": "9020",
-      "title": "Danse programmée",
-      "description": "Codez une danse avec des cartes flèches, puis dansez-la en musique !",
-      "instructions": [
-        "1. Associez un mouvement à chaque flèche (↑ = sauter)",
-        "2. Alignez 8 cartes",
-        "3. Dansez la suite en musique",
-        "4. Corrigez les erreurs",
-        "5. Défiez-vous : qui fera la suite la plus difficile sans erreur ?"
-      ],
-      "ageGroup": "9-12",
-      "duration": 30,
-      "location": "à l'intérieur",
-      "materials": [
-        "cartes avec flèches",
-        "lecteur de musique"
-      ],
-      "prep": "rapide",
-      "parentEnergy": "élevée",
-      "kidEnergy": "élevée",
-      "kidCount": "2-4",
-      "supervision": "nécessaire",
-      "messLevel": "aucun",
-      "noiseLevel": "bruyant",
-      "situations": [
-        "jour de pluie",
-        "playdate"
-      ],
-      "skills": [
-        "cognitif",
-        "moteur"
-      ],
-      "specialNeeds": [
-        "adapté au TDAH"
-      ],
-      "cost": "gratuit",
-      "repeatability": "nombreuses",
-      "seasonality": "toute",
-      "safetyNotes": "Dégagez l'espace pour bouger",
-      "parentTips": "Commencez lentement. C'est une vraie initiation au code, sans écran",
-      "variations": [
-        "Une carte « répéter » pour les boucles",
-        "Cartes « si… alors » (si je tourne, alors je tape dans les mains)"
-      ],
-      "source": "original",
-      "tags": [
-        "mouvement",
-        "musique"
-      ],
-      "difficulty": 4,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9021",
@@ -1151,14 +929,13 @@
     },
     {
       "id": "9025",
-      "title": "Une machine en 10 minutes",
-      "description": "Construisez une machine qui marche en 10 minutes ! Testez-la, puis améliorez-la.",
+      "title": "La machine échangée",
+      "description": "Commencer une machine, échanger, et améliorer celle de l'autre",
       "instructions": [
-        "1. Fixez un défi (par exemple : un ascenseur, une catapulte)",
-        "2. Lancez le chrono : 10 minutes",
-        "3. Testez si ça marche",
-        "4. Trouvez une chose à améliorer",
-        "5. Reconstruisez en 5 minutes"
+        "1. Choisissez une mission ensemble : soulever un coquetier, lancer une boule de papier",
+        "2. Chacun construit pendant cinq minutes, puis vous échangez vos machines",
+        "3. Améliorez celle de l'autre sans la démonter",
+        "4. Testez les deux, et saluez bien bas pour le plus beau ratage"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -1188,7 +965,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Prenez les versions en photo pour les comparer. Ce qui rate apprend autant que ce qui marche",
+      "parentTips": "Dites ce qui vous plaît dans l'idée de l'enfant avant d'y toucher. Il fera pareil avec la vôtre.",
       "variations": [
         "20 briques maximum",
         "Construire en équipe"
@@ -1199,18 +976,17 @@
       ],
       "difficulty": 4,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9026",
-      "title": "Art symétrique nature",
-      "description": "Créez de grands motifs symétriques avec des trésors de la nature, puis prenez en photo cet art éphémère !",
+      "title": "Le miroir de feuilles",
+      "description": "L'un pose une feuille, l'autre fait le miroir",
       "instructions": [
-        "1. Ramassez des objets naturels (feuilles, cailloux)",
-        "2. Tracez une ligne au milieu avec un bâton ou une ficelle",
-        "3. Placez des objets identiques des deux côtés",
-        "4. Agrandissez le motif vers l'extérieur",
-        "5. Prenez une photo avant de tout laisser à la nature"
+        "1. Ramassez ensemble des feuilles, des cailloux et des brindilles, et posez un bâton au milieu",
+        "2. Asseyez-vous de chaque côté, face à face",
+        "3. L'un pose un objet ; l'autre pose son jumeau de son côté",
+        "4. Menez chacun votre tour, en silence si vous pouvez"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -1240,7 +1016,7 @@
       "repeatability": "nombreuses",
       "seasonality": "printemps,été,automne",
       "safetyNotes": "Évitez les plantes toxiques. Lavez-vous les mains après",
-      "parentTips": "Comparez la symétrie en miroir et la symétrie en rosace. Une grille tracée au sol aide à être précis",
+      "parentTips": "Le silence devient vite apaisant. Prenez une photo ensemble avant que le vent ne s'en mêle.",
       "variations": [
         "Motifs qui se répètent en plus petit (comme une fougère)",
         "Faire visiter son « musée » à la famille"
@@ -1252,7 +1028,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-11T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "9027",
@@ -1356,66 +1132,14 @@
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
     {
-      "id": "sos9001",
-      "title": "Formes sans les mots",
-      "description": "Faire deviner une forme sans dire un mot",
-      "instructions": [
-        "1. Asseyez-vous face à face, chacun cache sa feuille",
-        "2. Chacun dessine une forme simple sur du papier",
-        "3. À tour de rôle, faites deviner votre forme seulement avec des gestes : dessinez-la dans l'air, formez-la avec les bras",
-        "4. L'autre dessine ce qu'il a cru voir. Montrez les deux feuilles et comparez"
-      ],
-      "ageGroup": "9-12",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "papier",
-        "crayon"
-      ],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "2-4",
-      "supervision": "minimale",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "salle d'attente",
-        "voyage"
-      ],
-      "skills": [
-        "cognitif",
-        "social"
-      ],
-      "specialNeeds": [
-        "adapté aux enfants calmes"
-      ],
-      "cost": "gratuit",
-      "repeatability": "nombreuses",
-      "seasonality": "toute",
-      "safetyNotes": "Attention aux crayons pointus",
-      "parentTips": "Montrez d'abord des gestes exagérés",
-      "variations": [
-        "Avec de vrais objets",
-        "Ajoutez une contrainte de temps"
-      ],
-      "source": "original",
-      "tags": [
-        "temps calme"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9002",
-      "title": "Le palais de mémoire",
-      "description": "Se promener dans une pièce… les yeux fermés",
+      "title": "Ma chambre d'enfant",
+      "description": "Visiter votre chambre d'enfant, les yeux fermés",
       "instructions": [
-        "1. Allongez-vous confortablement les yeux fermés",
-        "2. Décrivez une pièce familière de votre maison",
-        "3. L'enfant s'imagine en train de s'y promener",
-        "4. Demandez-lui des détails précis (« De quelle couleur est le tapis ? »)"
+        "1. Allongez-vous côte à côte et fermez les yeux",
+        "2. « Entre, c'est ma chambre quand j'avais ton âge. » Décrivez la porte, le lit, l'odeur",
+        "3. L'enfant pose des questions : « Il y a quoi sous le lit ? Qui dort à côté ? »",
+        "4. Puis c'est l'enfant qui vous fait visiter un endroit qu'il aime"
       ],
       "ageGroup": "9-12",
       "duration": 10,
@@ -1443,10 +1167,10 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Commencez avec 5 objets, puis ajoutez-en peu à peu",
+      "parentTips": "Les enfants adorent imaginer que vous avez eu leur âge. Une bêtise ou un peu de tristesse dans l'histoire, c'est bienvenu.",
       "variations": [
-        "Utilisez des lieux imaginaires",
-        "Ajoutez une petite histoire"
+        "Visiter la cuisine d'un grand-parent",
+        "Visiter votre ancienne école, jusqu'à la cour de récré"
       ],
       "source": "traditionnel",
       "tags": [
@@ -1454,7 +1178,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos9003",
@@ -1609,58 +1333,6 @@
       "lastUpdated": "2025-08-19T00:00:00Z"
     },
     {
-      "id": "sos9006",
-      "title": "Observer en silence",
-      "description": "Observer un objet comme si on le voyait pour la première fois",
-      "instructions": [
-        "1. Réglez un minuteur sur 5 minutes",
-        "2. Choisissez un objet de la pièce à observer",
-        "3. Écrivez ou dites les détails que vous n'aviez jamais remarqués",
-        "4. Comparez vos découvertes"
-      ],
-      "ageGroup": "9-12",
-      "duration": 10,
-      "location": "à l'intérieur",
-      "materials": [
-        "papier",
-        "stylo"
-      ],
-      "prep": "aucune",
-      "parentEnergy": "faible",
-      "kidEnergy": "faible",
-      "kidCount": "1-4",
-      "supervision": "indépendante",
-      "messLevel": "aucun",
-      "noiseLevel": "calme",
-      "situations": [
-        "normal",
-        "salle d'attente"
-      ],
-      "skills": [
-        "émotionnel",
-        "cognitif"
-      ],
-      "specialNeeds": [
-        "adapté aux besoins sensoriels"
-      ],
-      "cost": "gratuit",
-      "repeatability": "nombreuses",
-      "seasonality": "toute",
-      "safetyNotes": "",
-      "parentTips": "Commencez par des objets avec du relief",
-      "variations": [
-        "Dehors",
-        "Version mémoire : on cache l'objet, puis on le décrit"
-      ],
-      "source": "montessori",
-      "tags": [
-        "temps calme"
-      ],
-      "difficulty": 2,
-      "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
-    },
-    {
       "id": "sos9008",
       "title": "Respiration en couleurs",
       "description": "Respirer en couleurs pour se calmer",
@@ -1711,21 +1383,18 @@
     },
     {
       "id": "sos9010",
-      "title": "Chasse au trésor de la gratitude",
-      "description": "Trouver dans la maison ce qui nous rend heureux",
+      "title": "L'objet merci",
+      "description": "Trouver un objet qui dit merci, et laisser l'autre deviner pourquoi",
       "instructions": [
-        "1. Notez 5 choses pour lesquelles vous dites merci",
-        "2. Trouvez un objet qui représente chacune",
-        "3. Montrez vos trouvailles en 5 minutes",
-        "4. Expliquez vos choix"
+        "1. Chacun cherche dans la maison un objet lié à quelque chose de bon",
+        "2. Revenez et posez-les côte à côte, sans expliquer",
+        "3. Devinez : « Tes clés… parce qu'on est rentrés avant la pluie ? »",
+        "4. Racontez la vraie histoire, puis repartez en chercher un autre"
       ],
       "ageGroup": "9-12",
       "duration": 10,
       "location": "à l'intérieur",
-      "materials": [
-        "papier",
-        "stylo"
-      ],
+      "materials": [],
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
@@ -1748,7 +1417,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Montrez qu'on peut être original (une clé pour « avoir un chez-soi »)",
+      "parentTips": "Votre objet peut parler de l'enfant : la tasse qu'il a faite, un dessin sur le frigo.",
       "variations": [
         "Prendre ses trouvailles en photo",
         "Chasse sur un thème"
@@ -1759,7 +1428,7 @@
       ],
       "difficulty": 2,
       "popularity": 0.0,
-      "lastUpdated": "2025-08-19T00:00:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "sos9011",
@@ -1917,11 +1586,12 @@
     {
       "id": "bday9002",
       "title": "Parcours d'obstacles maison",
-      "description": "Les enfants construisent ensemble un parcours avec les objets de la maison, puis le font contre la montre.",
+      "description": "Les enfants imaginent le parcours, et les adultes doivent le faire",
       "instructions": [
-        "1. Rassemblez le matériel : oreillers, chaises, couvertures, scotch, cartons.",
-        "2. Concevez un parcours en groupe (par exemple : ramper sous les chaises, sauter entre les oreillers, tenir un livre en équilibre sur la tête).",
-        "3. Chronométrez chaque joueur. Le temps le plus rapide gagne !"
+        "1. Confiez-leur coussins, chaises, couvertures et scotch : ils imaginent ensemble",
+        "2. Vérifiez avec eux que tout est stable et loin des angles pointus",
+        "3. Les enfants montrent l'exemple, sous les encouragements de tous",
+        "4. Puis c'est au tour des adultes, guidés par les cris des enfants"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -1958,7 +1628,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "Assurez-vous que le parcours est stable et éloigné des angles pointus. Utilisez des tapis pour les sols glissants.",
-      "parentTips": "Le plus beau : ce sont les enfants qui conçoivent presque tout. Délimitez une « zone de chantier » pour contenir le désordre.",
+      "parentTips": "Laissez-les préparer sans vous : un bon quart d'heure de répit, avant de devenir la vedette du spectacle.",
       "variations": [
         "Ajoutez un défi à chaque étape (chanter une chanson, réciter l'alphabet à l'envers).",
         "Faites-le les yeux bandés, guidé par la voix d'un partenaire."
@@ -1970,17 +1640,17 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "bday9004",
       "title": "Tour en journal",
-      "description": "Le défi classique des petits ingénieurs : quelle équipe construira la plus haute tour, rien qu'avec du journal et du scotch ?",
+      "description": "Tous dans la même équipe, contre la gravité",
       "instructions": [
-        "1. Formez des équipes. Donnez à chaque équipe une pile de journaux et un rouleau de scotch.",
-        "2. Fixez une limite de temps (par exemple 15 minutes).",
-        "3. Les équipes doivent construire la tour la plus haute possible qui tient debout toute seule.",
-        "4. Mesurez chaque tour à la fin. La plus haute gagne !"
+        "1. Regardez la pile de journaux et devinez ensemble : jusqu'où peut-on monter ?",
+        "2. Roulez, pliez, scotchez : tout le monde construit la même tour",
+        "3. Quand elle penche, arrêtez-vous et écoutez l'idée de chacun",
+        "4. Signez la feuille du sommet, et comparez la tour à la personne la plus grande de la pièce"
       ],
       "ageGroup": "9-12",
       "duration": 20,
@@ -2012,7 +1682,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "Ramassez le journal qui traîne pour que personne ne glisse.",
-      "parentTips": "Donnez deux astuces au départ : une base large tient mieux, les triangles sont solides. Laissez-les découvrir le reste.",
+      "parentTips": "Tenez la tour et laissez les enfants décider. Deux mains de plus, c'est le meilleur rôle pour un adulte.",
       "variations": [
         "Corsez le défi : la tour doit porter une petite peluche.",
         "Limitez la quantité de scotch autorisée."
@@ -2024,7 +1694,7 @@
       ],
       "difficulty": 3,
       "popularity": 0.0,
-      "lastUpdated": "2025-01-15T10:30:00Z"
+      "lastUpdated": "2026-12-22T00:00:00Z"
     },
     {
       "id": "bday9005",
