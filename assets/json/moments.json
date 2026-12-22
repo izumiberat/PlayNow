@@ -55,7 +55,7 @@
      "es": "Cucú con la manta: desde el sofá o el suelo, tápate la cara con una manta y luego «¡cucú!». Repite mientras se ría.",
      "ar": "لعبة البطانية: وأنتم مستلقون، غطّوا وجهكم ببطانية، ثم «ها أنا!». أعيدوها ما دام يضحك.",
      "uk": "Ку-ку під ковдрою: лежачи, сховайте обличчя під плед, а потім — «Ку-ку!». Повторюйте, поки дитина сміється.",
-     "fa": "بکو زیر کمپل: دراز کشیده، روی خود را زیر کمپل پنهان کنید، بعد «بکو!». تا وقتی می‌خندد تکرار کنید.",
+     "fa": "دالی زیر کمپل: دراز کشیده، روی خود را زیر کمپل پنهان کنید، بعد «دالی!». تا وقتی می‌خندد تکرار کنید.",
      "tr": "Battaniyeli ce-e: uzanmışken yüzünüzü battaniyeyle örtün, sonra “Ce-e!” O güldükçe yeniden yapın.",
      "pt": "Cucu de manta: já no sofá, esconda a cara debaixo de uma manta e depois «Cucu!». Repita enquanto ela se rir."
     },
@@ -267,7 +267,7 @@
      "ar": "غنّوا اسمه على لحن أغنية يعرفها، ثم اسمكم، ثم اسم القطة أو الدمية.",
      "uk": "Проспівайте ім’я дитини на мелодію знайомої їй пісеньки, потім своє, потім ім’я собаки чи улюбленої іграшки.",
      "fa": "نامش را به آهنگ یک ترانه که بلد است بخوانید، بعد نام خود را، بعد نام سگ یا گُدی‌اش را.",
-     "tr": "Onun adını bildiği bir çocuk şarkısının ezgisiyle söyleyin, sonra sizinkini, sonra köpeğin ya da oyuncak ayının adını.",
+     "tr": "Bildiği bir çocuk şarkısının ezgisine onun adını koyup söyleyin, sonra sizinkini, sonra köpeğin ya da oyuncak ayının adını.",
      "pt": "Cante o nome da criança com a música de uma canção que ela conhece, depois o seu, depois o do cão ou do boneco."
     },
     {
@@ -663,7 +663,7 @@
      "de": "Wenn du einen Tag lang eine Superkraft hättest, welche wäre es?",
      "es": "Si tuvieras un superpoder durante un día, ¿cuál sería?",
      "ar": "لو كانت لديك قوة خارقة ليوم واحد، فما هي؟",
-     "uk": "Якби ти мав чи мала суперсилу на один день, то яку?",
+     "uk": "Яку суперсилу тобі хотілося б мати на один день?",
      "fa": "اگر یک روز قدرت جادویی می‌داشتی، کدام می‌بود؟",
      "tr": "Bir günlüğüne süper gücün olsaydı hangisi olurdu?",
      "pt": "Se tivesses um superpoder durante um dia, qual seria?"
@@ -681,7 +681,7 @@
      "de": "Was hast du heute gelernt, das ich vielleicht nicht weiß?",
      "es": "¿Qué has aprendido hoy que yo quizá no sepa?",
      "ar": "ماذا تعلّمت اليوم وربما لا أعرفه أنا؟",
-     "uk": "Чого ти сьогодні навчився чи навчилася, чого я, може, не знаю?",
+     "uk": "Що нового було сьогодні, чого я, може, ще не знаю?",
      "fa": "امروز چه یاد گرفتی که شاید من ندانم؟",
      "tr": "Bugün benim belki de bilmediğim ne öğrendin?",
      "pt": "O que aprendeste hoje que eu talvez não saiba?"
@@ -697,7 +697,7 @@
      "de": "Wenn wir morgen alle verreisen würden, wohin würdest du fahren und warum?",
      "es": "Si mañana nos fuéramos todos de viaje, ¿adónde irías y por qué?",
      "ar": "لو سافرنا كلنا غدًا، فإلى أين تذهب ولماذا؟",
-     "uk": "Якби ми завтра всі поїхали в подорож, куди б ти хотів чи хотіла і чому?",
+     "uk": "Якби ми завтра всі поїхали в подорож, куди тобі хотілося б і чому?",
      "fa": "اگر فردا همه سفر می‌رفتیم، کجا می‌رفتی و چرا؟",
      "tr": "Yarın hep birlikte yolculuğa çıksak nereye giderdin, neden?",
      "pt": "Se fôssemos todos viajar amanhã, para onde ias e porquê?"
@@ -733,7 +733,7 @@
      "ar": "ما الذي يقلقك قليلًا هذه الأيام؟ (أصغوا، من دون محاولة حلّ كل شيء فورًا.)",
      "uk": "Що тебе зараз трохи хвилює? (Слухайте й не намагайтеся одразу все вирішити.)",
      "fa": "این روزها چه کمی پریشانت می‌سازد؟ (گوش بدهید، بدون این که همه چیز را فوری حل کنید.)",
-     "tr": "Bu aralar seni biraz ne strese sokuyor? (Dinleyin, her şeyi hemen çözmeye çalışmadan.)",
+     "tr": "Bu aralar seni biraz strese sokan ne? (Dinleyin, her şeyi hemen çözmeye çalışmadan.)",
      "pt": "O que é que te preocupa um pouco nesta altura? (Escute, sem tentar resolver tudo logo.)"
     },
     {
@@ -762,7 +762,7 @@
      "de": "Was soll ich an deinem Leben besser verstehen?",
      "es": "¿Qué te gustaría que entendiera mejor de tu vida?",
      "ar": "ما الذي تودّ أن أفهمه أكثر عن حياتك؟",
-     "uk": "Що б ти хотів чи хотіла, щоб я краще розумів чи розуміла у твоєму житті?",
+     "uk": "Що у твоєму житті мені варто розуміти краще?",
      "fa": "چه را دربارهٔ زندگی‌ات دوست داری که من بهتر بفهمم؟",
      "tr": "Hayatınla ilgili neyi daha iyi anlamamı isterdin?",
      "pt": "O que gostavas que eu percebesse melhor sobre a tua vida?"
@@ -777,7 +777,7 @@
      "de": "Was hast du in letzter Zeit gemacht, worauf du stolz bist?",
      "es": "¿Qué has hecho últimamente de lo que te sientas orgulloso?",
      "ar": "ما الشيء الذي فعلته مؤخرًا وتفخر به؟",
-     "uk": "Чим із того, що ти нещодавно зробив чи зробила, ти пишаєшся?",
+     "uk": "Чим зі своїх останніх справ ти пишаєшся?",
      "fa": "این روزها کدام کاری کرده‌ای که به آن افتخار می‌کنی؟",
      "tr": "Son zamanlarda yaptığın ve gurur duyduğun şey ne?",
      "pt": "O que fizeste há pouco tempo de que tens orgulho?"
@@ -808,7 +808,7 @@
      "es": "¿Dónde está?: esconde un trocito de comida bajo un vaso y levántalo: «¡Aquí está!». Luego lo esconde él.",
      "ar": "أين اللقمة؟ خبّئوا قطعة تحت كوب، ثم ارفعوه: «ها هي!». ثم يأتي دوره ليخبّئها.",
      "uk": "Ку-ку, шматочок: сховайте шматочок їжі під чашку, а потім підніміть: «Ось він!». Тепер ховає дитина.",
-     "fa": "بکو لقمه: یک لقمه را زیر گیلاس پنهان کنید، بعد بالا کنید: «اینه!». حالا نوبت اوست که پنهان کند.",
+     "fa": "دالی با لقمه: یک لقمه را زیر گیلاس پنهان کنید، بعد بالا کنید: «اینه!». حالا نوبت اوست که پنهان کند.",
      "tr": "Lokma saklambacı: bir lokmayı bardağın altına saklayın, sonra kaldırın: “İşte burada!” Saklama sırası onda.",
      "pt": "Cucu, pedacinho: esconda um pedaço debaixo de um copo e levante-o: «Cá está ele!». É a vez dele de o esconder."
     },
@@ -1067,7 +1067,7 @@
      "es": "Nana tarareada: mejilla con mejilla, tararea cada noche la misma melodía para que sienta vibrar tu voz.",
      "ar": "التهويدة الهامسة: خدًّا إلى خد، دندنوا دائمًا اللحن نفسه ليشعر باهتزاز صوتكم.",
      "uk": "Колискова без слів: щока до щоки, наспівуйте завжди ту саму мелодію, щоб дитина відчувала тремтіння вашого голосу.",
-     "fa": "لالایی زیر لب: روی به روی چسپیده، همیشه همان آهنگ را زیر لب بخوانید تا لرزش صدای شما را حس کند.",
+     "fa": "للوی زیر لب: رخسار به رخسار، همیشه همان آهنگ را زیر لب بخوانید تا لرزش صدای شما را حس کند.",
      "tr": "Mırıldanan ninni: yanak yanağa, hep aynı ezgiyi mırıldanın ki sesinizin titreşimini hissetsin.",
      "pt": "A canção de embalar trauteada: cara com cara, trauteie sempre a mesma melodia para ele sentir a vibração da sua voz."
     },
@@ -1211,7 +1211,7 @@
      "de": "Erzähl mir, wie du klein warst: Dein Kind stellt Fragen zu deiner Kindheit, du antwortest ehrlich.",
      "es": "Cuéntame tu infancia: te hace preguntas sobre cuando tenías su edad y tú contestas de verdad.",
      "ar": "احكِ لي عندما كنت صغيرًا: يسألكم أسئلة عن طفولتكم، وتجيبونه بصدق.",
-     "uk": "Розкажи, коли ти був малим чи була малою: дитина питає про ваше дитинство, а ви відповідаєте чесно.",
+     "uk": "Розкажи про своє дитинство: дитина питає, як вам жилося в її віці, а ви відповідаєте чесно.",
      "fa": "قصه کن وقتی خُرد بودی: نوبت اوست که از کودکی شما سؤال کند، شما راستش را جواب می‌دهید.",
      "tr": "Bana küçüklüğünü anlat: size çocukluğunuzla ilgili sorular sorma sırası onda, siz de gerçekten yanıtlayın.",
      "pt": "Conta-me de quando eras pequeno: é a vez de a criança lhe fazer perguntas sobre a sua infância, e o adulto responde a sério."
