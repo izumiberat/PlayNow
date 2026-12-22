@@ -4961,6 +4961,313 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0018",
+      "title": "Les tables qui rebondissent",
+      "description": "Le ballon va et vient entre vous : à chaque rebond, une réponse. Les tables entrent en rythme.",
+      "instructions": [
+        "1. Choisissez une seule table, celle du jour",
+        "2. Placez-vous face à face. Vous annoncez « 3 fois 4 » en envoyant le ballon avec un rebond",
+        "3. L'enfant l'attrape, répond, et vous le renvoie avec le calcul suivant : à vous de répondre",
+        "4. En cas d'hésitation, faites rebondir le ballon sur place, le temps de trouver ensemble"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Un ballon qui rebondit"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "On ne joue pas contre la montre : la vitesse vient toute seule. Trompez-vous de temps en temps, l'enfant sera ravi de vous corriger.",
+      "variations": [
+        "Sans ballon : une réponse à chaque saut à la corde ou à chaque marche d'escalier montée",
+        "Avec des mots à épeler : une lettre par rebond"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0019",
+      "title": "Vrai ou faux ? Courez !",
+      "description": "Un mur dit « vrai », l'autre dit « faux ». Vous lisez une phrase sur la leçon, l'enfant court toucher le bon mur.",
+      "instructions": [
+        "1. Choisissez deux murs qui se font face : l'un pour « vrai », l'autre pour « faux »",
+        "2. L'enfant se place au milieu. Lisez une phrase tirée de la leçon, juste ou fausse",
+        "3. Il court toucher le mur qu'il a choisi",
+        "4. Si la phrase est fausse, il la corrige avant de revenir au milieu",
+        "5. Après dix phrases, échangez : il invente les phrases et c'est vous qui courez"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "La leçon à réviser"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Dégagez le passage. On touche le mur de la main, sans foncer dedans.",
+      "parentTips": "Glissez une énormité de temps en temps : « Napoléon est arrivé en trottinette. » On rit, et on retient.",
+      "variations": [
+        "À plusieurs : tout le monde court en même temps, et chacun peut changer d'avis",
+        "Dans un petit espace : debout pour vrai, accroupi pour faux"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0020",
+      "title": "La marelle de la leçon",
+      "description": "Les mots de la leçon sont par terre. Vous donnez la définition, l'enfant saute sur le bon mot.",
+      "instructions": [
+        "1. Écrivez 6 à 10 mots de la leçon en gros, un par feuille : capitales, dates, vocabulaire, résultats",
+        "2. Étalez-les au sol, à un saut les uns des autres",
+        "3. Donnez une définition ou une question : l'enfant saute sur la réponse",
+        "4. Échangez les rôles : il pose les questions et vous sautez"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "Des feuilles et un feutre",
+        "Du ruban adhésif, ou une craie dehors"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Collez les feuilles au sol : elles glissent. Pieds nus ou en chaussures, pas en chaussettes.",
+      "parentTips": "Laissez l'enfant écrire les feuilles : il révise déjà. Retirez au fur et à mesure les mots qu'il connaît bien.",
+      "variations": [
+        "En langues : dites le mot en français, il saute sur sa traduction",
+        "Pour une phrase : il saute de mot en mot, dans le bon ordre"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0021",
+      "title": "La leçon en balade",
+      "description": "Un tour du quartier, et c'est l'enfant qui vous fait cours. Côte à côte, les mots viennent plus facilement.",
+      "instructions": [
+        "1. Avant de partir, l'enfant relit sa leçon et choisit trois choses à vous expliquer",
+        "2. Marchez, sans cahier. Il vous raconte la première avec ses mots",
+        "3. Posez de vraies questions : « Et pourquoi ? », « Tu me donnes un exemple ? »",
+        "4. S'il a un trou, notez-le simplement : vous regarderez ensemble au retour"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Vous êtes l'élève, pas l'examinateur. Expliquer à quelqu'un est une des meilleures façons de retenir. S'il a envie de parler d'autre chose, écoutez : la leçon peut attendre.",
+      "variations": [
+        "En allant à l'école ou à l'entraînement",
+        "S'il pleut : en cuisinant ou en pliant le linge"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0022",
+      "title": "Le prof qui se trompe",
+      "description": "Vous récitez la leçon… avec des erreurs. À chaque erreur repérée, l'enfant vous lance un coussin.",
+      "instructions": [
+        "1. L'enfant relit sa leçon et s'installe avec une réserve de coussins",
+        "2. Vous la récitez d'un air très sûr de vous, en y glissant des erreurs",
+        "3. Dès qu'il en repère une, il lance un coussin et donne la bonne réponse",
+        "4. Vous protestez, vous vérifiez dans le cahier… et vous devez bien admettre qu'il a raison"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "La leçon à réviser",
+        "Des coussins ou des chaussettes roulées"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Commencez par des erreurs énormes, puis de plus en plus discrètes. S'il en laisse passer une, redites-la avec un petit sourire.",
+      "variations": [
+        "Échangez : il récite en glissant trois erreurs, à vous de les trouver",
+        "Sans coussin : il crie « Objection ! »"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0023",
+      "title": "Le tour des devoirs",
+      "description": "Les maths à table, la lecture par terre, la poésie sur un pied : on change de place à chaque matière.",
+      "instructions": [
+        "1. Faites ensemble la liste des devoirs, une ligne par matière",
+        "2. L'enfant choisit un endroit pour chacune : la table, le tapis, debout au plan de travail, l'escalier",
+        "3. Il termine une étape, la raye, puis rejoint la suivante à sa façon : à reculons, à cloche-pied, en crabe",
+        "4. À la dernière étape, il vous montre ce dont il est le plus content"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Les devoirs du jour",
+        "Une feuille et un crayon",
+        "Un support rigide pour écrire partout"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Gardez la table pour ce qui demande une écriture soignée. Trois ou quatre étapes suffisent : trop de déplacements fatiguent aussi.",
+      "variations": [
+        "Avec un minuteur : 10 minutes par étape, puis on tourne",
+        "À deux enfants : chacun son circuit, et on se croise"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

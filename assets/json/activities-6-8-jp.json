@@ -5567,6 +5567,313 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0018",
+      "title": "九九でバウンド",
+      "description": "ボールを1回バウンドさせるたびに、答えを1つ。リズムに乗ると、九九はおぼえやすくなります。",
+      "instructions": [
+        "1. 今日の段を1つだけ決める",
+        "2. 向かい合って立ち、「さんし？」と言いながら、ワンバウンドでボールをわたす",
+        "3. 子どもはボールをとって答え、次の問題を出しながら返す。今度は大人が答える番",
+        "4. つまったら、その場でボールをつきながら、いっしょに考える"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "よくはずむボール"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "急がせなくて大丈夫。速さはあとからついてきます。大人がときどきまちがえると、よろこんで直してくれます。",
+      "variations": [
+        "ボールがないとき：なわとびを1回とぶごと、階段を1段のぼるごとに答えを1つ",
+        "ことばで：1回つくごとに1文字ずつ言う"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0019",
+      "title": "〇か×か、走れ！",
+      "description": "こちらの壁は「〇」、向かいの壁は「×」。習ったことについての文を聞いて、正しいと思うほうへ走ってタッチします。",
+      "instructions": [
+        "1. 向かい合った2つの壁を選び、「〇」と「×」に決める",
+        "2. 子どもはまん中に立つ。大人は、習った内容の文を1つ読む。正しい文でも、まちがった文でもよい",
+        "3. 子どもは、選んだほうの壁まで走ってタッチする",
+        "4. まちがった文だったら、正しく直してからまん中にもどる",
+        "5. 10問やったら交代。子どもが問題を作り、大人が走る"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "復習したいページ"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "通り道を片づけましょう。壁には手でタッチするだけで、ぶつからないように。",
+      "parentTips": "ときどき、とんでもない文をまぜてみましょう。「織田信長はキックボードでやって来た」など。笑ったことは、よくおぼえています。",
+      "variations": [
+        "何人かで：全員いっせいに走る。途中で考えを変えてもOK",
+        "せまい場所で：〇なら立つ、×ならしゃがむ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0020",
+      "title": "ことばジャンプ",
+      "description": "習ったことばを床にならべます。大人が意味を言ったら、子どもは合うことばにジャンプ。",
+      "instructions": [
+        "1. 習ったことばを6〜10個、1枚に1つずつ大きく書く。漢字、都道府県、年号、計算の答えなど",
+        "2. 1回のジャンプでとどくくらいの間をあけて、床にならべる",
+        "3. 意味や問題を言い、子どもは答えの紙にジャンプする",
+        "4. 役を交代。子どもが問題を出し、大人がとぶ"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "紙とペン",
+        "テープ（外なら、かわりにチョーク）"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "motor"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "紙はすべるので、テープで床にとめましょう。くつ下はぬいで、はだしで。",
+      "parentTips": "紙は子どもに書いてもらいましょう。それだけで復習になります。しっかりおぼえたことばは、少しずつへらしていきます。",
+      "variations": [
+        "英語で：日本語で言って、英語の紙にジャンプ",
+        "文づくり：正しい順番に、ことばからことばへとんでいく"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0021",
+      "title": "歩きながらミニ授業",
+      "description": "近所をひと回りするあいだ、子どもが先生です。ならんで歩くと、ことばが出やすくなります。",
+      "instructions": [
+        "1. 出かける前に教科書やノートを読み返し、説明することを3つ選ぶ",
+        "2. ノートは持たずに出発。1つ目を、自分のことばで話してもらう",
+        "3. 「どうして？」「たとえば？」と、本気で質問する",
+        "4. 思い出せないことがあっても大丈夫。おぼえておいて、帰ってからいっしょに見る"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "大人は生徒の役で、テストをする人ではありません。人に説明すると、とてもよくおぼえられます。別の話を始めたら、そちらを聞きましょう。勉強はあとでもできます。",
+      "variations": [
+        "学校や習いごとへ行く道で",
+        "雨の日は：料理をしたり、洗たく物をたたんだりしながら"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0022",
+      "title": "まちがい先生",
+      "description": "大人が、習ったことをまちがえながら話します。まちがいを見つけたら、クッションをポーン！",
+      "instructions": [
+        "1. 子どもは教科書やノートを読み返し、クッションを用意してすわる",
+        "2. 大人は自信まんまんに説明しながら、まちがいをまぜる",
+        "3. 見つけたらすぐにクッションを投げて、正しい答えを言う",
+        "4. 大人は「そんなはずは…」とノートをたしかめ、「まいりました」とみとめる"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "復習したいページ",
+        "クッション、またはまるめたくつ下"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "はじめは大げさなまちがいから、だんだん見つけにくく。見のがしたら、にやりとしながらもう一度言ってみましょう。",
+      "variations": [
+        "交代して：子どもが3つまちがえながら話し、大人がさがす",
+        "クッションがないとき：「異議あり！」とさけぶ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0023",
+      "title": "宿題ツアー",
+      "description": "算数はテーブルで、読書は床で、音読は片足で。教科ごとに場所をかえて進みます。",
+      "instructions": [
+        "1. 今日の宿題を、いっしょに1行ずつ書き出す",
+        "2. どこでやるかを子どもが決める。テーブル、カーペット、キッチンで立ったまま、階段など",
+        "3. 1つ終わったら線で消し、次の場所へ。後ろ歩き、ケンケン、カニ歩きなど、行き方は自由",
+        "4. 最後の場所で、いちばんよくできたところを見せてもらう"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "今日の宿題",
+        "紙とえんぴつ",
+        "どこでも書けるように、下じきやバインダー"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "ていねいに書くものは、テーブルで。場所は3〜4か所で十分です。移動が多すぎても、つかれてしまいます。",
+      "variations": [
+        "タイマーで：1か所10分ずつで交代",
+        "2人で：それぞれのコースを回り、途中ですれちがう"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }

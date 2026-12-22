@@ -2227,6 +2227,108 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0021",
+      "title": "La leçon en balade",
+      "description": "Un tour du quartier, et c'est l'enfant qui vous fait cours. Côte à côte, les mots viennent plus facilement.",
+      "instructions": [
+        "1. Avant de partir, l'enfant relit sa leçon et choisit trois choses à vous expliquer",
+        "2. Marchez, sans cahier. Il vous raconte la première avec ses mots",
+        "3. Posez de vraies questions : « Et pourquoi ? », « Tu me donnes un exemple ? »",
+        "4. S'il a un trou, notez-le simplement : vous regarderez ensemble au retour"
+      ],
+      "ageGroup": "13-16",
+      "duration": 15,
+      "location": "outdoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal"
+      ],
+      "skills": [
+        "academic",
+        "language"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Vous êtes l'élève, pas l'examinateur. Expliquer à quelqu'un est une des meilleures façons de retenir. S'il a envie de parler d'autre chose, écoutez : la leçon peut attendre.",
+      "variations": [
+        "En allant à l'école ou à l'entraînement",
+        "S'il pleut : en cuisinant ou en pliant le linge"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "h0022",
+      "title": "Le prof qui se trompe",
+      "description": "Vous récitez la leçon… avec des erreurs. À chaque erreur repérée, l'enfant vous lance un coussin.",
+      "instructions": [
+        "1. L'enfant relit sa leçon et s'installe avec une réserve de coussins",
+        "2. Vous la récitez d'un air très sûr de vous, en y glissant des erreurs",
+        "3. Dès qu'il en repère une, il lance un coussin et donne la bonne réponse",
+        "4. Vous protestez, vous vérifiez dans le cahier… et vous devez bien admettre qu'il a raison"
+      ],
+      "ageGroup": "13-16",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "La leçon à réviser",
+        "Des coussins ou des chaussettes roulées"
+      ],
+      "prep": "none",
+      "parentEnergy": "medium",
+      "kidEnergy": "medium",
+      "kidCount": "1-4",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "academic",
+        "cognitive"
+      ],
+      "specialNeeds": [
+        "adhd-friendly"
+      ],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Commencez par des erreurs énormes, puis de plus en plus discrètes. S'il en laisse passer une, redites-la avec un petit sourire.",
+      "variations": [
+        "Échangez : il récite en glissant trois erreurs, à vous de les trouver",
+        "Sans coussin : il crie « Objection ! »"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "bonding"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-22T00:00:00Z"
     }
   ]
 }
