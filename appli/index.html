@@ -236,7 +236,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
   <div class="top">
     <div class="brand" role="heading" aria-level="1"><img src="icon-192.png" alt="" width="32" height="32">Play Now</div>
     <select class="lang" id="lang0" aria-label="Langue / Language / 言語" hidden>
-      <option value="fr">FR</option><option value="en">EN</option><option value="ja">日本語</option><option value="de">DE</option><option value="es">ES</option><option value="ar">العربية</option>
+      <option value="fr">FR</option><option value="en">EN</option><option value="ja">日本語</option><option value="de">DE</option><option value="es">ES</option><option value="ar">العربية</option><option value="uk">Українська</option>
     </select>
   </div>
 
@@ -359,7 +359,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
       <button type="button" class="planbtn" data-go="games"><span class="e" aria-hidden="true">🎲</span><span><b data-t="tabGames"></b><small data-t="moreGames"></small></span></button>
       <label class="planbtn" for="lang"><span class="e" aria-hidden="true">🌐</span><span><b data-t="langLbl"></b></span>
         <select class="lang" id="lang" aria-label="Langue / Language / 言語">
-          <option value="fr">Français</option><option value="en">English</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="es">Español</option><option value="ar">العربية</option>
+          <option value="fr">Français</option><option value="en">English</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="es">Español</option><option value="ar">العربية</option><option value="uk">Українська</option>
         </select></label>
       <a class="planbtn" id="more-site" href="../" style="text-decoration:none;color:inherit"><span class="e" aria-hidden="true">🔗</span><span><b data-t="site"></b></span></a>
       <a class="planbtn" id="more-idea" href="../submit-activity.html?from=app" style="text-decoration:none;color:inherit"><span class="e" aria-hidden="true">✍️</span><span><b data-t="idea"></b></span></a>
@@ -700,10 +700,10 @@ Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k]
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
 function fillFrom(t,e){Object.keys(e).forEach(function(k){if(t[k]==null)t[k]=e[k];else if(e[k]&&typeof e[k]==='object'&&!Array.isArray(e[k]))fillFrom(t[k],e[k]);});}
 ['de','es'].forEach(function(l){fillFrom(T[l],T.en);});
-var FILE_LANG={fr:'fr',en:'en',ja:'jp',de:'de',es:'es',ar:'ar'};
+var FILE_LANG={fr:'fr',en:'en',ja:'jp',de:'de',es:'es',ar:'ar',uk:'uk'};
 // Languages for families who are learning French. Their menus are in assets/json/ui-<lang>.json, loaded only when needed.
 // Anything not translated yet shows in French, and translated ideas get a « Français » button (not shown in the other languages).
-var EXTRA={ar:{rtl:true,ui:null}};
+var EXTRA={ar:{rtl:true,ui:null},uk:{ui:null}};
 Object.keys(EXTRA).forEach(function(l){T[l]=JSON.parse(JSON.stringify(T.fr));});
 function mergeUi(t,u){Object.keys(u).forEach(function(k){if(u[k]&&typeof u[k]==='object'&&!Array.isArray(u[k])&&t[k])mergeUi(t[k],u[k]);else t[k]=u[k];});}
 function loadUi(){var l=S.lang,e=EXTRA[l];if(!e)return Promise.resolve();
@@ -937,7 +937,7 @@ function timeIdea(k){
 var speaking=false,speakId=0,speakParts=[];
 function nativeSpeech(){return !!(window.pnApp&&window.pnApp.speech&&window.ReactNativeWebView);}
 function canSpeak(){return nativeSpeech()||('speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined');}
-var VOICE_LANG={fr:'fr-FR',en:'en-GB',ja:'ja-JP',de:'de-DE',es:'es-ES',ar:'ar-SA'};
+var VOICE_LANG={fr:'fr-FR',en:'en-GB',ja:'ja-JP',de:'de-DE',es:'es-ES',ar:'ar-SA',uk:'uk-UA'};
 // Most natural voice first: installed "enhanced/premium" voices, then the phone's default for the language.
 function pickVoice(lang){try{var vs=speechSynthesis.getVoices()||[],want=VOICE_LANG[lang],base=want.slice(0,2);
   var same=vs.filter(function(v){return v.lang&&v.lang.replace('_','-').slice(0,2).toLowerCase()===base;});if(!same.length)return null;
