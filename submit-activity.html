@@ -60,6 +60,9 @@ input:focus,textarea:focus,select:focus{outline:3px solid #f4b860;outline-offset
 .gotcha{position:absolute;left:-5000px}
 footer{background:#2b2d42;color:#d9dbe4;padding:24px 0;font-size:.92rem;text-align:center}
 footer a{color:#fff}
+@media (max-width:370px){.langs:has(.lang-more:not([hidden])) button{padding:6px 4px;font-size:.8rem}}
+[dir=rtl] .gotcha{left:auto;right:0;width:1px;height:1px;opacity:0;pointer-events:none}
+[dir=rtl] input[type=email]{direction:ltr;text-align:right}
 </style>
 </head>
 <body>
@@ -75,6 +78,11 @@ footer a{color:#fff}
       <button type="button" data-lang="ja" lang="ja">日本語</button>
       <button type="button" data-lang="de" lang="de" class="lang-more" hidden>DE</button>
       <button type="button" data-lang="es" lang="es" class="lang-more" hidden>ES</button>
+      <button type="button" data-lang="ar" lang="ar" class="lang-more" hidden>العربية</button>
+      <button type="button" data-lang="uk" lang="uk" class="lang-more" hidden>УКР</button>
+      <button type="button" data-lang="fa" lang="fa" class="lang-more" hidden>دری</button>
+      <button type="button" data-lang="tr" lang="tr" class="lang-more" hidden>TR</button>
+      <button type="button" data-lang="pt" lang="pt" class="lang-more" hidden>PT</button>
     </div>
   </div>
 </header>
@@ -229,18 +237,23 @@ var T={
 };
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
 var params=new URLSearchParams(location.search);
-function pick(){var p=params.get('lang');if(T[p])return p;var s=store('play.lang');if(T[s])return s;
+// Languages for families learning French (same list as the app): their texts are loaded only when one of them is chosen.
+var EXTRA={ar:{rtl:true},uk:{},fa:{rtl:true},tr:{},pt:{}},SUBJ={ar:'AR',uk:'UK',fa:'FA',tr:'TR',pt:'PT'};
+function loadLang(l){if(T[l])return Promise.resolve(true);
+  return fetch('assets/json/site-'+l+'.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){
+    var x=d.submit;Object.keys(T.en).forEach(function(k){if(x[k]==null)x[k]=T.en[k];});x.subject='Play Now : nouvelle idée de jeu ('+SUBJ[l]+')';T[l]=x;APPBACK[l]=x.appBack;return true;}).catch(function(){return false;});}
+function pick(){var p=params.get('lang');if(T[p]||EXTRA[p])return p;var s=store('play.lang');if(T[s]||EXTRA[s])return s;
   var n=(navigator.languages&&navigator.languages[0]||navigator.language||'fr').toLowerCase();
-  if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';if(n.indexOf('de')===0)return 'de';if(n.indexOf('es')===0)return 'es';return 'en';}
-// Languages only the app has (families learning French): going back to the app keeps them, unless another language was chosen here.
-var APP_ONLY=['ar','uk','fa','tr','pt'],picked=false;
-function appLang(){var s=store('play.lang');if(picked||T[s])return lang;if(APP_ONLY.indexOf(s)>=0)return s;
-  var n=(navigator.languages&&navigator.languages[0]||navigator.language||'').toLowerCase().slice(0,2);return APP_ONLY.indexOf(n)>=0?n:lang;}
+  if(n.indexOf('fr')===0)return 'fr';if(n.indexOf('ja')===0)return 'ja';if(n.indexOf('de')===0)return 'de';if(n.indexOf('es')===0)return 'es';return EXTRA[n.slice(0,2)]?n.slice(0,2):'en';}
+// Going back to the app keeps the language chosen there, unless another language was chosen here.
+var picked=false;
+function appLang(){var s=store('play.lang');if(picked||(s&&!EXTRA[s]))return lang;if(EXTRA[s])return s;
+  var n=(navigator.languages&&navigator.languages[0]||navigator.language||'').toLowerCase().slice(0,2);return EXTRA[n]?n:lang;}
 var fromApp=params.get('from')==='app'||/PlayNow(Android|iOS)/.test(navigator.userAgent);
 var APPBACK={fr:"Retour à l'appli",en:"Back to the app",ja:"アプリにもどる",de:"Zurück zur App",es:"Volver a la app"};
 var lang=pick(), $=function(id){return document.getElementById(id);};
 function apply(){
-  var L=T[lang];document.documentElement.lang=lang;document.title=L.doc;
+  var L=T[lang];document.documentElement.lang=lang;document.documentElement.dir=EXTRA[lang]&&EXTRA[lang].rtl?'rtl':'ltr';document.title=L.doc;
   document.querySelectorAll('[data-i18n]').forEach(function(e){var v=L[e.getAttribute('data-i18n')];if(typeof v==='string')e.textContent=v;});
   document.querySelectorAll('[data-ph]').forEach(function(e){e.placeholder=L[e.getAttribute('data-ph')];});
   document.querySelectorAll('[data-age]').forEach(function(e){e.textContent=L.ages[e.getAttribute('data-age')];});
@@ -249,9 +262,9 @@ function apply(){
   $('lang-field').value=lang;document.querySelector('[name=_subject]').value=L.subject;
   // Opened from the app (Plus > Proposer une idée, or inside the Android/iPhone app): every "back" link returns to the app
   document.querySelectorAll('a[data-home]').forEach(function(a){a.href=fromApp?'appli/?lang='+appLang():'./?lang='+lang;});
-  if(fromApp){var ab=APPBACK[lang]||APPBACK.en;document.querySelectorAll('[data-i18n="back"]').forEach(function(e){e.textContent='← '+ab;});document.querySelectorAll('[data-i18n="backBtn"]').forEach(function(e){e.textContent=ab;});}
+  if(fromApp){var ab=APPBACK[lang]||APPBACK.en;document.querySelectorAll('[data-i18n="back"]').forEach(function(e){e.textContent=(document.documentElement.dir==='rtl'?'→ ':'← ')+ab;});document.querySelectorAll('[data-i18n="backBtn"]').forEach(function(e){e.textContent=ab;});}
 }
-document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){lang=b.dataset.lang;picked=true;store('play.lang',lang);apply();});});
+document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.lang;picked=true;loadLang(l).then(function(ok){if(!ok)return;lang=l;store('play.lang',l);apply();});});});
 function showErr(msg,focus){var e=$('err');e.textContent=msg;e.hidden=false;if(focus)focus.focus();}
 $('form').addEventListener('submit',function(ev){
   ev.preventDefault();var f=this,L=T[lang];$('err').hidden=true;
@@ -266,7 +279,7 @@ $('form').addEventListener('submit',function(ev){
     .then(function(){btn.disabled=false;btn.textContent=L.send;apply();});
 });
 $('again').addEventListener('click',function(){$('done').hidden=true;$('form').hidden=false;$('title').focus();});
-apply();
+loadLang(lang).then(function(ok){if(!ok)lang='en';apply();});
 })();
 </script>
 </body>

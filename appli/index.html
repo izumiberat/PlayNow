@@ -720,7 +720,7 @@ var LANG_NAMES={ja:{fr:'japonais',en:'Japanese',de:'Japanisch',es:'japonés'},ar
 function nameLangs(){var u=EXTRA[S.lang]?'fr':S.lang;document.querySelectorAll('select.lang').forEach(function(e){e.classList.toggle('named',!!EXTRA[S.lang]);});document.querySelectorAll('select.lang option').forEach(function(o){var n=LANG_NAMES[o.value];if(!n)return;
   if(!o.own)o.own=o.textContent;o.textContent=n[u]?'\u200e'+o.own+' ('+n[u]+')':o.own;});}// the mark keeps Arabic script and the name in the same order in every list
 function dateLang(){return S.lang==='ja'?'ja-JP':S.lang==='ar'?'ar-u-nu-latn':S.lang==='fa'?'fa-AF-u-ca-gregory-nu-latn':S.lang;}
-// The website and the idea form are not translated into the EXTRA languages: open them in French
+// French pages of other websites also suit readers of the EXTRA languages
 function siteLang(){return EXTRA[S.lang]?'fr':S.lang;}
 var AGES=['0-2','3-5','6-8','9-12','13-16'];
 var ICON={bonding:'💖',sensory:'🌈',calm:'😌',quick:'🚀',energy:'🔥',pretend:'🎭',learning:'📚',family:'🎪',alone:'🧒',challenge:'🏆',friends:'👫'};
@@ -843,7 +843,7 @@ function applyLang(){
   document.querySelectorAll('[data-gp]').forEach(function(b){b.textContent=l.gp[b.dataset.gp];});$('gpcard-x').setAttribute('aria-label',l.gpHide);
   $('lang0').value=S.lang;$('refine-s').textContent=refineLbl();$('s-close').setAttribute('aria-label',l.close);
   $('plan-again').textContent=l.again;$('s-next').textContent=l.next;
-  $('site-link').href='../?lang='+siteLang();$('more-site').href='../?lang='+siteLang();$('more-idea').href=$('foot-idea').href='../submit-activity.html?from=app&lang='+siteLang();
+  $('site-link').href='../?lang='+S.lang;$('more-site').href='../?lang='+S.lang;$('more-idea').href=$('foot-idea').href='../submit-activity.html?from=app&lang='+S.lang;
   document.querySelector('[data-sl="all"]').textContent=l.slAll;
   $('q').placeholder=l.qPh;$('q').setAttribute('aria-label',l.qPh.replace(/^🔍\s*/,''));if($('q').value)runSearch();
   var ua=navigator.userAgent;$('fc-ios').hidden=/Android/.test(ua);$('fc-and').hidden=/iPhone|iPad|PlayNowiOS/.test(ua);
