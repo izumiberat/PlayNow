@@ -517,7 +517,7 @@ footer li{margin-bottom:6px}
       <ul>
         <li><a href="https://seniors.izutech.fr/" data-i18n="foot.seniors">Aide numérique à domicile pour seniors (Pau)</a></li>
         <li><a href="https://izutech.fr/" data-i18n="foot.izutech">IzuTech : automatisation IA pour les PME</a></li>
-        <li><a href="confidentialite.html" data-href-fr="confidentialite.html" data-href-other="privacy-policy.html" data-i18n="foot.privacy">Confidentialité</a> · <a href="support.html" id="help-link" data-i18n="foot.support">Aide sur l'appli</a></li>
+        <li><a href="privacy-policy.html" id="privacy-link" data-i18n="foot.privacy">Confidentialité</a> · <a href="support.html" id="help-link" data-i18n="foot.support">Aide sur l'appli</a></li>
       </ul>
     </div>
   </div>
@@ -805,7 +805,7 @@ function applyLang(){
     var v = L[el.getAttribute('data-i18n')]; if (typeof v === 'string') el.textContent = v;
   });
   // Some resources have French pages: link to them in French, and in the five languages of families learning French.
-  $('help-link').href = 'support.html?lang=' + state.lang;
+  $('help-link').href = 'support.html?lang=' + state.lang; $('privacy-link').href = 'privacy-policy.html?lang=' + state.lang;
   document.querySelectorAll('[data-href-fr]').forEach(function(a){ a.href = state.lang==='fr' || EXTRA[state.lang] ? a.dataset.hrefFr : a.dataset.hrefOther; });
   var nl = EXTRA[state.lang] ? 'fr' : state.lang;
   document.querySelectorAll('[data-own]').forEach(function(b){
