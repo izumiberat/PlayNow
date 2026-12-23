@@ -708,7 +708,8 @@ var CAT_TEST = {
   pretend:function(f){ return has(f.tags,'pretend-play'); },
   learning:function(f){ return has(f.skills,'cognitive')||has(f.skills,'academic'); },
   family:function(f){ return f.kidCount!=='1' && (f.supervision==='minimal'||f.supervision==='active'); },
-  alone:function(f){ return /^1/.test(f.kidCount) && (f.supervision==='independent'||f.supervision==='minimal'); },
+  // "solo" in the English file marks the ideas a child can do alone. kidCount only counts the children: "1" still needs the adult.
+  alone:function(f){ return f.solo===true; },
   challenge:function(f){ return Number(f.difficulty)>=3; },
   friends:function(f){ return f.kidCount!=='1' && (f.supervision==='independent'||f.supervision==='minimal'); },
   surprise:function(){ return true; }

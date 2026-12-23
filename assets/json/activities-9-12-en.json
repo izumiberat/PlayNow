@@ -790,6 +790,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -844,6 +845,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "medium",
       "noiseLevel": "quiet",
       "situations": [
@@ -1052,6 +1054,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -1352,6 +1355,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -1452,6 +1456,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -2130,6 +2135,7 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -2299,6 +2305,7 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "low",
       "noiseLevel": "moderate",
       "situations": [
@@ -2520,6 +2527,7 @@
       "kidEnergy": "medium",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
