@@ -1161,7 +1161,7 @@
       "materials": [],
       "prep": "簡単",
       "parentEnergy": "中程度",
-      "kidEnergy": "高い",
+      "kidEnergy": "medium",
       "kidCount": "2-4",
       "supervision": "要見守り",
       "messLevel": "少なめ",
@@ -2354,7 +2354,7 @@
       "prep": "必要なし",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "静か",
@@ -3215,7 +3215,6 @@
         "car-ride"
       ],
       "skills": [
-        "cognitive",
         "emotional"
       ],
       "specialNeeds": [
@@ -3963,7 +3962,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -5536,8 +5535,7 @@
       ],
       "skills": [
         "social",
-        "emotional",
-        "cognitive"
+        "emotional"
       ],
       "specialNeeds": [
         "quiet-child-friendly"
@@ -5694,7 +5692,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -5806,7 +5804,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -6246,7 +6244,7 @@
       "prep": "none",
       "parentEnergy": "medium",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -6409,7 +6407,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -6726,6 +6724,313 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "s0001",
+      "title": "10個のまるが大変身",
+      "description": "紙にかいた10個のまるが、太陽、タイヤ、ハリネズミに大変身。最後に当てるのは大人です。",
+      "instructions": [
+        "1. コップやふたを使って、紙に10個のまるをいっしょにかく",
+        "2. ここからは子どもひとりで。まるをひとつずつ、ちがうものに変身させる",
+        "3. どんなアイデアも正解。へんてこなものほど大歓迎",
+        "4. できたら大人に見せに来る。何の絵か、大人がひとつずつ当てる"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "紙とえんぴつ",
+        "コップやふた"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "waiting-room",
+        "restaurant",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "手が止まっても、答えは言わずに。「このまる、ころがるとしたら？」と聞くだけで十分です。",
+      "variations": [
+        "まるのかわりに、四角や三角で",
+        "テーマをひとつに：動物だけ、食べものだけ"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0002",
+      "title": "トランプの時計",
+      "description": "昔からある、ひとり用のトランプ遊び。カードで時計を作り、4枚目のキングが出る前に完成をめざします。",
+      "instructions": [
+        "1. 52枚をよくまぜ、裏向きに4枚ずつ13の山を作る。12の山は時計の数字のように丸く、残りの1つは真ん中に",
+        "2. 子どもが真ん中の山の一番上をめくり、その数字の時刻の山の下に、表向きで入れる。A＝1、J＝11、Q＝12、K＝真ん中",
+        "3. 次は、その山の一番上の裏向きのカードをめくる。これをくり返す",
+        "4. 4枚目のキングが出たら終わり。そのとき全部のカードが表になっていたら、大成功！",
+        "5. 何時がそろったか、大人に報告しに来る"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "トランプ（ジョーカーなしの52枚）"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "最初の1回はいっしょに。あとは子どもにまかせましょう。運だけのゲームなので、なかなか成功しないのがふつうです。",
+      "variations": [
+        "始める前に、いくつの時刻がそろうか予想する",
+        "大きな時計の絵をかいて、その上に山を置く"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cognitive",
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0003",
+      "title": "かべ当てボール",
+      "description": "かべとボールがあれば、ひとりでも楽しめる昔ながらの遊び。技がどんどんおもしろくなります。",
+      "instructions": [
+        "1. まず大人がお手本。ボールをかべに投げて、はね返ってきたら受けとめる",
+        "2. 子どもは、受けとめる前に技を入れる。手をたたく、ひざをさわる、くるっと回るなど",
+        "3. できたら、もっとむずかしい技を考える",
+        "4. いちばんの技ができたら、大人を呼んで発表。そのあとは大人もチャレンジ"
+      ],
+      "ageGroup": "6-8",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "よくはずむボール"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "窓のないかべで、道路からはなれた場所を選びましょう。",
+      "parentTips": "大人の失敗もショーのうち。思いきり派手に失敗しましょう。",
+      "variations": [
+        "はじめは、地面で1回バウンドさせてから受けとめる",
+        "片手だけで、またはわらべうたのリズムに合わせて"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0004",
+      "title": "自分だけのダンス",
+      "description": "好きな曲をえらんで、ふりつけをひとつずつ考えます。初公開のお客さんは、大人です。",
+      "instructions": [
+        "1. 子どもが好きな曲をえらび、大人がかける",
+        "2. 動きを4つ考えて、つなげてみる",
+        "3. ひとりで練習。ひみつにしたいなら、ドアをしめて",
+        "4. いよいよ本番。拍手をしたら、動きをひとつ教えてもらう"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "直したり、点をつけたりしなくて大丈夫。「くるっと回るところ、もう一回見せて」のひとことで、ちゃんと見ていたことが伝わります。",
+      "variations": [
+        "小道具を使って：スカーフ、ぼうし、木のスプーン",
+        "音楽なしで、足音だけのダンス"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0005",
+      "title": "今夜のメニュー",
+      "description": "今夜は、おうちがレストラン。子どもがメニューとテーブルを用意し、大人はお客さんになります。",
+      "instructions": [
+        "1. 今夜のごはんは何か、子どもに教える。ただのパスタでも大丈夫",
+        "2. 子どもがメニューを書く（絵でもOK）。「黄金バターの王さまマカロニ」のように、高級レストラン風の名前で",
+        "3. みんなの名前カードを作り、テーブルをかざる",
+        "4. 席についたら、大人はメニューを読みあげて、まじめな顔で注文する"
+      ],
+      "ageGroup": "6-8",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "紙とえんぴつ、色えんぴつ"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "language",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "字のまちがいは気にしないで。メニューをとっておくと、すてきな思い出になります。",
+      "variations": [
+        "週末の朝ごはんメニュー",
+        "ぬいぐるみのためのレストラン"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "art"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0006",
+      "title": "ビー玉すべり台",
+      "description": "紙の芯とテープで、ビー玉を下まで届けます。ためして、飛び出して、また直して。",
+      "instructions": [
+        "1. 紙の芯を何本か、いっしょにたて半分に切る",
+        "2. かべに立てかけた大きな段ボールに、子どもが芯をななめにはる。上から下へつながるように",
+        "3. ビー玉をころがして、どこで飛び出すかを見て直す",
+        "4. 下まで届いたら大人を呼んで、正式な「第1回スタート」"
+      ],
+      "ageGroup": "6-8",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "トイレットペーパーなどの芯",
+        "大きな段ボール",
+        "テープとはさみ",
+        "ビー玉"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "science",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "ビー玉は、3才未満の子の手が届かないところにしまいましょう。",
+      "parentTips": "つい直してあげたくなっても、ぐっとがまん。「ビー玉、どこから出ちゃう？」と聞いてみましょう。",
+      "variations": [
+        "できるだけゆっくりころがるコースにする",
+        "ゴールに金属のコップを置いて、最後に「チン！」"
+      ],
+      "source": "traditional",
+      "tags": [
+        "building",
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
     }
   ]
 }

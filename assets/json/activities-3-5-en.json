@@ -21,7 +21,7 @@
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "quiet",
@@ -175,6 +175,7 @@
       "kidEnergy": "high",
       "kidCount": "any",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -443,7 +444,8 @@
       ],
       "source": "reggio-emilia",
       "tags": [
-        "nature"
+        "nature",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -522,6 +524,7 @@
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "medium",
       "noiseLevel": "quiet",
       "situations": [
@@ -571,6 +574,7 @@
       "kidEnergy": "medium",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -643,7 +647,8 @@
       ],
       "source": "montessori",
       "tags": [
-        "academic"
+        "academic",
+        "movement"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -719,6 +724,7 @@
       "kidEnergy": "high",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -742,7 +748,8 @@
       ],
       "source": "original",
       "tags": [
-        "movement"
+        "movement",
+        "pretend-play"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -843,7 +850,7 @@
       ],
       "source": "original",
       "tags": [
-        "pretend-play"
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -890,7 +897,8 @@
       ],
       "source": "original",
       "tags": [
-        "movement"
+        "movement",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1301,7 +1309,8 @@
       "source": "waldorf",
       "tags": [
         "crafts",
-        "storytelling"
+        "storytelling",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1378,6 +1387,7 @@
       "kidEnergy": "medium",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "medium",
       "noiseLevel": "moderate",
       "situations": [
@@ -1477,6 +1487,7 @@
       "kidEnergy": "high",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -1645,7 +1656,8 @@
       ],
       "source": "montessori",
       "tags": [
-        "cognitive"
+        "cognitive",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1720,16 +1732,16 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "low",
       "noiseLevel": "moderate",
       "situations": [
         "rainy-day"
       ],
       "skills": [
-        "motor",
-        "cognitive"
+        "motor"
       ],
       "specialNeeds": [],
       "cost": "free",
@@ -2347,7 +2359,8 @@
       ],
       "source": "traditional",
       "tags": [
-        "pretend-play"
+        "pretend-play",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -2432,6 +2445,7 @@
       "kidEnergy": "medium",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "medium",
       "noiseLevel": "quiet",
       "situations": [
@@ -2780,7 +2794,8 @@
       "source": "traditional",
       "tags": [
         "bonding",
-        "sensory"
+        "sensory",
+        "pretend-play"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -2816,7 +2831,6 @@
       ],
       "skills": [
         "motor",
-        "cognitive",
         "social"
       ],
       "specialNeeds": [
@@ -2977,7 +2991,6 @@
         "birthday-party"
       ],
       "skills": [
-        "cognitive",
         "social"
       ],
       "specialNeeds": [],
@@ -2992,7 +3005,8 @@
       ],
       "source": "traditional",
       "tags": [
-        "social"
+        "social",
+        "movement"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -3072,6 +3086,7 @@
       "kidEnergy": "medium",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3189,8 +3204,7 @@
         "family"
       ],
       "skills": [
-        "motor",
-        "cognitive"
+        "motor"
       ],
       "specialNeeds": [
         "adhd-friendly"
@@ -3232,6 +3246,7 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3241,7 +3256,6 @@
         "sick-day"
       ],
       "skills": [
-        "cognitive",
         "sensory"
       ],
       "specialNeeds": [
@@ -3829,7 +3843,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -3886,6 +3900,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -4089,6 +4104,7 @@
       "kidEnergy": "high",
       "kidCount": "1-4",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -4140,6 +4156,7 @@
       "kidEnergy": "high",
       "kidCount": "2-4",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -4311,8 +4328,7 @@
       ],
       "skills": [
         "social",
-        "emotional",
-        "cognitive"
+        "emotional"
       ],
       "specialNeeds": [
         "quiet-child-friendly"
@@ -4473,6 +4489,7 @@
       "kidEnergy": "high",
       "kidCount": "2-4",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -4748,7 +4765,7 @@
       "prep": "none",
       "parentEnergy": "medium",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -4857,7 +4874,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",

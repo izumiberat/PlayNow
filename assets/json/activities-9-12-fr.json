@@ -259,7 +259,7 @@
       "tags": [
         "musique"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -305,7 +305,7 @@
       ],
       "source": "original",
       "tags": [],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -357,7 +357,7 @@
       "tags": [
         "art créatif"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -380,7 +380,7 @@
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimale",
       "messLevel": "faible",
       "noiseLevel": "calme",
@@ -407,7 +407,7 @@
       "tags": [
         "art"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -430,7 +430,7 @@
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimale",
       "messLevel": "faible",
       "noiseLevel": "calme",
@@ -532,7 +532,7 @@
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
@@ -716,7 +716,7 @@
       "tags": [
         "nature"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -923,7 +923,7 @@
       "tags": [
         "histoire"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -997,7 +997,7 @@
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
@@ -1026,7 +1026,7 @@
         "nature",
         "art"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -1176,7 +1176,7 @@
       "tags": [
         "temps calme"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -2619,7 +2619,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2669,7 +2669,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2720,7 +2720,7 @@
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "medium",
       "noiseLevel": "moderate",
@@ -2820,7 +2820,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2870,7 +2870,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -3168,7 +3168,7 @@
         "mouvement",
         "motor"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
     },
@@ -5138,7 +5138,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -5305,7 +5305,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -5911,7 +5911,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -6172,6 +6172,313 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "s0001",
+      "title": "Dix ronds à transformer",
+      "description": "Dix ronds sur une feuille, et chacun devient autre chose : un soleil, une roue, un hérisson. À la fin, c'est vous qui devinez.",
+      "instructions": [
+        "1. Tracez ensemble dix ronds sur une feuille, autour d'un verre ou d'un bouchon",
+        "2. L'enfant continue seul : il transforme chaque rond en quelque chose de différent",
+        "3. Toutes les idées comptent, surtout les plus bizarres",
+        "4. Quand il a fini, il vous apporte la feuille : à vous de deviner chaque dessin"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "Une feuille et un crayon",
+        "Un verre ou un bouchon"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "waiting-room",
+        "restaurant",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "S'il cale, ne donnez pas d'idée. Demandez seulement : « Et si ce rond savait rouler ? »",
+      "variations": [
+        "Des carrés ou des triangles à la place des ronds",
+        "Un seul thème : que des animaux, ou que des choses qui se mangent"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0002",
+      "title": "La réussite de l'horloge",
+      "description": "Un très vieux jeu de cartes pour une seule personne. Les cartes forment une horloge, qu'il faut remplir avant l'arrivée du quatrième roi.",
+      "instructions": [
+        "1. Mélangez 52 cartes et faites 13 tas de 4, faces cachées : 12 en cercle, comme les heures, et un au centre",
+        "2. L'enfant retourne la première carte du tas du centre et la glisse, face visible, sous le tas de son heure : as = 1, valet = 11, dame = 12, roi = centre",
+        "3. Il retourne ensuite la première carte cachée de ce tas-là, et ainsi de suite",
+        "4. Au quatrième roi, la partie s'arrête. Si toutes les cartes sont déjà retournées, c'est gagné !",
+        "5. Il vient vous dire quelles heures il a réussi à compléter"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "Un jeu de 52 cartes"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Faites la première partie ensemble, puis laissez-le jouer. On gagne rarement, et c'est normal : tout dépend de la chance.",
+      "variations": [
+        "Deviner avant de commencer combien d'heures seront complètes",
+        "Dessiner une grande horloge où poser les tas"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cognitive",
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0003",
+      "title": "La balle au mur",
+      "description": "Un mur, une balle, et des figures de plus en plus drôles. Un vieux jeu de cour de récré auquel on peut jouer tout seul.",
+      "instructions": [
+        "1. Montrez le principe : on lance la balle contre un mur et on la rattrape",
+        "2. L'enfant ajoute une figure avant de la rattraper : taper dans ses mains, toucher ses genoux, faire un tour",
+        "3. Une figure est réussie ? Il en invente une plus difficile",
+        "4. Il vous appelle pour la démonstration de sa meilleure figure. Ensuite, c'est à vous d'essayer"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "Une balle qui rebondit"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Choisissez un mur sans fenêtre, loin de la route.",
+      "parentTips": "Votre essai raté fait partie du spectacle : ratez avec panache.",
+      "variations": [
+        "Laisser la balle rebondir une fois au sol, pour commencer",
+        "D'une seule main, ou au rythme d'une comptine"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0004",
+      "title": "Ma danse à moi",
+      "description": "L'enfant choisit une chanson et invente sa danse, geste après geste. La première est pour vous.",
+      "instructions": [
+        "1. L'enfant choisit une chanson qu'il aime, et vous la lancez",
+        "2. Il invente quatre gestes, puis les enchaîne",
+        "3. Il répète seul, porte fermée s'il veut garder le secret",
+        "4. Place au spectacle : applaudissez, puis demandez-lui de vous apprendre un geste"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Pas besoin de corriger ni de noter. « Remontre-moi le moment où tu tournes » lui prouve que vous avez bien regardé.",
+      "variations": [
+        "Avec un accessoire : une écharpe, un chapeau, une cuillère en bois",
+        "Sans musique, au seul bruit des pas"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0005",
+      "title": "Le menu du soir",
+      "description": "Ce soir, la maison devient un restaurant. L'enfant prépare le menu et la table, et vous êtes le client.",
+      "instructions": [
+        "1. Dites à l'enfant ce qu'il y a à manger, même si ce sont des pâtes",
+        "2. Il écrit ou dessine le menu, avec des noms de grand restaurant : « Coquillettes royales au beurre doré »",
+        "3. Il fait un petit carton au nom de chacun et décore la table",
+        "4. À table, lisez le menu à voix haute et passez commande, très sérieusement"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "Du papier et des crayons"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "language",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "L'orthographe n'a aucune importance ici. Gardez le menu : il fera un joli souvenir.",
+      "variations": [
+        "Un menu de petit-déjeuner pour le week-end",
+        "Un restaurant pour les doudous"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "art"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0006",
+      "title": "Le toboggan à billes",
+      "description": "Des rouleaux en carton, du scotch, et une bille qui doit arriver jusqu'en bas. On essaie, elle s'échappe, on ajuste.",
+      "instructions": [
+        "1. Coupez ensemble quelques rouleaux en carton en deux, dans la longueur",
+        "2. L'enfant les scotche en pente sur un grand carton appuyé contre un mur, en descendant de l'un à l'autre",
+        "3. Il lâche la bille, regarde où elle s'échappe, et corrige",
+        "4. Quand elle arrive en bas, il vous appelle pour le grand lancer officiel"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Des rouleaux en carton",
+        "Un grand carton",
+        "Du scotch et des ciseaux",
+        "Une bille"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "science",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Rangez la bille hors de portée des enfants de moins de 3 ans.",
+      "parentTips": "Résistez à l'envie de réparer à sa place. Demandez plutôt : « Elle sort où, la bille ? »",
+      "variations": [
+        "La descente la plus lente possible",
+        "Un gobelet en métal à l'arrivée, pour le « ding ! » final"
+      ],
+      "source": "traditional",
+      "tags": [
+        "building",
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
     }
   ]
 }

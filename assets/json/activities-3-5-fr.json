@@ -21,7 +21,7 @@
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "nécessaire",
       "messLevel": "faible",
       "noiseLevel": "calme",
@@ -442,7 +442,8 @@
       ],
       "source": "reggio-emilia",
       "tags": [
-        "nature"
+        "nature",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -642,7 +643,8 @@
       ],
       "source": "montessori",
       "tags": [
-        "academic"
+        "academic",
+        "movement"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -741,7 +743,8 @@
       ],
       "source": "original",
       "tags": [
-        "movement"
+        "movement",
+        "pretend-play"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -842,7 +845,7 @@
       ],
       "source": "original",
       "tags": [
-        "pretend-play"
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -889,7 +892,8 @@
       ],
       "source": "original",
       "tags": [
-        "movement"
+        "movement",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1299,7 +1303,8 @@
       "source": "waldorf",
       "tags": [
         "crafts",
-        "storytelling"
+        "storytelling",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1643,7 +1648,8 @@
       ],
       "source": "montessori",
       "tags": [
-        "cognitive"
+        "cognitive",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1718,7 +1724,7 @@
       "prep": "none",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "faible",
       "noiseLevel": "modéré",
@@ -2341,7 +2347,8 @@
       ],
       "source": "traditionnel",
       "tags": [
-        "jeu-d'imagination"
+        "jeu-d'imagination",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -2774,7 +2781,8 @@
       "source": "traditionnel",
       "tags": [
         "complicité",
-        "sensoriel"
+        "sensoriel",
+        "pretend-play"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -2985,7 +2993,8 @@
       ],
       "source": "traditionnel",
       "tags": [
-        "social"
+        "social",
+        "movement"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -3181,8 +3190,7 @@
         "family"
       ],
       "skills": [
-        "motor",
-        "cognitive"
+        "motor"
       ],
       "specialNeeds": [
         "adhd-friendly"
@@ -3233,7 +3241,6 @@
         "sick-day"
       ],
       "skills": [
-        "cognitive",
         "sensory"
       ],
       "specialNeeds": [
@@ -3821,7 +3828,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -4303,8 +4310,7 @@
       ],
       "skills": [
         "social",
-        "emotional",
-        "cognitive"
+        "emotional"
       ],
       "specialNeeds": [
         "quiet-child-friendly"
@@ -4740,7 +4746,7 @@
       "prep": "none",
       "parentEnergy": "medium",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -4849,7 +4855,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",

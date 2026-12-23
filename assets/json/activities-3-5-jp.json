@@ -21,7 +21,7 @@
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "要見守り",
       "messLevel": "少なめ",
       "noiseLevel": "静か",
@@ -442,7 +442,8 @@
       ],
       "source": "reggio-emilia",
       "tags": [
-        "自然"
+        "自然",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -642,7 +643,8 @@
       ],
       "source": "montessori",
       "tags": [
-        "学力"
+        "学力",
+        "movement"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -741,7 +743,8 @@
       ],
       "source": "original",
       "tags": [
-        "運動遊び"
+        "運動遊び",
+        "pretend-play"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -842,7 +845,8 @@
       ],
       "source": "original",
       "tags": [
-        "ごっこ遊び"
+        "ごっこ遊び",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -889,7 +893,8 @@
       ],
       "source": "original",
       "tags": [
-        "運動遊び"
+        "運動遊び",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1299,7 +1304,8 @@
       "source": "waldorf",
       "tags": [
         "工作",
-        "お話作り"
+        "お話作り",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1643,7 +1649,8 @@
       ],
       "source": "montessori",
       "tags": [
-        "認知"
+        "認知",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1718,7 +1725,7 @@
       "prep": "なし",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "少なめ",
       "messLevel": "少なめ",
       "noiseLevel": "普通",
@@ -2341,7 +2348,8 @@
       ],
       "source": "traditional",
       "tags": [
-        "ごっこ遊び"
+        "ごっこ遊び",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -2774,7 +2782,8 @@
       "source": "traditional",
       "tags": [
         "ふれあい",
-        "感覚"
+        "感覚",
+        "pretend-play"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -2985,7 +2994,8 @@
       ],
       "source": "traditional",
       "tags": [
-        "社会性"
+        "社会性",
+        "movement"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -3181,8 +3191,7 @@
         "family"
       ],
       "skills": [
-        "motor",
-        "cognitive"
+        "motor"
       ],
       "specialNeeds": [
         "adhd-friendly"
@@ -3233,7 +3242,6 @@
         "sick-day"
       ],
       "skills": [
-        "cognitive",
         "sensory"
       ],
       "specialNeeds": [
@@ -3821,7 +3829,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -4303,8 +4311,7 @@
       ],
       "skills": [
         "social",
-        "emotional",
-        "cognitive"
+        "emotional"
       ],
       "specialNeeds": [
         "quiet-child-friendly"
@@ -4740,7 +4747,7 @@
       "prep": "none",
       "parentEnergy": "medium",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -4849,7 +4856,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",

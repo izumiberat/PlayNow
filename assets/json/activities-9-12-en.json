@@ -181,6 +181,7 @@
       "kidEnergy": "medium",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "high",
       "noiseLevel": "moderate",
       "situations": [
@@ -234,6 +235,7 @@
       "kidEnergy": "medium",
       "kidCount": "2-4",
       "supervision": "active",
+      "together": true,
       "messLevel": "low",
       "noiseLevel": "loud",
       "situations": [
@@ -259,7 +261,7 @@
       "tags": [
         "music"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -305,7 +307,7 @@
       ],
       "source": "original",
       "tags": [],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -357,7 +359,7 @@
       "tags": [
         "crafts"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -380,7 +382,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "quiet",
@@ -407,7 +409,7 @@
       "tags": [
         "art"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -430,8 +432,9 @@
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -485,6 +488,7 @@
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "medium",
       "noiseLevel": "moderate",
       "situations": [
@@ -532,7 +536,7 @@
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -716,7 +720,7 @@
       "tags": [
         "nature"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -790,6 +794,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -844,6 +849,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "medium",
       "noiseLevel": "quiet",
       "situations": [
@@ -896,6 +902,7 @@
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -923,7 +930,7 @@
       "tags": [
         "storytelling"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2025-08-11T00:00:00Z"
     },
@@ -997,8 +1004,9 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -1026,7 +1034,7 @@
         "nature",
         "art"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -1052,6 +1060,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -1102,6 +1111,7 @@
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -1176,7 +1186,7 @@
       "tags": [
         "quiet-time"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
     },
@@ -1252,6 +1262,7 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "independent",
+      "together": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -1300,6 +1311,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -1352,6 +1364,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -1452,6 +1465,7 @@
       "kidEnergy": "low",
       "kidCount": "1",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -1501,6 +1515,7 @@
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -1555,6 +1570,7 @@
       "kidEnergy": "medium",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -1667,6 +1683,7 @@
       "kidEnergy": "medium",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "medium",
       "noiseLevel": "moderate",
       "situations": [
@@ -1875,6 +1892,7 @@
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "low",
       "noiseLevel": "quiet",
       "situations": [
@@ -2130,6 +2148,7 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -2187,6 +2206,7 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -2299,6 +2319,8 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
+      "solo": true,
       "messLevel": "low",
       "noiseLevel": "moderate",
       "situations": [
@@ -2520,6 +2542,7 @@
       "kidEnergy": "medium",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "solo": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -2622,7 +2645,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2672,8 +2695,9 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -2723,7 +2747,7 @@
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "medium",
       "noiseLevel": "moderate",
@@ -2823,8 +2847,9 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -2873,8 +2898,9 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -2927,6 +2953,7 @@
       "kidEnergy": "medium",
       "kidCount": "2",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -2978,6 +3005,7 @@
       "kidEnergy": "medium",
       "kidCount": "2",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -3085,6 +3113,7 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "active",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3144,6 +3173,7 @@
       "kidEnergy": "medium",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -3173,7 +3203,7 @@
         "motor",
         "bonding"
       ],
-      "difficulty": 2,
+      "difficulty": 3,
       "popularity": 0.0,
       "lastUpdated": "2026-12-16T00:00:00Z"
     },
@@ -3526,6 +3556,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3579,6 +3610,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3633,6 +3665,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3689,6 +3722,7 @@
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -3739,6 +3773,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3795,6 +3830,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3851,6 +3887,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -3904,6 +3941,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -3958,6 +3996,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
@@ -4011,6 +4050,7 @@
       "kidEnergy": "low",
       "kidCount": "2",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -4112,6 +4152,7 @@
       "kidEnergy": "high",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -5144,7 +5185,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -5203,6 +5244,7 @@
       "kidEnergy": "high",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -5258,6 +5300,7 @@
       "kidEnergy": "high",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -5311,7 +5354,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -5484,6 +5527,7 @@
       "kidEnergy": "low",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -5538,6 +5582,7 @@
       "kidEnergy": "low",
       "kidCount": "1-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "moderate",
       "situations": [
@@ -5598,6 +5643,7 @@
       "kidEnergy": "high",
       "kidCount": "2-4",
       "supervision": "minimal",
+      "together": true,
       "messLevel": "none",
       "noiseLevel": "loud",
       "situations": [
@@ -5917,7 +5963,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -6178,6 +6224,319 @@
       "difficulty": 1,
       "popularity": 0.0,
       "lastUpdated": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "s0001",
+      "title": "Ten Circles to Transform",
+      "description": "Ten circles on a sheet of paper, and each one becomes something else: a sun, a wheel, a hedgehog. At the end, you do the guessing.",
+      "instructions": [
+        "1. Draw ten circles together on a sheet of paper, around a glass or a bottle cap",
+        "2. The child carries on alone, turning each circle into something different",
+        "3. Every idea counts, especially the strangest ones",
+        "4. When they've finished, they bring you the sheet: you guess what each drawing is"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "any",
+      "materials": [
+        "A sheet of paper and a pencil",
+        "A glass or a bottle cap"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "solo": true,
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "waiting-room",
+        "restaurant",
+        "sick-day"
+      ],
+      "skills": [
+        "creative",
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "If they get stuck, don't offer an idea. Just ask: \"What if this circle could roll?\"",
+      "variations": [
+        "Squares or triangles instead of circles",
+        "One theme only: just animals, or just things to eat"
+      ],
+      "source": "traditional",
+      "tags": [
+        "art",
+        "quiet-time"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0002",
+      "title": "Clock Patience",
+      "description": "A very old card game for one. The cards make a clock face, and you have to fill it before the fourth king turns up.",
+      "instructions": [
+        "1. Shuffle 52 cards and deal 13 piles of 4, face down: 12 in a circle, like the hours, and one in the middle",
+        "2. The child turns over the top card of the middle pile and slides it, face up, under the pile for its hour: ace = 1, jack = 11, queen = 12, king = middle",
+        "3. Then they turn over the top face-down card of that pile, and so on",
+        "4. The fourth king ends the game. If every other card is already face up, they've won!",
+        "5. They come and tell you which hours they managed to complete"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "indoor",
+      "materials": [
+        "A pack of 52 cards"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "solo": true,
+      "messLevel": "none",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "sick-day"
+      ],
+      "skills": [
+        "cognitive"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Play the first game together, then leave them to it. Winning is rare, and that's normal: it's all down to luck.",
+      "variations": [
+        "Guess before starting how many hours will be complete",
+        "Draw a big clock to lay the piles on"
+      ],
+      "source": "traditional",
+      "tags": [
+        "cognitive",
+        "quiet-time"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0003",
+      "title": "Wall Ball",
+      "description": "A wall, a ball, and tricks that get funnier and funnier. An old playground game you can play all by yourself.",
+      "instructions": [
+        "1. Show how it works: throw the ball against a wall and catch it",
+        "2. The child adds a trick before catching it: clap, touch their knees, spin round",
+        "3. Managed it? They invent a harder one",
+        "4. They call you over to show off their best trick. Then it's your turn to try"
+      ],
+      "ageGroup": "9-12",
+      "duration": 10,
+      "location": "outdoor",
+      "materials": [
+        "A bouncy ball"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "high",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "solo": true,
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "park"
+      ],
+      "skills": [
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Choose a wall with no windows, away from the road.",
+      "parentTips": "Your failed attempt is part of the show: miss with style.",
+      "variations": [
+        "Let the ball bounce once on the ground, to start with",
+        "One hand only, or in time to a nursery rhyme"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0004",
+      "title": "My Very Own Dance",
+      "description": "The child picks a song and makes up a dance, one move at a time. You're invited to the first performance.",
+      "instructions": [
+        "1. The child picks a song they love, and you put it on",
+        "2. They invent four moves, then string them together",
+        "3. They practise alone, door closed if they want to keep it secret",
+        "4. Showtime: clap, then ask them to teach you one of the moves"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "indoor",
+      "materials": [],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "medium",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "solo": true,
+      "messLevel": "none",
+      "noiseLevel": "loud",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "creative",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "No need to correct or give marks. \"Show me that bit where you spin again\" proves you were really watching.",
+      "variations": [
+        "With a prop: a scarf, a hat, a wooden spoon",
+        "No music, just the sound of footsteps"
+      ],
+      "source": "traditional",
+      "tags": [
+        "movement",
+        "music",
+        "no-materials"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0005",
+      "title": "Tonight's Menu",
+      "description": "Tonight, home becomes a restaurant. The child prepares the menu and the table, and you're the customer.",
+      "instructions": [
+        "1. Tell the child what's for dinner, even if it's just pasta",
+        "2. They write or draw the menu, with fancy restaurant names: \"Royal Macaroni in Golden Butter\"",
+        "3. They make a little name card for everyone and decorate the table",
+        "4. At the table, read the menu aloud and place your order, very seriously"
+      ],
+      "ageGroup": "9-12",
+      "duration": 20,
+      "location": "indoor",
+      "materials": [
+        "Paper and pencils"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "solo": true,
+      "messLevel": "low",
+      "noiseLevel": "quiet",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family"
+      ],
+      "skills": [
+        "language",
+        "creative"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Spelling doesn't matter one bit here. Keep the menu: it will make a lovely souvenir.",
+      "variations": [
+        "A weekend breakfast menu",
+        "A restaurant for the cuddly toys"
+      ],
+      "source": "traditional",
+      "tags": [
+        "pretend-play",
+        "art"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "s0006",
+      "title": "The Marble Slide",
+      "description": "Cardboard tubes, tape, and a marble that has to make it to the bottom. Try, watch it escape, adjust.",
+      "instructions": [
+        "1. Cut a few cardboard tubes in half lengthways together",
+        "2. The child tapes them at a slope on a big piece of cardboard leaning against a wall, each one leading down to the next",
+        "3. They let the marble go, see where it escapes, and fix it",
+        "4. When it reaches the bottom, they call you for the grand official launch"
+      ],
+      "ageGroup": "9-12",
+      "duration": 30,
+      "location": "indoor",
+      "materials": [
+        "Cardboard tubes",
+        "A big piece of cardboard",
+        "Tape and scissors",
+        "A marble"
+      ],
+      "prep": "quick",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1",
+      "supervision": "minimal",
+      "solo": true,
+      "messLevel": "medium",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day"
+      ],
+      "skills": [
+        "cognitive",
+        "science",
+        "motor"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "Keep the marble out of reach of children under 3.",
+      "parentTips": "Resist the urge to fix it for them. Ask instead: \"Where does the marble come out?\"",
+      "variations": [
+        "The slowest run possible",
+        "A metal cup at the bottom, for the final \"ding!\""
+      ],
+      "source": "traditional",
+      "tags": [
+        "building",
+        "science"
+      ],
+      "difficulty": 2,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-23T00:00:00Z"
     }
   ]
 }

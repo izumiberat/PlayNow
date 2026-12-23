@@ -2650,6 +2650,129 @@
     "Yolculukta: kavanoz yerine bir zarf",
     "İstek kavanozu: her kâğıtta birlikte yapılacak bir şey"
    ]
+  },
+  {
+   "id": "s0001",
+   "title": "On daire, on sürpriz",
+   "description": "Bir kâğıtta on daire, her biri başka bir şeye dönüşüyor: güneş, tekerlek, kirpi. Sonunda tahmin etme sırası sizde.",
+   "instructions": [
+    "Bir bardağın ya da kapağın çevresinden geçerek kâğıda birlikte on daire çizin",
+    "Çocuk tek başına devam eder: her daireyi başka bir şeye dönüştürür",
+    "Her fikir olur, en tuhafları daha da iyi",
+    "Bitince kâğıdı size getirir: her resmin ne olduğunu siz bulun"
+   ],
+   "materials": [
+    "Bir kâğıt ve bir kalem",
+    "Bir bardak ya da kapak"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Takılırsa fikir vermeyin. Sadece sorun: “Peki bu daire yuvarlanabilseydi?”",
+   "variations": [
+    "Daire yerine kare ya da üçgen",
+    "Tek bir konu: yalnızca hayvanlar ya da yalnızca yiyecekler"
+   ]
+  },
+  {
+   "id": "s0002",
+   "title": "Saat pasyansı",
+   "description": "Tek kişilik, çok eski bir kart oyunu. Kartlar bir saat oluşturur ve dördüncü papaz çıkmadan saati tamamlamak gerekir.",
+   "instructions": [
+    "52 kartı karıştırın ve kapalı olarak dörder kartlık 13 deste yapın: 12’si saatler gibi daire şeklinde, biri ortada",
+    "Çocuk ortadaki destenin en üst kartını açar ve kartı açık olarak kendi saatinin destesinin altına koyar: as = 1, vale = 11, kız = 12, papaz = orta",
+    "Sonra o destenin en üstteki kapalı kartını açar ve böyle devam eder",
+    "Dördüncü papaz çıkınca oyun biter. Bütün kartlar açılmışsa kazanmıştır!",
+    "Sonunda gelip hangi saatleri tamamladığını size anlatır"
+   ],
+   "materials": [
+    "52’lik bir iskambil destesi"
+   ],
+   "safetyNotes": "",
+   "parentTips": "İlk oyunu birlikte oynayın, sonra onu kendi hâline bırakın. Kazanmak zordur ve bu normaldir: her şey şansa bağlı.",
+   "variations": [
+    "Başlamadan önce kaç saatin tamamlanacağını tahmin etmek",
+    "Desteleri üstüne koymak için büyük bir saat çizmek"
+   ]
+  },
+  {
+   "id": "s0003",
+   "title": "Duvar topu",
+   "description": "Bir duvar, bir top ve gittikçe komikleşen hareketler. Tek başına da oynanabilen eski bir okul bahçesi oyunu.",
+   "instructions": [
+    "Nasıl oynandığını gösterin: top duvara atılır ve geri tutulur",
+    "Çocuk topu tutmadan önce bir hareket ekler: el çırpmak, dizlerine dokunmak, kendi çevresinde dönmek",
+    "Başardı mı? Daha zorunu uydurur",
+    "En iyi hareketini göstermek için sizi çağırır. Sonra deneme sırası sizde"
+   ],
+   "materials": [
+    "İyi zıplayan bir top"
+   ],
+   "safetyNotes": "Penceresiz ve yoldan uzak bir duvar seçin.",
+   "parentTips": "Sizin beceremediğiniz deneme de gösterinin parçası: şöyle havalı bir şekilde kaçırın.",
+   "variations": [
+    "Başlangıçta topun yerde bir kez sekmesine izin vermek",
+    "Tek elle ya da bir tekerlemenin ritmiyle"
+   ]
+  },
+  {
+   "id": "s0004",
+   "title": "Benim dansım",
+   "description": "Çocuk bir şarkı seçer ve dansını adım adım kendisi yaratır. Siz de ilk gösteriye davetlisiniz.",
+   "instructions": [
+    "Çocuk sevdiği bir şarkı seçer, siz de açarsınız",
+    "Dört hareket uydurur, sonra bunları birbirine bağlar",
+    "Tek başına prova yapar, sır kalsın isterse kapıyı kapatır",
+    "Gösteri zamanı: alkışlayın, sonra size bir hareket öğretmesini isteyin"
+   ],
+   "materials": [],
+   "safetyNotes": "",
+   "parentTips": "Düzeltmeye ya da puan vermeye gerek yok. “Döndüğün yeri bir daha göstersene” demek, onu gerçekten izlediğinizi anlatır.",
+   "variations": [
+    "Bir aksesuarla: atkı, şapka, tahta kaşık",
+    "Müziksiz, yalnızca adım sesleriyle"
+   ]
+  },
+  {
+   "id": "s0005",
+   "title": "Bu akşamın menüsü",
+   "description": "Bu akşam ev bir restoran oluyor. Menüyü ve sofrayı çocuk hazırlıyor, müşteri de sizsiniz.",
+   "instructions": [
+    "Çocuğa yemekte ne olduğunu söyleyin, sadece makarna olsa bile",
+    "Çocuk menüyü lüks restoran adlarıyla yazar ya da çizer: “Altın tereyağlı kraliyet makarnası”",
+    "Herkes için küçük bir isim kartı yapar ve sofrayı süsler",
+    "Sofrada menüyü yüksek sesle okuyun ve büyük bir ciddiyetle sipariş verin"
+   ],
+   "materials": [
+    "Kâğıt ve kalemler"
+   ],
+   "safetyNotes": "",
+   "parentTips": "Yazım hatalarının burada hiç önemi yok. Menüyü saklayın: güzel bir hatıra olur.",
+   "variations": [
+    "Hafta sonu için bir kahvaltı menüsü",
+    "Peluş oyuncaklar için bir restoran"
+   ]
+  },
+  {
+   "id": "s0006",
+   "title": "Bilye kaydırağı",
+   "description": "Karton rulolar, bant ve en aşağıya varması gereken bir bilye. Dene, bilye kaçsın, düzelt.",
+   "instructions": [
+    "Birkaç karton ruloyu birlikte uzunlamasına ikiye kesin",
+    "Çocuk bunları duvara dayalı büyük bir kartona eğimli olarak bantlar, her biri bir sonrakine insin",
+    "Bilyeyi bırakır, nereden kaçtığına bakar ve düzeltir",
+    "Bilye aşağıya varınca büyük resmî açılış için sizi çağırır"
+   ],
+   "materials": [
+    "Karton rulolar",
+    "Büyük bir karton",
+    "Bant ve makas",
+    "Bir bilye"
+   ],
+   "safetyNotes": "Bilyeyi 3 yaşından küçük çocukların ulaşamayacağı bir yere kaldırın.",
+   "parentTips": "Onun yerine düzeltme isteğinize karşı koyun. Bunun yerine sorun: “Bilye nereden çıkıyor?”",
+   "variations": [
+    "Olabilecek en yavaş iniş",
+    "Sondaki “çın!” sesi için varışa metal bir bardak"
+   ]
   }
  ]
 }

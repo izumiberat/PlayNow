@@ -133,7 +133,8 @@
         "雨の日",
         "旅行中",
         "家族で",
-        "普段"
+        "普段",
+        "playdate"
       ],
       "skills": [
         "認知",
@@ -284,14 +285,15 @@
       "prep": "簡単",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "静か",
       "situations": [
         "お散歩",
         "旅行中",
-        "普段"
+        "普段",
+        "playdate"
       ],
       "skills": [
         "創造性",
@@ -456,7 +458,8 @@
       "situations": [
         "就寝前",
         "旅行中",
-        "家族で"
+        "家族で",
+        "playdate"
       ],
       "skills": [
         "科学",
@@ -621,7 +624,8 @@
       "situations": [
         "お散歩",
         "普段",
-        "公園"
+        "公園",
+        "playdate"
       ],
       "skills": [
         "社会性",
@@ -666,7 +670,7 @@
       "prep": "なし",
       "parentEnergy": "低い",
       "kidEnergy": "低い",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "最小限",
       "messLevel": "なし",
       "noiseLevel": "普通",
@@ -724,7 +728,8 @@
         "普段",
         "家族で",
         "雨の日",
-        "ビデオ通話"
+        "ビデオ通話",
+        "playdate"
       ],
       "skills": [
         "社会性",
@@ -779,7 +784,8 @@
         "待合室",
         "レストラン",
         "家族で",
-        "病児の日"
+        "病児の日",
+        "playdate"
       ],
       "skills": [
         "創造性",
@@ -831,7 +837,8 @@
       "situations": [
         "公園",
         "お散歩",
-        "旅行中"
+        "旅行中",
+        "playdate"
       ],
       "skills": [
         "認知",
@@ -936,7 +943,8 @@
       "situations": [
         "普段",
         "公園",
-        "雨の日"
+        "雨の日",
+        "playdate"
       ],
       "skills": [
         "運動"
@@ -1260,7 +1268,8 @@
         "レストラン",
         "待合室",
         "雨の日",
-        "普段"
+        "普段",
+        "playdate"
       ],
       "skills": [
         "運動"
@@ -1363,7 +1372,8 @@
         "お散歩",
         "旅行中",
         "普段",
-        "雨の日"
+        "雨の日",
+        "playdate"
       ],
       "skills": [
         "視覚",
@@ -1581,7 +1591,8 @@
       "situations": [
         "normal",
         "rainy-day",
-        "family"
+        "family",
+        "playdate"
       ],
       "skills": [
         "social",
@@ -1635,7 +1646,8 @@
       "noiseLevel": "moderate",
       "situations": [
         "normal",
-        "family"
+        "family",
+        "playdate"
       ],
       "skills": [
         "motor",
@@ -1687,7 +1699,8 @@
         "restaurant",
         "car-ride",
         "family",
-        "travel"
+        "travel",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1744,7 +1757,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1801,7 +1815,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1853,7 +1868,8 @@
         "waiting-room",
         "car-ride",
         "family",
-        "travel"
+        "travel",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1909,7 +1925,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -2372,7 +2389,8 @@
         "ビデオ通話",
         "旅行中",
         "病児の日",
-        "レストラン"
+        "レストラン",
+        "playdate"
       ],
       "skills": [
         "認知",
@@ -2628,7 +2646,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2684,7 +2702,8 @@
         "車移動",
         "待合室",
         "ビデオ通話",
-        "旅行中"
+        "旅行中",
+        "playdate"
       ],
       "skills": [
         "認知",
@@ -2730,7 +2749,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2884,7 +2903,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -2945,7 +2964,8 @@
         "雨の日",
         "旅行中",
         "待合室",
-        "ビデオ通話"
+        "ビデオ通話",
+        "playdate"
       ],
       "skills": [
         "認知",
@@ -3153,7 +3173,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -3329,7 +3349,8 @@
         "car-ride",
         "travel",
         "waiting-room",
-        "video-call"
+        "video-call",
+        "playdate"
       ],
       "skills": [
         "creative",
@@ -3866,7 +3887,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
