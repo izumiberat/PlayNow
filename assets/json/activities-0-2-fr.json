@@ -211,7 +211,7 @@
     {
       "id": "5",
       "title": "Rouler le ballon",
-      "description": "Un jeu simple de ballon pour interagir",
+      "description": "Le ballon va vers bébé, puis revient vers vous : votre première conversation sans mots",
       "instructions": [
         "1. Asseyez-vous face à bébé, à 1 à 2 mètres",
         "2. Faites rouler le ballon doucement vers lui",
@@ -262,7 +262,7 @@
     {
       "id": "6",
       "title": "Balade nature",
-      "description": "Exploration sensorielle de l'environnement extérieur",
+      "description": "Dehors, bébé regarde, sent et touche, et vous lui racontez ce que vous voyez",
       "instructions": [
         "1. Portez bébé ou promenez-le en poussette",
         "2. Montrez-lui des éléments naturels intéressants",
@@ -515,7 +515,7 @@
     {
       "id": "11",
       "title": "Batterie de cuisine",
-      "description": "Exploration sensorielle des sons avec des objets du quotidien",
+      "description": "Des casseroles, une cuillère, et vous deux en concert",
       "instructions": [
         "1. Disposez des casseroles et poêles sur le sol",
         "2. Montrez-lui comment taper avec des cuillères en bois",
@@ -569,7 +569,7 @@
     {
       "id": "12",
       "title": "Observer les nuages",
-      "description": "Activité calme en extérieur pour stimuler l'imagination",
+      "description": "Allongés côte à côte, on regarde passer les nuages et on raconte ce qu'on y voit",
       "instructions": [
         "1. Allongez-vous avec lui sur une couverture",
         "2. Montrez-lui les formes des nuages",
@@ -620,7 +620,7 @@
     {
       "id": "13",
       "title": "Bébé avion",
-      "description": "Simulation de vol en douceur",
+      "description": "Bébé vole sur vos tibias, et vous êtes face à face",
       "instructions": [
         "1. Allongez-vous sur le dos, genoux pliés",
         "2. Posez bébé sur le ventre sur vos tibias",
@@ -665,7 +665,7 @@
     {
       "id": "14",
       "title": "Jeu des chatouilles",
-      "description": "Activité d'anticipation par le toucher en douceur",
+      "description": "Les doigts approchent, approchent… et bébé attend la suite en riant",
       "instructions": [
         "1. Faites « marcher » votre doigt sur son corps",
         "2. Nommez la partie du corps avant de chatouiller",
@@ -711,7 +711,7 @@
     {
       "id": "15",
       "title": "Cris des animaux",
-      "description": "Jeu d'imitation vocale",
+      "description": "Vous faites la vache, bébé répond à sa façon, et tout le monde rit",
       "instructions": [
         "1. Choisissez 3 à 4 animaux familiers",
         "2. Faites des sons exagérés",
@@ -759,7 +759,7 @@
     {
       "id": "16",
       "title": "Jeu des bisous",
-      "description": "Rituel de tendresse en douceur",
+      "description": "Un bisou sur le nez, un sur le pied : bébé attend le prochain",
       "instructions": [
         "1. Nommez la partie du corps avant d’embrasser",
         "2. Variez les sons (mwah, smack)",
@@ -957,7 +957,7 @@
     {
       "id": "21",
       "title": "Yoga pour bébé",
-      "description": "Étirements doux et prise de conscience du corps",
+      "description": "Des étirements tout doux, à deux, au rythme de bébé",
       "instructions": [
         "1. Installez bébé sur une surface moelleuse",
         "2. Bougez doucement ses bras en cercle",
@@ -1105,12 +1105,12 @@
     {
       "id": "24",
       "title": "Haut et bas",
-      "description": "Exploration du mouvement vertical",
+      "description": "Bébé monte tout doucement, redescend, et retrouve votre visage",
       "instructions": [
         "1. Tenez bébé fermement sous les bras",
         "2. Soulevez-le doucement au-dessus de votre tête",
         "3. Redescendez-le lentement",
-        "4. Variez la vitesse et ajoutez des bruitages"
+        "4. Ajoutez un petit bruit à chaque montée"
       ],
       "ageGroup": "0-2",
       "duration": 5,
@@ -1134,7 +1134,7 @@
       "cost": "gratuit",
       "repeatability": "few",
       "seasonality": "any",
-      "safetyNotes": "Vérifiez qu'il n'y a ni lustre ni ventilateur au-dessus de vous",
+      "safetyNotes": "Seulement quand bébé tient bien sa tête. Gardez-le toujours dans vos mains, sans le lancer ni le secouer. Vérifiez qu'il n'y a ni lustre ni ventilateur au-dessus de vous.",
       "parentTips": "Regardez-le dans les yeux pendant que vous le soulevez",
       "variations": [
         "Ajoutez des tours",
@@ -1200,7 +1200,7 @@
     {
       "id": "26",
       "title": "Safari en poussette",
-      "description": "Observation et narration en extérieur",
+      "description": "Une promenade où vous êtes le guide : un chien, un bus, une fleur…",
       "instructions": [
         "1. Installez confortablement bébé dans sa poussette",
         "2. Décrivez votre environnement de façon vivante",
@@ -1299,7 +1299,7 @@
     {
       "id": "28",
       "title": "Jeu sur le ventre",
-      "description": "Développement musculaire en position ventrale",
+      "description": "Bébé sur le ventre, vous à plat ventre en face : il lève la tête pour vous voir",
       "instructions": [
         "1. Placez bébé sur le ventre sur un tapis",
         "2. Posez un jouet bien contrasté juste hors de sa portée",
@@ -1348,7 +1348,7 @@
     {
       "id": "29",
       "title": "Premières lectures",
-      "description": "Initiation précoce à la lecture",
+      "description": "Bébé sur vos genoux, un livre qui se touche, et votre voix",
       "instructions": [
         "1. Installez bébé sur vos genoux face au livre",
         "2. Montrez les images en les nommant",
@@ -1399,7 +1399,7 @@
     {
       "id": "30",
       "title": "Concours de grimaces",
-      "description": "Imitation d'expressions faciales",
+      "description": "Vous tirez la langue, bébé vous regarde… et essaie à son tour",
       "instructions": [
         "1. Faites une tête joyeuse exagérée",
         "2. Attendez sa réaction",
@@ -1449,7 +1449,7 @@
     {
       "id": "34",
       "title": "Roulement de tambour sur le ventre",
-      "description": "Jeu d'anticipation tactile",
+      "description": "Vos doigts tambourinent tout doucement, le suspense monte, et hop !",
       "instructions": [
         "1. Tapotez doucement son ventre avec vos doigts",
         "2. Accélérez progressivement",
@@ -1496,7 +1496,7 @@
     {
       "id": "35",
       "title": "Regarder les passants",
-      "description": "Activité d'observation sociale",
+      "description": "Un banc, bébé sur vos genoux, et vous commentez tout ce qui passe",
       "instructions": [
         "1. Asseyez-vous sur un banc avec bébé",
         "2. Racontez ce que font les gens",
@@ -1596,7 +1596,7 @@
     {
       "id": "37",
       "title": "Promenade pieds nus",
-      "description": "Exploration sensorielle tactile",
+      "description": "Herbe, tapis, carrelage : à chaque pas, une surprise sous les pieds",
       "instructions": [
         "1. Créez un chemin sûr avec différentes surfaces",
         "2. Tenez les mains de bébé pour le soutenir",
@@ -1648,7 +1648,7 @@
     {
       "id": "39",
       "title": "Promenade en panier à linge",
-      "description": "Aventure de mouvement à l'intérieur",
+      "description": "Bébé dans le panier, et vous êtes le moteur",
       "instructions": [
         "1. Placez bébé dans un panier solide",
         "2. Poussez doucement sur une surface lisse",
@@ -1802,7 +1802,7 @@
         "1. Tamisez légèrement la pièce",
         "2. Dirigez le faisceau de la lampe torche au sol",
         "3. Déplacez le point de lumière lentement",
-        "4. Encouragez-le à ramper vers la lumière"
+        "4. S'il rampe, laissez-le partir à sa poursuite ; sinon, il la suit des yeux"
       ],
       "ageGroup": "0-2",
       "duration": 10,
@@ -1948,7 +1948,7 @@
     {
       "id": "48",
       "title": "Le parachute en drap",
-      "description": "Expérience sensorielle de groupe",
+      "description": "À deux adultes ou plus, on fait voler un drap, et bébé regarde les vagues",
       "instructions": [
         "1. Tenez les coins d'un drap avec d'autres adultes",
         "2. Placez bébé au centre, au sol",
@@ -2197,13 +2197,13 @@
     },
     {
       "id": "sos3",
-      "title": "Jeu des clins d'œil",
+      "title": "Le jeu des yeux",
       "description": "Un lien sans un mot, juste par le regard",
       "instructions": [
         "1. Tenez bébé face à vous",
-        "2. Établissez un contact visuel et clignez lentement des yeux",
-        "3. Attendez qu'il vous réponde par un clin d'œil",
-        "4. Souriez quand il vous imite"
+        "2. Regardez-le dans les yeux et clignez lentement des deux yeux",
+        "3. Attendez un peu : il vous fixe, remue ou fait un petit son",
+        "4. Souriez et recommencez : c'est votre conversation"
       ],
       "ageGroup": "0-2",
       "duration": 5,
@@ -2234,7 +2234,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Arrêtez si bébé détourne le regard",
-      "parentTips": "Ça marche mieux à partir de 6 mois",
+      "parentTips": "Un bébé ne sait pas encore cligner des yeux exprès : sa réponse, c'est son regard.",
       "variations": [
         "Ajoutez des claquements de langue"
       ],
@@ -2249,7 +2249,7 @@
     {
       "id": "sos5",
       "title": "Petits ronds dans la main",
-      "description": "Exploration sensorielle des mains",
+      "description": "Votre doigt dessine des ronds dans sa paume, lentement, et sa main se détend",
       "instructions": [
         "1. Ouvrez la paume de bébé",
         "2. Tracez lentement des cercles avec votre doigt",
@@ -2298,7 +2298,7 @@
     {
       "id": "sos6",
       "title": "La bouteille à riz",
-      "description": "Bouteille sensorielle avec des ingrédients de cuisine",
+      "description": "Du riz dans une bouteille bien fermée : on secoue, on écoute, on recommence",
       "instructions": [
         "1. Remplissez une petite bouteille avec 50 g de riz",
         "2. Collez le bouchon, puis entourez-le de scotch",
@@ -2350,7 +2350,7 @@
     {
       "id": "sos8",
       "title": "Le foulard qui flotte",
-      "description": "Suivi visuel avec un tissu léger",
+      "description": "Un foulard descend tout doucement, et bébé tend les mains pour l'attraper",
       "instructions": [
         "1. Tenez un foulard léger au-dessus de bébé",
         "2. Laissez-le flotter doucement sur lui",
@@ -2400,7 +2400,7 @@
     {
       "id": "sos9",
       "title": "Échos chuchotés",
-      "description": "Jeu d'imitation vocale",
+      "description": "Vous chuchotez « ba », bébé répond, et vous répétez ce qu'il a dit",
       "instructions": [
         "1. Tenez bébé près de votre visage",
         "2. Faites des sons doux (« ba », « da »)",
@@ -2436,7 +2436,7 @@
       "repeatability": "many",
       "seasonality": "any",
       "safetyNotes": "Arrêtez si bébé se détourne",
-      "parentTips": "Avec les tout petits, commencez par des voyelles (« aaa », « ooo »)",
+      "parentTips": "Avec les tout-petits, commencez par des voyelles (« aaa », « ooo »)",
       "variations": [
         "Ajoutez des gestes de main aux sons"
       ],
@@ -2451,7 +2451,7 @@
     {
       "id": "sos11",
       "title": "Ombres avec les mains",
-      "description": "Exploration d'ombres murales",
+      "description": "Vos mains deviennent un oiseau sur le mur, et bébé essaie de le toucher",
       "instructions": [
         "1. Asseyez-vous près d'un mur avec une lampe derrière vous",
         "2. Faites des formes simples avec vos mains sur le mur",
@@ -2501,7 +2501,7 @@
     {
       "id": "sos13",
       "title": "Marionnettes silencieuses",
-      "description": "Interactions douces avec des marionnettes",
+      "description": "Une chaussette sur la main, et la voilà qui vient faire des bisous",
       "instructions": [
         "1. Mettez une chaussette sur votre main comme marionnette",
         "2. Faites « embrasser » différentes parties du corps par la marionnette",
@@ -2551,7 +2551,7 @@
     {
       "id": "sos14",
       "title": "Défilé de chapeaux",
-      "description": "Jeu de déguisement simple avec des objets domestiques",
+      "description": "Un chapeau sur votre tête, bébé l'enlève, et on recommence avec un autre",
       "instructions": [
         "1. Rassemblez quelques chapeaux de la maison",
         "2. Posez doucement les chapeaux sur votre tête",
@@ -2655,10 +2655,10 @@
     {
       "id": "bday8",
       "title": "Danse et stop",
-      "description": "Jeu de mouvement musical avec arrêt simple",
+      "description": "On danse ensemble, la musique s'arrête… et plus personne ne bouge",
       "instructions": [
         "1. Mettez une musique entraînante pour enfants",
-        "2. Encouragez les tout-petits à danser librement",
+        "2. Dansez ensemble, main dans la main ou chacun à sa façon",
         "3. Coupez la musique de temps en temps",
         "4. Montrez comment s'arrêter quand la musique s'arrête"
       ],
@@ -2708,9 +2708,9 @@
     {
       "id": "bday9",
       "title": "Pâte à modeler",
-      "description": "Malaxer la pâte avec des outils simples",
+      "description": "On écrase, on roule, on pique : quatre mains dans la même pâte",
       "instructions": [
-        "1. Donnez à chacun une boule de pâte à modeler adaptée aux tout-petits",
+        "1. Prenez une boule chacun, dans une pâte à modeler adaptée aux tout-petits",
         "2. Proposez des outils et emporte-pièces simples",
         "3. Montrez comment appuyer et piquer",
         "4. Surveillez qu'ils ne la mettent pas à la bouche"
@@ -2761,12 +2761,12 @@
     {
       "id": "bday11",
       "title": "Mini parcours d'obstacles",
-      "description": "Ramper et grimper, tout simplement",
+      "description": "Des coussins, un carton, et vous qui attendez de l'autre côté",
       "instructions": [
         "1. Disposez des coussins et oreillers au sol",
         "2. Ajoutez des tunnels pop-up ou des cartons",
         "3. Montrez comment ramper à travers",
-        "4. Encouragez les tout-petits à parcourir le circuit"
+        "4. Attendez-le à l'arrivée, les bras ouverts"
       ],
       "ageGroup": "0-2",
       "duration": 15,
@@ -2801,7 +2801,7 @@
       "parentTips": "Gardez les obstacles bas pour la sécurité",
       "variations": [
         "Ajoutez des éléments sensoriels",
-        "Défis chronométrés pour les plus grands"
+        "Faites le parcours à quatre pattes avec lui"
       ],
       "source": "traditional",
       "tags": [
@@ -2815,7 +2815,7 @@
     {
       "id": "bday12",
       "title": "Empreinte souvenir",
-      "description": "Un souvenir tout simple de son anniversaire",
+      "description": "Sa main ou son pied sur le papier, pour se souvenir de maintenant",
       "instructions": [
         "1. Fournissez du papier et des tampons encreurs sans danger",
         "2. Aidez l'enfant à faire une empreinte de main ou de pied",

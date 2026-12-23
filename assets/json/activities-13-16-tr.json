@@ -35,7 +35,7 @@
    ],
    "materials": [],
    "safetyNotes": "",
-   "parentTips": "Kendi görüşü olmayan bir şeyi savunmak, kendini başkasının yerine koymayı öğretir. Havası oyun gibi kalsın, bazen o kazansın.",
+   "parentTips": "Kendi görüşü olmayan bir şeyi savunmak, kendini başkasının yerine koymayı öğretir. Havası oyun gibi kalsın; bir savı sizi düşündürdüğünde bunu ona söyleyin.",
    "variations": [
     "Konuları genç seçsin",
     "Süre tutan ve puan veren bir “hakem”"
@@ -207,8 +207,8 @@
    "instructions": [
     "4 konuya ayrılmış 20 soru yazsın",
     "En az bir konuyu yetişkinlerden çok daha iyi bilsin",
-    "Takımlar kurup oynayın, sunucu o olsun ve puanları tutsun",
-    "Kaybeden takım bulaşığı yıkasın"
+    "Tek takım ya da iki grup olarak oynayın, sunucu gencin kendisi olsun",
+    "Sonunda kimsenin bilemediği yanıtları size anlatsın"
    ],
    "materials": [
     "kâğıt ve kalemler"
@@ -228,7 +228,7 @@
     "Birlikte bir alfabe seçin",
     "5 harfi kartlara yazın, arkasına sesini ekleyin",
     "Akılda tutmak için her birine komik bir resim uydurun",
-    "Akşam yemeğinde birbirinize sorun; kazanan ertesi günün 5 harfini seçsin",
+    "Akşam yemeğinde birbirinize sorun, sonra ertesi günün 5 harfini birlikte seçin",
     "Bir hafta sonra adlarınızı yeni alfabeyle yazın"
    ],
    "materials": [
@@ -236,7 +236,7 @@
     "bir kalem"
    ],
    "safetyNotes": "",
-   "parentTips": "Yeni bir şeyi aynı hızda öğrenmek sizi eşitler. Ergenler çoğu zaman daha hızlıdır: bırakın kazansın.",
+   "parentTips": "Yeni bir şeyi aynı anda öğrenmek sizi eşitler. Sizden hızlı mı? Püf noktalarını ona sorun.",
    "variations": [
     "Yeni alfabeyle birbirinize gizli sözler yazın",
     "O dilde merhaba ve teşekkür etmeyi öğrenin"
@@ -352,7 +352,7 @@
   {
    "id": "t13017",
    "title": "Bütçeyle alışveriş",
-   "description": "Aileye bir akşam yemeği için gence sabit bir bütçe verin. Aşmadan güzel bir şey yapabilecek mi?",
+   "description": "Aileye bir akşam yemeği için gence sabit bir bütçe verin. Menüye o karar verir, yemeği birlikte yaparsınız.",
    "instructions": [
     "Bütçede ve kişi sayısında anlaşın",
     "Menüyü planlasın ve fiyatları tahmin etsin",
@@ -364,7 +364,7 @@
     "toplam için kâğıt ya da not uygulaması"
    ],
    "safetyNotes": "",
-   "parentTips": "Gerçek fiyatları görmesine izin verin. Hayatta en işe yarar becerilerden biridir ve çoğu zaman şaşırtacak kadar akıllı davranır.",
+   "parentTips": "Gerçek fiyatları görmesine ve kendi seçimlerini yapmasına izin verin, sizi şaşırtsa bile. Hayatta en işe yarar becerilerden biridir.",
    "variations": [
     "Aynı bütçe, ama her şey mevsiminde olsun",
     "Haftanın kahvaltılarını planlayın"
@@ -373,7 +373,7 @@
   {
    "id": "t13018",
    "title": "Jonglörlük öğrenmek",
-   "description": "Adım adım üç topla jonglörlük öğrenin ve 10 yakalamaya ilk kim ulaşacak görün.",
+   "description": "Adım adım üç topla jonglörlük öğrenin, ikiniz de acemi olarak.",
    "instructions": [
     "3 top yapın: balonun ya da bağlanmış çorabın içine pirinç",
     "Tek topla, göz hizasında, bir elden ötekine başlayın",
@@ -785,7 +785,8 @@
    "variations": [
     "Koşmadan yakalama: birini görüp adını bağırarak kaleye vurmak yeter",
     "Hava kararırken el feneriyle: ışık değen yakalanmış olur"
-   ]
+   ],
+   "kidCount": "3+"
   },
   {
    "id": "h0006",
@@ -1490,7 +1491,7 @@
    "description": "Çocuk oynar, siz dünya kupası finali gibi canlı anlatırsınız. Beş dakika boyunca bütün dikkatiniz onda.",
    "instructions": [
     "Bir mikrofon alın: kaşık, şişe",
-    "Çocuk ne isterse yapsın: şut çekmek, koşmak, kanepeden atlamak",
+    "Çocuk ne isterse yapsın: şut çekmek, koşmak, dans etmek",
     "Her hareketi coşkuyla anlatın: “Yaklaşıyor… bakıyor… şu ayağa bakın!”",
     "Kaçırsa bile çabasını ve ayrıntıları görün: “Yeniden deniyor!”",
     "Şampiyonla röportaj yaparak bitirin, sonra yer değiştirin"

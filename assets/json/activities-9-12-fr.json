@@ -160,13 +160,13 @@
     {
       "id": "9005",
       "title": "Cabane d'architecte",
-      "description": "Construisez une cabane à plusieurs pièces avec des tunnels ! Des points pour les idées les plus originales.",
+      "description": "Construisez une cabane à plusieurs pièces, avec des tunnels. Il faut bien deux architectes !",
       "instructions": [
         "1. Rassemblez couvertures, oreillers et chaises",
         "2. Dessinez un plan avec au moins 2 pièces",
         "3. Construisez la structure (30 min)",
         "4. Testez la stabilité en secouant doucement",
-        "5. Points bonus pour les tunnels et les trouvailles"
+        "5. Faites la visite guidée : chacun montre sa meilleure trouvaille"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -312,13 +312,13 @@
     {
       "id": "9009",
       "title": "Atelier mode en journal",
-      "description": "Créez une tenue en papier journal en 15 minutes, puis défilez !",
+      "description": "Créez une tenue en papier journal, puis défilez, commentaires compris !",
       "instructions": [
         "1. Rassemblez journaux, scotch et ciseaux",
-        "2. Lancez le chrono de 15 minutes",
+        "2. Décidez qui habille qui",
         "3. Fabriquez chapeaux, gilets, accessoires",
         "4. Organisez un défilé avec un commentateur",
-        "5. Remettez des prix (le plus original, le plus chic)"
+        "5. Prenez une photo de vos créations"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -727,7 +727,7 @@
       "instructions": [
         "1. Créez un parcours (bordure, poutre basse, corde posée au sol)",
         "2. Ajoutez des étapes avec un défi",
-        "3. Chronométrez le circuit complet",
+        "3. Passez chacun votre tour, pendant que l'autre reste tout près",
         "4. Corsez le jeu : portez un objet, ou fermez les yeux sur la partie tracée à plat au sol",
         "5. Modifiez le parcours là où ça coince"
       ],
@@ -807,7 +807,7 @@
       "repeatability": "quelques",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Faites d'abord un essai de 10 images. Collez les feuilles contre une vitre pour décalquer",
+      "parentTips": "Faites d'abord un essai de 10 images. Collez les feuilles contre une vitre pour décalquer. À deux, faites-en un chacun, puis échangez-les.",
       "variations": [
         "Un stop-motion avec le téléphone",
         "Une forme qui se transforme (un rond qui devient un soleil)"
@@ -861,7 +861,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "Gardez les animaux à l'écart pendant la construction",
-      "parentTips": "Construisez sur un sol dur, sans tapis. Commencez par de petites chaînes",
+      "parentTips": "Construisez sur un sol dur, sans tapis. Commencez par de petites chaînes. Laissez l'enfant diriger le chantier : vous êtes l'assistant.",
       "variations": [
         "Sur un thème (l'attaque du château)",
         "Avec des objets de la maison (boîtes, cartes, livres)"
@@ -883,7 +883,7 @@
         "2. Commencez par « Il était une fois… »",
         "3. Utilisez toutes les images dans l'ordre",
         "4. 2 minutes maximum par conteur",
-        "5. Votez pour l'histoire la plus créative"
+        "5. Racontez-vous le passage que vous avez préféré"
       ],
       "ageGroup": "9-12",
       "duration": 30,
@@ -1069,7 +1069,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Des cartes un peu usées tiennent mieux. Construisez sur une nappe ou un tapis, pas sur une table lisse",
+      "parentTips": "Des cartes un peu usées tiennent mieux. Construisez sur une nappe ou un tapis, pas sur une table lisse. À deux, posez une carte chacun votre tour.",
       "variations": [
         "Ponts suspendus entre des chaises",
         "Structures thématiques (châteaux, gratte-ciel)"
@@ -1085,12 +1085,12 @@
     {
       "id": "9029",
       "title": "Détective des détails",
-      "description": "Repérez ce qui a changé dans la pièce ! Des points pour les meilleurs yeux.",
+      "description": "L'un change une chose dans la pièce, en secret. L'autre ouvre l'œil et cherche quoi.",
       "instructions": [
         "1. Observez la pièce pendant 1 minute",
         "2. Un joueur change discrètement une chose",
         "3. Les autres cherchent ce qui a changé",
-        "4. 2 points si on trouve tout de suite",
+        "4. Donnez des indices : « tu refroidis… tu chauffes… tu brûles ! »",
         "5. Changez de joueur à chaque tour"
       ],
       "ageGroup": "9-12",
@@ -1468,7 +1468,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "Évitez le fil trop fin",
-      "parentTips": "Utilisez des bandes de vieux t-shirts si vous n'avez pas de laine",
+      "parentTips": "Utilisez des bandes de vieux t-shirts si vous n'avez pas de laine. Apprenez en même temps que l'enfant : vos premiers rangs seront tordus aussi, et c'est drôle.",
       "variations": [
         "Bracelets",
         "Dessous-de-verre"
@@ -1537,7 +1537,7 @@
       "title": "Passes silencieuses",
       "description": "Se passer une balle sans un mot",
       "instructions": [
-        "1. Mettez-vous en cercle",
+        "1. Mettez-vous face à face, ou en cercle si vous êtes plusieurs",
         "2. Regardez la personne dans les yeux avant de passer",
         "3. Passez un objet en douceur en silence",
         "4. Inventez des enchaînements plus compliqués"
@@ -4155,7 +4155,7 @@
       "prep": "none",
       "parentEnergy": "medium",
       "kidEnergy": "high",
-      "kidCount": "2-4",
+      "kidCount": "3+",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -5897,7 +5897,7 @@
       "description": "L'enfant joue, et vous commentez en direct, comme en finale de Coupe du monde. Pendant cinq minutes, toute votre attention est pour lui.",
       "instructions": [
         "1. Prenez un micro : une cuillère, une bouteille",
-        "2. L'enfant fait ce qu'il veut : tirer, courir, sauter du canapé",
+        "2. L'enfant fait ce qu'il veut : tirer, courir, danser",
         "3. Commentez chaque geste avec passion : « Il s'approche… il regarde… quel appui ! »",
         "4. Remarquez l'effort et les détails, même quand il rate : « Il y retourne ! »",
         "5. Finissez par l'interview du champion, puis échangez les rôles"

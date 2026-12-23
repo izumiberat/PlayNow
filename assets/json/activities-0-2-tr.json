@@ -84,7 +84,7 @@
   {
    "id": "5",
    "title": "Topu yuvarlamak",
-   "description": "Karşılıklı oynanan basit bir top oyunu",
+   "description": "Top bebeğe gider, sonra size döner: sözsüz ilk sohbetiniz",
    "instructions": [
     "Bebeğin karşısına, 1–2 metre uzağa oturun",
     "Topu yavaşça ona yuvarlayın",
@@ -104,7 +104,7 @@
   {
    "id": "6",
    "title": "Doğa gezintisi",
-   "description": "Dışarıdaki dünyayı duyularla keşfetmek",
+   "description": "Dışarıda bebek bakar, koklar, dokunur; siz de gördüklerinizi anlatırsınız",
    "instructions": [
     "Bebeği kucağınızda ya da arabasında gezdirin",
     "Doğada ilginç şeyler gösterin",
@@ -199,7 +199,7 @@
   {
    "id": "11",
    "title": "Mutfak bateri takımı",
-   "description": "Günlük eşyalarla sesleri keşfetmek",
+   "description": "Tencereler, bir kaşık ve ikinizin konseri",
    "instructions": [
     "Yere tencere ve tavalar koyun",
     "Tahta kaşıkla nasıl vurulacağını gösterin",
@@ -221,7 +221,7 @@
   {
    "id": "12",
    "title": "Bulutlara bakmak",
-   "description": "Hayal kurduran sakin bir dışarı etkinliği",
+   "description": "Yan yana uzanıp geçen bulutları izler, neye benzediklerini anlatırsınız",
    "instructions": [
     "Bir battaniyenin üzerine birlikte uzanın",
     "Bulutların şekillerini gösterin",
@@ -241,7 +241,7 @@
   {
    "id": "13",
    "title": "Uçak bebek",
-   "description": "Yumuşacık bir uçuş",
+   "description": "Bebek kaval kemiklerinizin üstünde uçar, yüz yüzesiniz",
    "instructions": [
     "Dizleriniz bükülü, sırtüstü yatın",
     "Bebeği yüzüstü kaval kemiklerinizin üzerine koyun",
@@ -258,7 +258,7 @@
   {
    "id": "14",
    "title": "Gıdıklama oyunu",
-   "description": "Hafif dokunuşlarla bekleme heyecanı",
+   "description": "Parmaklar yaklaşır, yaklaşır… bebek de gülerek bekler",
    "instructions": [
     "Parmaklarınızı bedeninde “yürütün”",
     "Gıdıklamadan önce yerin adını söyleyin",
@@ -275,7 +275,7 @@
   {
    "id": "15",
    "title": "Hayvan sesleri",
-   "description": "Ses taklidi oyunu",
+   "description": "Siz inek olursunuz, bebek kendince yanıt verir, herkes güler",
    "instructions": [
     "Bildiği 3–4 hayvan seçin",
     "Abartılı sesler çıkarın",
@@ -293,7 +293,7 @@
   {
    "id": "16",
    "title": "Öpücük oyunu",
-   "description": "Yumuşacık bir sevgi anı",
+   "description": "Buruna bir öpücük, ayağa bir öpücük: bebek sıradakini bekler",
    "instructions": [
     "Öpmeden önce yerin adını söyleyin",
     "Sesleri değiştirin (mucuk, şap)",
@@ -361,7 +361,7 @@
   {
    "id": "21",
    "title": "Bebek yogası",
-   "description": "Yumuşak esnemeler ve bedenini tanımak",
+   "description": "Yumuşacık esnemeler, ikiniz birlikte, bebeğin temposunda",
    "instructions": [
     "Bebeği yumuşak bir yere yatırın",
     "Kollarını yavaşça daireler çizerek oynatın",
@@ -415,15 +415,15 @@
   {
    "id": "24",
    "title": "Yukarı aşağı",
-   "description": "Yukarı ve aşağı hareketi keşfetmek",
+   "description": "Bebek yavaşça yükselir, iner ve yine yüzünüzü bulur",
    "instructions": [
     "Bebeği koltuk altlarından sıkıca tutun",
     "Yavaşça başınızın üstüne kaldırın",
     "Ağır ağır indirin",
-    "Hızı değiştirin ve sesler ekleyin"
+    "Her yükselişte küçük bir ses çıkarın"
    ],
    "materials": [],
-   "safetyNotes": "Üstünüzde avize ya da vantilatör olmadığını kontrol edin",
+   "safetyNotes": "Yalnızca bebek başını iyi tutabiliyorsa. Onu hep ellerinizde tutun, havaya atmayın, sarsmayın. Üstünüzde avize ya da vantilatör olmadığını kontrol edin.",
    "parentTips": "Kaldırırken gözlerinin içine bakın",
    "variations": [
     "Dönüşler ekleyin",
@@ -451,7 +451,7 @@
   {
    "id": "26",
    "title": "Bebek arabasıyla safari",
-   "description": "Dışarıda bakıp anlatmak",
+   "description": "Rehberi siz olduğunuz bir gezinti: bir köpek, bir otobüs, bir çiçek…",
    "instructions": [
     "Bebeği arabasına rahatça yerleştirin",
     "Çevrenizi canlı canlı anlatın",
@@ -489,7 +489,7 @@
   {
    "id": "28",
    "title": "Yüzüstü oyun",
-   "description": "Yüzüstü yatarken kasları güçlendirmek",
+   "description": "Bebek yüzüstü, siz de karşısında yüzüstü: sizi görmek için başını kaldırır",
    "instructions": [
     "Bebeği bir minderin üzerine yüzüstü yatırın",
     "Renkleri belirgin bir oyuncağı ulaşabileceğinin hemen ötesine koyun",
@@ -510,7 +510,7 @@
   {
    "id": "29",
    "title": "İlk kitaplar",
-   "description": "Kitapla erken tanışma",
+   "description": "Bebek kucağınızda, dokunulacak bir kitap ve sizin sesiniz",
    "instructions": [
     "Bebeği dizlerinize, yüzü kitaba dönük oturtun",
     "Resimleri göstererek adlarını söyleyin",
@@ -530,7 +530,7 @@
   {
    "id": "30",
    "title": "Komik surat yarışması",
-   "description": "Yüz ifadelerini taklit etmek",
+   "description": "Siz dil çıkarırsınız, bebek bakar… sonra o da dener",
    "instructions": [
     "Abartılı, neşeli bir yüz yapın",
     "Tepkisini bekleyin",
@@ -548,7 +548,7 @@
   {
    "id": "34",
    "title": "Karında davul",
-   "description": "Dokunarak bekleme heyecanı",
+   "description": "Parmaklarınız usulca davul çalar, heyecan artar ve hop!",
    "instructions": [
     "Parmaklarınızla karnına hafifçe tıpır tıpır vurun",
     "Yavaş yavaş hızlanın",
@@ -566,7 +566,7 @@
   {
    "id": "35",
    "title": "Gelen geçene bakmak",
-   "description": "İnsanları izleme etkinliği",
+   "description": "Bir bank, kucağınızda bebek; siz gelip geçen her şeyi anlatırsınız",
    "instructions": [
     "Bebekle bir banka oturun",
     "İnsanların ne yaptığını anlatın",
@@ -605,7 +605,7 @@
   {
    "id": "37",
    "title": "Yalın ayak gezinti",
-   "description": "Ayaklarla dokuları keşfetmek",
+   "description": "Çimen, halı, fayans: her adımda ayakların altında bir sürpriz",
    "instructions": [
     "Farklı zeminlerden tehlikesiz bir yol yapın",
     "Destek için bebeğin ellerini tutun",
@@ -627,7 +627,7 @@
   {
    "id": "39",
    "title": "Çamaşır sepetiyle gezinti",
-   "description": "Evde hareketli bir macera",
+   "description": "Bebek sepette, motor da sizsiniz",
    "instructions": [
     "Bebeği sağlam bir sepete oturtun",
     "Kaygan zeminde yavaşça itin",
@@ -693,7 +693,7 @@
     "Odayı hafifçe loşlaştırın",
     "El fenerinin ışığını yere tutun",
     "Işık noktasını yavaşça gezdirin",
-    "Işığa doğru emeklemesi için yüreklendirin"
+    "Emekliyorsa peşine düşsün; emeklemiyorsa gözleriyle izler"
    ],
    "materials": [
     "el feneri"
@@ -749,7 +749,7 @@
   {
    "id": "48",
    "title": "Çarşaf paraşüt",
-   "description": "Birlikte bir duyu oyunu",
+   "description": "İki ya da daha çok yetişkin çarşafı uçurur, bebek dalgaları izler",
    "instructions": [
     "Çarşafın köşelerini başka yetişkinlerle tutun",
     "Bebeği ortaya, yere koyun",
@@ -846,13 +846,13 @@
    "description": "Tek kelime etmeden, yalnızca bakışla bir bağ",
    "instructions": [
     "Bebeği yüzü size dönük tutun",
-    "Göz göze gelin ve gözlerinizi yavaşça açıp kapatın",
-    "Size göz kırparak yanıt vermesini bekleyin",
-    "Sizi taklit edince gülümseyin"
+    "Gözlerinin içine bakın ve gözlerinizi yavaşça kapatıp açın",
+    "Biraz bekleyin: size bakar, kıpırdar ya da küçük bir ses çıkarır",
+    "Gülümseyin ve yeniden başlayın: bu sizin sohbetiniz"
    ],
    "materials": [],
    "safetyNotes": "Bebek bakışını kaçırırsa bırakın",
-   "parentTips": "6 aydan sonra daha iyi olur",
+   "parentTips": "Bebek henüz bilerek göz kırpamaz: yanıtı bakışıdır.",
    "variations": [
     "Dil şaklatmaları ekleyin"
    ]
@@ -860,7 +860,7 @@
   {
    "id": "sos5",
    "title": "Avuçta küçük daireler",
-   "description": "Ellerle dokunmayı keşfetmek",
+   "description": "Parmağınız avucunda yavaş yavaş daireler çizer, eli gevşer",
    "instructions": [
     "Bebeğin avucunu açın",
     "Parmağınızla yavaşça daireler çizin",
@@ -877,7 +877,7 @@
   {
    "id": "sos6",
    "title": "Pirinç şişesi",
-   "description": "Mutfak malzemeleriyle sesli bir şişe",
+   "description": "Sıkıca kapatılmış bir şişede pirinç: salla, dinle, yeniden başla",
    "instructions": [
     "Küçük bir şişeye 50 g pirinç koyun",
     "Kapağını yapıştırın, sonra çevresini bantlayın",
@@ -898,7 +898,7 @@
   {
    "id": "sos8",
    "title": "Süzülen fular",
-   "description": "Hafif bir kumaşı gözle izlemek",
+   "description": "Bir eşarp usulca iner, bebek de yakalamak için ellerini uzatır",
    "instructions": [
     "İnce bir fuları bebeğin üstünde tutun",
     "Yavaşça üzerine süzülsün",
@@ -917,7 +917,7 @@
   {
    "id": "sos9",
    "title": "Fısıltılı yankı",
-   "description": "Ses taklidi oyunu",
+   "description": "Siz “ba” diye fısıldarsınız, bebek yanıt verir, siz de dediğini tekrarlarsınız",
    "instructions": [
     "Bebeği yüzünüze yakın tutun",
     "Yumuşak sesler çıkarın (“ba”, “da”)",
@@ -934,7 +934,7 @@
   {
    "id": "sos11",
    "title": "Ellerle gölgeler",
-   "description": "Duvardaki gölgeleri keşfetmek",
+   "description": "Elleriniz duvarda bir kuş olur, bebek ona dokunmaya çalışır",
    "instructions": [
     "Lamba arkanızda, bir duvarın yanına oturun",
     "Ellerinizle duvarda basit şekiller yapın",
@@ -953,7 +953,7 @@
   {
    "id": "sos13",
    "title": "Sessiz kuklalar",
-   "description": "Kuklayla yumuşacık bir iletişim",
+   "description": "Elinizde bir çorap, işte öpücük vermeye geliyor",
    "instructions": [
     "Elinize kukla gibi bir çorap geçirin",
     "Kukla, bedeninin farklı yerlerini “öpsün”",
@@ -972,7 +972,7 @@
   {
    "id": "sos14",
    "title": "Şapka geçidi",
-   "description": "Ev eşyalarıyla basit bir kılık değiştirme oyunu",
+   "description": "Başınızda bir şapka, bebek çeker alır, sonra bir başkası",
    "instructions": [
     "Evdeki birkaç şapkayı toplayın",
     "Şapkaları yavaşça başınıza koyun",
@@ -1012,10 +1012,10 @@
   {
    "id": "bday8",
    "title": "Dans et, dur",
-   "description": "Müzikli, durmalı basit bir hareket oyunu",
+   "description": "Birlikte dans ederiz, müzik durur… ve kimse kıpırdamaz",
    "instructions": [
     "Hareketli bir çocuk müziği koyun",
-    "Küçükleri istedikleri gibi dans etmeye özendirin",
+    "Birlikte dans edin, el ele ya da herkes kendince",
     "Ara sıra müziği durdurun",
     "Müzik durunca nasıl durulduğunu gösterin"
    ],
@@ -1033,9 +1033,9 @@
   {
    "id": "bday9",
    "title": "Oyun hamuru",
-   "description": "Basit aletlerle hamur yoğurmak",
+   "description": "Ezmek, yuvarlamak, delmek: aynı hamurda dört el",
    "instructions": [
-    "Herkese küçüklere uygun bir top hamur verin",
+    "Küçüklere uygun hamurdan herkes bir top alsın",
     "Basit aletler ve kalıplar sunun",
     "Nasıl bastırılıp delineceğini gösterin",
     "Ağızlarına götürmemeleri için gözleyin"
@@ -1054,12 +1054,12 @@
   {
    "id": "bday11",
    "title": "Mini engelli parkur",
-   "description": "Emeklemek ve tırmanmak, işte bu kadar",
+   "description": "Yastıklar, bir karton kutu ve öbür tarafta bekleyen siz",
    "instructions": [
     "Yere minder ve yastıklar dizin",
     "Açılır tüneller ya da karton kutular ekleyin",
     "İçinden nasıl emeklenerek geçileceğini gösterin",
-    "Küçükleri turu tamamlamaya özendirin"
+    "Bitişte kollarınızı açıp onu bekleyin"
    ],
    "materials": [
     "minderler",
@@ -1070,13 +1070,13 @@
    "parentTips": "Güvenlik için engelleri alçak tutun",
    "variations": [
     "Duyulara seslenen parçalar ekleyin",
-    "Daha büyükler için süre tutun"
+    "Parkuru onunla birlikte emekleyerek geçin"
    ]
   },
   {
    "id": "bday12",
    "title": "El izi anısı",
-   "description": "Doğum gününden sade bir anı",
+   "description": "Elinin ya da ayağının izi kâğıtta, bu anı hatırlamak için",
    "instructions": [
     "Kâğıt ve zararsız mürekkepli ıstampa hazırlayın",
     "Çocuğun el ya da ayak izi yapmasına yardım edin",

@@ -64,13 +64,13 @@
   {
    "id": "9005",
    "title": "Cabaña de arquitectos",
-   "description": "¡Construid cabañas con varias habitaciones y túneles! Puntos por las ideas creativas.",
+   "description": "Construid una cabaña con varias habitaciones y túneles. ¡Hacen falta al menos dos arquitectos!",
    "instructions": [
     "1. Reunid mantas, cojines y sillas",
     "2. Diseñad una cabaña con al menos 2 habitaciones",
     "3. Construid la estructura (30 min)",
     "4. Probad la estabilidad sacudiendo un poco",
-    "5. Puntos extra por túneles y detalles"
+    "5. Haced la visita guiada: cada uno enseña su mejor idea"
    ],
    "materials": [
     "mantas",
@@ -127,13 +127,13 @@
   {
    "id": "9009",
    "title": "Taller de moda de periódico",
-   "description": "¡Diseñad arte para llevar puesto en 15 minutos! Con desfile y presentador.",
+   "description": "Cread un conjunto con papel de periódico y luego ¡a desfilar, con comentarista!",
    "instructions": [
     "1. Reunid periódicos, cinta adhesiva y tijeras",
-    "2. Poned un temporizador de 15 minutos",
+    "2. Decidid quién viste a quién",
     "3. Cread prendas (sombreros, chalecos, complementos)",
     "4. Desfile con presentador",
-    "5. Premios en categorías creativas"
+    "5. Haced una foto de vuestras creaciones"
    ],
    "materials": [
     "periódicos",
@@ -299,7 +299,7 @@
    "instructions": [
     "1. Montad un circuito (bordillo, viga, cuerda en el suelo)",
     "2. Añadid estaciones con retos",
-    "3. Cronometrad la vuelta completa",
+    "3. Pasad por turnos, mientras el otro se queda cerca",
     "4. Hacedlo más difícil: llevar un objeto, o cerrar los ojos solo en la línea marcada en el suelo",
     "5. Rediseñad el circuito según los fallos"
    ],
@@ -325,7 +325,7 @@
     "notas adhesivas",
     "lápices"
    ],
-   "parentTips": "Primero una prueba de 10 imágenes. Contra la ventana se calca fácil",
+   "parentTips": "Primero una prueba de 10 imágenes. Contra la ventana se calca fácil. Entre dos, haced uno cada uno y luego intercambiadlos.",
    "variations": [
     "Stop-motion con el móvil",
     "Transformaciones (una forma se convierte en otra)"
@@ -348,7 +348,7 @@
     "canicas"
    ],
    "safetyNotes": "Mantened las mascotas lejos mientras construís. Canicas fuera del alcance de los niños más pequeños",
-   "parentTips": "Mejor en suelo liso que en alfombra. Empezad con cadenas cortas",
+   "parentTips": "Mejor en suelo liso que en alfombra. Empezad con cadenas cortas. Deja que el niño dirija la obra: tú le ayudas.",
    "variations": [
     "Recorridos con tema (asedio de un castillo)",
     "Versión con cosas de casa (cajas de DVD, cartas)"
@@ -363,7 +363,7 @@
     "2. Empezad con «Érase una vez...»",
     "3. Usad cada dibujo en orden",
     "4. Máximo 2 minutos por narrador",
-    "5. Votad la historia más creativa"
+    "5. Contaos qué parte os ha gustado más"
    ],
    "materials": [
     "dados de cuentos o tarjetas de papel con dibujos"
@@ -427,7 +427,7 @@
    "materials": [
     "baraja de cartas"
    ],
-   "parentTips": "Las cartas con textura agarran mejor. Empezad en una superficie que no resbale",
+   "parentTips": "Las cartas con textura agarran mejor. Empezad en una superficie que no resbale. Entre dos, poned una carta cada uno por turnos.",
    "variations": [
     "Puente colgante entre dos sillas",
     "Estructuras con tema (castillos, rascacielos)"
@@ -436,12 +436,12 @@
   {
    "id": "9029",
    "title": "Detective de detalles",
-   "description": "¡Descubrid pequeños cambios en la habitación! Puntos para los ojos más atentos.",
+   "description": "Uno cambia algo en la habitación, en secreto. El otro mira con atención y busca qué es.",
    "instructions": [
     "1. Observad la habitación durante 1 minuto",
     "2. Un jugador cambia algo pequeño en secreto",
     "3. Los demás encuentran el cambio",
-    "4. 2 puntos si alguien lo ve enseguida",
+    "4. Dad pistas: «frío… templado… ¡te quemas!»",
     "5. En cada ronda cambia otra persona"
    ],
    "parentTips": "Empezad con cambios evidentes. Hablad de cómo observar bien",
@@ -572,7 +572,7 @@
     "lana"
    ],
    "safetyNotes": "Evitad hilos finos",
-   "parentTips": "Sin lana, valen tiras de camisetas viejas",
+   "parentTips": "Sin lana, valen tiras de camisetas viejas. Aprende al mismo tiempo que el niño: tus primeras filas también saldrán torcidas, y tiene gracia.",
    "variations": [
     "Pulseras",
     "Posavasos"
@@ -600,7 +600,7 @@
    "title": "Pases en silencio",
    "description": "Juego de coordinación sin palabras",
    "instructions": [
-    "1. Poneos en círculo",
+    "1. Poneos frente a frente, o en círculo si sois varios",
     "2. Miraos a los ojos antes de pasar",
     "3. Pasad el objeto blando en silencio",
     "4. Cread secuencias cada vez más complejas"
@@ -1632,7 +1632,8 @@
    "variations": [
     "Sin pillar: basta con ver a alguien, correr a tocar la casa y gritar su nombre",
     "Al anochecer y con linterna: te pillan cuando te da la luz"
-   ]
+   ],
+   "kidCount": "3+"
   },
   {
    "id": "h0006",
@@ -2282,7 +2283,7 @@
    "description": "El niño juega y tú lo retransmites en directo, como en una final del Mundial. Durante cinco minutos, toda tu atención es suya.",
    "instructions": [
     "1. Busca un micrófono: una cuchara, una botella",
-    "2. El niño hace lo que quiera: tirar, correr, saltar del sofá",
+    "2. El niño hace lo que quiera: tirar, correr, bailar",
     "3. Comenta cada gesto con pasión: «Se acerca… mira… ¡qué apoyo!»",
     "4. Fíjate en el esfuerzo y los detalles, aunque falle: «¡Y vuelve a intentarlo!»",
     "5. Termina con la entrevista al campeón y cambiad los papeles"

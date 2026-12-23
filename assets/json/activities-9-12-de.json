@@ -64,13 +64,13 @@
   {
    "id": "9005",
    "title": "Baumeister-Höhle",
-   "description": "Baut Höhlen mit mehreren Räumen und Tunneln! Punkte für kreative Ideen.",
+   "description": "Baut eine Höhle mit mehreren Räumen und Tunneln. Dafür braucht es mindestens zwei Architekten!",
    "instructions": [
     "1. Sammelt Decken, Kissen, Stühle",
     "2. Plant eine Höhle mit mindestens 2 Räumen",
     "3. Baut das Gerüst (30 Min.)",
     "4. Testet die Stabilität mit leichtem Rütteln",
-    "5. Bonuspunkte für Tunnel und Extras"
+    "5. Macht eine Führung: Jeder zeigt seine beste Idee"
    ],
    "materials": [
     "Decken",
@@ -127,13 +127,13 @@
   {
    "id": "9009",
    "title": "Zeitungs-Modeatelier",
-   "description": "Entwerft in 15 Minuten tragbare Kunst! Mit Modenschau und Moderation.",
+   "description": "Macht aus Zeitungspapier ein Outfit, und dann ab auf den Laufsteg, mit Moderation!",
    "instructions": [
     "1. Sammelt Zeitungen, Klebeband, Schere",
-    "2. Stellt den Timer auf 15 Minuten",
+    "2. Entscheidet, wer wen einkleidet",
     "3. Gestaltet Kleidung (Hüte, Westen, Accessoires)",
     "4. Modenschau mit Ansager",
-    "5. Preise in kreativen Kategorien"
+    "5. Macht ein Foto von euren Kreationen"
    ],
    "materials": [
     "Zeitungen",
@@ -299,7 +299,7 @@
    "instructions": [
     "1. Baut einen Parcours (Bordstein, Balken, Seil auf dem Boden)",
     "2. Fügt Stationen mit Aufgaben hinzu",
-    "3. Stoppt die Zeit für die ganze Runde",
+    "3. Geht nacheinander, der andere bleibt ganz in der Nähe",
     "4. Macht es schwerer: etwas tragen, oder die Augen schließen, aber nur auf der Linie am Boden",
     "5. Baut den Parcours nach Fehlversuchen um"
    ],
@@ -325,7 +325,7 @@
     "Haftnotizen",
     "Bleistifte"
    ],
-   "parentTips": "Erst ein Test mit 10 Bildern. Am Fenster kann man gut durchpausen",
+   "parentTips": "Erst ein Test mit 10 Bildern. Am Fenster kann man gut durchpausen. Zu zweit macht jeder eins, dann tauscht ihr.",
    "variations": [
     "Stop-Motion mit dem Handy",
     "Verwandlungen (eine Form wird zu einer anderen)"
@@ -348,7 +348,7 @@
     "Murmeln"
    ],
    "safetyNotes": "Haustiere beim Aufbauen fernhalten. Murmeln außer Reichweite kleinerer Kinder",
-   "parentTips": "Auf glattem Boden statt Teppich. Mit kurzen Ketten anfangen",
+   "parentTips": "Auf glattem Boden statt Teppich. Mit kurzen Ketten anfangen. Das Kind leitet die Baustelle, und du assistierst.",
    "variations": [
     "Kettenreaktion mit Thema (Belagerung einer Burg)",
     "Version mit Haushaltssachen (DVD-Hüllen, Karten)"
@@ -363,7 +363,7 @@
     "2. Beginnt mit „Es war einmal…“",
     "3. Verwendet jedes Bild der Reihe nach",
     "4. Jeder Erzähler hat höchstens 2 Minuten",
-    "5. Stimmt für die kreativste Geschichte ab"
+    "5. Erzählt euch, welche Stelle euch am besten gefallen hat"
    ],
    "materials": [
     "Geschichtenwürfel oder Papierkarten mit gemalten Bildern"
@@ -427,7 +427,7 @@
    "materials": [
     "Spielkarten"
    ],
-   "parentTips": "Karten mit rauer Oberfläche halten besser. Auf einer rutschfesten Unterlage anfangen",
+   "parentTips": "Karten mit rauer Oberfläche halten besser. Auf einer rutschfesten Unterlage anfangen. Zu zweit legt ihr abwechselnd eine Karte.",
    "variations": [
     "Hängebrücke zwischen zwei Stühlen",
     "Bauwerke mit Thema (Burgen, Wolkenkratzer)"
@@ -436,12 +436,12 @@
   {
    "id": "9029",
    "title": "Detail-Detektiv",
-   "description": "Entdeckt kleine Veränderungen im Raum! Punkte für scharfe Augen.",
+   "description": "Einer verändert heimlich etwas im Raum. Der andere schaut genau hin und sucht, was es ist.",
    "instructions": [
     "1. Schaut euch den Raum 1 Minute lang genau an",
     "2. Eine Person verändert heimlich eine Kleinigkeit",
     "3. Die anderen finden die Veränderung",
-    "4. 2 Punkte, wenn es sofort jemand merkt",
+    "4. Gebt Hinweise: „kalt… wärmer… heiß!“",
     "5. Jede Runde verändert jemand anderes"
    ],
    "parentTips": "Erst mit auffälligen Änderungen anfangen. Sprecht darüber, wie man gut beobachtet",
@@ -572,7 +572,7 @@
     "Wolle"
    ],
    "safetyNotes": "Keine dünne Schnur verwenden",
-   "parentTips": "Ohne Wolle gehen auch Streifen aus alten T-Shirts",
+   "parentTips": "Ohne Wolle gehen auch Streifen aus alten T-Shirts. Lern es gleichzeitig mit dem Kind: Deine ersten Reihen werden auch schief, und das ist lustig.",
    "variations": [
     "Armbänder",
     "Untersetzer"
@@ -600,7 +600,7 @@
    "title": "Leises Ballwerfen",
    "description": "Geschicklichkeitsspiel ohne Worte",
    "instructions": [
-    "1. Stellt euch im Kreis auf",
+    "1. Stellt euch einander gegenüber oder im Kreis, wenn ihr mehr seid",
     "2. Schaut euch vor dem Werfen in die Augen",
     "3. Werft den weichen Gegenstand lautlos weiter",
     "4. Entwickelt immer kompliziertere Abfolgen"
@@ -1632,7 +1632,8 @@
    "variations": [
     "Ohne Fangen: jemanden entdecken, zum Mal rennen und seinen Namen rufen",
     "In der Dämmerung mit Taschenlampe: Wer vom Lichtstrahl getroffen wird, ist gefangen"
-   ]
+   ],
+   "kidCount": "3+"
   },
   {
    "id": "h0006",
@@ -2282,7 +2283,7 @@
    "description": "Das Kind spielt, und du kommentierst live wie beim WM-Finale. Fünf Minuten lang gehört ihm deine ganze Aufmerksamkeit.",
    "instructions": [
     "1. Schnapp dir ein Mikrofon: Löffel oder Flasche",
-    "2. Das Kind macht, was es will: aufs Tor schießen, rennen, vom Sofa springen",
+    "2. Das Kind macht, was es will: aufs Tor schießen, rennen, tanzen",
     "3. Kommentiere jede Bewegung mit Leidenschaft: „Da kommt der Anlauf … der Blick … was für eine Technik!“",
     "4. Bemerke Einsatz und Details, auch wenn es danebengeht: „Und gleich der nächste Versuch!“",
     "5. Zum Schluss das Siegerinterview, dann tauscht ihr"

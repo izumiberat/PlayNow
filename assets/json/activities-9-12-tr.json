@@ -66,13 +66,13 @@
   {
    "id": "9005",
    "title": "Mimar kulübesi",
-   "description": "Tünelli, çok odalı bir kulübe kurun! En özgün fikirlere puan.",
+   "description": "Tünelli, çok odalı bir kulübe kurun. En az iki mimar gerek!",
    "instructions": [
     "Battaniye, yastık ve sandalyeleri toplayın",
     "En az 2 odalı bir plan çizin",
     "Yapıyı kurun (30 dk)",
     "Hafifçe sallayarak sağlamlığını deneyin",
-    "Tüneller ve parlak fikirler için ek puan"
+    "Kulübeyi gezdirin: herkes en iyi buluşunu göstersin"
    ],
    "materials": [
     "battaniyeler",
@@ -130,13 +130,13 @@
   {
    "id": "9009",
    "title": "Gazete modaevi",
-   "description": "15 dakikada gazete kâğıdından bir kıyafet yapın, sonra defileye çıkın!",
+   "description": "Gazete kâğıdından bir kıyafet yapın, sonra defileye çıkın, sunucusuyla birlikte!",
    "instructions": [
     "Gazete, bant ve makas toplayın",
-    "15 dakikalık süreyi başlatın",
+    "Kim kimi giydirecek, karar verin",
     "Şapka, yelek, aksesuar yapın",
     "Sunuculu bir defile düzenleyin",
-    "Ödül verin (en özgün, en şık)"
+    "Eserlerinizin fotoğrafını çekin"
    ],
    "materials": [
     "gazete",
@@ -303,7 +303,7 @@
    "instructions": [
     "Bir parkur yapın (kenar taşı, alçak kiriş, yere serilmiş ip)",
     "Zorluklu duraklar ekleyin",
-    "Bütün turun süresini tutun",
+    "Sırayla geçin, öteki hemen yanında dursun",
     "Zorlaştırın: bir şey taşıyın ya da yere düz çizilen bölümde gözlerinizi kapatın",
     "Takıldığınız yerde parkuru değiştirin"
    ],
@@ -331,7 +331,7 @@
     "kalemler"
    ],
    "safetyNotes": "",
-   "parentTips": "Önce 10 resimlik bir deneme yapın. Altındakini çizmek için kâğıtları cama yaslayın",
+   "parentTips": "Önce 10 resimlik bir deneme yapın. Altındakini çizmek için kâğıtları cama yaslayın. İki kişiyseniz birer tane yapın, sonra değiştirin.",
    "variations": [
     "Telefonla kare kare canlandırma",
     "Dönüşen bir şekil (güneş olan bir daire)"
@@ -354,7 +354,7 @@
     "bilyeler"
    ],
    "safetyNotes": "Kurarken evcil hayvanları uzak tutun",
-   "parentTips": "Halısız, sert bir zeminde kurun. Kısa zincirlerle başlayın",
+   "parentTips": "Halısız, sert bir zeminde kurun. Kısa zincirlerle başlayın. Şantiyeyi çocuk yönetsin, siz yardımcısı olun.",
    "variations": [
     "Bir konuya göre (şatoya saldırı)",
     "Ev eşyalarıyla (kutu, kart, kitap)"
@@ -369,7 +369,7 @@
     "“Bir varmış bir yokmuş…” diye başlayın",
     "Bütün resimleri sırayla kullanın",
     "Kişi başı en fazla 2 dakika",
-    "En yaratıcı hikâyeye oy verin"
+    "En sevdiğiniz bölümü birbirinize anlatın"
    ],
    "materials": [
     "hikâye zarları ya da resimli kâğıt kartlar"
@@ -436,7 +436,7 @@
     "iskambil destesi"
    ],
    "safetyNotes": "",
-   "parentTips": "Biraz yıpranmış kartlar daha iyi durur. Kaygan masada değil, örtü ya da halı üzerinde kurun",
+   "parentTips": "Biraz yıpranmış kartlar daha iyi durur. Kaygan masada değil, örtü ya da halı üzerinde kurun. İki kişiyseniz sırayla birer kart koyun.",
    "variations": [
     "Sandalyeler arasında asma köprü",
     "Temalı yapılar (şato, gökdelen)"
@@ -445,12 +445,12 @@
   {
    "id": "9029",
    "title": "Ayrıntı dedektifi",
-   "description": "Odada neyin değiştiğini bulun! En keskin gözlere puan.",
+   "description": "Biri odada gizlice bir şeyi değiştirir. Öteki dikkatle bakıp ne olduğunu arar.",
    "instructions": [
     "1 dakika odaya bakın",
     "Bir oyuncu gizlice bir şeyi değiştirsin",
     "Diğerleri neyin değiştiğini arasın",
-    "Hemen bulana 2 puan",
+    "İpucu verin: “soğuk… ılık… sıcak!”",
     "Her turda oyuncuyu değiştirin"
    ],
    "materials": [],
@@ -589,7 +589,7 @@
     "yün"
    ],
    "safetyNotes": "Çok ince ip kullanmayın",
-   "parentTips": "Yün yoksa eski tişörtlerden şeritler kullanın",
+   "parentTips": "Yün yoksa eski tişörtlerden şeritler kullanın. Çocukla aynı anda öğrenin: sizin ilk sıralarınız da yamuk olacak, işin eğlencesi de bu.",
    "variations": [
     "Bilezikler",
     "Bardak altlıkları"
@@ -618,7 +618,7 @@
    "title": "Sessiz paslar",
    "description": "Tek kelime etmeden topu birbirine vermek",
    "instructions": [
-    "Daire olun",
+    "Karşı karşıya durun, kalabalıksanız daire olun",
     "Pas vermeden önce karşınızdakinin gözüne bakın",
     "Bir eşyayı sessizce, yumuşakça verin",
     "Gittikçe zor sıralamalar uydurun"
@@ -1668,7 +1668,8 @@
    "variations": [
     "Koşmadan yakalama: birini görüp adını bağırarak kaleye vurmak yeter",
     "Hava kararırken el feneriyle: ışık değen yakalanmış olur"
-   ]
+   ],
+   "kidCount": "3+"
   },
   {
    "id": "h0006",
@@ -2318,7 +2319,7 @@
    "description": "Çocuk oynar, siz dünya kupası finali gibi canlı anlatırsınız. Beş dakika boyunca bütün dikkatiniz onda.",
    "instructions": [
     "Bir mikrofon alın: kaşık, şişe",
-    "Çocuk ne isterse yapsın: şut çekmek, koşmak, kanepeden atlamak",
+    "Çocuk ne isterse yapsın: şut çekmek, koşmak, dans etmek",
     "Her hareketi coşkuyla anlatın: “Yaklaşıyor… bakıyor… şu ayağa bakın!”",
     "Kaçırsa bile çabasını ve ayrıntıları görün: “Yeniden deniyor!”",
     "Şampiyonla röportaj yaparak bitirin, sonra yer değiştirin"

@@ -92,7 +92,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Défendre un avis qui n'est pas le sien apprend à se mettre à la place de l'autre. Gardez un ton joueur et laissez-le gagner parfois.",
+      "parentTips": "Défendre un avis qui n'est pas le sien apprend à se mettre à la place de l'autre. Gardez un ton joueur, et dites-lui quand un de ses arguments vous a fait réfléchir.",
       "variations": [
         "Laisser l'ado choisir les sujets",
         "Un chrono et un « juge » qui donne des points"
@@ -493,8 +493,8 @@
       "instructions": [
         "1. Il écrit 20 questions réparties en 4 thèmes",
         "2. Au moins un thème où il en sait bien plus que les adultes",
-        "3. Formez des équipes et jouez, lui est animateur et compte les points",
-        "4. L'équipe perdante fait la vaisselle"
+        "3. Jouez tous dans la même équipe ou en deux camps : l'ado anime",
+        "4. À la fin, il vous raconte ce que personne n'a trouvé"
       ],
       "ageGroup": "13-16",
       "duration": 40,
@@ -547,7 +547,7 @@
         "1. Choisissez un alphabet ensemble",
         "2. Recopiez 5 caractères sur des cartes, avec le son au dos",
         "3. Inventez une image rigolote pour retenir chacun",
-        "4. Interrogez-vous au dîner ; le gagnant choisit les 5 du lendemain",
+        "4. Interrogez-vous au dîner, puis choisissez ensemble les 5 du lendemain",
         "5. Au bout d'une semaine, écrivez vos prénoms dans le nouvel alphabet"
       ],
       "ageGroup": "13-16",
@@ -581,7 +581,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Apprendre une chose nouvelle au même rythme vous met à égalité. Les ados vont souvent plus vite : laissez-le gagner.",
+      "parentTips": "Apprendre une chose nouvelle en même temps vous met à égalité. L'ado va plus vite que vous ? Demandez-lui ses astuces.",
       "variations": [
         "S'écrire des mots secrets dans le nouvel alphabet",
         "Apprendre à dire bonjour et merci dans cette langue"
@@ -868,7 +868,7 @@
     {
       "id": "t13017",
       "title": "Défi budget courses",
-      "description": "Donnez à l'ado un budget fixe pour acheter de quoi faire un dîner familial. Saura-t-il faire bon sans dépasser ?",
+      "description": "Donnez à l'ado un budget fixe pour acheter de quoi faire un dîner familial. C'est l'ado qui décide du menu, et vous cuisinez ensemble.",
       "instructions": [
         "1. Mettez-vous d'accord sur le budget et le nombre de personnes",
         "2. Il prévoit un menu et estime les prix",
@@ -903,7 +903,7 @@
       "repeatability": "nombreuses",
       "seasonality": "toute",
       "safetyNotes": "",
-      "parentTips": "Laissez-le voir les vrais prix. C'est une des compétences les plus utiles dans la vie, et il se montre souvent étonnamment malin.",
+      "parentTips": "Laissez-le voir les vrais prix et faire ses choix, même s'ils vous surprennent. C'est une des compétences les plus utiles dans la vie.",
       "variations": [
         "Même budget, mais tout doit être de saison",
         "Prévoir les petits-déjeuners de la semaine"
@@ -919,7 +919,7 @@
     {
       "id": "t13018",
       "title": "Apprendre à jongler",
-      "description": "Apprenez à jongler avec trois balles, étape par étape, et voyez qui atteint 10 rattrapages en premier.",
+      "description": "Apprenez à jongler avec trois balles, étape par étape, débutants tous les deux.",
       "instructions": [
         "1. Fabriquez 3 balles : du riz dans un ballon de baudruche ou une chaussette nouée",
         "2. Commencez avec une balle, d'une main à l'autre, à hauteur des yeux",
@@ -1970,7 +1970,7 @@
       "prep": "none",
       "parentEnergy": "medium",
       "kidEnergy": "high",
-      "kidCount": "2-4",
+      "kidCount": "3+",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -3873,7 +3873,7 @@
       "description": "L'enfant joue, et vous commentez en direct, comme en finale de Coupe du monde. Pendant cinq minutes, toute votre attention est pour lui.",
       "instructions": [
         "1. Prenez un micro : une cuillère, une bouteille",
-        "2. L'enfant fait ce qu'il veut : tirer, courir, sauter du canapé",
+        "2. L'enfant fait ce qu'il veut : tirer, courir, danser",
         "3. Commentez chaque geste avec passion : « Il s'approche… il regarde… quel appui ! »",
         "4. Remarquez l'effort et les détails, même quand il rate : « Il y retourne ! »",
         "5. Finissez par l'interview du champion, puis échangez les rôles"

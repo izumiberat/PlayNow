@@ -66,13 +66,13 @@
   {
    "id": "9005",
    "title": "Cabana de arquiteto",
-   "description": "Construam uma cabana com várias divisões e túneis! Há pontos para as ideias mais originais.",
+   "description": "Construam uma cabana com várias divisões e túneis. São precisos pelo menos dois arquitetos!",
    "instructions": [
     "Juntem mantas, almofadas e cadeiras",
     "Desenhem uma planta com pelo menos 2 divisões",
     "Construam a estrutura (30 min)",
     "Testem se é firme, abanando devagarinho",
-    "Pontos extra para os túneis e as boas ideias"
+    "Façam a visita guiada: cada um mostra a sua melhor ideia"
    ],
    "materials": [
     "mantas",
@@ -130,13 +130,13 @@
   {
    "id": "9009",
    "title": "Ateliê de moda em jornal",
-   "description": "Criem uma roupa em papel de jornal em 15 minutos e depois desfilem!",
+   "description": "Criem uma roupa em papel de jornal e depois desfilem, com comentador!",
    "instructions": [
     "Juntem jornais, fita-cola e tesouras",
-    "Ponham o cronómetro a contar 15 minutos",
+    "Decidam quem veste quem",
     "Façam chapéus, coletes, acessórios",
     "Organizem um desfile com um comentador",
-    "Entreguem prémios (o mais original, o mais elegante)"
+    "Tirem uma fotografia às vossas criações"
    ],
    "materials": [
     "jornal",
@@ -303,7 +303,7 @@
    "instructions": [
     "Criem um percurso (lancil, trave baixa, corda pousada no chão)",
     "Juntem etapas com um desafio",
-    "Cronometrem o circuito completo",
+    "Passem um de cada vez, enquanto o outro fica mesmo ao lado",
     "Dificultem o jogo: levem um objeto, ou fechem os olhos na parte traçada no chão",
     "Mudem o percurso onde ele não corre bem"
    ],
@@ -331,7 +331,7 @@
     "lápis"
    ],
    "safetyNotes": "",
-   "parentTips": "Façam primeiro um ensaio com 10 imagens. Encostem as folhas a uma janela para decalcar",
+   "parentTips": "Façam primeiro um ensaio com 10 imagens. Encostem as folhas a uma janela para decalcar. A dois, façam um cada um e depois troquem.",
    "variations": [
     "Um stop-motion com o telemóvel",
     "Uma forma que se transforma (um círculo que se torna um sol)"
@@ -354,7 +354,7 @@
     "berlindes"
    ],
    "safetyNotes": "Mantenham os animais afastados durante a construção",
-   "parentTips": "Construam num chão duro, sem tapete. Comecem por cadeias pequenas",
+   "parentTips": "Construam num chão duro, sem tapete. Comecem por cadeias pequenas. Deixe a criança dirigir a obra: o adulto é o ajudante.",
    "variations": [
     "Com um tema (o ataque ao castelo)",
     "Com objetos da casa (caixas, cartas, livros)"
@@ -369,7 +369,7 @@
     "Comecem por «Era uma vez…»",
     "Usem todas as imagens por ordem",
     "2 minutos no máximo por contador",
-    "Votem na história mais criativa"
+    "Contem um ao outro a parte de que mais gostaram"
    ],
    "materials": [
     "dados de histórias, ou cartas de papel com desenhos"
@@ -436,7 +436,7 @@
     "baralho de cartas"
    ],
    "safetyNotes": "",
-   "parentTips": "As cartas um pouco usadas seguram-se melhor. Construam em cima de uma toalha ou de um tapete, não numa mesa lisa",
+   "parentTips": "As cartas um pouco usadas seguram-se melhor. Construam em cima de uma toalha ou de um tapete, não numa mesa lisa. A dois, ponham uma carta à vez.",
    "variations": [
     "Pontes suspensas entre cadeiras",
     "Construções com tema (castelos, arranha-céus)"
@@ -445,12 +445,12 @@
   {
    "id": "9029",
    "title": "Detetive dos pormenores",
-   "description": "Descubram o que mudou na sala! Há pontos para os melhores olhos.",
+   "description": "Um muda alguma coisa na sala, em segredo. O outro abre bem os olhos e procura o quê.",
    "instructions": [
     "Observem a sala durante 1 minuto",
     "Um jogador muda discretamente uma coisa",
     "Os outros procuram o que mudou",
-    "2 pontos para quem descobrir logo",
+    "Deem pistas: «frio… morno… a escaldar!»",
     "Mudem de jogador em cada ronda"
    ],
    "materials": [],
@@ -589,7 +589,7 @@
     "lã"
    ],
    "safetyNotes": "Evitem fio demasiado fino",
-   "parentTips": "Usem tiras de t-shirts velhas se não tiverem lã",
+   "parentTips": "Usem tiras de t-shirts velhas se não tiverem lã. Aprenda ao mesmo tempo que a criança: as suas primeiras filas também vão sair tortas, e tem graça.",
    "variations": [
     "Pulseiras",
     "Bases para copos"
@@ -618,7 +618,7 @@
    "title": "Passes silenciosos",
    "description": "Passar uma bola sem uma palavra",
    "instructions": [
-    "Ponham-se em círculo",
+    "Ponham-se frente a frente, ou em círculo se forem mais",
     "Olhem a pessoa nos olhos antes de passar",
     "Passem um objeto com suavidade, em silêncio",
     "Inventem sequências mais complicadas"
@@ -1668,7 +1668,8 @@
    "variations": [
     "Sem corrida para apanhar: basta ver alguém e correr a bater no coito a gritar o seu nome",
     "Ao cair da noite, com uma lanterna: é-se apanhado quando a luz nos toca"
-   ]
+   ],
+   "kidCount": "3+"
   },
   {
    "id": "h0006",
@@ -2318,7 +2319,7 @@
    "description": "A criança brinca e o adulto comenta em direto, como na final do Mundial. Durante cinco minutos, toda a sua atenção é para ela.",
    "instructions": [
     "Pegue num microfone: uma colher, uma garrafa",
-    "A criança faz o que quiser: rematar, correr, saltar do sofá",
+    "A criança faz o que quiser: rematar, correr, dançar",
     "Comente cada gesto com paixão: «Aproxima-se… olha… que apoio!»",
     "Repare no esforço e nos pormenores, mesmo quando falha: «Lá vai outra vez!»",
     "Acabe com a entrevista ao campeão e troquem de papéis"
