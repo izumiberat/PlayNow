@@ -375,6 +375,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
     <div class="plans" id="planbtns"></div>
     <div id="plan" hidden>
       <h2 id="plan-title" style="margin-top:18px"></h2>
+      <div class="note" id="plan-relay" hidden><p id="plan-who" style="margin:0 0 8px"></p><p id="plan-how" style="margin:0"></p></div>
       <p class="muted" id="plan-meta"></p>
       <ol class="steps" id="plan-steps" style="margin-top:10px"></ol>
       <div class="row">
@@ -698,6 +699,15 @@ var G6={
 Object.keys(G6).forEach(function(k){Object.keys(G6[k]).forEach(function(n){T[k][n]=G6[k][n];});});
 var G7={"fr": {"stageQ": "Où en est bébé ? (facultatif)", "stage": ["Pas encore assis", "Tient assis", "À quatre pattes", "Marche"], "stageTag": ["Dès la naissance", "Quand bébé tient assis", "Quand bébé va à quatre pattes", "Quand bébé marche"], "exT": "Pour aller plus loin", "exW": "Rappel, téléphone en pause, laisser faire, petit défi"}, "en": {"stageQ": "What can baby do? (optional)", "stage": ["Not sitting yet", "Sits up", "Crawls", "Walks"], "stageTag": ["From birth", "Once baby sits up", "Once baby crawls", "Once baby walks"], "exT": "A little extra", "exW": "Reminder, phone on pause, letting them try, weekly challenge"}, "ja": {"stageQ": "赤ちゃんは今どのくらい？（任意）", "stage": ["おすわり前", "おすわり", "はいはい", "あんよ"], "stageTag": ["生まれてすぐから", "おすわりができたら", "はいはいができたら", "歩けるようになったら"], "exT": "もう少し続けたいときに", "exW": "リマインダー、スマホのお休み、見守るコツ、今週のチャレンジ"}, "de": {"stageQ": "Was kann dein Baby schon? (freiwillig)", "stage": ["Sitzt noch nicht", "Sitzt", "Krabbelt", "Läuft"], "stageTag": ["Ab der Geburt", "Sobald Baby sitzt", "Sobald Baby krabbelt", "Sobald Baby läuft"], "exT": "Wenn du noch mehr möchtest", "exW": "Erinnerung, Handypause, machen lassen, Idee der Woche"}, "es": {"stageQ": "¿Qué hace ya el bebé? (opcional)", "stage": ["Aún no se sienta", "Se sienta", "Gatea", "Camina"], "stageTag": ["Desde el nacimiento", "Cuando ya se sienta", "Cuando ya gatea", "Cuando ya camina"], "exT": "Un poco más", "exW": "Recordatorio, móvil en pausa, dejar hacer, pequeño reto"}};
 Object.keys(G7).forEach(function(k){Object.keys(G7[k]).forEach(function(n){T[k][n]=G7[k][n];});});
+// "Taking over": one adult has the whole hour, from the idea to the tidying up
+var RL={
+ fr:{relayWho:"Dans beaucoup de familles, ce sont surtout les mamans qui pensent à tout. Ce programme est donc d'abord un clin d'œil aux papas, et il est ouvert à tout adulte qui veut prendre le relais.",relayHow:"Cette heure est pour vous et les enfants, du début à la fin : vous choisissez, vous préparez, vous rangez. L'autre adulte n'a rien à prévoir, et peut souffler.",plan:["🤝","Je prends le relais","Une heure avec les enfants, de l'idée au rangement"]},
+ en:{relayWho:"In many families, it's mostly mums who keep everything in mind. So this programme is first of all a nod to dads, and it's open to any adult who wants to take over for a while.",relayHow:"This hour is for you and the children, from start to finish: you choose, you get things ready, you tidy up. The other adult has nothing to plan, and can take a breather.",plan:["🤝","I've got this","An hour with the children, from the first idea to tidying up"]},
+ ja:{relayWho:"多くの家庭で、あれこれ気を配っているのは、おもにママです。だからこのプランは、まずパパへのエール。もちろん、「まかせて」と言いたい大人なら、だれでもどうぞ。",relayHow:"この1時間は、あなたと子どもの時間です。選ぶのも、用意するのも、片づけるのも、最初から最後まで引き受けます。もう一人の大人は、何も考えずにひと息つけます。",plan:["🤝","ここはまかせて","子どもと過ごす約1時間。考えるところから片づけまで"]},
+ de:{relayWho:"In vielen Familien sind es vor allem die Mamas, die an alles denken. Deshalb ist dieses Programm zuerst ein Augenzwinkern in Richtung der Papas, und es ist offen für alle Erwachsenen, die mal übernehmen wollen.",relayHow:"Diese Stunde gehört dir und den Kindern, von Anfang bis Ende: Du suchst aus, du bereitest vor, du räumst auf. Wer sonst an alles denkt, muss nichts planen und kann durchatmen.",plan:["🤝","Ich übernehme","Eine Stunde mit den Kindern, von der Idee bis zum Aufräumen"]},
+ es:{relayWho:"En muchas familias son sobre todo las mamás quienes están pendientes de todo. Por eso este programa es, ante todo, un guiño a los papás, y está abierto a cualquier adulto que quiera tomar el relevo.",relayHow:"Esta hora es para ti y los niños, de principio a fin: tú eliges, tú preparas, tú recoges. El otro adulto no tiene que pensar en nada y puede tomarse un respiro.",plan:["🤝","Yo me encargo","Una hora con los niños, desde la idea hasta recoger"]}
+};
+Object.keys(RL).forEach(function(k){T[k].relayWho=RL[k].relayWho;T[k].relayHow=RL[k].relayHow;T[k].plansAdd.relay=RL[k].plan;});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -757,6 +767,8 @@ var PLAN={
   quiet:{n:3,ok:function(f){return f.noiseLevel==='quiet'&&f.kidEnergy!=='high';}},
   // In the car, a queue or a restaurant: short, no kit, no mess
   waiting:{n:3,ok:function(f){return (has(f.situations,'car-ride')||has(f.situations,'waiting-room')||has(f.situations,'restaurant'))&&f.prep!=='extended'&&f.messLevel!=='high'&&f.messLevel!=='medium'&&f.location!=='outdoor'&&Number(f.duration)<=20&&!(f.materials||[]).length;},prefer:function(f){return f.prep==='none';},min:2},
+  // One adult takes over for about an hour: three games of 15 to 25 minutes, playable with one child
+  relay:{n:3,ok:function(f){return Number(f.duration)>=15&&Number(f.duration)<=25&&f.prep!=='extended';},down:true,min:3},
   // Shown November to February only
   winter:{n:4,season:true,ok:function(f){return f.location!=='outdoor'||String(f.seasonality).indexOf('winter')>=0;},prefer:function(f){return String(f.seasonality).indexOf('winter')>=0||has(f.situations,'rainy-day')||has(f.tags,'bonding');}}
 };
@@ -1099,6 +1111,7 @@ function pkey(p){return p.type+'|'+p.age+'|'+p.items.map(function(a){return a.f.
 function showPlan(p){
   plan=p;var l=L(),ol=$('plan-steps');ol.innerHTML='';
   $('plan-title').textContent=l.plans[p.type][0]+' '+l.plans[p.type][1]+' · '+ageLbl(p.age);
+  $('plan-relay').hidden=p.type!=='relay';$('plan-who').textContent=l.relayWho;$('plan-how').textContent=l.relayHow;
   $('plan-meta').textContent=p.items.length<2?l.few:l.total.replace('{m}',p.items.reduce(function(s,a){return s+(Number(a.f.duration)||0);},0));
   p.items.forEach(function(a){var li=el('li');li.appendChild(card(a));ol.appendChild(li);});
   syncPlan();$('plan').hidden=false;S.tab='plans';sync();$('plan').scrollIntoView({block:'start'});
