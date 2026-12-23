@@ -2677,9 +2677,9 @@
    "title": "Saat pasyansı",
    "description": "Tek kişilik, çok eski bir kart oyunu. Kartlar bir saat oluşturur ve dördüncü papaz çıkmadan saati tamamlamak gerekir.",
    "instructions": [
-    "52 kartı karıştırın ve kapalı olarak dörder kartlık 13 deste yapın: 12’si saatler gibi daire şeklinde, biri ortada",
-    "Çocuk ortadaki destenin en üst kartını açar ve kartı açık olarak kendi saatinin destesinin altına koyar: as = 1, vale = 11, kız = 12, papaz = orta",
-    "Sonra o destenin en üstteki kapalı kartını açar ve böyle devam eder",
+    "52 kartı karıştırın ve kapalı olarak dörder kartlık 13 yığın yapın: 12’si saatler gibi daire şeklinde, biri ortada",
+    "Çocuk ortadaki yığının en üst kartını açar ve kartı açık olarak kendi saatinin yığınının altına koyar: as = 1, vale = 11, kız = 12, papaz = orta",
+    "Sonra o yığının en üstteki kapalı kartını açar ve böyle devam eder",
     "Dördüncü papaz çıkınca oyun biter. Bütün kartlar açılmışsa kazanmıştır!",
     "Sonunda gelip hangi saatleri tamamladığını size anlatır"
    ],
@@ -2687,10 +2687,10 @@
     "52’lik bir iskambil destesi"
    ],
    "safetyNotes": "",
-   "parentTips": "İlk oyunu birlikte oynayın, sonra onu kendi hâline bırakın. Kazanmak zordur ve bu normaldir: her şey şansa bağlı.",
+   "parentTips": "İlk oyunu birlikte oynayın, sonra bırakın kendisi oynasın. Oyun nadiren kazanılır ve bu normaldir: her şey şansa bağlı.",
    "variations": [
     "Başlamadan önce kaç saatin tamamlanacağını tahmin etmek",
-    "Desteleri üstüne koymak için büyük bir saat çizmek"
+    "Yığınları üstüne koymak için büyük bir saat çizmek"
    ]
   },
   {
@@ -2698,7 +2698,7 @@
    "title": "Duvar topu",
    "description": "Bir duvar, bir top ve gittikçe komikleşen hareketler. Tek başına da oynanabilen eski bir okul bahçesi oyunu.",
    "instructions": [
-    "Nasıl oynandığını gösterin: top duvara atılır ve geri tutulur",
+    "Nasıl oynandığını gösterin: top duvara atılır ve geri gelince yakalanır",
     "Çocuk topu tutmadan önce bir hareket ekler: el çırpmak, dizlerine dokunmak, kendi çevresinde dönmek",
     "Başardı mı? Daha zorunu uydurur",
     "En iyi hareketini göstermek için sizi çağırır. Sonra deneme sırası sizde"
@@ -2707,7 +2707,7 @@
     "İyi zıplayan bir top"
    ],
    "safetyNotes": "Penceresiz ve yoldan uzak bir duvar seçin.",
-   "parentTips": "Sizin beceremediğiniz deneme de gösterinin parçası: şöyle havalı bir şekilde kaçırın.",
+   "parentTips": "Topu kaçırmanız da gösterinin parçası: şöyle havalı bir şekilde kaçırın.",
    "variations": [
     "Başlangıçta topun yerde bir kez sekmesine izin vermek",
     "Tek elle ya da bir tekerlemenin ritmiyle"
@@ -2757,7 +2757,7 @@
    "description": "Karton rulolar, bant ve en aşağıya varması gereken bir bilye. Dene, bilye kaçsın, düzelt.",
    "instructions": [
     "Birkaç karton ruloyu birlikte uzunlamasına ikiye kesin",
-    "Çocuk bunları duvara dayalı büyük bir kartona eğimli olarak bantlar, her biri bir sonrakine insin",
+    "Çocuk bunları duvara dayalı büyük bir kartona eğimli olarak bantlar, öyle ki bilye birinden ötekine geçsin",
     "Bilyeyi bırakır, nereden kaçtığına bakar ve düzeltir",
     "Bilye aşağıya varınca büyük resmî açılış için sizi çağırır"
    ],
@@ -2768,7 +2768,7 @@
     "Bir bilye"
    ],
    "safetyNotes": "Bilyeyi 3 yaşından küçük çocukların ulaşamayacağı bir yere kaldırın.",
-   "parentTips": "Onun yerine düzeltme isteğinize karşı koyun. Bunun yerine sorun: “Bilye nereden çıkıyor?”",
+   "parentTips": "Onun yerine düzeltmemek için kendinizi tutun. Şunu sorun: “Bilye nereden çıkıyor?”",
    "variations": [
     "Olabilecek en yavaş iniş",
     "Sondaki “çın!” sesi için varışa metal bir bardak"
