@@ -21,7 +21,7 @@
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "low",
       "noiseLevel": "quiet",
@@ -443,7 +443,8 @@
       ],
       "source": "reggio-emilia",
       "tags": [
-        "nature"
+        "nature",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -643,7 +644,8 @@
       ],
       "source": "montessori",
       "tags": [
-        "academic"
+        "academic",
+        "movement"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -742,7 +744,8 @@
       ],
       "source": "original",
       "tags": [
-        "movement"
+        "movement",
+        "pretend-play"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -843,7 +846,7 @@
       ],
       "source": "original",
       "tags": [
-        "pretend-play"
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -890,7 +893,8 @@
       ],
       "source": "original",
       "tags": [
-        "movement"
+        "movement",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1301,7 +1305,8 @@
       "source": "waldorf",
       "tags": [
         "crafts",
-        "storytelling"
+        "storytelling",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1645,7 +1650,8 @@
       ],
       "source": "montessori",
       "tags": [
-        "cognitive"
+        "cognitive",
+        "pretend-play"
       ],
       "difficulty": 3,
       "popularity": 0.0,
@@ -1720,7 +1726,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "2-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "low",
       "noiseLevel": "moderate",
@@ -1728,8 +1734,7 @@
         "rainy-day"
       ],
       "skills": [
-        "motor",
-        "cognitive"
+        "motor"
       ],
       "specialNeeds": [],
       "cost": "free",
@@ -2347,7 +2352,8 @@
       ],
       "source": "traditional",
       "tags": [
-        "pretend-play"
+        "pretend-play",
+        "movement"
       ],
       "difficulty": 2,
       "popularity": 0.0,
@@ -2780,7 +2786,8 @@
       "source": "traditional",
       "tags": [
         "bonding",
-        "sensory"
+        "sensory",
+        "pretend-play"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -2816,7 +2823,6 @@
       ],
       "skills": [
         "motor",
-        "cognitive",
         "social"
       ],
       "specialNeeds": [
@@ -2977,7 +2983,6 @@
         "birthday-party"
       ],
       "skills": [
-        "cognitive",
         "social"
       ],
       "specialNeeds": [],
@@ -2992,7 +2997,8 @@
       ],
       "source": "traditional",
       "tags": [
-        "social"
+        "social",
+        "movement"
       ],
       "difficulty": 1,
       "popularity": 0.0,
@@ -3189,8 +3195,7 @@
         "family"
       ],
       "skills": [
-        "motor",
-        "cognitive"
+        "motor"
       ],
       "specialNeeds": [
         "adhd-friendly"
@@ -3241,7 +3246,6 @@
         "sick-day"
       ],
       "skills": [
-        "cognitive",
         "sensory"
       ],
       "specialNeeds": [
@@ -3829,7 +3833,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -4311,8 +4315,7 @@
       ],
       "skills": [
         "social",
-        "emotional",
-        "cognitive"
+        "emotional"
       ],
       "specialNeeds": [
         "quiet-child-friendly"
@@ -4748,7 +4751,7 @@
       "prep": "none",
       "parentEnergy": "medium",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
@@ -4857,7 +4860,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",

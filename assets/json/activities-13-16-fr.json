@@ -133,7 +133,8 @@
         "jour de pluie",
         "voyage",
         "en famille",
-        "normal"
+        "normal",
+        "playdate"
       ],
       "skills": [
         "cognitif",
@@ -284,14 +285,15 @@
       "prep": "rapide",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "calme",
       "situations": [
         "en marchant",
         "voyage",
-        "normal"
+        "normal",
+        "playdate"
       ],
       "skills": [
         "créatif",
@@ -456,7 +458,8 @@
       "situations": [
         "au coucher",
         "voyage",
-        "en famille"
+        "en famille",
+        "playdate"
       ],
       "skills": [
         "science",
@@ -621,7 +624,8 @@
       "situations": [
         "en marchant",
         "normal",
-        "au parc"
+        "au parc",
+        "playdate"
       ],
       "skills": [
         "social",
@@ -666,7 +670,7 @@
       "prep": "aucune",
       "parentEnergy": "faible",
       "kidEnergy": "faible",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimale",
       "messLevel": "aucun",
       "noiseLevel": "modéré",
@@ -724,7 +728,8 @@
         "normal",
         "en famille",
         "jour de pluie",
-        "video-call"
+        "video-call",
+        "playdate"
       ],
       "skills": [
         "social",
@@ -779,7 +784,8 @@
         "salle d'attente",
         "restaurant",
         "en famille",
-        "jour de maladie"
+        "jour de maladie",
+        "playdate"
       ],
       "skills": [
         "créatif",
@@ -831,7 +837,8 @@
       "situations": [
         "au parc",
         "en marchant",
-        "voyage"
+        "voyage",
+        "playdate"
       ],
       "skills": [
         "cognitif",
@@ -936,7 +943,8 @@
       "situations": [
         "normal",
         "au parc",
-        "jour de pluie"
+        "jour de pluie",
+        "playdate"
       ],
       "skills": [
         "moteur"
@@ -1260,7 +1268,8 @@
         "restaurant",
         "salle d'attente",
         "jour de pluie",
-        "normal"
+        "normal",
+        "playdate"
       ],
       "skills": [
         "moteur"
@@ -1363,7 +1372,8 @@
         "en marchant",
         "voyage",
         "normal",
-        "jour de pluie"
+        "jour de pluie",
+        "playdate"
       ],
       "skills": [
         "visuel",
@@ -1581,7 +1591,8 @@
       "situations": [
         "normal",
         "rainy-day",
-        "family"
+        "family",
+        "playdate"
       ],
       "skills": [
         "social",
@@ -1635,7 +1646,8 @@
       "noiseLevel": "moderate",
       "situations": [
         "normal",
-        "family"
+        "family",
+        "playdate"
       ],
       "skills": [
         "motor",
@@ -1687,7 +1699,8 @@
         "restaurant",
         "car-ride",
         "family",
-        "travel"
+        "travel",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1744,7 +1757,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1801,7 +1815,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1853,7 +1868,8 @@
         "waiting-room",
         "car-ride",
         "family",
-        "travel"
+        "travel",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1909,7 +1925,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -2372,7 +2389,8 @@
         "video-call",
         "voyage",
         "jour de maladie",
-        "restaurant"
+        "restaurant",
+        "playdate"
       ],
       "skills": [
         "cognitif",
@@ -2628,7 +2646,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2684,7 +2702,8 @@
         "trajet en voiture",
         "salle d'attente",
         "video-call",
-        "voyage"
+        "voyage",
+        "playdate"
       ],
       "skills": [
         "cognitif",
@@ -2730,7 +2749,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2884,7 +2903,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -2945,7 +2964,8 @@
         "jour de pluie",
         "voyage",
         "salle d'attente",
-        "video-call"
+        "video-call",
+        "playdate"
       ],
       "skills": [
         "cognitif",
@@ -3153,7 +3173,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -3329,7 +3349,8 @@
         "car-ride",
         "travel",
         "waiting-room",
-        "video-call"
+        "video-call",
+        "playdate"
       ],
       "skills": [
         "creative",
@@ -3866,7 +3887,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",

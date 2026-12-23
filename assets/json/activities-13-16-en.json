@@ -134,7 +134,8 @@
         "rainy-day",
         "travel",
         "family",
-        "normal"
+        "normal",
+        "playdate"
       ],
       "skills": [
         "cognitive",
@@ -285,14 +286,15 @@
       "prep": "quick",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "quiet",
       "situations": [
         "walking",
         "travel",
-        "normal"
+        "normal",
+        "playdate"
       ],
       "skills": [
         "creative",
@@ -457,7 +459,8 @@
       "situations": [
         "bedtime",
         "travel",
-        "family"
+        "family",
+        "playdate"
       ],
       "skills": [
         "science",
@@ -623,7 +626,8 @@
       "situations": [
         "walking",
         "normal",
-        "park"
+        "park",
+        "playdate"
       ],
       "skills": [
         "social",
@@ -668,7 +672,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "minimal",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -727,7 +731,8 @@
         "normal",
         "family",
         "rainy-day",
-        "video-call"
+        "video-call",
+        "playdate"
       ],
       "skills": [
         "social",
@@ -782,7 +787,8 @@
         "waiting-room",
         "restaurant",
         "family",
-        "sick-day"
+        "sick-day",
+        "playdate"
       ],
       "skills": [
         "creative",
@@ -834,7 +840,8 @@
       "situations": [
         "park",
         "walking",
-        "travel"
+        "travel",
+        "playdate"
       ],
       "skills": [
         "cognitive",
@@ -939,7 +946,8 @@
       "situations": [
         "normal",
         "park",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "motor"
@@ -1102,8 +1110,7 @@
         "family"
       ],
       "skills": [
-        "motor",
-        "cognitive"
+        "motor"
       ],
       "specialNeeds": [],
       "cost": "free",
@@ -1263,7 +1270,8 @@
         "restaurant",
         "waiting-room",
         "rainy-day",
-        "normal"
+        "normal",
+        "playdate"
       ],
       "skills": [
         "motor"
@@ -1367,7 +1375,8 @@
         "walking",
         "travel",
         "normal",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "visual",
@@ -1587,7 +1596,8 @@
       "situations": [
         "normal",
         "rainy-day",
-        "family"
+        "family",
+        "playdate"
       ],
       "skills": [
         "social",
@@ -1641,7 +1651,8 @@
       "noiseLevel": "moderate",
       "situations": [
         "normal",
-        "family"
+        "family",
+        "playdate"
       ],
       "skills": [
         "motor",
@@ -1693,7 +1704,8 @@
         "restaurant",
         "car-ride",
         "family",
-        "travel"
+        "travel",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1750,7 +1762,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1807,7 +1820,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1859,7 +1873,8 @@
         "waiting-room",
         "car-ride",
         "family",
-        "travel"
+        "travel",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -1915,7 +1930,8 @@
         "family",
         "travel",
         "sick-day",
-        "rainy-day"
+        "rainy-day",
+        "playdate"
       ],
       "skills": [
         "academic",
@@ -2378,10 +2394,10 @@
         "video-call",
         "travel",
         "sick-day",
-        "restaurant"
+        "restaurant",
+        "playdate"
       ],
       "skills": [
-        "cognitive",
         "social"
       ],
       "specialNeeds": [],
@@ -2592,8 +2608,7 @@
         "tired"
       ],
       "skills": [
-        "motor",
-        "cognitive"
+        "motor"
       ],
       "specialNeeds": [
         "adhd-friendly"
@@ -2635,7 +2650,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2691,7 +2706,8 @@
         "car-ride",
         "waiting-room",
         "video-call",
-        "travel"
+        "travel",
+        "playdate"
       ],
       "skills": [
         "cognitive",
@@ -2737,7 +2753,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "medium",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "moderate",
@@ -2891,7 +2907,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -2953,7 +2969,8 @@
         "rainy-day",
         "travel",
         "waiting-room",
-        "video-call"
+        "video-call",
+        "playdate"
       ],
       "skills": [
         "cognitive",
@@ -3161,7 +3178,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "low",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "quiet",
@@ -3337,7 +3354,8 @@
         "car-ride",
         "travel",
         "waiting-room",
-        "video-call"
+        "video-call",
+        "playdate"
       ],
       "skills": [
         "creative",
@@ -3874,7 +3892,7 @@
       "prep": "none",
       "parentEnergy": "low",
       "kidEnergy": "high",
-      "kidCount": "1-4",
+      "kidCount": "1-2",
       "supervision": "active",
       "messLevel": "none",
       "noiseLevel": "loud",
