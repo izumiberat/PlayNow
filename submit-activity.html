@@ -171,7 +171,7 @@ footer a{color:#fff}
 
     <div class="actions">
       <button type="submit" class="btn btn-accent" id="send" data-i18n="send">Envoyer mon idée</button>
-      <a href="privacy-policy.html" data-i18n="privacy">Confidentialité</a>
+      <a href="confidentialite.html" id="privacy-link" data-i18n="privacy">Confidentialité</a>
     </div>
   </form>
 
@@ -263,7 +263,7 @@ var fromApp=params.get('from')==='app'||/PlayNow(Android|iOS)/.test(navigator.us
 var APPBACK={fr:"Retour à l'appli",en:"Back to the app",ja:"アプリにもどる",de:"Zurück zur App",es:"Volver a la app"};
 var lang=pick(), $=function(id){return document.getElementById(id);};
 function apply(){
-  var L=T[lang];document.documentElement.lang=lang;document.documentElement.dir=EXTRA[lang]&&EXTRA[lang].rtl?'rtl':'ltr';document.title=L.doc;
+  var L=T[lang];document.documentElement.lang=lang;document.documentElement.dir=EXTRA[lang]&&EXTRA[lang].rtl?'rtl':'ltr';document.title=L.doc;document.getElementById('privacy-link').href=lang==='fr'||EXTRA[lang]?'confidentialite.html':'privacy-policy.html';
   document.querySelectorAll('[data-i18n]').forEach(function(e){var v=L[e.getAttribute('data-i18n')];if(typeof v==='string')e.textContent=v;});
   document.querySelectorAll('[data-ph]').forEach(function(e){e.placeholder=L[e.getAttribute('data-ph')];});
   document.querySelectorAll('[data-age]').forEach(function(e){e.textContent=L.ages[e.getAttribute('data-age')];});
