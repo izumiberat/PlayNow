@@ -113,7 +113,8 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 @media (prefers-reduced-motion:reduce){.sheet{animation:none}}
 .sheet .in{max-width:520px;width:100%;margin:0 auto;flex:1;overflow:auto;padding:calc(env(safe-area-inset-top) + 14px) 18px 16px}
 .sheet .bar{max-width:520px;width:100%;margin:0 auto;display:flex;gap:8px;padding:10px 16px calc(env(safe-area-inset-bottom) + 12px);border-top:1px solid var(--border);background:#fff}
-.sheet .bar .btn{flex:1}.sheet .bar .bclose{flex:0 0 auto;padding:11px 16px;min-width:52px}.sheet .bar .btn{white-space:nowrap}
+.sheet .bar .btn{flex:1 1 auto;padding:8px;min-height:52px;line-height:1.2;text-wrap:balance}.sheet .bar .bclose{flex:0 0 auto;padding:11px 16px;min-width:52px}
+@media(max-width:374px){.sheet .bar .btn{font-size:.9rem}}
 .quick2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 14px}.quick2 button{border:1.5px solid var(--border);background:#fff;border-radius:14px;padding:12px 8px;font-weight:700;font-size:.95rem;min-height:52px;cursor:pointer}
 .quick2 #q-tog{background:linear-gradient(135deg,#d64e8a,#f4a261);color:#fff;border:0}.quick2 #q-tired{background:var(--warm);border-color:#f4d3ae}
 details.refine{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:4px 12px;margin-top:14px}details.refine summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px;color:var(--primary-dark)}details.refine[open]{padding-bottom:10px}
