@@ -855,7 +855,7 @@ document.querySelectorAll('[data-qtime]').forEach(function(b){ b.addEventListene
 // it is suggested once, in the version for the youngest chosen age.
 var SAME=[['bday8','3003','sos6102'],['sos11','3005','sos6107','6042','sos9003'],['9','3044'],['sos2','sos3004','sos6106'],['37','3025'],['43','3004'],['49','3023'],['46','q3001'],
   ['12','sos3001','9019'],['3001','6026','bday9002'],['3012','6012'],['3013','m6001'],['3015','sos6108'],['3026','6021'],['3027','6017'],['3028','sos6114'],['3006','sos6115'],['3045','6030','9011'],['sos3010','6044','9008'],['sos3013','j0031'],
-  ['6002','9001'],['6005','9027'],['6009','9004'],['6011','9010'],['6019','9026'],['6023','9025'],['6024','9013'],['6032','bday9004'],['6040','9022'],['6045','9009'],['bday6006','9024']],SAME_OF={};
+  ['6002','9001'],['6005','9027'],['6009','9004'],['6011','9010'],['6019','9026'],['6023','9025'],['6024','9013'],['6032','bday9004'],['6040','9022'],['6045','9009'],['bday6006','9024'],['r0001','t13014']],SAME_OF={};
 SAME.forEach(function(g){g.forEach(function(id){SAME_OF[id]=g[0];});});
 function sameGame(l){var s={};return l.filter(function(a){var g=SAME_OF[a.f.id];if(!g)return true;if(s[g]&&s[g]!==a.age)return false;s[g]=a.age;return true;});}
 // What may be suggested at random: ideas that need more players than there are here (one adult + the ages chosen)

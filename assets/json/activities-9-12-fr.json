@@ -6479,6 +6479,60 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "r0001",
+      "title": "Tu m'apprends ?",
+      "description": "Un tour, un pliage, un jeu de la cour : l'enfant choisit ce qu'il sait faire et vous l'apprend. Le débutant, c'est vous.",
+      "instructions": [
+        "1. Demandez : « Qu'est-ce que tu sais faire, et que je ne sais pas ? »",
+        "2. L'enfant choisit et rassemble ce qu'il faut : une feuille, une corde, un ballon…",
+        "3. Il vous montre un geste à la fois. Vous essayez pour de vrai",
+        "4. Si vous bloquez, demandez-lui conseil : « Tu fais comment, là ? »",
+        "5. Montrez ce que vous avez appris, et dites merci à votre prof"
+      ],
+      "ageGroup": "9-12",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "selon ce que l'enfant choisit"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "video-call"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "language"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "Pas d'idée ? Un jeu de mains, une danse, dessiner son personnage préféré. Laissez-le expliquer à sa façon, sans le corriger : il sent alors que ce qu'il sait compte pour vous.",
+      "variations": [
+        "La fois suivante, on échange : vous lui apprenez un jeu de votre enfance",
+        "À plusieurs enfants, chacun son tour d'être le prof"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "social"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-24T00:00:00Z"
     }
   ]
 }
