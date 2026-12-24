@@ -300,7 +300,8 @@
      "uk": "Гра в категорії: по черзі називайте тварин (або фрукти, країни…), доки хтось не запнеться.",
      "fa": "بازی دسته‌ها: به نوبت یک حیوان بگویید (یا میوه، یا کشور…) تا وقتی یکی چیزی نیابد.",
      "tr": "Kategoriler oyunu: sırayla bir hayvan (ya da meyve, ülke…) söyleyin, ta ki birinin aklına gelmeyene kadar.",
-     "pt": "O jogo das categorias: à vez, digam um animal (ou um fruto, um país…) até alguém ficar sem ideias."
+     "pt": "O jogo das categorias: à vez, digam um animal (ou um fruto, um país…) até alguém ficar sem ideias.",
+     "easy": true
     },
     {
      "ages": [
@@ -334,7 +335,8 @@
      "uk": "Краще це чи те? «Краще літати чи бути невидимим?», «Краще жити в морі чи в лісі?». Кожен пояснює свій вибір.",
      "fa": "این یا آن؟ «پرواز کردن یا نامرئی شدن؟»، «زندگی در دریا یا در جنگل؟». هر کس می‌گوید چرا.",
      "tr": "Hangisi? “Uçmak mı, görünmez olmak mı?”, “Denizde mi yaşamak, ormanda mı?” Herkes seçimini anlatır.",
-     "pt": "Preferes isto ou aquilo? «Preferes voar ou ser invisível?», «Preferes viver no mar ou na floresta?». Cada um explica a sua escolha."
+     "pt": "Preferes isto ou aquilo? «Preferes voar ou ser invisível?», «Preferes viver no mar ou na floresta?». Cada um explica a sua escolha.",
+     "easy": true
     },
     {
      "ages": [
@@ -412,6 +414,113 @@
      "fa": "بازی پژواک: یک صدا بکشید (بررر، پاپ، لا لا) و منتظر باشید. وقتی با صدا جواب داد، صدای او را تکرار کنید: این یک صحبت واقعی است.",
      "tr": "Yankı oyunu: bir ses çıkarın (brrr, pop, la-la) ve bekleyin. O bir sesle yanıt verince onun sesini tekrarlayın: bu gerçek bir sohbettir.",
      "pt": "O jogo do eco: faça um som (brrr, pop, la-la) e espere. Quando ele responder com um som, repita o seu: é uma verdadeira conversa."
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Quel jour de la semaine préfères-tu en ce moment, et grâce à quoi ?",
+     "en": "Which day of the week is your favourite at the moment, and what makes it good?",
+     "ja": "いま、いちばん好きな曜日は？ その日は何があるの？",
+     "de": "Welcher Wochentag ist gerade dein liebster, und warum?",
+     "es": "¿Qué día de la semana te gusta más ahora, y por qué?",
+     "ar": "أي يوم في الأسبوع تفضّله هذه الأيام، ولماذا؟",
+     "uk": "Який день тижня тобі зараз найбільше подобається і чому?",
+     "fa": "این روزها کدام روز هفته را بیشتر خوش داری، و چرا؟",
+     "tr": "Bu aralar haftanın en sevdiğin günü hangisi, neden?",
+     "pt": "De que dia da semana gostas mais nesta altura, e porquê?"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Qui fait le plus rire la classe en ce moment ? Raconte la dernière.",
+     "en": "Who makes the class laugh the most at the moment? Tell me the latest.",
+     "ja": "いま、クラスでいちばんみんなを笑わせる人は？ 最近は何をした？",
+     "de": "Wer bringt die Klasse gerade am meisten zum Lachen? Erzähl mal das Neueste.",
+     "es": "¿Quién hace reír más a la clase últimamente? Cuéntame la última.",
+     "ar": "من يُضحك الصف أكثر هذه الأيام؟ احكِ لي آخر ما فعله.",
+     "uk": "Хто зараз найбільше смішить клас? Розкажи, що було останнього разу.",
+     "fa": "این روزها کی صنف را بیشتر می‌خنداند؟ آخرین قصه‌اش را بگو.",
+     "tr": "Bu aralar sınıfı en çok kim güldürüyor? Son yaptığını anlat.",
+     "pt": "Quem é que faz rir mais a turma nesta altura? Conta-me a última."
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Demain, quel sera le meilleur moment ? Et le plus long ?",
+     "en": "What will be the best part of tomorrow? And the longest?",
+     "ja": "明日、いちばん楽しみな時間は？ いちばん長そうな時間は？",
+     "de": "Was wird morgen das Beste? Und was zieht sich am längsten?",
+     "es": "Mañana, ¿cuál será el mejor momento? ¿Y el más largo?",
+     "ar": "ما أجمل وقت سيكون غدًا؟ وما أطوله؟",
+     "uk": "Що завтра буде найкращим? А що тягнутиметься найдовше?",
+     "fa": "فردا بهترین وقتش کدام خواهد بود؟ و درازترینش؟",
+     "tr": "Yarının en güzel anı hangisi olacak? Ya en uzunu?",
+     "pt": "Amanhã, qual vai ser o melhor momento? E o mais comprido?"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Quelle est la règle la plus bizarre de ton école ?",
+     "en": "What's the strangest rule at your school?",
+     "ja": "学校でいちばんふしぎなきまりは？",
+     "de": "Was ist die seltsamste Regel an deiner Schule?",
+     "es": "¿Cuál es la norma más rara de tu colegio?",
+     "ar": "ما أغرب قاعدة في مدرستك؟",
+     "uk": "Яке найдивніше правило у твоїй школі?",
+     "fa": "عجیب‌ترین قانون مکتبت چیست؟",
+     "tr": "Okulundaki en tuhaf kural ne?",
+     "pt": "Qual é a regra mais estranha da tua escola?"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Si c'était toi qui faisais cours demain, vous feriez quoi ?",
+     "en": "If you were teaching the class tomorrow, what would you all do?",
+     "ja": "明日、あなたが先生なら、どんな授業にする？",
+     "de": "Wenn du morgen unterrichten dürftest, was würdet ihr machen?",
+     "es": "Si mañana dieras tú la clase, ¿qué haríais?",
+     "ar": "لو كنت أنت من يعطي الدرس غدًا، فماذا ستفعلون؟",
+     "uk": "Якби завтра урок вів чи вела ти, що б ви робили?",
+     "fa": "اگر فردا تو درس می‌دادی، چه می‌کردید؟",
+     "tr": "Yarın dersi sen verseydin ne yapardınız?",
+     "pt": "Se fosses tu a dar a aula amanhã, o que faziam?"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Le livre, la série ou le jeu du moment : tu me le racontes en trois phrases ?",
+     "en": "The book, series or game you're into at the moment: can you sum it up in three sentences?",
+     "ja": "いま夢中の本、ドラマ、ゲーム。3つの文で説明してくれる？",
+     "de": "Dein Buch, deine Serie oder dein Spiel im Moment: Erzählst du es mir in drei Sätzen?",
+     "es": "El libro, la serie o el juego del momento: ¿me lo cuentas en tres frases?",
+     "ar": "الكتاب أو المسلسل أو اللعبة التي تحبها الآن: هل تلخّصها لي في ثلاث جمل؟",
+     "uk": "Книжка, серіал чи гра, які тебе зараз захопили: розкажеш у трьох реченнях?",
+     "fa": "کتاب، سریال یا بازی‌ای که این روزها خوش داری: در سه جمله برایم قصه می‌کنی؟",
+     "tr": "Bu aralar sardığın kitap, dizi ya da oyun: bana üç cümlede anlatır mısın?",
+     "pt": "O livro, a série ou o jogo do momento: contas-me em três frases?"
     }
    ]
   },
@@ -982,7 +1091,7 @@
      "ar": "ماذا تحب أن نفعل معًا قريبًا؟ (اختاروا اليوم من الآن.)",
      "uk": "Що б ти хотів чи хотіла невдовзі зробити разом зі мною? (Одразу оберіть день.)",
      "fa": "دلت می‌خواهد به زودی با هم چه کنیم؟ (همین حالا روزش را انتخاب کنید.)",
-     "tr": "Yakında birlikte ne yapalım istersin? (Gününü hemen seçin.)",
+     "tr": "Yakında birlikte ne yapmak istersin? (Gününü hemen seçin.)",
      "pt": "O que gostavas que fizéssemos juntos em breve? (Escolham já o dia.)"
     },
     {
@@ -996,7 +1105,7 @@
      "ja": "わたしがすることで、うれしいなと思うことは？",
      "de": "Was mache ich, das dir guttut?",
      "es": "¿Qué hago yo que te hace sentir bien?",
-     "ar": "ما الذي أفعله أنا ويجعلك تشعر بالراحة؟",
+     "ar": "ما الشيء الذي أفعله ويجعلك تشعر بالراحة؟",
      "uk": "Що з того, що я роблю, тобі приємно?",
      "fa": "من چه کار می‌کنم که دلت را خوش می‌سازد؟",
      "tr": "Benim yaptığım hangi şey sana iyi geliyor?",
@@ -1030,7 +1139,7 @@
      "de": "Was hast du heute Schönes gesehen, gehört oder gerochen?",
      "es": "¿Qué cosa bonita has visto, oído u olido hoy?",
      "ar": "ما الشيء الجميل الذي رأيته أو سمعته أو شممته اليوم؟",
-     "uk": "Що гарне тобі сьогодні трапилося побачити, почути чи понюхати?",
+     "uk": "Що гарного тобі сьогодні трапилося побачити, почути чи понюхати?",
      "fa": "امروز چه چیز قشنگ دیدی، شنیدی یا بوی کردی؟",
      "tr": "Bugün gördüğün, duyduğun ya da kokladığın güzel bir şey neydi?",
      "pt": "Que coisa bonita viste, ouviste ou cheiraste hoje?"
@@ -1058,16 +1167,16 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Qu'est-ce qu'on a raté aujourd'hui, chacun ? (Commencez par vous, et riez-en si ça s'y prête.)",
-     "en": "What did each of us get wrong today? (You go first, and laugh about it if you can.)",
-     "ja": "今日、うまくいかなかったことは？（まず大人から。笑える話なら、いっしょに笑いましょう）",
-     "de": "Was ist jedem von uns heute danebengegangen? (Fang bei dir an, und lacht darüber, wenn es passt.)",
-     "es": "¿Qué nos ha salido mal hoy a cada uno? (Empieza tú, y reíos si se puede.)",
-     "ar": "ما الذي لم ينجح معنا اليوم، كلٌّ منا؟ (ابدؤوا بأنفسكم، واضحكوا منه إن أمكن.)",
-     "uk": "Що сьогодні не вийшло в кожного з нас? (Почніть із себе й посмійтеся, якщо це доречно.)",
-     "fa": "امروز هر کدام ما چه کار را خراب کردیم؟ (اول از خود بگویید، و اگر جایش بود بخندید.)",
-     "tr": "Bugün her birimiz neyi beceremedik? (Önce siz anlatın, uygunsa birlikte gülün.)",
-     "pt": "O que é que correu mal hoje a cada um de nós? (Comece por si, e riam-se, se der para rir.)"
+     "fr": "Moi, voilà ce que j'ai raté aujourd'hui… Et toi, un petit raté à raconter ? (Commencez par le vôtre. S'il n'a rien à dire, c'est très bien.)",
+     "en": "Here's what I got wrong today… And you, any little mishap to share? (You go first. If they have nothing to say, that's fine.)",
+     "ja": "わたしの今日の失敗はね…。あなたは何かあった？（まず大人から。何もなければ、それで大丈夫）",
+     "de": "Mir ist heute das hier danebengegangen … Und dir, gab es ein kleines Missgeschick? (Fang bei dir an. Hat das Kind nichts zu erzählen, ist das völlig in Ordnung.)",
+     "es": "A mí hoy me ha salido mal esto… ¿Y a ti, algún pequeño patinazo? (Empieza tú. Si no tiene nada que contar, no pasa nada.)",
+     "ar": "أنا أخطأت اليوم في هذا… وأنت، هل عندك هفوة صغيرة تحكيها؟ (ابدؤوا بهفوتكم. وإن لم يكن عنده ما يقوله، فلا بأس.)",
+     "uk": "А в мене сьогодні не вийшло ось що… А в тебе була якась маленька невдача? (Почніть зі своєї. Якщо розповідати нічого, це теж добре.)",
+     "fa": "من امروز این کار را خراب کردم… تو هم کدام خطای خُرد داری که قصه کنی؟ (اول از خود شروع کنید. اگر چیزی برای گفتن نداشت، هیچ گپ نیست.)",
+     "tr": "Ben bugün şunu beceremedim… Peki senin anlatacak küçük bir aksiliğin var mı? (Önce siz anlatın. Anlatacak bir şeyi yoksa da sorun değil.)",
+     "pt": "A mim, hoje correu-me mal isto… E a ti, houve algum pequeno percalço? (Comece pelo seu. Se não houver nada para contar, está tudo bem.)"
     },
     {
      "ages": [
@@ -1139,7 +1248,6 @@
     },
     {
      "ages": [
-      "3-5",
       "6-8",
       "9-12",
       "13-16"
@@ -1221,7 +1329,7 @@
      "ar": "عن ماذا تحب أن نتحدث أكثر، أنت وأنا؟",
      "uk": "Про що тобі хотілося б частіше зі мною говорити?",
      "fa": "دلت می‌خواهد من و تو از چه چیزی بیشتر گپ بزنیم؟",
-     "tr": "Seninle ne hakkında daha sık konuşalım istersin?",
+     "tr": "Benimle ne hakkında daha sık konuşmak istersin?",
      "pt": "Sobre o que gostavas que falássemos mais vezes, tu e eu?"
     },
     {
@@ -1280,7 +1388,7 @@
      ],
      "easy": true,
      "fr": "Plutôt pizza tous les jours, ou plus jamais de pizza ?",
-     "en": "Pizza every single day, or never again?",
+     "en": "Pizza every single day, or no pizza ever again?",
      "ja": "毎日ピザか、もう一生ピザなしか。どっちがいい？",
      "de": "Lieber jeden Tag Pizza oder nie wieder Pizza?",
      "es": "¿Pizza todos los días o nunca más pizza?",
@@ -1288,7 +1396,7 @@
      "uk": "Піца щодня чи більше ніколи жодної піци?",
      "fa": "هر روز پیتزا، یا دیگر هیچ وقت پیتزا نه؟",
      "tr": "Her gün pizza mı, bir daha hiç pizza yememek mi?",
-     "pt": "Piza todos os dias, ou nunca mais piza?"
+     "pt": "Pizza todos os dias, ou nunca mais pizza?"
     },
     {
      "ages": [
@@ -1334,7 +1442,7 @@
      "easy": true,
      "fr": "Un billet gratuit pour un match, un concert ou un spectacle : tu prends quoi ?",
      "en": "A free ticket to a match, a concert or a show: what do you go for?",
-     "ja": "試合、ライブ、ショー。どれでも1枚チケットがもらえるなら、何を見に行く？",
+     "ja": "試合、ライブ、ショー。どれか1枚だけチケットがもらえるなら、何を見に行く？",
      "de": "Eine Freikarte für ein Spiel, ein Konzert oder eine Show: Was nimmst du?",
      "es": "Una entrada gratis para un partido, un concierto o un espectáculo: ¿cuál eliges?",
      "ar": "تذكرة مجانية لمباراة أو حفلة أو عرض: ماذا تختار؟",
@@ -1345,7 +1453,6 @@
     },
     {
      "ages": [
-      "6-8",
       "9-12",
       "13-16"
      ],
@@ -1357,7 +1464,7 @@
      "es": "¿Qué es lo más inútil que sabes hacer? (Enseña tú también lo tuyo.)",
      "ar": "ما أقلّ شيء فائدةً تعرف أن تفعله؟ (وأروه ما عندكم أيضًا.)",
      "uk": "Яке твоє найбільш непотрібне вміння? (Покажіть і своє.)",
-     "fa": "بی‌فایده‌ترین کاری که یاد داری چیست؟ (از خود را هم نشان بدهید.)",
+     "fa": "بی‌فایده‌ترین کاری که یاد داری چیست؟ (کار خود را هم نشان بدهید.)",
      "tr": "Yapabildiğin en gereksiz şey ne? (Siz de kendinizinkini gösterin.)",
      "pt": "Qual é a coisa mais inútil que sabes fazer? (Mostre também a sua.)"
     },
@@ -1373,9 +1480,9 @@
      "ja": "わたしたちがアニメの登場人物だったら、だれがどの役？",
      "de": "Wenn wir Figuren in einem Zeichentrickfilm wären, wer wäre wer?",
      "es": "Si fuéramos personajes de dibujos animados, ¿quién sería quién?",
-     "ar": "لو كنا شخصيات في رسوم متحركة، فمن سيكون من؟",
+     "ar": "لو كنا شخصيات في رسوم متحركة، فأي شخصية يكون كل واحد منا؟",
      "uk": "Якби ми були героями мультфільму, хто був би ким?",
-     "fa": "اگر ما شخصیت‌های یک کارتون می‌بودیم، کی کدامش می‌بود؟",
+     "fa": "اگر ما شخصیت‌های یک کارتون می‌بودیم، هر کدام ما کی می‌بود؟",
      "tr": "Bir çizgi filmin kahramanları olsaydık kim kim olurdu?",
      "pt": "Se fôssemos personagens de desenhos animados, quem seria quem?"
     },
@@ -1386,16 +1493,121 @@
       "13-16"
      ],
      "easy": true,
-     "fr": "Ton repas de midi : quelle note sur 10 ?",
-     "en": "Your lunch today: what score out of 10?",
-     "ja": "今日のお昼ごはん、10点満点で何点？",
-     "de": "Dein Mittagessen heute: Wie viele von 10 Punkten?",
-     "es": "Tu comida de hoy: ¿qué nota le pones del 1 al 10?",
-     "ar": "غداؤك اليوم: كم تعطيه من 10؟",
-     "uk": "Твій сьогоднішній обід: скільки балів із 10?",
-     "fa": "نان چاشت امروزت: از ۱۰ چند نمره؟",
-     "tr": "Bugünkü öğle yemeğin: 10 üzerinden kaç?",
-     "pt": "O teu almoço de hoje: que nota de 0 a 10?"
+     "fr": "C'était quoi, le meilleur truc de ton repas de midi ?",
+     "en": "What was the best bit of your lunch today?",
+     "ja": "今日のお昼ごはんで、いちばんおいしかったものは？",
+     "de": "Was war heute das Beste an deinem Mittagessen?",
+     "es": "¿Qué ha sido lo mejor de tu comida de hoy?",
+     "ar": "ما ألذّ شيء في غدائك اليوم؟",
+     "uk": "Що було найсмачніше сьогодні на обід?",
+     "fa": "بهترین چیز نان چاشت امروزت چه بود؟",
+     "tr": "Bugün öğle yemeğinde en güzel şey neydi?",
+     "pt": "Qual foi a melhor coisa do teu almoço de hoje?"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "De quoi parlaient les autres à midi ?",
+     "en": "What was everyone talking about at lunch?",
+     "ja": "お昼休み、みんなは何の話をしてた？",
+     "de": "Worüber haben die anderen in der Mittagspause geredet?",
+     "es": "¿De qué hablaban los demás a mediodía?",
+     "ar": "عمّ كان الآخرون يتحدثون وقت الغداء؟",
+     "uk": "Про що всі говорили в обід?",
+     "fa": "دیگران وقت چاشت از چه گپ می‌زدند؟",
+     "tr": "Öğle arasında ötekiler ne konuşuyordu?",
+     "pt": "De que é que os outros falavam à hora de almoço?"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Quel cours est passé le plus vite aujourd'hui ? Et le plus lentement ?",
+     "en": "Which lesson went by fastest today? And slowest?",
+     "ja": "今日、いちばん早く終わった気がした授業は？ いちばん長く感じたのは？",
+     "de": "Welche Stunde ging heute am schnellsten vorbei? Und welche am langsamsten?",
+     "es": "¿Qué clase se te ha pasado más rápido hoy? ¿Y más lenta?",
+     "ar": "أي حصة مرّت أسرع من غيرها اليوم؟ وأيها كانت الأبطأ؟",
+     "uk": "Який урок сьогодні минув найшвидше? А який тягнувся найдовше?",
+     "fa": "امروز کدام ساعت درسی زودتر تیر شد؟ و کدامش دیرتر؟",
+     "tr": "Bugün hangi ders en çabuk geçti? Hangisi geçmek bilmedi?",
+     "pt": "Que aula passou mais depressa hoje? E mais devagar?"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Quel prof était de bonne humeur aujourd'hui ? À quoi ça se voyait ?",
+     "en": "Which teacher was in a good mood today? How could you tell?",
+     "ja": "今日、きげんがよかった先生は？ どうしてわかった？",
+     "de": "Welche Lehrkraft hatte heute gute Laune? Woran hat man das gemerkt?",
+     "es": "¿Qué profe estaba hoy de buen humor? ¿En qué se le notaba?",
+     "ar": "أي معلّم كان مزاجه جيدًا اليوم؟ وكيف عرفت ذلك؟",
+     "uk": "Хто з учителів був сьогодні в доброму гуморі? Як це було видно?",
+     "fa": "امروز کدام معلم خوش‌خلق بود؟ از کجا فهمیدی؟",
+     "tr": "Bugün hangi öğretmenin keyfi yerindeydi? Nereden belliydi?",
+     "pt": "Que professor estava bem-disposto hoje? Como é que se notava?"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12"
+     ],
+     "easy": true,
+     "fr": "À quoi ça joue à la récré, en ce moment ?",
+     "en": "What's everyone playing at break at the moment?",
+     "ja": "いま、休み時間にはやっている遊びは？",
+     "de": "Was wird gerade in der Pause gespielt?",
+     "es": "¿A qué se juega ahora en el recreo?",
+     "ar": "ماذا يلعب الأولاد في الفسحة هذه الأيام؟",
+     "uk": "У що зараз грають на перерві?",
+     "fa": "این روزها در تفریح چه بازی می‌کنند؟",
+     "tr": "Bu aralar teneffüste ne oynanıyor?",
+     "pt": "A que é que se brinca no recreio, nesta altura?"
+    },
+    {
+     "ages": [
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Quel mot ou quelle blague tout le monde répète en ce moment ? (Laissez-le vous l'expliquer.)",
+     "en": "What word or joke is everyone repeating at the moment? (Let them explain it to you.)",
+     "ja": "いま、まわりではやっている言葉やギャグは？（意味を教えてもらいましょう）",
+     "de": "Welches Wort oder welchen Witz sagen gerade alle? (Lass es dir erklären.)",
+     "es": "¿Qué palabra o broma repite todo el mundo ahora? (Deja que te la explique.)",
+     "ar": "ما الكلمة أو النكتة التي يكرّرها الجميع هذه الأيام؟ (دعوه يشرحها لكم.)",
+     "uk": "Яке слово чи жарт зараз усі повторюють? (Нехай пояснить вам.)",
+     "fa": "این روزها همه کدام گپ یا فکاهی را تکرار می‌کنند؟ (بگذارید به شما توضیح بدهد.)",
+     "tr": "Bu aralar herkesin dilinde hangi söz ya da espri var? (Size açıklamasına izin verin.)",
+     "pt": "Que palavra ou piada anda toda a gente a repetir? (Deixe que lhe explique.)"
+    },
+    {
+     "ages": [
+      "6-8",
+      "9-12",
+      "13-16"
+     ],
+     "easy": true,
+     "fr": "Et ce que tu m'as raconté hier, ça en est où ? (Un copain, un exposé, un match : reprenez un détail.)",
+     "en": "What happened with that thing you told me about yesterday? (A friend, a project, a match: pick up one detail.)",
+     "ja": "きのう話してくれたこと、その後どうなった？（友だち、発表、試合など、おぼえていることをひとつ）",
+     "de": "Was ist aus dem geworden, was du mir gestern erzählt hast? (Ein Freund, ein Referat, ein Spiel: Greif ein Detail auf.)",
+     "es": "¿Y cómo va lo que me contaste ayer? (Un amigo, un trabajo, un partido: retoma un detalle.)",
+     "ar": "وماذا حدث في الأمر الذي حكيته لي أمس؟ (صديق، عرض في الصف، مباراة: عودوا إلى تفصيل واحد.)",
+     "uk": "А що там із тим, про що ти мені вчора розповідав чи розповідала? (Друг, доповідь, матч: згадайте одну деталь.)",
+     "fa": "و آن گپی که دیروز برایم قصه کردی، به کجا رسید؟ (یک رفیق، یک کار صنفی، یک مسابقه: یک نکته را یاد کنید.)",
+     "tr": "Dün bana anlattığın şey ne oldu? (Bir arkadaş, bir sunum, bir maç: bir ayrıntıyı hatırlayın.)",
+     "pt": "E aquilo que me contaste ontem, em que ficou? (Um amigo, um trabalho, um jogo: pegue num pormenor.)"
     }
    ]
   },
@@ -1616,7 +1828,7 @@
      "es": "Un momento estrella, algo bueno, un gracias: cada uno cuenta los suyos. (Con uno de los tres ya está muy bien.)",
      "ar": "أجمل لحظة، وشيء جيد، وكلمة شكر: يحكي كل واحد ما عنده. (وواحد من الثلاثة يكفي تمامًا.)",
      "uk": "Найяскравіша мить, щось добре, одне «дякую»: кожен розповідає своє. (Навіть одного з трьох цілком досить.)",
-     "fa": "یک لحظهٔ خاص، یک چیز خوب، یک تشکر: هر کس از خود را قصه می‌کند. (تنها یکی از این سه هم بسیار خوب است.)",
+     "fa": "یک لحظهٔ خاص، یک چیز خوب، یک تشکر: هر کس از روز خود قصه می‌کند. (تنها یکی از این سه هم بسیار خوب است.)",
      "tr": "Günün en güzel anı, iyi bir şey, bir teşekkür: herkes kendininkini anlatır. (Üçünden yalnızca biri bile yeter.)",
      "pt": "Um ponto alto, uma coisa boa, um obrigado: cada um conta os seus. (Só um dos três já é muito bom.)"
     },
@@ -1651,7 +1863,7 @@
      "es": "¿Tu día en una sola palabra? (Di también la tuya.)",
      "ar": "يومك في كلمة واحدة؟ (وقولوا كلمتكم أيضًا.)",
      "uk": "Твій день одним словом? (Скажіть і своє.)",
-     "fa": "روزت در یک کلمه؟ (از خود را هم بگویید.)",
+     "fa": "روزت در یک کلمه؟ (کلمهٔ خود را هم بگویید.)",
      "tr": "Günün tek kelimeyle? (Siz de kendinizinkini söyleyin.)",
      "pt": "O teu dia numa só palavra? (Diga também a sua.)"
     },
@@ -1666,7 +1878,7 @@
      "en": "Would you rather sleep in a treehouse or in a submarine?",
      "ja": "ツリーハウスと潜水艦、寝るならどっち？",
      "de": "Lieber in einem Baumhaus schlafen oder in einem U-Boot?",
-     "es": "¿Dormir en una cabaña en un árbol o en un submarino?",
+     "es": "¿Dónde prefieres dormir: en una casa del árbol o en un submarino?",
      "ar": "هل تفضّل النوم في كوخ على شجرة أم في غواصة؟",
      "uk": "Де б ти краще спав чи спала: у будиночку на дереві чи в підводному човні?",
      "fa": "خواب در یک خانه‌گک روی درخت، یا در یک کشتی زیر آب؟",
@@ -1704,7 +1916,7 @@
      "de": "Was war das Seltsamste, das du heute gesehen oder gehört hast?",
      "es": "¿Qué es lo más raro que has visto u oído hoy?",
      "ar": "ما أغرب شيء رأيته أو سمعته اليوم؟",
-     "uk": "Що найдивніше тобі сьогодні трапилося побачити чи почути?",
+     "uk": "Яка найдивніша річ трапилася тобі сьогодні на очі чи на слух?",
      "fa": "عجیب‌ترین چیزی که امروز دیدی یا شنیدی چه بود؟",
      "tr": "Bugün gördüğün ya da duyduğun en tuhaf şey neydi?",
      "pt": "Qual foi a coisa mais estranha que viste ou ouviste hoje?"
@@ -1721,7 +1933,7 @@
      "ja": "明日がとつぜんお休みになったら、まず何をする？",
      "de": "Wenn morgen überraschend frei wäre, was würden wir als Erstes machen?",
      "es": "Si mañana fuera un día de fiesta sorpresa, ¿qué haríamos primero?",
-     "ar": "لو كان غدًا يوم عطلة مفاجئًا، فماذا نفعل أولًا؟",
+     "ar": "لو كان الغد يوم عطلة مفاجئًا، فماذا نفعل أولًا؟",
      "uk": "Якби завтра несподівано був вихідний, що б ми зробили насамперед?",
      "fa": "اگر فردا ناگهان رخصتی باشد، اول چه می‌کنیم؟",
      "tr": "Yarın sürpriz bir tatil günü olsa ilk ne yapardık?",
