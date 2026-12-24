@@ -374,7 +374,7 @@ details.stuck .stuckgo{width:100%;margin-top:14px}
     <div class="plans" id="planbtns"></div>
     <div id="plan" hidden>
       <h2 id="plan-title" style="margin-top:18px"></h2>
-      <div class="note" id="plan-relay" hidden><p id="plan-who" style="margin:0 0 8px"></p><p id="plan-how" style="margin:0"></p></div>
+      <div class="note" id="plan-relay" hidden><p id="plan-who" style="margin:0 0 8px"></p><p id="plan-how" style="margin:0"></p><p id="plan-hw" style="margin:8px 0 0" hidden></p></div>
       <p class="muted" id="plan-meta"></p>
       <ol class="steps" id="plan-steps" style="margin-top:10px"></ol>
       <div class="row">
@@ -698,15 +698,18 @@ var G6={
 Object.keys(G6).forEach(function(k){Object.keys(G6[k]).forEach(function(n){T[k][n]=G6[k][n];});});
 var G7={"fr": {"stageQ": "Où en est bébé ? (facultatif)", "stage": ["Pas encore assis", "Tient assis", "À quatre pattes", "Marche"], "stageTag": ["Dès la naissance", "Quand bébé tient assis", "Quand bébé va à quatre pattes", "Quand bébé marche"], "exT": "Pour aller plus loin", "exW": "Rappel, téléphone en pause, laisser faire, petit défi"}, "en": {"stageQ": "What can baby do? (optional)", "stage": ["Not sitting yet", "Sits up", "Crawls", "Walks"], "stageTag": ["From birth", "Once baby sits up", "Once baby crawls", "Once baby walks"], "exT": "A little extra", "exW": "Reminder, phone on pause, letting them try, weekly challenge"}, "ja": {"stageQ": "赤ちゃんは今どのくらい？（任意）", "stage": ["おすわり前", "おすわり", "はいはい", "あんよ"], "stageTag": ["生まれてすぐから", "おすわりができたら", "はいはいができたら", "歩けるようになったら"], "exT": "もう少し続けたいときに", "exW": "リマインダー、スマホのお休み、見守るコツ、今週のチャレンジ"}, "de": {"stageQ": "Was kann dein Baby schon? (freiwillig)", "stage": ["Sitzt noch nicht", "Sitzt", "Krabbelt", "Läuft"], "stageTag": ["Ab der Geburt", "Sobald Baby sitzt", "Sobald Baby krabbelt", "Sobald Baby läuft"], "exT": "Wenn du noch mehr möchtest", "exW": "Erinnerung, Handypause, machen lassen, Idee der Woche"}, "es": {"stageQ": "¿Qué hace ya el bebé? (opcional)", "stage": ["Aún no se sienta", "Se sienta", "Gatea", "Camina"], "stageTag": ["Desde el nacimiento", "Cuando ya se sienta", "Cuando ya gatea", "Cuando ya camina"], "exT": "Un poco más", "exW": "Recordatorio, móvil en pausa, dejar hacer, pequeño reto"}};
 Object.keys(G7).forEach(function(k){Object.keys(G7[k]).forEach(function(n){T[k][n]=G7[k][n];});});
+// Easy questions, for children who find the deeper ones too much (at mealtime, at bedtime and on the way, from 9)
+var QE={"fr": {"qEasy": "😄 Plutôt une question facile", "qAll": "Toutes les questions", "qEasyHint": "Une petite question précise, sans aller en profondeur. Le plus simple : reprendre un détail qu'il vous a raconté hier. Répondez aussi."}, "en": {"qEasy": "😄 An easy question instead", "qAll": "All questions", "qEasyHint": "One small, specific question, no need to go deep. The simplest of all: pick up a detail they told you yesterday. Answer too."}, "ja": {"qEasy": "😄 気軽な質問にする", "qAll": "すべての質問", "qEasyHint": "深い話でなくて大丈夫。小さくて具体的な質問をひとつ。きのう話してくれたことの続きを聞くのが、いちばん簡単です。大人も答えましょう。"}, "de": {"qEasy": "😄 Lieber eine leichte Frage", "qAll": "Alle Fragen", "qEasyHint": "Eine kleine, konkrete Frage, ganz ohne Tiefgang. Am einfachsten: Greif etwas auf, was dir gestern erzählt wurde. Antworte auch selbst."}, "es": {"qEasy": "😄 Mejor una pregunta fácil", "qAll": "Todas las preguntas", "qEasyHint": "Una pregunta pequeña y concreta, sin ponerse profundos. Lo más fácil: retomar un detalle que te contó ayer. Responde tú también."}};
+Object.keys(QE).forEach(function(k){Object.keys(QE[k]).forEach(function(n){T[k][n]=QE[k][n];});});
 // "Taking over": one adult has the whole hour, from the idea to the tidying up
 var RL={
- fr:{relayWho:"Dans beaucoup de familles, c'est souvent la même personne qui pense à tout. Ce programme est pour tout adulte qui veut prendre le relais.",relayHow:"Cette heure est pour vous et les enfants, du début à la fin : vous choisissez, vous préparez, vous rangez. Si vous êtes deux, l'autre n'a rien à prévoir, et peut souffler.",plan:["🤝","Je prends le relais","Une heure avec les enfants, de l'idée au rangement"]},
- en:{relayWho:"In many families, it's often the same person who keeps track of everything. This programme is for any adult who wants to take over for a while.",relayHow:"This hour is for you and the children, from start to finish: you choose, you get things ready, you tidy up. If there are two of you, the other one has nothing to plan, and can take a breather.",plan:["🤝","I've got this","An hour with the children, from the first idea to tidying up"]},
- ja:{relayWho:"多くの家庭で、あれこれ気を配るのは、いつも同じ一人になりがちです。このプランは、「まかせて」と言いたい大人なら、だれでもどうぞ。",relayHow:"この1時間は、あなたと子どもの時間です。選ぶのも、用意するのも、片づけるのも、最初から最後まで、あなたにおまかせ。大人が二人なら、もう一人は何も考えずにひと息つけます。",plan:["🤝","ここはまかせて","子どもと過ごす約1時間。考えるところから片づけまで"]},
- de:{relayWho:"In vielen Familien denkt oft dieselbe Person an alles. Dieses Programm ist für alle Erwachsenen, die mal übernehmen wollen.",relayHow:"Diese Stunde gehört dir und den Kindern, von Anfang bis Ende: Du suchst aus, du bereitest vor, du räumst auf. Seid ihr zu zweit, muss die andere Person nichts planen und kann durchatmen.",plan:["🤝","Ich übernehme","Eine Stunde mit den Kindern, von der Idee bis zum Aufräumen"]},
- es:{relayWho:"En muchas familias suele ser la misma persona quien está pendiente de todo. Este programa es para cualquier adulto que quiera tomar el relevo.",relayHow:"Esta hora es para ti y los niños, de principio a fin: tú eliges, tú preparas, tú recoges. Si sois dos, la otra persona no tiene que pensar en nada y puede tomarse un respiro.",plan:["🤝","Yo me encargo","Una hora con los niños, desde la primera idea hasta recogerlo todo"]}
+ fr:{relayWho:"Dans beaucoup de familles, c'est souvent la même personne qui pense à tout. Ce programme est pour tout adulte qui veut prendre le relais.",relayHow:"Cette heure est pour vous et les enfants, du début à la fin : vous choisissez, vous préparez, vous rangez. Si vous êtes deux, l'autre n'a rien à prévoir, et peut souffler.",relayHw:"Un soir d'école, vous pouvez aussi vous occuper des devoirs : dix minutes de jeu d'abord, puis le cahier, assis à côté de l'enfant.",plan:["🤝","Je prends le relais","Une heure avec les enfants, de l'idée au rangement"]},
+ en:{relayWho:"In many families, it's often the same person who keeps track of everything. This programme is for any adult who wants to take over for a while.",relayHow:"This hour is for you and the children, from start to finish: you choose, you get things ready, you tidy up. If there are two of you, the other one has nothing to plan, and can take a breather.",relayHw:"On a school night, you can look after homework time too: ten minutes of play first, then the books, sitting beside them.",plan:["🤝","I've got this","An hour with the children, from the first idea to tidying up"]},
+ ja:{relayWho:"多くの家庭で、あれこれ気を配るのは、いつも同じ一人になりがちです。このプランは、「まかせて」と言いたい大人なら、だれでもどうぞ。",relayHow:"この1時間は、あなたと子どもの時間です。選ぶのも、用意するのも、片づけるのも、最初から最後まで、あなたにおまかせ。大人が二人なら、もう一人は何も考えずにひと息つけます。",relayHw:"学校のある日なら、宿題の時間も引き受けてみませんか。まず10分遊んで、それから、となりに座って宿題につきあいます。",plan:["🤝","ここはまかせて","子どもと過ごす約1時間。考えるところから片づけまで"]},
+ de:{relayWho:"In vielen Familien denkt oft dieselbe Person an alles. Dieses Programm ist für alle Erwachsenen, die mal übernehmen wollen.",relayHow:"Diese Stunde gehört dir und den Kindern, von Anfang bis Ende: Du suchst aus, du bereitest vor, du räumst auf. Seid ihr zu zweit, muss die andere Person nichts planen und kann durchatmen.",relayHw:"An einem Schultag kannst du auch die Hausaufgaben übernehmen: erst zehn Minuten spielen, dann das Heft, Seite an Seite.",plan:["🤝","Ich übernehme","Eine Stunde mit den Kindern, von der Idee bis zum Aufräumen"]},
+ es:{relayWho:"En muchas familias suele ser la misma persona quien está pendiente de todo. Este programa es para cualquier adulto que quiera tomar el relevo.",relayHow:"Esta hora es para ti y los niños, de principio a fin: tú eliges, tú preparas, tú recoges. Si sois dos, la otra persona no tiene que pensar en nada y puede tomarse un respiro.",relayHw:"Si al día siguiente hay cole, también puedes encargarte de los deberes: primero diez minutos de juego y luego el cuaderno, codo con codo.",plan:["🤝","Yo me encargo","Una hora con los niños, desde la primera idea hasta recogerlo todo"]}
 };
-Object.keys(RL).forEach(function(k){T[k].relayWho=RL[k].relayWho;T[k].relayHow=RL[k].relayHow;T[k].plansAdd.relay=RL[k].plan;});
+Object.keys(RL).forEach(function(k){T[k].relayWho=RL[k].relayWho;T[k].relayHow=RL[k].relayHow;T[k].relayHw=RL[k].relayHw;T[k].plansAdd.relay=RL[k].plan;});
 Object.keys(T).forEach(function(k){if(T[k].plansAdd&&T[k].plans)Object.keys(T[k].plansAdd).forEach(function(n){T[k].plans[n]=T[k].plansAdd[n];});});
 
 // German and Spanish are secondary languages: any text not translated yet falls back to English.
@@ -823,7 +826,7 @@ function once(l){var s={};return l.filter(function(a){var k=a.f.id;if(s[k])retur
 // it is suggested once, in the version for the youngest chosen age.
 var SAME=[['bday8','3003','sos6102'],['sos11','3005','sos6107','6042','sos9003'],['9','3044'],['sos2','sos3004','sos6106'],['37','3025'],['43','3004'],['49','3023'],['46','q3001'],
   ['12','sos3001','9019'],['3001','6026','bday9002'],['3012','6012'],['3013','m6001'],['3015','sos6108'],['3026','6021'],['3027','6017'],['3028','sos6114'],['3006','sos6115'],['3045','6030','9011'],['sos3010','6044','9008'],['sos3013','j0031'],
-  ['6002','9001'],['6005','9027'],['6009','9004'],['6011','9010'],['6019','9026'],['6023','9025'],['6024','9013'],['6032','bday9004'],['6040','9022'],['6045','9009'],['bday6006','9024']],SAME_OF={};
+  ['6002','9001'],['6005','9027'],['6009','9004'],['6011','9010'],['6019','9026'],['6023','9025'],['6024','9013'],['6032','bday9004'],['6040','9022'],['6045','9009'],['bday6006','9024'],['r0001','t13014']],SAME_OF={};
 SAME.forEach(function(g){g.forEach(function(id){SAME_OF[id]=g[0];});});
 function sameGame(l){var s={};return l.filter(function(a){var g=SAME_OF[a.f.id];if(!g)return true;if(s[g]&&s[g]!==a.age)return false;s[g]=a.age;return true;});}
 // What may be suggested at random: ideas that need more players than there are here (one adult + the ages chosen)
@@ -1113,6 +1116,7 @@ function showPlan(p){
   plan=p;var l=L(),ol=$('plan-steps');ol.innerHTML='';
   $('plan-title').textContent=l.plans[p.type][0]+' '+l.plans[p.type][1]+' · '+ageLbl(p.age);
   $('plan-relay').hidden=p.type!=='relay';$('plan-who').textContent=l.relayWho;$('plan-how').textContent=l.relayHow;
+  $('plan-hw').textContent=l.relayHw;$('plan-hw').hidden=!/6-8|9-12|13-16/.test(p.age);
   $('plan-meta').textContent=p.items.length<2?l.few:l.total.replace('{m}',p.items.reduce(function(s,a){return s+(Number(a.f.duration)||0);},0));
   p.items.forEach(function(a){var li=el('li');li.appendChild(card(a));ol.appendChild(li);});
   syncPlan();$('plan').hidden=false;S.tab='plans';sync();$('plan').scrollIntoView({block:'start'});
@@ -1419,7 +1423,7 @@ function nextBook(){var o=bookList.filter(function(x){return x!==openBook.last;}
 
 // ---- Together: moments of the day, special time, child's choice, journal, sharing ----
 var SITE='https://play.izutech.fr/appli/';
-var challenges=[],moments=null,curMoment=null,lastMoment=null,timer=null;
+var challenges=[],moments=null,curMoment=null,easyOnly=store('play.easyq')==='1',timer=null;
 function bar(){document.querySelector('#sheet .bar').hidden=false;var solo=$('s-fav').hidden&&$('s-next').hidden,c=$('s-close2');c.style.flex=solo?'1':'';c.textContent=solo?L().close:'✕';c.setAttribute('aria-label',L().close);}
 function showSheet(){speaking=false;bar();$('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();}
 function toast(m,act,fn){var t=$('toast');t.textContent=m;if(act){var u=el('button',null,act);u.type='button';u.addEventListener('click',function(){t.hidden=true;fn();});t.appendChild(u);}t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){t.hidden=true;},act?6000:2600);}
@@ -1490,14 +1494,19 @@ function openMoment(m,pick,inFr){
   stopSpeak();stopTimer();current=null;mode='moment';curMoment=m;var l=L(),b=$('s-body');b.innerHTML='';
   var sl=inFr?'fr':S.lang,mx=function(o){return inFr?o.fr:loc(o);};if(inFr)b=frBox(b);
   var pool=momentItems(m),other=!pick&&!pool.length;if(other)pool=m.items;
-  if(pool.length>1&&lastMoment)pool=pool.filter(function(i){return i!==lastMoment;});
-  var it=pick||pool[Math.floor(Math.random()*pool.length)];lastMoment=it;
+  var ez=pool.filter(function(i){return i.easy;}),canEz=ez.length>3&&/9-12|13-16/.test(akey());if(canEz&&easyOnly&&!pick)pool=ez;
+  // What came up lately waits its turn (kept on the device), so a question asked every day does not come back too soon
+  var seen=getList('play.moments'),mk=function(i){return m.id+'-'+m.items.indexOf(i);},mine=pool.map(mk),old=seen.filter(function(k){return mine.indexOf(k)>=0;}).slice(0,Math.floor(pool.length*.7));
+  pool=pool.filter(function(i){return old.indexOf(mk(i))<0;});
+  var it=pick||pool[Math.floor(Math.random()*pool.length)];
+  if(!pick)store('play.moments',JSON.stringify([mk(it)].concat(seen.filter(function(k){return k!==mk(it);})).slice(0,120)));
   if(other)b.appendChild(el('p','cycle',l.noMoment));
   settleNudge(b);
   var h=el('h2',null,m.icon+' '+mx(m.label));h.id='s-title';b.appendChild(h);
-  b.appendChild(el('p','muted',mx(m.hint)));
+  b.appendChild(el('p','muted',canEz&&easyOnly?(inFr?T.fr:l).qEasyHint:mx(m.hint)));
   var mt=el('p','mtext',mx(it));b.appendChild(mt);
   if(EXTRA[S.lang]&&it[S.lang])frBtn(b,inFr,function(){openMoment(m,it,!inFr);});
+  if(canEz){var eb=el('button','linkbtn',easyOnly?l.qAll:l.qEasy);eb.type='button';eb.addEventListener('click',function(){easyOnly=!easyOnly;store('play.easyq',easyOnly?'1':'0');openMoment(m);});b.appendChild(eb);}
   speakBtn(b,function(){return [[mx(m.label)+'. '+mx(it),mt]];},sl);
   actions(b,m.icon+' '+mx(m.label),mx(it),SITE+'?tab=together&lang='+sl,false,'m:'+m.id+'-'+m.items.indexOf(it));
   $('s-fav').hidden=true;$('s-next').hidden=momentItems(m).length<2&&m.items.length<2;$('s-next').textContent=l.another;

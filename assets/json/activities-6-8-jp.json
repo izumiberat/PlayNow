@@ -7031,6 +7031,60 @@
       "difficulty": 2,
       "popularity": 0.0,
       "lastUpdated": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "r0001",
+      "title": "教えてくれる？",
+      "description": "手品、折り紙、校庭の遊び。子どもが得意なことを選んで、大人に教えます。大人は初心者の役です。",
+      "instructions": [
+        "1. 「わたしにできなくて、あなたにできることって何？」と聞く",
+        "2. 子どもがひとつ選び、いるものを集める。紙、なわとび、ボールなど",
+        "3. 子どもが少しずつやって見せる。大人は本気でやってみる",
+        "4. うまくいかなかったら、「ここ、どうやるの？」とコツを聞く",
+        "5. できるようになったことを見せて、「先生、ありがとう」"
+      ],
+      "ageGroup": "6-8",
+      "duration": 15,
+      "location": "any",
+      "materials": [
+        "子どもが選んだものによる"
+      ],
+      "prep": "none",
+      "parentEnergy": "low",
+      "kidEnergy": "low",
+      "kidCount": "1-4",
+      "supervision": "active",
+      "messLevel": "none",
+      "noiseLevel": "moderate",
+      "situations": [
+        "normal",
+        "rainy-day",
+        "family",
+        "video-call"
+      ],
+      "skills": [
+        "social",
+        "emotional",
+        "language"
+      ],
+      "specialNeeds": [],
+      "cost": "free",
+      "repeatability": "many",
+      "seasonality": "any",
+      "safetyNotes": "",
+      "parentTips": "思いつかないときは、手遊び、ダンス、好きなキャラクターの絵など。説明は直さず、その子のやり方にまかせましょう。「自分の知っていることを大切にしてくれている」と伝わります。",
+      "variations": [
+        "次は交代。大人が子どものころの遊びを教える",
+        "子どもが何人かいるときは、順番に先生になる"
+      ],
+      "source": "original",
+      "tags": [
+        "bonding",
+        "social"
+      ],
+      "difficulty": 1,
+      "popularity": 0.0,
+      "lastUpdated": "2026-12-24T00:00:00Z"
     }
   ]
 }
