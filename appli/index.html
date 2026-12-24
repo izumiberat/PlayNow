@@ -87,6 +87,7 @@ h2{font-size:1.2rem;margin:6px 0 10px}
 .empty{text-align:center;padding:26px 10px;color:var(--muted)}
 .empty .e{font-size:2.2rem;display:block;margin-bottom:6px}
 .hist-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:22px}
+.easy::before{content:'😄 '}.qrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:12px}.qitem{display:block;width:100%;text-align:start;font:inherit;line-height:1.45;color:inherit;background:var(--soft);border:0;border-radius:12px;padding:12px 14px;margin:0 0 8px;cursor:pointer}
 .linkbtn{background:none;border:0;color:var(--primary);text-decoration:underline;font:inherit;font-size:.9rem;cursor:pointer;padding:6px}
 .world .linkbtn{padding:2px;text-align:start}
 .note{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:.92rem;margin:10px 0}
@@ -699,7 +700,7 @@ Object.keys(G6).forEach(function(k){Object.keys(G6[k]).forEach(function(n){T[k][
 var G7={"fr": {"stageQ": "Où en est bébé ? (facultatif)", "stage": ["Pas encore assis", "Tient assis", "À quatre pattes", "Marche"], "stageTag": ["Dès la naissance", "Quand bébé tient assis", "Quand bébé va à quatre pattes", "Quand bébé marche"], "exT": "Pour aller plus loin", "exW": "Rappel, téléphone en pause, laisser faire, petit défi"}, "en": {"stageQ": "What can baby do? (optional)", "stage": ["Not sitting yet", "Sits up", "Crawls", "Walks"], "stageTag": ["From birth", "Once baby sits up", "Once baby crawls", "Once baby walks"], "exT": "A little extra", "exW": "Reminder, phone on pause, letting them try, weekly challenge"}, "ja": {"stageQ": "赤ちゃんは今どのくらい？（任意）", "stage": ["おすわり前", "おすわり", "はいはい", "あんよ"], "stageTag": ["生まれてすぐから", "おすわりができたら", "はいはいができたら", "歩けるようになったら"], "exT": "もう少し続けたいときに", "exW": "リマインダー、スマホのお休み、見守るコツ、今週のチャレンジ"}, "de": {"stageQ": "Was kann dein Baby schon? (freiwillig)", "stage": ["Sitzt noch nicht", "Sitzt", "Krabbelt", "Läuft"], "stageTag": ["Ab der Geburt", "Sobald Baby sitzt", "Sobald Baby krabbelt", "Sobald Baby läuft"], "exT": "Wenn du noch mehr möchtest", "exW": "Erinnerung, Handypause, machen lassen, Idee der Woche"}, "es": {"stageQ": "¿Qué hace ya el bebé? (opcional)", "stage": ["Aún no se sienta", "Se sienta", "Gatea", "Camina"], "stageTag": ["Desde el nacimiento", "Cuando ya se sienta", "Cuando ya gatea", "Cuando ya camina"], "exT": "Un poco más", "exW": "Recordatorio, móvil en pausa, dejar hacer, pequeño reto"}};
 Object.keys(G7).forEach(function(k){Object.keys(G7[k]).forEach(function(n){T[k][n]=G7[k][n];});});
 // Easy questions, for children who find the deeper ones too much (at mealtime, at bedtime and on the way, from 9)
-var QE={"fr": {"qEasy": "😄 Plutôt une question facile", "qAll": "Toutes les questions", "qEasyHint": "Une petite question précise, sans aller en profondeur. Le plus simple : reprendre un détail qu'il vous a raconté hier. Répondez aussi."}, "en": {"qEasy": "😄 An easy question instead", "qAll": "All questions", "qEasyHint": "One small, specific question, no need to go deep. The simplest of all: pick up a detail they told you yesterday. Answer too."}, "ja": {"qEasy": "😄 気軽な質問にする", "qAll": "すべての質問", "qEasyHint": "深い話でなくて大丈夫。小さくて具体的な質問をひとつ。きのう話してくれたことの続きを聞くのが、いちばん簡単です。大人も答えましょう。"}, "de": {"qEasy": "😄 Lieber eine leichte Frage", "qAll": "Alle Fragen", "qEasyHint": "Eine kleine, konkrete Frage, ganz ohne Tiefgang. Am einfachsten: Greif etwas auf, was dir gestern erzählt wurde. Antworte auch selbst."}, "es": {"qEasy": "😄 Mejor una pregunta fácil", "qAll": "Todas las preguntas", "qEasyHint": "Una pregunta pequeña y concreta, sin ponerse profundos. Lo más fácil: retomar un detalle que te contó ayer. Responde tú también."}};
+var QE={"fr": {"qEasy": "😄 Questions faciles", "qEasyHint": "Une petite question précise, sans aller en profondeur. Le plus simple : reprendre un détail qu'il vous a raconté hier. Répondez aussi.", "qList": "📋 Voir toute la liste", "qOther": "D'autres idées"}, "en": {"qEasy": "😄 Easy questions", "qEasyHint": "One small, specific question, no need to go deep. The simplest of all: pick up a detail they told you yesterday. Answer too.", "qList": "📋 See the whole list", "qOther": "Other ideas"}, "ja": {"qEasy": "😄 気軽な質問", "qEasyHint": "深い話でなくて大丈夫。小さくて具体的な質問をひとつ。きのう話してくれたことの続きを聞くのが、いちばん簡単です。大人も答えましょう。", "qList": "📋 一覧を見る", "qOther": "ほかのアイデア"}, "de": {"qEasy": "😄 Leichte Fragen", "qEasyHint": "Eine kleine, konkrete Frage, ganz ohne Tiefgang. Am einfachsten: Greif etwas auf, was dir gestern erzählt wurde. Antworte auch selbst.", "qList": "📋 Ganze Liste ansehen", "qOther": "Weitere Ideen"}, "es": {"qEasy": "😄 Preguntas fáciles", "qEasyHint": "Una pregunta pequeña y concreta, sin ponerse profundos. Lo más fácil: retomar un detalle que te contó ayer. Responde tú también.", "qList": "📋 Ver toda la lista", "qOther": "Otras ideas"}};
 Object.keys(QE).forEach(function(k){Object.keys(QE[k]).forEach(function(n){T[k][n]=QE[k][n];});});
 // "Taking over": one adult has the whole hour, from the idea to the tidying up
 var RL={
@@ -1503,14 +1504,24 @@ function openMoment(m,pick,inFr){
   if(other)b.appendChild(el('p','cycle',l.noMoment));
   settleNudge(b);
   var h=el('h2',null,m.icon+' '+mx(m.label));h.id='s-title';b.appendChild(h);
-  b.appendChild(el('p','muted',canEz&&easyOnly?(inFr?T.fr:l).qEasyHint:mx(m.hint)));
-  var mt=el('p','mtext',mx(it));b.appendChild(mt);
+  b.appendChild(el('p','muted',canEz&&easyOnly&&it.easy?(inFr?T.fr:l).qEasyHint:mx(m.hint)));
+  var mt=el('p','mtext'+(canEz&&it.easy?' easy':''),mx(it));b.appendChild(mt);
   if(EXTRA[S.lang]&&it[S.lang])frBtn(b,inFr,function(){openMoment(m,it,!inFr);});
-  if(canEz){var eb=el('button','linkbtn',easyOnly?l.qAll:l.qEasy);eb.type='button';eb.addEventListener('click',function(){easyOnly=!easyOnly;store('play.easyq',easyOnly?'1':'0');openMoment(m);});b.appendChild(eb);}
+  if(m.items.some(function(i){return i.easy;})&&momentItems(m).length>3){var qr=el('div','qrow');
+    if(canEz){var eb=el('button','chip',l.qEasy);eb.type='button';eb.setAttribute('aria-pressed',easyOnly);eb.addEventListener('click',function(){easyOnly=!easyOnly;store('play.easyq',easyOnly?'1':'0');openMoment(m);});qr.appendChild(eb);}
+    var lb=el('button','linkbtn',l.qList);lb.type='button';lb.addEventListener('click',function(){listMoment(m);});qr.appendChild(lb);b.appendChild(qr);}
   speakBtn(b,function(){return [[mx(m.label)+'. '+mx(it),mt]];},sl);
   actions(b,m.icon+' '+mx(m.label),mx(it),SITE+'?tab=together&lang='+sl,false,'m:'+m.id+'-'+m.items.indexOf(it));
   $('s-fav').hidden=true;$('s-next').hidden=momentItems(m).length<2&&m.items.length<2;$('s-next').textContent=l.another;
   showSheet();
+}
+// Everything a moment holds for the chosen ages, to pick from: easy questions first, from 9
+function listMoment(m){
+  stopSpeak();stopTimer();current=null;mode='moment';curMoment=m;var l=L(),b=$('s-body'),all=momentItems(m),ez=/9-12|13-16/.test(akey())?all.filter(function(i){return i.easy;}):[];b.innerHTML='';
+  var h=el('h2',null,m.icon+' '+loc(m.label));h.id='s-title';b.appendChild(h);
+  var add=function(t,its,c){if(!its.length)return;if(t)b.appendChild(el('h3',null,t));its.forEach(function(i){var r=el('button','qitem'+(c||''),loc(i));r.type='button';r.addEventListener('click',function(){openMoment(m,i);});b.appendChild(r);});};
+  if(ez.length>3){add(l.qEasy.replace('😄 ',''),ez,' easy');add(l.qOther,all.filter(function(i){return !i.easy;}));}else add('',all);
+  $('s-fav').hidden=true;$('s-next').hidden=false;$('s-next').textContent=l.another;showSheet();
 }
 function openTired(){getMoments().then(function(all){var m=all.filter(function(x){return x.id==='tired';})[0];if(m)openMoment(m);}).catch(function(){});}
 
