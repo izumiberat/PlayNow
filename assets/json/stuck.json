@@ -650,12 +650,14 @@
    "ages": [
     "3-5",
     "6-8",
-    "9-12"
+    "9-12",
+    "13-16"
    ],
    "games": {
     "3-5": "3013",
     "6-8": "sos6111",
-    "9-12": "d9001"
+    "9-12": "d9001",
+    "13-16": "j0015"
    },
    "tx": {
     "fr": {
@@ -800,6 +802,78 @@
       "say": "«Estou a ouvir os dois. Têm 5 minutos para encontrar uma solução que sirva a ambos. Se não, decido eu.»",
       "no": "«Já chega, arranjem-se!» ou apontar logo um culpado.",
       "why": "Deixá-las procurar a solução, dentro de regras claras, ensina-as a negociar. O adulto só intervém a sério se houver pancadas ou palavras que magoam."
+     }
+    },
+    "13-16": {
+     "fr": {
+      "t": "Deux ados qui se disputent",
+      "w": "Des piques toute la journée, ou l'un qui commande et l'autre qui n'en peut plus.",
+      "say": "À chacun, seul à seul. À celui qui commande : « Tu as souvent de bonnes idées. Mais lui dire quoi faire, c'est mon rôle. Tu n'as pas à t'en charger. » À l'autre : « Qu'est-ce que tu voudrais faire comprendre ? »",
+      "no": "« Tu es le plus grand, montre l'exemple ! » ou les comparer l'un à l'autre.",
+      "why": "On se confie plus facilement sans public. Décharger l'un du rôle de chef et écouter l'autre apaise souvent mieux qu'un procès à trois. Si les règles ne sont pas les mêmes pour les deux, expliquez pourquoi. En cas de coups, de menaces ou de peur, intervenez tout de suite."
+     },
+     "en": {
+      "t": "Two teens arguing",
+      "w": "Digs all day long, or one gives the orders and the other has had enough.",
+      "say": "To each of them, one to one. To the bossy one: \"You often have good ideas. But telling them what to do is my job. You don't have to take that on.\" To the other: \"What do you wish they understood?\"",
+      "no": "\"You're the oldest, set an example!\" or comparing them with each other.",
+      "why": "It's easier to open up without an audience. Taking the boss role off one of them and listening to the other often calms things better than a three-way trial. If the rules aren't the same for both, explain why. If there's hitting, threats or fear, step in straight away."
+     },
+     "ja": {
+      "t": "ティーンどうしのけんか",
+      "w": "一日じゅうチクチク言い合ったり、ひとりが仕切って、もうひとりがうんざりしていたり。",
+      "say": "ひとりずつ、別々に話します。仕切りがちな子には「いい考えをよく出してくれるね。でも、あれこれ言うのはわたしの役目だから、まかせて大丈夫だよ」。もうひとりには「どんなことをわかってほしい？」",
+      "no": "「年上なんだから、お手本になりなさい！」と言ったり、ふたりを比べたりする。",
+      "why": "ほかの人がいないほうが、本音を話しやすいものです。ひとりを「仕切り役」から降ろし、もうひとりの話をよく聞くほうが、3人でどちらが悪いかを決めるより落ち着くことが多いです。ふたりのルールがちがうときは、その理由を話しましょう。たたく、おどす、こわがっている様子があれば、すぐに間に入ってください。"
+     },
+     "de": {
+      "t": "Zwei Teenager streiten sich",
+      "w": "Den ganzen Tag Sticheleien, oder einer kommandiert und der andere hat genug.",
+      "say": "Mit jedem einzeln. Zu dem, der kommandiert: „Du hast oft gute Ideen. Aber zu sagen, was zu tun ist, ist meine Aufgabe. Das musst du nicht übernehmen.“ Zum anderen: „Was wünschst du dir, dass der andere versteht?“",
+      "no": "„Du bist älter, sei ein Vorbild!“ oder die beiden miteinander vergleichen.",
+      "why": "Ohne Publikum öffnet man sich leichter. Dem einen die Chefrolle abzunehmen und dem anderen zuzuhören beruhigt oft mehr als eine Gerichtsverhandlung zu dritt. Wenn für beide nicht dieselben Regeln gelten, erklär, warum. Bei Schlägen, Drohungen oder Angst greif sofort ein."
+     },
+     "es": {
+      "t": "Dos adolescentes que discuten",
+      "w": "Pullas todo el día, o uno que manda y el otro que ya no puede más.",
+      "say": "Con cada uno, a solas. Al que manda: «Muchas veces tienes buenas ideas. Pero decirle lo que tiene que hacer me toca a mí. De eso no tienes que ocuparte tú.» Al otro: «¿Qué te gustaría que entendiera?»",
+      "no": "«¡Eres el mayor, da ejemplo!» o compararlos entre sí.",
+      "why": "Es más fácil abrirse sin público. Quitarle a uno el papel de jefe y escuchar al otro suele calmar más que un juicio a tres. Si las normas no son las mismas para los dos, explica por qué. Si hay golpes, amenazas o miedo, intervén enseguida."
+     },
+     "ar": {
+      "t": "مراهقان يتشاجران",
+      "w": "تعليقات لاذعة طوال اليوم، أو واحد يعطي الأوامر والآخر لم يعد يحتمل.",
+      "say": "مع كل واحد على انفراد. لمن يعطي الأوامر: «أفكارك جيدة في كثير من الأحيان. لكن إخباره بما يفعل دوري أنا. لست مضطرًا إلى ذلك.» وللآخر: «ما الذي تودّ أن يفهمه؟»",
+      "no": "«أنت الأكبر، كن قدوة!» أو المقارنة بينهما.",
+      "why": "الكلام الصريح أسهل من دون جمهور. إعفاء أحدهما من دور القائد والإصغاء إلى الآخر يهدّئان غالبًا أكثر من محاكمة ثلاثية. وإذا اختلفت القواعد بينهما، فاشرحوا السبب. وعند الضرب أو التهديد أو الخوف، تدخّلوا فورًا."
+     },
+     "uk": {
+      "t": "Двоє підлітків сваряться",
+      "w": "Шпильки цілий день, або одне командує, а друге вже не витримує.",
+      "say": "З кожним окремо. Тому, хто командує: «У тебе часто гарні ідеї. Але казати, що робити, — це моя справа. Тобі не треба брати це на себе». Іншому: «Що, на твою думку, варто зрозуміти іншому?»",
+      "no": "«Ти старший, подавай приклад!» або порівнювати їх між собою.",
+      "why": "Без глядачів легше говорити відверто. Зняти з одного роль командира й вислухати іншого часто заспокоює краще, ніж суд на трьох. Якщо правила для них різні, поясніть чому. Якщо є бійка, погрози чи страх, втручайтеся одразу."
+     },
+     "fa": {
+      "t": "دو نوجوان که دعوا می‌کنند",
+      "w": "تمام روز گپ‌های نیش‌دار، یا یکی امر می‌کند و دیگری به تنگ آمده است.",
+      "say": "با هر کدام جداگانه. به آن که امر می‌کند: «تو بسیار وقت‌ها فکرهای خوب داری. اما گفتن این که چه کند، کار من است. تو این را به گردن نگیر.» به دیگری: «دلت می‌خواهد او چه را بفهمد؟»",
+      "no": "«تو کلان‌تر هستی، نمونه باش!» یا مقایسه کردن آن دو با هم.",
+      "why": "بدون تماشاچی، گپ دل را گفتن آسان‌تر است. گرفتن نقش آمر از یکی و گوش دادن به دیگری، بیشتر وقت‌ها از یک محکمهٔ سه‌نفره آرام‌کننده‌تر است. اگر قاعده‌ها برای هر دو یکی نیست، بگویید چرا. اگر زدن، تهدید یا ترس در میان است، فوری دخالت کنید."
+     },
+     "tr": {
+      "t": "Kavga eden iki ergen",
+      "w": "Bütün gün laf sokmalar ya da biri emir veriyor, öbürü artık bıkmış.",
+      "say": "Her biriyle baş başa. Emir verene: “Çoğu zaman güzel fikirlerin var. Ama ona ne yapacağını söylemek benim işim. Bu yükü sen taşıma.” Öbürüne: “Neyi anlamasını isterdin?”",
+      "no": "“Sen büyüksün, örnek ol!” demek ya da ikisini birbiriyle kıyaslamak.",
+      "why": "Seyirci olmayınca içini dökmek kolaylaşır. Birinden patronluk rolünü almak, öbürünü dinlemek, çoğu zaman üç kişilik bir mahkemeden daha çok yatıştırır. Kurallar ikisi için aynı değilse nedenini açıklayın. Vurma, tehdit ya da korku varsa hemen araya girin."
+     },
+     "pt": {
+      "t": "Dois adolescentes a discutir",
+      "w": "Bocas o dia inteiro, ou um que manda e o outro que já não aguenta.",
+      "say": "Com cada um, a sós. A quem manda: «Muitas vezes tens boas ideias. Mas dizer-lhe o que fazer é tarefa minha. Não tens de ser tu a tratar disso.» Ao outro: «O que gostavas que ele ou ela percebesse?»",
+      "no": "«És o mais velho, dá o exemplo!» ou compará-los um com o outro.",
+      "why": "É mais fácil abrir-se sem público. Tirar a um o papel de chefe e ouvir o outro acalma muitas vezes mais do que um julgamento a três. Se as regras não são iguais para os dois, explique porquê. Se houver pancadas, ameaças ou medo, intervenha logo."
      }
     }
    }
