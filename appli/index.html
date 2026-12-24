@@ -1230,8 +1230,8 @@ function renderStuck(){var box=$('stuck-list');
     var fit=all.filter(function(x){return !x.ages||x.ages.some(function(a){return S.ages.indexOf(a)>=0;});});
     if(!fit.length)box.appendChild(el('p','note',l.stuckTeen));
     fit.forEach(function(x){// Age-specific wording (byAge) when it applies, else the general one
-      // only when every chosen age that fits this moment is that same age (mixed ages keep the general wording)
-      var fa=S.ages.filter(function(a){return !x.ages||x.ages.indexOf(a)>=0;}),ba=(fa.length===1&&x.byAge&&x.byAge[fa[0]])||null;
+      // only when every chosen age that fits this moment is that same age (mixed ages keep the general wording; 9-12 with 13-16 uses the teen wording)
+      var fa=S.ages.filter(function(a){return !x.ages||x.ages.indexOf(a)>=0;}),ba=(x.byAge&&(fa.length===1?x.byAge[fa[0]]:fa.length&&fa.every(function(a){return a==='9-12'||a==='13-16';})?x.byAge['13-16']:null))||null;
       var t=ba?(loc(ba)||ba.en):(loc(x.tx)||x.tx.en),d=el('details','card stuck'),sm=el('summary');
       var e=el('span','e',x.e);e.setAttribute('aria-hidden','true');sm.appendChild(e);
       var h=el('span');h.appendChild(el('b',null,t.t));h.appendChild(el('small',null,t.w));sm.appendChild(h);d.appendChild(sm);
