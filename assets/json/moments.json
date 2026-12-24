@@ -440,16 +440,16 @@
       "13-16"
      ],
      "easy": true,
-     "fr": "Qui fait le plus rire la classe en ce moment ? Raconte la dernière.",
-     "en": "Who makes the class laugh the most at the moment? Tell me the latest.",
-     "ja": "いま、クラスでいちばんみんなを笑わせる人は？ 最近は何をした？",
-     "de": "Wer bringt die Klasse gerade am meisten zum Lachen? Erzähl mal das Neueste.",
-     "es": "¿Quién hace reír más a la clase últimamente? Cuéntame la última.",
-     "ar": "من يُضحك الصف أكثر هذه الأيام؟ احكِ لي آخر ما فعله.",
-     "uk": "Хто зараз найбільше смішить клас? Розкажи, що було останнього разу.",
-     "fa": "این روزها کی صنف را بیشتر می‌خنداند؟ آخرین قصه‌اش را بگو.",
-     "tr": "Bu aralar sınıfı en çok kim güldürüyor? Son yaptığını anlat.",
-     "pt": "Quem é que faz rir mais a turma nesta altura? Conta-me a última."
+     "fr": "C'est quoi, le truc le plus drôle qui s'est passé en classe ces derniers jours ?",
+     "en": "What's the funniest thing that's happened in class lately?",
+     "ja": "最近、クラスであったいちばんおもしろいことは？",
+     "de": "Was war in letzter Zeit das Lustigste, das in deiner Klasse passiert ist?",
+     "es": "¿Qué es lo más gracioso que ha pasado en clase estos días?",
+     "ar": "ما أطرف شيء حدث في الصف في الأيام الأخيرة؟",
+     "uk": "Що найсмішніше сталося в класі останніми днями?",
+     "fa": "خنده‌دارترین چیزی که این روزها در صنف شد چه بود؟",
+     "tr": "Son günlerde sınıfta olan en komik şey neydi?",
+     "pt": "Qual foi a coisa mais engraçada que aconteceu na aula nestes últimos dias?"
     },
     {
      "ages": [
@@ -1185,7 +1185,7 @@
       "9-12",
       "13-16"
      ],
-     "fr": "Soleil, nuages, orage : quel temps fait-il dans ta tête ce soir ?",
+     "fr": "Soleil, nuages, orage : quel temps fait-il dans ta tête en ce moment ?",
      "en": "Sunshine, clouds, a storm: what's the weather like inside you right now?",
      "ja": "晴れ、くもり、かみなり。いま、心のお天気は？",
      "de": "Sonne, Wolken, Gewitter: Wie ist gerade das Wetter in dir?",
@@ -1412,7 +1412,7 @@
      "es": "Un solo plato durante un mes: ¿cuál eliges?",
      "ar": "طبق واحد طوال شهر كامل: أيّ طبق تختار؟",
      "uk": "Одна страва на цілий місяць: яку вибереш?",
-     "fa": "یک ماه تنها یک نوع نان: کدامش را انتخاب می‌کنی؟",
+     "fa": "یک ماه تنها یک نوع غذا: کدامش را انتخاب می‌کنی؟",
      "tr": "Bir ay boyunca tek bir yemek: hangisini seçersin?",
      "pt": "Um só prato durante um mês: qual escolhes?"
     },
@@ -1532,7 +1532,7 @@
      "en": "Which lesson went by fastest today? And slowest?",
      "ja": "今日、いちばん早く終わった気がした授業は？ いちばん長く感じたのは？",
      "de": "Welche Stunde ging heute am schnellsten vorbei? Und welche am langsamsten?",
-     "es": "¿Qué clase se te ha pasado más rápido hoy? ¿Y más lenta?",
+     "es": "¿Qué clase se te ha pasado más rápido hoy? ¿Y cuál más lenta?",
      "ar": "أي حصة مرّت أسرع من غيرها اليوم؟ وأيها كانت الأبطأ؟",
      "uk": "Який урок сьогодні минув найшвидше? А який тягнувся найдовше?",
      "fa": "امروز کدام ساعت درسی زودتر تیر شد؟ و کدامش دیرتر؟",
@@ -1549,7 +1549,7 @@
      "fr": "Quel prof était de bonne humeur aujourd'hui ? À quoi ça se voyait ?",
      "en": "Which teacher was in a good mood today? How could you tell?",
      "ja": "今日、きげんがよかった先生は？ どうしてわかった？",
-     "de": "Welche Lehrkraft hatte heute gute Laune? Woran hat man das gemerkt?",
+     "de": "Wer von den Lehrern hatte heute gute Laune? Woran hat man das gemerkt?",
      "es": "¿Qué profe estaba hoy de buen humor? ¿En qué se le notaba?",
      "ar": "أي معلّم كان مزاجه جيدًا اليوم؟ وكيف عرفت ذلك؟",
      "uk": "Хто з учителів був сьогодні в доброму гуморі? Як це було видно?",
@@ -1601,10 +1601,10 @@
      "fr": "Et ce que tu m'as raconté hier, ça en est où ? (Un copain, un exposé, un match : reprenez un détail.)",
      "en": "What happened with that thing you told me about yesterday? (A friend, a project, a match: pick up one detail.)",
      "ja": "きのう話してくれたこと、その後どうなった？（友だち、発表、試合など、おぼえていることをひとつ）",
-     "de": "Was ist aus dem geworden, was du mir gestern erzählt hast? (Ein Freund, ein Referat, ein Spiel: Greif ein Detail auf.)",
+     "de": "Wie ging das eigentlich weiter, was du mir gestern erzählt hast? (Ein Freund, ein Referat, ein Spiel: Greif ein Detail auf.)",
      "es": "¿Y cómo va lo que me contaste ayer? (Un amigo, un trabajo, un partido: retoma un detalle.)",
      "ar": "وماذا حدث في الأمر الذي حكيته لي أمس؟ (صديق، عرض في الصف، مباراة: عودوا إلى تفصيل واحد.)",
-     "uk": "А що там із тим, про що ти мені вчора розповідав чи розповідала? (Друг, доповідь, матч: згадайте одну деталь.)",
+     "uk": "А що там із тим, про що ми вчора говорили? (Друг, доповідь, матч: згадайте одну деталь.)",
      "fa": "و آن گپی که دیروز برایم قصه کردی، به کجا رسید؟ (یک رفیق، یک کار صنفی، یک مسابقه: یک نکته را یاد کنید.)",
      "tr": "Dün bana anlattığın şey ne oldu? (Bir arkadaş, bir sunum, bir maç: bir ayrıntıyı hatırlayın.)",
      "pt": "E aquilo que me contaste ontem, em que ficou? (Um amigo, um trabalho, um jogo: pegue num pormenor.)"
@@ -1880,8 +1880,8 @@
      "de": "Lieber in einem Baumhaus schlafen oder in einem U-Boot?",
      "es": "¿Dónde prefieres dormir: en una casa del árbol o en un submarino?",
      "ar": "هل تفضّل النوم في كوخ على شجرة أم في غواصة؟",
-     "uk": "Де б ти краще спав чи спала: у будиночку на дереві чи в підводному човні?",
-     "fa": "خواب در یک خانه‌گک روی درخت، یا در یک کشتی زیر آب؟",
+     "uk": "Де б тобі більше хотілося спати: у будиночку на дереві чи в підводному човні?",
+     "fa": "کجا خوش داری خواب شوی: در یک خانه‌گک روی درخت یا در یک کشتی زیر آب؟",
      "tr": "Ağaç evde mi uyumak isterdin, denizaltında mı?",
      "pt": "Preferias dormir numa casa na árvore ou num submarino?"
     },
@@ -1910,7 +1910,7 @@
       "13-16"
      ],
      "easy": true,
-     "fr": "Quel est le truc le plus bizarre que tu as vu ou entendu aujourd'hui ?",
+     "fr": "Quel est le truc le plus bizarre que tu aies vu ou entendu aujourd'hui ?",
      "en": "What's the strangest thing you saw or heard today?",
      "ja": "今日、見たり聞いたりした中で、いちばんヘンだったことは？",
      "de": "Was war das Seltsamste, das du heute gesehen oder gehört hast?",
@@ -1946,16 +1946,16 @@
       "13-16"
      ],
      "easy": true,
-     "fr": "Vrai ou inventé ? Racontez une petite chose de votre journée : il devine si c'est vrai. Puis on échange.",
-     "en": "True or made up? Tell them one little thing about your day: they guess if it really happened. Then swap.",
-     "ja": "ほんと？ うそ？ 大人が今日の小さなできごとを話し、子どもが本当かどうか当てます。次は交代。",
-     "de": "Wahr oder erfunden? Erzähl etwas Kleines von deinem Tag: Das Kind rät, ob es stimmt. Dann tauscht ihr.",
-     "es": "¿Verdad o inventado? Cuenta una cosita de tu día y que adivine si es verdad. Luego, al revés.",
-     "ar": "حقيقة أم خيال؟ احكوا شيئًا صغيرًا من يومكم، وهو يخمّن هل حدث فعلًا. ثم تبادلوا الأدوار.",
-     "uk": "Правда чи вигадка? Розкажіть дрібничку зі свого дня, а дитина вгадує, чи це правда. Потім міняйтеся.",
-     "fa": "راست یا ساختگی؟ یک چیز خُرد از روز خود را قصه کنید: او حدس می‌زند که راست است یا نه. بعد نوبت او.",
-     "tr": "Gerçek mi, uydurma mı? Gününüzden küçük bir şey anlatın, doğru olup olmadığını o tahmin etsin. Sonra yer değiştirin.",
-     "pt": "Verdade ou inventado? Conte uma coisinha do seu dia: a criança adivinha se é verdade. Depois trocam."
+     "fr": "Vrai ou inventé ? Je te raconte une petite chose de ma journée, et tu devines si c'est vrai. Après, c'est ton tour.",
+     "en": "True or made up? I'll tell you one little thing about my day, and you guess if it really happened. Then it's your turn.",
+     "ja": "ほんと？ うそ？ 今日のわたしの小さなできごとを話すから、ほんとうかどうか当ててね。次はあなたの番。",
+     "de": "Wahr oder erfunden? Ich erzähle dir etwas Kleines von meinem Tag, und du rätst, ob es stimmt. Dann bist du dran.",
+     "es": "¿Verdad o inventado? Te cuento una cosita de mi día y tú adivinas si es verdad. Luego te toca a ti.",
+     "ar": "حقيقة أم خيال؟ أحكي لك شيئًا صغيرًا من يومي، وأنت تخمّن هل حدث فعلًا. ثم يأتي دورك.",
+     "uk": "Правда чи вигадка? Я розповім тобі дрібничку зі свого дня, а ти вгадай, чи це правда. Потім твоя черга.",
+     "fa": "راست یا ساختگی؟ من یک چیز خُرد از روز خود را قصه می‌کنم، و تو حدس بزن که راست است یا نه. بعد نوبت توست.",
+     "tr": "Gerçek mi, uydurma mı? Sana günümden küçük bir şey anlatacağım, doğru mu değil mi, sen tahmin et. Sonra sıra sende.",
+     "pt": "Verdade ou inventado? Conto-te uma coisinha do meu dia, e tu adivinhas se é verdade. Depois é a tua vez."
     }
    ]
   },

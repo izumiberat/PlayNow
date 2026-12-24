@@ -1423,7 +1423,7 @@ function nextBook(){var o=bookList.filter(function(x){return x!==openBook.last;}
 
 // ---- Together: moments of the day, special time, child's choice, journal, sharing ----
 var SITE='https://play.izutech.fr/appli/';
-var challenges=[],moments=null,curMoment=null,easyOnly=false,timer=null;
+var challenges=[],moments=null,curMoment=null,easyOnly=store('play.easyq')==='1',timer=null;
 function bar(){document.querySelector('#sheet .bar').hidden=false;var solo=$('s-fav').hidden&&$('s-next').hidden,c=$('s-close2');c.style.flex=solo?'1':'';c.textContent=solo?L().close:'✕';c.setAttribute('aria-label',L().close);}
 function showSheet(){speaking=false;bar();$('sheet').hidden=false;$('s-in').scrollTop=0;document.body.style.overflow='hidden';$('s-close').focus();}
 function toast(m,act,fn){var t=$('toast');t.textContent=m;if(act){var u=el('button',null,act);u.type='button';u.addEventListener('click',function(){t.hidden=true;fn();});t.appendChild(u);}t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){t.hidden=true;},act?6000:2600);}
@@ -1506,7 +1506,7 @@ function openMoment(m,pick,inFr){
   b.appendChild(el('p','muted',canEz&&easyOnly?(inFr?T.fr:l).qEasyHint:mx(m.hint)));
   var mt=el('p','mtext',mx(it));b.appendChild(mt);
   if(EXTRA[S.lang]&&it[S.lang])frBtn(b,inFr,function(){openMoment(m,it,!inFr);});
-  if(canEz){var eb=el('button','linkbtn',easyOnly?l.qAll:l.qEasy);eb.type='button';eb.addEventListener('click',function(){easyOnly=!easyOnly;openMoment(m);});b.appendChild(eb);}
+  if(canEz){var eb=el('button','linkbtn',easyOnly?l.qAll:l.qEasy);eb.type='button';eb.addEventListener('click',function(){easyOnly=!easyOnly;store('play.easyq',easyOnly?'1':'0');openMoment(m);});b.appendChild(eb);}
   speakBtn(b,function(){return [[mx(m.label)+'. '+mx(it),mt]];},sl);
   actions(b,m.icon+' '+mx(m.label),mx(it),SITE+'?tab=together&lang='+sl,false,'m:'+m.id+'-'+m.items.indexOf(it));
   $('s-fav').hidden=true;$('s-next').hidden=momentItems(m).length<2&&m.items.length<2;$('s-next').textContent=l.another;
