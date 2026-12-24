@@ -376,7 +376,7 @@
   {
    "id": "3024",
    "title": "Balonlu naylonda dans",
-   "description": "Balonlu naylonla duyuları uyandıran bir oyun",
+   "description": "Basarız, zıplarız, patlar: ritmi siz uydurursunuz",
    "instructions": [
     "Balonlu naylonu bantla yere yapıştırın",
     "Ayakkabı ve çorapları çıkarın",
@@ -506,14 +506,14 @@
   },
   {
    "id": "3031",
-   "title": "Yastık kılıfı yarışı",
-   "description": "Yastık kılıfının içinde zıplayarak yarış",
+   "title": "Yastık kılıfında zıplama",
+   "description": "İki bacak yastık kılıfının içinde, bitişe kadar birlikte zıplarız",
    "instructions": [
     "Başlangıç ve bitiş çizgilerini belirleyin",
     "Yastık kılıfının içine girin",
     "Bitişe kadar zıplayın",
-    "Sırayı bir sonraki oyuncuya verin",
-    "İlk bitiren takım kazanır"
+    "Ağır çekimde ya da iki tavşan gibi geri dönün",
+    "Her varışı alkışlayın, yalancıktan düşüşlere gülün"
    ],
    "materials": [
     "yastık kılıfları"
@@ -615,7 +615,7 @@
   {
    "id": "3039",
    "title": "Gölge dansı",
-   "description": "Gölgelerle yaratıcı hareket",
+   "description": "Siz dans edersiniz, gölgeleriniz daha da büyük dans eder",
    "instructions": [
     "Boş bir duvarın karşısında odayı karartın",
     "Işığı dans edenlerin arkasına koyun",
@@ -919,7 +919,7 @@
    "title": "Ayıcıkların pikniği",
    "description": "Oyuncaklarla paylaşılan bir ikindi kahvaltısı",
    "instructions": [
-    "Çocuklardan kendileri ve oyuncakları için yer hazırlamalarını isteyin",
+    "Birlikte herkese bir yer, her oyuncağa da bir yer hazırlayın",
     "Küçük porsiyonlarda kesilmiş meyve, bisküvi, su ya da meyve suyu verin",
     "Yiyecekleri oyuncaklarıyla paylaşmaya özendirin",
     "Yerken basit şarkılar ya da bir hikâye önerin"
@@ -944,8 +944,8 @@
    "instructions": [
     "Oyun alanına küçük hazineler saklayın",
     "Saklandıkları yerleri gösteren resimli ipuçları hazırlayın",
-    "Çocuklara her hazineyi bulmada yol gösterin",
-    "Bir hikâye ya da baloncuk gibi ortak bir ödülle bitirin"
+    "Çocuğu ipucundan ipucuna izleyin, takılırsa yardım edin",
+    "Bir hikâye ya da baloncuklarla birlikte bitirin"
    ],
    "materials": [
     "küçük oyuncaklar ya da çıkartmalar",
@@ -985,11 +985,11 @@
   {
    "id": "play3003",
    "title": "Oyun hamuru atölyesi",
-   "description": "Ev yapımı hamurla serbest, yaratıcı oyun",
+   "description": "Ev yapımı hamur; yan yana, herkes istediğini yapar",
    "instructions": [
     "Birkaç renk oyun hamuru çıkarın",
-    "Çocuklara uygun aletler verin",
-    "Çocuklar serbestçe yaratsın",
+    "Ortaya tutması kolay birkaç alet koyun",
+    "Kararı çocuk versin, siz de ne yaptığını sorun",
     "Altına servis altlığı koyun: iki dakikada toplanır"
    ],
    "materials": [
@@ -1008,11 +1008,11 @@
   {
    "id": "play3005",
    "title": "Donmuş oyuncakları kurtarma",
-   "description": "Buzu eritip oyuncakları kurtaran bir bilim oyunu",
+   "description": "Buzda hapsolmuş oyuncaklar, kurtarma ekibi de sizsiniz",
    "instructions": [
-    "Küçük oyuncakları buz kalıplarında dondurun",
+    "Yeterince büyük plastik oyuncakları buz kalıplarında dondurun",
     "Ilık su ve aletler verin (kaşık, damlalık)",
-    "Çocuklar buzu eritmeyi denesin",
+    "Buzun nasıl eriyeceğini birlikte bulun: ılık su, nefes, eller",
     "Oyuncaklar kurtulunca kutlayın!"
    ],
    "materials": [
@@ -1021,7 +1021,7 @@
     "ılık su",
     "aletler"
    ],
-   "safetyNotes": "Suyla oynarken yanlarında durun. Önlük hazırlayın.",
+   "safetyNotes": "Yutulamayacak kadar büyük oyuncaklar seçin ve yanında durun: ne buz ne oyuncak ağza. Önlük hazırlayın.",
    "parentTips": "Daha uzun sürsün diye kat kat dondurun. Suyun taşmaması için büyük bir leğen kullanın.",
    "variations": [
     "Renkli buzlarla renk karıştırma",
@@ -1034,9 +1034,9 @@
    "description": "Kılık değiştirip geçit yapmak",
    "instructions": [
     "Kılık değiştirmek için giysi ve aksesuar çıkarın",
-    "Çocuklar kostümlerini seçsin ve birbirine yardım etsin",
+    "Kostümlerinizi seçin, giyerken birbirinize yardım edin",
     "Müzik koyup geçidi başlatın",
-    "Kostümlü her çocuğun bir fotoğrafını çekin"
+    "Kostümlerle hep birlikte bir fotoğraf çekin"
    ],
    "materials": [
     "kostümlük giysiler",
@@ -1054,7 +1054,7 @@
   {
    "id": "bday3008",
    "title": "Süslenecek taç",
-   "description": "Her çocuk tacını süsler ve gururla takar",
+   "description": "Herkes kendi tacını süsler, siz de, sonra gururla takar",
    "instructions": [
     "Önceden kesilmiş kâğıt taçları dağıtın",
     "Çıkartmaları, boya kalemlerini ve süs taşlarını ortaya koyun",
@@ -1068,7 +1068,7 @@
     "yapıştırıcı",
     "süs taşları"
    ],
-   "safetyNotes": "Çocuklara uygun malzeme kullanın. Yapıştırıcı kullanılırken yanlarında durun.",
+   "safetyNotes": "Küçük süs taşları, hâlâ eşyaları ağzına götüren bir çocuğun boğazına kaçabilir: onların yerine çıkartma kullanın. Yapıştırıcı kullanılırken yanında durun.",
    "parentTips": "Adları taçlara önceden yazın. Tamir için biraz fazladan malzeme ayırın.",
    "variations": [
     "Temalı taçlar (prenses, süper kahraman)",
@@ -1290,7 +1290,7 @@
     "bir şarkı (ya da geri sayım)"
    ],
    "safetyNotes": "",
-   "parentTips": "Kanepeden yönetmek yerine onunla toplayın: ne yaparsanız onu kopyalar. Her seferinde tek, açık bir istek.",
+   "parentTips": "Onunla birlikte toplayın: ne yaparsanız onu kopyalar, iki kişi olunca da çabuk biter. Her seferinde tek, açık bir istek.",
    "variations": [
     "Renge göre: önce kırmızı olan her şey",
     "Bir hayvan gibi yürüyerek toplayın (yengeç, tavşan)"
@@ -1926,7 +1926,7 @@
    "description": "Çocuk oynar, siz dünya kupası finali gibi canlı anlatırsınız. Beş dakika boyunca bütün dikkatiniz onda.",
    "instructions": [
     "Bir mikrofon alın: kaşık, şişe",
-    "Çocuk ne isterse yapsın: şut çekmek, koşmak, kanepeden atlamak",
+    "Çocuk ne isterse yapsın: şut çekmek, koşmak, dans etmek",
     "Her hareketi coşkuyla anlatın: “Yaklaşıyor… bakıyor… şu ayağa bakın!”",
     "Kaçırsa bile çabasını ve ayrıntıları görün: “Yeniden deniyor!”",
     "Şampiyonla röportaj yaparak bitirin, sonra yer değiştirin"

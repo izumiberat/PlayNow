@@ -33,7 +33,7 @@
     "4. Niemand unterbricht; wer zuhört, muss das beste Argument der anderen Seite wiederholen",
     "5. Abstimmen, dann Seiten tauschen und noch einmal"
    ],
-   "parentTips": "Eine Meinung zu verteidigen, die man nicht teilt, stärkt das Einfühlungsvermögen. Bleibt verspielt und lass deinen Teenager auch mal gewinnen.",
+   "parentTips": "Eine Meinung zu verteidigen, die man nicht teilt, stärkt das Einfühlungsvermögen. Bleibt verspielt, und sag deinem Teenager, wenn dich ein Argument zum Nachdenken gebracht hat.",
    "variations": [
     "Dein Teenager wählt die Themen",
     "Mit Timer und einem „Schiedsrichter“, der Punkte vergibt"
@@ -202,8 +202,8 @@
    "instructions": [
     "1. Dein Teenager schreibt 20 Fragen zu 4 Themen",
     "2. Mindestens ein Thema, bei dem er oder sie viel mehr weiß als die Erwachsenen",
-    "3. Bildet Teams und spielt, dein Teenager moderiert und zählt die Punkte",
-    "4. Das Verliererteam spült ab"
+    "3. Spielt alle in einem Team oder in zwei Gruppen, dein Teenager moderiert",
+    "4. Zum Schluss erzählt er oder sie, was niemand gewusst hat"
    ],
    "materials": [
     "Papier und Stifte"
@@ -222,14 +222,14 @@
     "1. Wählt zusammen ein Alphabet",
     "2. Schreibt 5 Zeichen auf Kärtchen, den Laut auf die Rückseite",
     "3. Erfindet zu jedem ein witziges Bild als Eselsbrücke",
-    "4. Fragt euch beim Abendessen ab; wer gewinnt, wählt die 5 Zeichen für morgen",
+    "4. Fragt euch beim Abendessen ab, und sucht dann zusammen die 5 Zeichen für morgen aus",
     "5. Schreibt nach einer Woche eure Namen im neuen Alphabet"
    ],
    "materials": [
     "Kärtchen oder Papier",
     "ein Stift"
    ],
-   "parentTips": "Etwas Neues im gleichen Tempo zu lernen, bringt euch auf Augenhöhe. Teenager lernen oft schneller, also lass sie gewinnen.",
+   "parentTips": "Etwas Neues gleichzeitig zu lernen, bringt euch auf Augenhöhe. Ist dein Teenager schneller als du? Lass dir die Tricks verraten.",
    "variations": [
     "Schreibt euch geheime Zettel im neuen Alphabet",
     "Lernt in der Sprache Hallo und Danke zu sagen"
@@ -342,7 +342,7 @@
   {
    "id": "t13017",
    "title": "Einkaufs-Budget-Challenge",
-   "description": "Gib deinem Teenager ein festes Budget für die Zutaten eines Familienessens. Schafft er oder sie es lecker und im Budget?",
+   "description": "Gib deinem Teenager ein festes Budget für die Zutaten eines Familienessens. Er oder sie bestimmt das Menü, und ihr kocht zusammen.",
    "instructions": [
     "1. Legt das Budget fest und für wie viele Personen gekocht wird",
     "2. Er oder sie plant ein Menü und schätzt die Preise",
@@ -353,7 +353,7 @@
     "eine Einkaufstasche",
     "Papier oder eine Notiz-App für die Summe"
    ],
-   "parentTips": "Lass ihn oder sie echte Preise sehen. Das ist eine der nützlichsten Fähigkeiten fürs Leben, und oft werden sie erstaunlich clever.",
+   "parentTips": "Lass ihn oder sie echte Preise sehen und selbst wählen, auch wenn es dich überrascht. Das ist eine der nützlichsten Fähigkeiten fürs Leben.",
    "variations": [
     "Gleiches Budget, aber alles muss saisonal sein",
     "Stattdessen eine Woche Frühstück planen"
@@ -362,7 +362,7 @@
   {
    "id": "t13018",
    "title": "Jonglieren lernen",
-   "description": "Lernt Schritt für Schritt mit drei Bällen zu jonglieren. Wer schafft zuerst 10 Fänge?",
+   "description": "Lernt Schritt für Schritt, mit drei Bällen zu jonglieren, beide als Anfänger.",
    "instructions": [
     "1. Bastelt 3 Jonglierbälle: Reis in einem Luftballon oder eine zugeknotete Socke",
     "2. Beginnt mit einem Ball, auf Augenhöhe von Hand zu Hand",
@@ -765,7 +765,8 @@
    "variations": [
     "Ohne Fangen: jemanden entdecken, zum Mal rennen und seinen Namen rufen",
     "In der Dämmerung mit Taschenlampe: Wer vom Lichtstrahl getroffen wird, ist gefangen"
-   ]
+   ],
+   "kidCount": "3+"
   },
   {
    "id": "h0006",
@@ -1456,7 +1457,7 @@
    "description": "Das Kind spielt, und du kommentierst live wie beim WM-Finale. Fünf Minuten lang gehört ihm deine ganze Aufmerksamkeit.",
    "instructions": [
     "1. Schnapp dir ein Mikrofon: Löffel oder Flasche",
-    "2. Das Kind macht, was es will: aufs Tor schießen, rennen, vom Sofa springen",
+    "2. Das Kind macht, was es will: aufs Tor schießen, rennen, tanzen",
     "3. Kommentiere jede Bewegung mit Leidenschaft: „Da kommt der Anlauf … der Blick … was für eine Technik!“",
     "4. Bemerke Einsatz und Details, auch wenn es danebengeht: „Und gleich der nächste Versuch!“",
     "5. Zum Schluss das Siegerinterview, dann tauscht ihr"
