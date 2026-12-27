@@ -207,7 +207,7 @@ details.stuck summary small{display:block;color:var(--muted);font-size:.85rem;ma
 details.stuck h3{font-size:.95rem;margin:12px 0 4px;color:var(--primary-dark)}
 details.stuck.calm{background:var(--warm)}details.stuck.calm ol{padding-inline-start:1.3em;margin:12px 0}details.stuck.calm li{margin-bottom:8px}
 details.stuck .hwlist{display:grid;gap:8px;margin-top:10px}details.stuck .hwlist .btn{width:100%;text-align:start}
-details.stuck .stuckgo{width:100%;margin-top:14px}
+details.stuck .stuckgo{width:100%;margin-top:14px}details.stuck .box ul{margin:10px 0 0;padding-inline-start:20px}details.stuck .box li+li{margin-top:8px}
 .morelist .planbtn{width:100%}
 .bdq{font-size:1rem;margin:4px 0 6px}#bd-tips ul{margin:0;padding-inline-start:20px}#bd-tips h3{margin-top:22px}.bdrow{display:flex;gap:8px;align-items:stretch}.bdrow .card{flex:1;min-width:0}.bdrow small{display:block;color:var(--muted,#5b6472)}.bdswap{border:1.5px solid var(--border);background:#fff;border-radius:14px;min-width:48px;font-size:1.1rem;cursor:pointer}.bdfix{background:transparent;border-style:dashed;cursor:default}
 .morelist select{margin-inline-start:auto;font-size:1rem;padding:8px 12px}
@@ -1238,7 +1238,8 @@ function renderStuck(){var box=$('stuck-list');
       var src=ba||x.tx,body=el('div');d.appendChild(body);
       (function fill(fr,foc){var y=fr?src.fr:t,ly=fr?T.fr:l,o;body.innerHTML='';o=fr?frBox(body):body;
         if(fr)o.appendChild(el('p',null,y.t+' : '+y.w));
-        sec(o,ly.sSay,el('p','box tip',y.say));sec(o,ly.sNo,el('p','muted',y.no));sec(o,ly.sWhy,el('p',null,y.why));
+        var sy=el(y.ask?'div':'p','box tip',y.say);if(y.ask)sy.appendChild(listNode('ul',y.ask));// "ask": questions to choose from
+        sec(o,ly.sSay,sy);sec(o,ly.sNo,el('p','muted',y.no));sec(o,ly.sWhy,el('p',null,y.why));
         if(EXTRA[S.lang]&&src[S.lang]){var fb=frBtn(body,fr,function(){fill(!fr,true);});fb.id='';if(foc)fb.focus();}})(false);
       function goTo(q){getAge(q[0]).then(function(li){var a=li.filter(function(y){return String(y.f.id)===q[1];})[0];if(a){mode=null;open(a);}});}
       // "more": several ideas for this moment (homework on the move), instead of the single game button
@@ -1248,6 +1249,9 @@ function renderStuck(){var box=$('stuck-list');
         Promise.all(mr.map(function(q){return getAge(q[0]);})).then(function(ls){ls.forEach(function(li,i){
           var a=li.filter(function(y){return String(y.f.id)===mr[i][1];})[0];if(!a)return;
           var g=el('button','btn btn-g',a.x.title+' ›');g.type='button';g.addEventListener('click',function(){goTo(mr[i]);});ml.appendChild(g);});}).catch(function(){});}
+      // "plan": a programme that helps with this moment, instead of a game
+      else if(x.plan&&PLAN[x.plan]){var pl=l.plans[x.plan],pb=el('button','btn btn-g stuckgo',pl[0]+' '+pl[1]+' ›');pb.type='button';
+        pb.addEventListener('click',function(){whenReady(function(){showPlan(makePlan(x.plan));});});d.appendChild(pb);}
       else{var k=stuckGame(x);if(k){var g=el('button','btn btn-g stuckgo',l.sGame+' ›');g.type='button';
         g.addEventListener('click',function(){goTo(k.split(':'));});d.appendChild(g);}}
       if(x.id===stuckOpen){d.open=true;stuckOpen=null;setTimeout(function(){d.scrollIntoView({block:'start'});},50);}
