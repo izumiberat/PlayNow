@@ -916,16 +916,23 @@ function extraCard(k, x){
   c.appendChild(el('h3',null,(x.icon||{book:'📖',show:'📺',film:'🎬'}[x.kind]||'🎲')+' '+((x.t&&x.t[l])||x.title)));
   c.appendChild(el('p',null,x.about[l]||x.about.en)); c.appendChild(PNHearts.badge(k, t('heart.n'))); return c;
 }
+// A question or little idea from the app's Ensemble tab ("m:<moment>-<n>"), or null
+function momentCard(k, all){
+  var q = /^m:(.+)-(\d+)$/.exec(k), m = q && all.filter(function(x){ return x.id===q[1]; })[0], it = m && m.items[+q[2]], l = state.lang; if (!it) return null;
+  var c = el('a','card'); c.href = 'appli/?m='+encodeURIComponent(k.slice(2))+'&lang='+appLang(); c.style.textDecoration = 'none';
+  c.appendChild(el('h3',null,m.icon+' '+(m.label[l]||m.label.en))); c.appendChild(el('p',null,it[l]||it.en)); return c;
+}
 function hist(){ try{ return JSON.parse(store('play.hist')||'[]'); }catch(e){ return []; } }
-function addHist(a){ if (!a.age) return; var h = hist(), k = favKey(a), i = h.indexOf(k); if (i>=0) h.splice(i,1); h.unshift(k); store('play.hist', JSON.stringify(h.slice(0,20))); }
+function addHist(a){ if (!a.age) return; var h = hist(), k = favKey(a), i = h.indexOf(k); if (i>=0) h.splice(i,1); h.unshift(k); store('play.hist', JSON.stringify(h.slice(0,40))); }
 function renderFavs(){
   var f = favs(), pl = plans(), hs = hist(), nav = $('nav-fav'), n = f.length + pl.length;
   nav.hidden = !n; $('menu-fav').hidden = !n; nav.textContent = '💛 '; var sp = el('span','nav-long',t('fav.nav')+' '); nav.appendChild(sp); nav.appendChild(document.createTextNode('('+n+')')); nav.setAttribute('aria-label', t('fav.nav')+' ('+n+')');
   if (!n && !hs.length){ $('favoris').hidden = true; return; }
   var ages = {}; f.concat(hs).forEach(function(k){ ages[k.split(':')[0]] = true; }); pl.forEach(function(k){ String(k.split('|')[1]).split('+').forEach(function(a){ ages[a] = true; }); });
   // Books, films and board games saved in the app ("b:id", "g:id") share this list: shown here as links to the app
-  var need = Object.keys(ages).filter(function(a){ return AGES.indexOf(a)>=0; }).map(function(age){ return getAge(age); }), extra = {b:[], g:[]};
+  var need = Object.keys(ages).filter(function(a){ return AGES.indexOf(a)>=0; }).map(function(age){ return getAge(age); }), extra = {b:[], g:[], m:[]};
   [['b','books'],['g','games']].forEach(function(x){ if (ages[x[0]]) need.push(fetch('assets/json/'+x[1]+'.json').then(function(r){ return r.json(); }).then(function(d){ extra[x[0]] = d.items||[]; }).catch(function(){})); });
+  if (ages.m) need.push(fetch('assets/json/moments.json').then(function(r){ return r.json(); }).then(function(d){ extra.m = d.moments||[]; }).catch(function(){}));
   Promise.all(need).then(function(){
     var ul = $('plan-list'); ul.innerHTML='';
     pl.forEach(function(k){
@@ -938,6 +945,7 @@ function renderFavs(){
     ul.hidden = !ul.children.length;
     var g = $('fav-grid'); g.innerHTML='';
     f.forEach(function(k){
+      var mc = momentCard(k, extra.m); if (mc){ g.appendChild(mc); return; }
       var p = k.split(':'), a = (byAge[p[0]]||[]).filter(function(x){ return String(x.f.id)===p[1]; })[0];
       if (a) g.appendChild(card(a, openModal));
       var it = (extra[p[0]]||[]).filter(function(x){ return x.id===p[1]; })[0];
@@ -945,6 +953,7 @@ function renderFavs(){
     });
     var hg = $('hist-grid'); hg.innerHTML='';
     hs.forEach(function(k){
+      var mc = momentCard(k, extra.m); if (mc){ hg.appendChild(mc); return; }
       var p = k.split(':'), a = (byAge[p[0]]||[]).filter(function(x){ return String(x.f.id)===p[1]; })[0];
       if (a) hg.appendChild(card(a, openModal));
     });

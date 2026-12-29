@@ -13,7 +13,7 @@ function save(l){try{localStorage.setItem(SENT,JSON.stringify(l));return true;}c
 // Favourites are stored as "age:id"; the same idea can appear under several ages, so its count ignores the age.
 function key(fav){var p=String(fav).split(':');return (p[0]==='b'||p[0]==='g'?p[0]:'a')+':'+p[1];}
 function set(fav,on){
-  if(!live()||!window.fetch)return;
+  if(!live()||!window.fetch||String(fav).indexOf('m:')===0)return;// Ensemble questions and little ideas: saved on the device only
   var k=key(fav);
   queue=queue.then(function(){// one at a time, so quick taps on and off end in the right state
     var has=sent().indexOf(k)>=0;
